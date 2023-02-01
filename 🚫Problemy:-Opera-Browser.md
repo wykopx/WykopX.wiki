@@ -4,7 +4,7 @@ Jeśli masz problem taki lub podobny:
 
 oznacza, że prawdopodobnie masz starą wersję Stylusa sprzed 2 lat!
 
-### Brak aktualizacji rozszerzeń w Operze
+### Stara wersja Stylusa 1.5.17
 Niestety przeglądarka Opera bardzo mozolnie zatwierdza (albo i nie zatwierdza wcale) aktualizowanych wersji rozszerzeń do ich przeglądarki, dlatego obecnie na stronie Opera Addons znajduje się wersja Stylus 1.5.17 z dnia 26 lutego 2021 roku (!) podczas gdy w Google Chrome ostatnia wersja była zaktualizowana kilka dni temu.
 
 ### ROZWIĄZANIE
