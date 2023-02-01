@@ -18,7 +18,7 @@ Jeśli chcesz to zerknij od razu na mój autorski tag [#wykopwnowymstylu](https:
 
 Pozdrawiam,
 Twórca Wykop X - Sebastian Dosiadłgo
-Jeśli masz dobry dzień, możesz postawić mi kawkę > ☕ hhttps://buycoffee.to/sebastiandosiadlgo
+Jeśli masz dobry dzień, możesz postawić mi kawkę ☕ [https://buycoffee.to/sebastiandosiadlgo](https://buycoffee.to/sebastiandosiadlgo)
 
 
  
