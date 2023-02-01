@@ -25,4 +25,5 @@ Zamknij więc okienko ustawień krzyzykiem `✖` w prawym górnym rogu.
 
 ![image](https://user-images.githubusercontent.com/123825950/215979264-1cb3faa7-39bb-4291-8149-58b70bb9be79.png)
 
-Niestety nawet przy ustawieniu szerokości okienka na 800 pikseli, sam panel zarządzania stylem nie rozszerza się na całą szerokość.
+Niestety nawet przy ustawieniu szerokości okienka na 800 pikseli, sam panel zarządzania stylem nie rozszerza się na całą szerokość. 
+Maksymalnie może on się rozszerzyć do 430 pikseli. 
