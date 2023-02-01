@@ -2,6 +2,43 @@
 
 
 ### [2.4.0]
+- `❎Edytor odpowiedzi: pokazuj liczbę obserwujących tagi`
+
+Podczas pisania komentarza po wpisaniu # i początku nazwy pojawia się lista podpowiedzi tagów wraz z liczbą obserwujących dany tag użytkowników wraz z graficzną reprezentacją
+- na czerwono - tag obserwowany przez < 100 osob
+- na pomarańczowo - tag obserwowany przez 100 < x < 500 osób
+- na zielono dla najpopularniejszych tagów powyżej > 500 osób
+Zakres wskaźnika to 100% = minimum 1000 osób obserwująych tag
+
+Podziękowania dla [@xXdeepfriedXx](https://wykop.pl/ludzie/xXdeepfriedXx), który wyraził chęć połączenia jego skryptu do Wykop X. 
+Drobne modyfikacje i dostosowanie kodu do Wykop X z mojej strony.
+
+Działanie: https://streamable.com/gi7r61
+
+![image](https://user-images.githubusercontent.com/123825950/215962998-2b85bc6f-ecb2-4e66-abd7-a2daf35300cc.png)
+
+- `❎Belka: pokaż przycisk + (dodaj wpis na Mirko)`  
+- `❎Belka: pokaż przycisk + (dodaj Znalezisko) ` 
+- `❎Belka: pokaż przycisk "Hity  `
+- `❎Belka: pokaż przycisk "Mój Wykop`  
+
+- `Tak, mam zainstalowany "WYKOP ❎`
+Użytkownik powinien włączyć tę opcję, jeśli posiada zainstalowany skrypt Wykop ❎
+Dzięki niemu działać będą dodatkowe funkcje.
+
+- `💻Belka: styl klasycznego Wykopu 1.0`
+Włączenie tego trybu ustawi kolory, wygląd, czcionkę na gornej belcej nawigacyjnej takie jakie były na starym wykopie
+
+- `💻Włącz wszystkie opcje w stylu Wykop 1.0`
+Włączenie tej opcji spowoduje jednoczesne włączenie WSZYSTKICH opcji, jakie posiada Wykop X, które zmieniają wygląd i działanie wykopu na podobieństwo starego wykopu
+m.in. kolorystyka belki, ustawienie kolorów plusów i minusów, logo wykopu, wygląd liczby wykopalisk w belce, styl powiadomień (pomarańczowy), klasyczne paski przewijania zamiast nowych, ukrycie przycisku "Główna", wyświetlenie przycisków "Mikroblog" i "Hity", dodanie "+" przed plusami w znaleziskach i.t.p.  
+
+- `📱💻Edytor odpowiedzi: ukryj przycisk WYCZYŚĆ` podczas pisania komentarza
+![image](https://user-images.githubusercontent.com/123825950/215966626-8d327d60-67cf-4fdf-ad5b-fb1485bbaf90.png)
+
+
+
+
 Czarne listy:
 - czarnolistowanie tagów
 Po wejściu na wpis bezposrednio z adresu URL zawierający czarnolistowany tag, wpis i tak się wyświetli, nie będzie blokowany. Do tej pory po wejściu na czarnolistowany wpis była pusta strona. 
@@ -36,22 +73,13 @@ Powiadomienia nieprzeczytane (powyżej 5.) są nadal, ale trzeba i tak wejść n
 
 
 
-### [Wykop ❎ 1.3.0]
-Podczas pisania komentarza po wpisaniu # i początku nazwy pojawia się lista podpowiedzi tagów wraz z liczbą obserwujących dany tag użytkowników wraz z graficzną reprezentacją
-- na czerwono - tag obserwowany przez < 100 osob
-- na pomarańczowo - tag obserwowany przez 100 < x < 500 osób
-- na zielono dla najpopularniejszych tagów powyżej > 500 osób
-Zakres wskaźnika to 100% = minimum 1000 osób obserwująych tag
-
-Podziękowania dla [@xXdeepfriedXx](https://wykop.pl/ludzie/xXdeepfriedXx), który wyraził chęć połączenia jego skryptu do Wykop X. 
-Drobne modyfikacje i dostosowanie kodu do Wykop X z mojej strony.
-
-Działanie: https://streamable.com/gi7r61
-
-![image](https://user-images.githubusercontent.com/123825950/215962998-2b85bc6f-ecb2-4e66-abd7-a2daf35300cc.png)
-
-
-
+### [Wykop ❎ 1.3.0]  
+❎Edytor odpowiedzi: pokazuj liczbę obserw.tagi  
+Podziękowania dla [@xXdeepfriedXx](https://wykop.pl/ludzie/xXdeepfriedXx)  
+❎Belka: pokaż przycisk + (dodaj wpis na Mirko)  
+❎Belka: pokaż przycisk + (dodaj Znalezisko)  
+❎Belka: pokaż przycisk "Hity  
+❎Belka: pokaż przycisk "Mój Wykop  
 
 ### [2.3.9]
 - W powiadomieniu o wołaniu do wpisu/komentarza wyróżniony jest przycisk "komentarz" przenoszący bezpośrednio do komentarza, a nie na samą górę wpisu.
