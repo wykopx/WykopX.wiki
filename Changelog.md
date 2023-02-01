@@ -41,12 +41,15 @@ Działanie: https://streamable.com/gi7r61
 
 - `❎💻Powiadomienia: wyświetl liczbę`
 Jeśli zainstalowany jest Wykop ❎ zliczane są nieprzeczytane powiadomienia w menu (od 0 do 5) i wyświetlana jest ich liczba przy ikonce  
+![image](https://user-images.githubusercontent.com/123825950/215971155-9b831052-2751-45fe-ae61-b6286ac0e5c2.png)  
+
+
 
 Jeśli Wykop ❎ nie jest zainstalowany ikonki będą miały kolor biały przy powiadomieniach lub kolor jasnoniebieski przy braku jakiegokolwiek powiadomienia  
-![image](https://user-images.githubusercontent.com/123825950/215970653-c53758a9-9b15-42cf-a2c9-7ebdb4afeb18.png)  
+![image](https://user-images.githubusercontent.com/123825950/215970653-c53758a9-9b15-42cf-a2c9-7ebdb4afeb18.png)    
 
 Przy wyłączonej opcji pokazują się okrągłe powiadomienia w stylu Wykop 2.0  
-![image](https://user-images.githubusercontent.com/123825950/215970902-b221a581-1643-42f9-9818-de4ace3ec37a.png)
+![image](https://user-images.githubusercontent.com/123825950/215970902-b221a581-1643-42f9-9818-de4ace3ec37a.png)  
 
 
 
@@ -59,6 +62,15 @@ Przy wyłączonej opcji pokazują się okrągłe powiadomienia w stylu Wykop 2.0
 - `❎Belka: pokaż przycisk "Mój Wykop`  
 
 ![image](https://user-images.githubusercontent.com/123825950/215969714-33330246-b653-41d4-9513-072c1e56b27e.png)
+
+- `💻Powiadomienia: ukryj ikonkę tagów #`
+Można ukryć nową ikonkę z powiadomieniami z obserwowanych tagów
+
+- `💻Ukryj odczytane na stronie /powiadomienia/`  
+Przed włączeniem:  
+![image](https://user-images.githubusercontent.com/123825950/215971615-147f8f7c-7f08-43cf-abe5-dd3734805081.png)
+Po włączeniu:  
+![image](https://user-images.githubusercontent.com/123825950/215971672-f7092edb-dfcf-421b-a947-4aa3f325f312.png)
 
 
 
