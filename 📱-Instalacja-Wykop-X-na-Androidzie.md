@@ -48,7 +48,7 @@ Otworzy się okienko rozszerzenia Tampermonkey, które chce dodać skrypt Wykop 
 
 14. Kliknij na `Zainstaluj styl`
 
-## Gotowe. Wykop X jest w komplecie.
+## Gotowe. Wykop X działa!
 Udało nam się zainstalować Wykop X na telefonie z Androidem.  
   
 Wykop X tak naprawdę już działa i gdy wejdziesz na Wykop zobaczysz sporo drobnych zmian - część opcji sugerowanych przeze mnie jest domyślnie włączona. Są to na przykład:
