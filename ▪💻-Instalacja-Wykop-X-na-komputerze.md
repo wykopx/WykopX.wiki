@@ -4,7 +4,7 @@
 
 __ Uwaga, jeśli masz przeglądarkę Opera - nie instaluj Stylusa ze sklepu rozszerzeń Opery! [Więcej informacji](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%ABProblemy:-Opera-Browserhttps://github.com/wykopx/WykopX/wiki/%F0%9F%9A%ABProblemy:-Opera-Browser)
 
-### **Krok 2.** Zainstaluj skrypt czyli Wykop ❎ ze strony:
+### **Krok 2.** Zainstaluj skrypt Wykop ❎ ze strony:
 
 [Wykop ❎ na greasyfork.org](https://greasyfork.org/pl/scripts/458860-wykop-dla-wykop-pl)
 
@@ -13,7 +13,7 @@ Kliknij przycisk `Zainstaluj skrypt` i potwierdź instalację w Tampermankey
 
 ***
 
-**Krok 3.** Zainstaluj w przeglądarce rozszerzenie Stylus:
+### **Krok 3.** Zainstaluj w przeglądarce rozszerzenie Stylus:
 
 [[Chrome](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)], 
 [[Kiwi Browser (Android)](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)], 
@@ -23,7 +23,7 @@ Kliknij przycisk `Zainstaluj skrypt` i potwierdź instalację w Tampermankey
 [[Safari - 'Cascadea'](https://apps.apple.com/app/cascadea/id1432182561)]
   
 
-**Krok 4.** Zainstaluj STYL Wykop X z tej strony: 
+### **Krok 4.** Zainstaluj STYL Wykop X z tej strony: 
 
 [userstyles.world/wykop-x](https://userstyles.world/style/8174/wykop-x)
 
@@ -33,16 +33,16 @@ Kliknij na niebieski przycisk `Install`.
 ***
 
 
-**Krok 5.** Wejdź na [http://wykop.pl](wykop.pl) i kliknij w przeglądarce w ikonkę Stylusa: `{S}`
+### **Krok 5.** Wejdź na [http://wykop.pl](wykop.pl) i kliknij w przeglądarce w ikonkę Stylusa: `{S}`
   
 ![image](https://user-images.githubusercontent.com/123825950/215942279-8b5c20c0-d450-4e3b-8a2f-c78f97bab9c3.png)
 
 
-**Krok 6.** Na liście styli znajdź **Wykop X** i kliknij w ikonkę **⚙**.  
+### **Krok 6.** Na liście styli znajdź **Wykop X** i kliknij w ikonkę **⚙**.  
 
 ![image](https://user-images.githubusercontent.com/123825950/215942404-d8333f61-9c77-43d0-9d83-fc24580ad081.png)
 
-**Krok 7.** W oknie z ustawieniami włącz lub wyłącz interesujące Cię ustawienia zmieniające Wykop.
+### **Krok 7.** W oknie z ustawieniami włącz lub wyłącz interesujące Cię ustawienia zmieniające Wykop.
 
 
 
