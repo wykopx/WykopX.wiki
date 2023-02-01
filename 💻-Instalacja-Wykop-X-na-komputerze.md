@@ -32,7 +32,8 @@ Kliknij na niebieski przycisk `Install`.
 ![image](https://user-images.githubusercontent.com/123825950/215942279-8b5c20c0-d450-4e3b-8a2f-c78f97bab9c3.png)
 
 
-**Krok 6.** Na liście styli znajdź **Wykop X** i kliknij w ikonkę **⚙**. 
+**Krok 6.** Na liście styli znajdź **Wykop X** i kliknij w ikonkę **⚙**.  
+
 ![image](https://user-images.githubusercontent.com/123825950/215942404-d8333f61-9c77-43d0-9d83-fc24580ad081.png)
 
 **Krok 7.** W oknie z ustawieniami włącz lub wyłącz interesujące Cię ustawienia zmieniające Wykop.
