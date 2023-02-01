@@ -9,10 +9,14 @@ Oba te dodatki działają na **dowolnej nowoczesnej przeglądarce na komputerze*
 
 
 Na tej stronie znajdziesz wszystko czego potrzebujesz czyli:
-- prosty i szybki opis krok po kroku jak to wszystko zainstalować czyli dodać style, skrypty i rozszerzenia 
-(brzmi skomplikowanie, ale to naprawdę bardzo proste!
-- informacje o wszystkich opcjach działania Wykop X i tego jak może on ułatwić Ci korzystanie z wykopu - każda z opcji jest opisana i zilustrowana grafiką lub filmikiem demonstrującym jej działanie
+- prosty i szybki opis krok po kroku jak to wszystko zainstalować czyli dodać style, skrypty i rozszerzenia  
+_(brzmi skomplikowanie, ale to naprawdę bardzo proste!_
+
+- informacje o wszystkich opcjach działania Wykop X i tego jak może on ułatwić Ci korzystanie z wykopu
+każda z opcji jest opisana i zilustrowana grafiką lub filmikiem demonstrującym jej działanie
+
 - odpowiedzi na najczęściej zadawane pytania i problemy
+
 - najważniejsze linki
 
 Jeśli chcesz to zerknij od razu na mój autorski tag [#wykopwnowymstylu](https://wykop.pl/tag/wykopwnowymstylu) na Wykopie.
