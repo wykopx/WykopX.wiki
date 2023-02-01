@@ -1,0 +1,47 @@
+Jedyną przeglądarką na Androidzie, która od razu po zainstalowaniu obsługuje rozszerzenia dla Google Chrome jest **Kiwi Browser**
+
+Po przejściu przez poniższe kroki nie musisz nawet z tej przeglądarki korzystać! 
+Możesz nadal jako domyślnej używać tej samej przeglądarki co dotychczas - wystarczy, że **Kiwi** będzie zainstalowana na telefonie.
+
+Skonfigurujemy stronę Wykopu tak, że będzie działać jak zwyczajna aplikacja wraz z ikonką na ekranie głównym.
+
+### Zainstaluj przeglądarkę Kiwi Browser
+1. Wejdź do sklepu Google Play i wyszukaj przeglądarkę `Kiwi Browser`
+> Link do niej to: 
+https://play.google.com/store/apps/details?id=com.kiwibrowser.browser
+
+2. `Zainstaluj` ją i `Otwórz`.
+
+### Zainstaluj niezbędne rozszerzenia przeglądarki
+_Zainstalowaliśmy Kiwi Browser, ponieważ jest to jedyna przeglądarka, która bez problemu obsługuje rozszerzenia znane w przeglądarkach na komputerze._  
+_Wykorzystajmy to i zainstalujmy dwa rozszerzenia: **Tampermonkey** oraz **Stylus**_
+
+3. W przeglądarce Kiwi Browser otwórz stronę: `www.bit.ly/wykopx1`
+> Zostaniesz przeniesiony do Chrome Web Store ze stroną rozszerzenia Tampermonkey
+
+4. Kliknij na stronie przycisk `Dodaj do Chrome`
+
+5. W oknie, które się pojawi kliknij `OK`
+
+6. W przeglądarce Kiwi Browser otwórz stronę: `www.bit.ly/wykopx2`
+> Zostaniesz przeniesiony do Chrome Web Store ze stroną rozszerzenia Stylus
+
+7. Kliknij na stronie przycisk `Dodaj do Chrome`
+
+8. W oknie, które się pojawi kliknij `OK`
+
+### Zainstaluj **Wykop X** oraz **Wykop ❎**
+
+9. W przeglądarce Kiwi Browser otwórz stronę: `www.bit.ly/wykopx3` 
+> Zostaniesz przeniesiony na GreasyFork ze stroną skryptu **Wykop ❎**
+
+10. Kliknij na zielony przycisk `Install this script`
+Otworzy się okienko rozszerzenia Tampermonkey, które chce zainstalować skrypt Wykop ❎
+
+11. Kliknij na `Zainstaluj` 
+
+12. W przeglądarce Kiwi Browser otwórz stronę: `www.bit.ly/wykopx4`
+> Zostaniesz przeniesiony na UserStyles ze stroną styli **Wykop X**
+
+13. Kliknij na niebieski przycisk `Install`
+
