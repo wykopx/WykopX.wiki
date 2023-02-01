@@ -1,1 +1,208 @@
-c
+[2.3.9]
+- W powiadomieniu o wołaniu do wpisu/komentarza wyróżniony jest przycisk "komentarz" przenoszący bezpośrednio do komentarza, a nie na samą górę wpisu.
+
+- Naprawienie wyświetlania menu powiadomień, wiadomości i profilu gdy właczona jest opcja "Górna belka - ukryj przy przewijaniu"
+
+
+[2.3.8]
+Testowanie blacklist. Przy włączonej opcji wpisy, komentarze i znaleziska nie będą ukrywane, tylko wyróżnione grubą kolorową ramką. 
+Kolorowe oznaczenie oznacza, że dany wpis/komentarz/znalezisko zostało zakwalifikowane przez czarną listę i nie będzie on wyświetlany.
+
+ramka fioletowa - czarnolistowany tag
+ramka czerwona - czarnolistowany użytkownik"""
+ramka zielona - brak taga we wpisie
+
+- Zmiana - blacklista nie będzie teraz usuwała żadnych wpisów z czarnolistowanymi tagami na profilach uzytkowników (na jego profilu widzimy wszystkie posty).
+
+- Blacklisty: naprawienie błędu, który powodował brak okienka edycji własnego wpisu
+- Blacklisty: naprawienie błędu, który usuwał bardzo dużą część komentarzy pod znaleziskami
+- Blacklisty: z głównej usunięte zostaną wpisy z mikrobloga, które mają czarnolistowany tag
+- Blacklisty: z sidebarów (aktywne, gorące itd) usunięte są wpisy z mikrobloga zawierające czarnolistowany tag
+zmiana działania czarnolistowania tagów - po wejściu na wpis zawierający czarnolistowany tag, wpis i tak się wyświetli, nie będzie blokowany.
+
+
+[2.3.7]
+- W trybie "Wstydzę się wykopu" zamienia przycisk "Mój Wykop" na "Mój Serwis"
+"Zwiększenie czytelności menu konfiguracji Wykop X. 
+
+- Funkcje dotyczących tych samych elementów zostały pogrupowane w menu ustawień Wykop X
+(osobno są np. opcje zmieniające Górną belkę, osobno są zmieniające lewe menu, osobno dotyczące prawego sidebara itd.)
+
+Do każdej opcji zostały dodane ikonki 💻 i/lub 📱 oznaczające, że ta funkcja działa w przeglądarce na komputerze / na smartfonie."
+
+Ikonka ⭐ oznacza niedawno dodaną funkcję.
+
+[2.3.5]
+- fixy dotyczące górnej belki nawigacyjnej. 
+- logo wykop + wersja Wykop X
+- poprawienie zbędnego artefaktu nad liczbą znalezisk w belce górnej
+
+[2.3.4]
+Zmiana logo wykopu
+- nowe logo: Chomik
+- nowe logo: Mucha
+- nowe logo: Kolorowy wykop
+- każde animowane logo (GIF) jest teraz oznaczone znaczkiem ⁽ᴬ⁾
+- przy włączonym domyślnym logo Wykopu można zmienić kolor i przeźroczystość logo (sygnet + logotypu)
+- po najechaniu na logo jest ono podświetlone, do tej pory było statyczne i nie widać było interakcji
+
+- lepsze odróżnienie wpisów Wyróżnionych mireczków w sekcji Aktywne wpisy w prawym sidebarze
+- osobne wpisy z mikrobloga są od siebie delikatnie oddzielone w prawym sidebarze
+- fixy dotyczące górnej belki nawigacyjnej
+- naprawienie niedziałającego ukrywania górnej belki nawigacyjnej podczas scrollowania strony spowodowanego błędem innej skórce
+- poprawki trybu "Wstydzę się wykopu" - do przycisku "vote down" ("Zakop") przywrócono liczbę wykopów 
+- poprawki trybu "Wstydzę się wykopu" - przycisk "vote up"
+
+
+[2.3.3]
+🔥 Mój Wykop - przycisk na górnej belce
+
+- poprawki przy wyświetlaniu plusów wyróżnianych Mireczków
+
+⭐Główna: nie ucinaj długich opisów znaleziska. Wyświetlaj cały opis.
+
+[2.3.2]
+⭐ Wyświetlaj menu kontekstowe wpisów i komentarzy jako przyciski obok siebie 
+- dotyczy list wybierania: 
+Gorące [2h, 6h, 12h, 24h] 
+Główna [Najnowsze, aktywne]
+Wykopalisko [Najnowsze, aktywne, wykopywane, komentowane]
+
+
+- Po wejściu w gorące na mikroblogu wyświetla listę [2h, 6h, 12h, 24h] do wybrania zakresu
+- Do działania niezbędny jest userscript: https://greasyfork.org/en/scripts/458860-wykop-x (działa w https://www.tampermonkey.net/#download)
+
+[2.3.1]
+⭐Tryb testowania blacklisty - włącz, jeśli chcesz sprawdzić co jest blokowane
+🔥 Blacklisty - blokuje znaleziska według blacklistowanych #tagów
+
+
+[2.3.0]
+🔥 BLACK LISTY - działająca CZARNA LISTA #tagów i użytkowników 
+- blacklistuj użytkownika (wpisy, komentarze, znaleziska na głównej)
+- blacklistuj tagi (wpisy na mikroblogu, znaleziska na głównej)
+
+⭐ Ukrywanie wpisów na Mikroblogu, które nie mają w treści żadnego tagu #
+
+UWAGA. Blacklistowanie wpisów na Mirko po #tagu niestety nie zadziała w przypadku, gdy #tag ukryty jest w dalszej części wpisu ukrytej pod przyciskiem "POKAŻ CAŁOŚĆ".
+Niestety dopóki nie klikniesz w ten przycisk, w kodzie strony nie ma tego #taga - jest on wczytywany dopiero po kliknięciu. 
+Dlatego jeśli jest tam #tag na czarnej liście - wpis zostanie ukryty po kliknięciu przycisku "POKAŻ CAŁOŚĆ".
+
+
+[2.2.1]
+⭐ ukrywanie w menu bocznym zwijaczy "Kategorie" i "Kategorie własne"
+⭐ ukrywanie w menu bocznym przycisków "Hity", "Obserwowane", "Ulubione"
+
+- zmiana kolejności opcji w menu konfiguracji:
+-- 1. jako pierwsze - opcje wspólne (czyli działające i na smartfonie i na komputerze)  
+-- 2. 📱 opcje polecane do włączenia na smartfonie
+-- 3. 💻 opcje polecane do włączenia na komputerze
+
+
+[2.2.0]
+⭐ "Oddziel białka" - jeśli Twój wpis lub komentarz zaplusuje Michał Białek to od razu to zobaczysz
+- poprawka błędu przy najechaniu kursorem na "Wykopalisko"
+- usunięto funkcję "Sortuj 2 komentarze pod wpisem chronologicznie" - bo m__b naprawił już :)
+
+[2.0.18]
+- poprawki w ukrywaniu tagów w znaleziskach
+⭐Mirko: ukryj menu akcji
+⭐Mirko: ukryj akcję "Umieść na FB"
+⭐Mirko: ukryj akcję "Umieść na TT"              
+⭐Mirko: ukryj akcję "Zgłoś"
+⭐Paski przewijania
+⭐Główna: liczby komentarzy i wykopów razem obok znaleziska
+⭐Mikroblog - komentarze pod wpisami 
+- możliwość ukrycia obu lub jednego z komentarzy pod wpisami
+- można tez ukryć przycisk "Pokaż komentarze"
+⭐liczba wykopalisk wygląda jak na starym wykopie
+⭐można zmienić wygląd liczby wykopalisk lub całkowicie ją schować
+
+
+[2.0.17]
+⭐ Sortowanie w mikroblogu 2 najbardziej plusowanych komentarzy chronologicznie, a nie wg liczby plusów
+⭐ Ustaw nowe logo wykopu jednym z przygotowanych plików (⌐ ͡■ ͜ʖ ͡■)
+⭐ Zmień logo na dowolny plik z internetu. 
+Ustawiając własny plik wpisz adres URL pliku ujmując go w cudzysłów np.tak: "https://i.imgur.com/VeMb5Qg.png"
+
+[2.0.16]
+⭐Menu po lewej stronie: 
+   - Zawsze pokazuj
+   - Nie pokazuj
+   - Autoukrywanie (🔥 wypróbuj koniecznie)
+       Autoukrywanie menu to funkcja podobna do "Autoukrywania paska zadań" znana z Windows. 
+       Menu jest schowane po lewej stronie. 
+       Po najechaniu myszą pokazuje się. Przycisk ☰ jest ukryty.
+       Menu zachowuje się tak jak w aplikacji mobilnej na Androida
+
+- poprawka przy wyświetlaniu i ukrywaniu domyślnych kategorii
+
+
+
+❗ Sortuj 2 komentarze chronologicznie  ---- NIE UŻYWAJ TEJ FUNKCJI PODCZAS NORMALNEGO KORZYSTANIA Z WYKOPU.
+
+Po wczorajszej zmianie na Mikroblogu wyświetlane są dwa najbardziej plusowane komentarze.
+Są jednak one sortowane według liczby plusów zamiast chronologicznie od najstarszego XD
+
+Po włączeniu tej funkcji te 2 komentarze są już posortowane poprawnie - najpierw starszy, potem nowszy.
+Funkcja ta pokazuje, że da się to osiągnąć nawet wyłącznie za pomocą Stylusa. 
+
+UWAGA, jest do wersja tylko do testów, ponieważ bardzo obciąża komputer i działa tylko
+w zakresie komentarzy o ID: 249055000 do ID: 249075000
+co pokrywa się z 20 tys. komentarzy - zaledwie kilkunastoma ostatnimi godzinami na wykopie.
+
+NIE UŻYWAJ TEJ FUNKCJI PODCZAS NORMALNEGO KORZYSTANIA Z WYKOPU.
+
+
+Jeśli chcesz płynnie i szybko działające sortowanie tych 2 komentarzy chronologicznie
+ZAINSTALUJ prosty skrypt JavaScript "Wykop X", 
+który robi tylko to - sortuje chronologicznie komentarze na mikroblogu xD
+
+https://greasyfork.org/en/scripts/458860-wykop-x
+
+Zainstaluj rozszerzenie Tampermonkey w swojej przeglądarce: https://www.tampermonkey.net/
+
+Szczegóły opisane we wpisie na Mikroblogu.
+
+
+[2.0.15]
+⭐Belka: ukryj przycisk ☰ otwierający menu po lewej stronie
+⭐Belka: ukryj przycisk"Wykopalisko" i liczbę nowych wykopalisk
+⭐Belka: ukryj przycisk "Mikroblog"
+⭐Belka: ukryj ikonkę ✉ panelu wiadomości prywatnych
+⭐Belka: ukryj ikonkę 🔔 panelu powiadomień
+⭐Belka: ukryj avatar - zamień obrazek Twojego profilu na ikonkę 🔽
+
+❌Usunięto opcję: Ukryj przycisk "Nowości"
+[2.0.13]
+⭐Główna: ukryj nick i źródło
+💻( ͡° ͜ʖ ͡°) Napraw tagi 
+[2.0.12]
+⭐Nie zmieniaj kolorów kategorii 
+- Nie zmieniaj kolorów belki górnej i lewego menu po przejściu do jednej z domyślmych kategorii
+
+
+
+[2.0.7]
+✔ możliwość ukrycia pojedynczych kategorii domyślnych 
+Na przykład: można ukryć wszystkie domyślne kategorie zostawiając tylko "Technologia" i "Ciekawostki"
+
+[2.0.5]
+Strona główna:
+✔ możliwość **ukrycia tagów przy każdym znalezisku**
+✔ możliwość ukrycia **daty dodania znaleziska** (ta data jest błędna i nie ma nic wspólnego z rzeczywistością XD)
+
+Classic wykop (zobacz dołączony obrazek)
+✔ Wyraźne powiadomienia w stylu klasycznego wykopu **przy kategoriach**
+✔ Wyraźne powiadomienia w stylu klasycznego wykopu **przy powiadomieniach z wołania**
+✔ Wyraźne powiadomienia w stylu klasycznego wykopu **przy powiadomieniach nowych wiadomości PM**
+
+
+*[2.0.0]*
+- zintegrowanie wszystkich modów "Wykop X" w jeden
+- możliwość włączenia/wyłączenia dowolnej funkcji w ustawienich stylusa
+
+
+*[1.1]*
+- Odległość między wpisami została nieco zmniejszona (była zbyt duża)
+- Zaokrąglone rogi we wpisach i komentarzach zostały przywrócon
