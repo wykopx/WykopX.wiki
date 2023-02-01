@@ -19,7 +19,8 @@ Na szczęście bardzo łatwo to zmienić.
 Domyślna wartość to 246 piksele, dlatego okienko ustawień jest takie wąskie.  
 ![image](https://user-images.githubusercontent.com/123825950/215978597-305ccd19-cf9c-432e-abdf-af2647f986e7.png)
 
-3. Ustaw dowolną wartość, przykładowo `wpisz "600"`. Maksymalnie możesz wpisać tam 800 pikseli.  
+3. Ustaw dowolną wartość pomiędzy 400 a 800. Przykładowo `wpisz "600"`.  
+Maksymalnie możesz ustawić tę wartość na 800 pikseli.  
 
 4. Przycisk `Close` prawdopodobnie nie będzie u Ciebie działał, tak jak i umnie.
 Zamknij więc okienko ustawień krzyzykiem `✖` w prawym górnym rogu.
