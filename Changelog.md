@@ -2,6 +2,7 @@
 
 
 ### [2.4.0]
+> 2023-02-01
 - `📱💻Dodaj znak + przed liczbą plusów (Wykop 1.0)`
 Przywraca znak "+" przed liczbą plusów tak jak było to na starym wykopie  
 Porównaj:  
