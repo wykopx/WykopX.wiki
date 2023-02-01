@@ -3,6 +3,9 @@
 
 ### [2.4.0]
 > 2023-02-01
+- stworzenie niniejszej Wiki wraz z instrukcjami instalacji Wykop X  
+https://github.com/wykopx/WykopX/wiki
+
 - `📱💻Dodaj znak + przed liczbą plusów (Wykop 1.0)`  
 Przywraca znak "+" przed liczbą plusów tak jak było to na starym wykopie  
 Porównaj:  
