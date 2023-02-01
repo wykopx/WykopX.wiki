@@ -96,6 +96,8 @@ Podczas pisania lub przy próbie wysłania komentarza można niechcąco wcisną�
 
 ![image](https://user-images.githubusercontent.com/123825950/215966626-8d327d60-67cf-4fdf-ad5b-fb1485bbaf90.png)
 
+- `Edytor odpowiedzi dostosowuje wysokość do długości tekstu`  
+Podczas pisania dłuższego tekstu okienko edytora powiększało się ale tylko do pewnego momentu. Było zbyt niskie i trudno się w nim pisało. Od teraz im więcej napiszesz, tym większe ono będzie. Miejsca nie zabraknie.
 
 
 
