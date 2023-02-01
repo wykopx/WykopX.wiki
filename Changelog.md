@@ -109,10 +109,11 @@ Po wejściu na wpis bezposrednio z adresu URL zawierający czarnolistowany tag, 
 - czarna lista nie będzie usuwała żadnych wpisów z czarnolistowanymi tagami na **profilach uzytkowników** (widzimy wszystko co ktoś zapostował).
 
 - **Testowanie czarnych list**  
-Rozróżnienie kolorami obramowania każdego ze sposób blacklistowania - kolor informuje jaka regula zostala zastosowana do zablokowania wpisu / komentarzu / znaleziska
-zielony - brak tagów we wpisie
-fioletowy - czarnolistowany tag
-czerwony - czarnolistowany użytkownik  
+Rozróżnienie kolorami obramowania każdego ze sposób blacklistowania - kolor informuje jaka regula zostala zastosowana do zablokowania wpisu / komentarzu / znaleziska  
+
+zielony - brak tagów we wpisie  
+fioletowy - czarnolistowany tag  
+czerwony - czarnolistowany użytkownik    
 
 ![image](https://user-images.githubusercontent.com/123825950/215964491-61468626-9651-43d4-9b92-045ab749db3b.png)
 
