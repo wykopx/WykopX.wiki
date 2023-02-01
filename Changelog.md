@@ -2,7 +2,14 @@
 
 
 ### [2.4.0]
-- Testowanie czarnych list
+Czarne listy:
+- czarnolistowanie tagów
+Po wejściu na wpis bezposrednio z adresu URL zawierający czarnolistowany tag, wpis i tak się wyświetli, nie będzie blokowany. Do tej pory po wejściu na czarnolistowany wpis była pusta strona. 
+
+
+- czarna lista nie będzie usuwała żadnych wpisów z czarnolistowanymi tagami na **profilach uzytkowników** (widzimy wszystko co ktoś zapostował).
+
+- **Testowanie czarnych list**  
 Rozróżnienie kolorami obramowania każdego ze sposób blacklistowania - kolor informuje jaka regula zostala zastosowana do zablokowania wpisu / komentarzu / znaleziska
 zielony - brak tagów we wpisie
 fioletowy - czarnolistowany tag
@@ -21,8 +28,10 @@ Powiadomienia nieprzeczytane (powyżej 5.) są nadal, ale trzeba i tak wejść n
 ![image](https://user-images.githubusercontent.com/123825950/215963536-5ad57af4-1ff7-401b-b687-8610520cfc94.png)
 
 
-- [FIX] 💻📱 Naprawienie błędu uniemożliwiającego zainstalowanie Wykop X w Mozilla Firefox
-- [FIX] 💻 Przy włączonej opcji `💻Główna: liczba komentarzy pod liczbą wykopów` liczba komentarzy w Wykopalisku była zbyt wysoko i najeżdżała na przycisk do głosowania i zakopywania [[zgłoszenie](https://wykop.pl/wpis/70234085/wykop-x-2-3-12-nowe-funkcje-wykopwnowymstylu-ukryc#249237085): @ultrasonic]
+- [FIX] 💻📱 Naprawienie błędu uniemożliwiającego zainstalowanie Wykop X w Mozilla Firefox  
+
+- [FIX] 💻 Przy włączonej opcji `💻Główna: liczba komentarzy pod liczbą wykopów` liczba komentarzy w Wykopalisku była zbyt wysoko i najeżdżała na przycisk do głosowania i zakopywania [[zgłoszenie](https://wykop.pl/wpis/70234085/wykop-x-2-3-12-nowe-funkcje-wykopwnowymstylu-ukryc#249237085): @ultrasonic]  
+
 - [FIX] Naprawienie wyświetlania menu powiadomień, wiadomości i profilu gdy właczona jest opcja "`Górna belka - ukryj przy przewijaniu`"
 
 
