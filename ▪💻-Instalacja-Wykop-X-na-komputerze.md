@@ -10,7 +10,9 @@
 
 ### **Krok 2.** Zainstaluj skrypt Wykop ❎:
 
-[Wykop ❎ na greasyfork.org](https://greasyfork.org/pl/scripts/458860-wykop-dla-wykop-pl)
+[Wykop ❎ na greasyfork.org](https://greasyfork.org/pl/scripts/458860-wykop-dla-wykop-pl)   
+
+![image](https://user-images.githubusercontent.com/123825950/216179880-cc92411c-784e-4dd5-a5e7-27636a985c14.png)
 
 Kliknij przycisk `Zainstaluj skrypt` i potwierdź instalację w Tampermankey
   
@@ -48,6 +50,11 @@ Kliknij na niebieski przycisk `Install`.
 ![image](https://user-images.githubusercontent.com/123825950/215942404-d8333f61-9c77-43d0-9d83-fc24580ad081.png)
 
 ### **Krok 7.** W oknie z ustawieniami włącz lub wyłącz interesujące Cię ustawienia zmieniające Wykop.
+
+Bardzo ważne: włącz opcję 
+`⭐Tak, mam zainstalow­any "WYKOP ❎"`
+
+![image](https://user-images.githubusercontent.com/123825950/216180200-ed040210-2344-4cb3-9680-218609f38150.png)
 
 
 
