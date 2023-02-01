@@ -1,3 +1,5 @@
+### Włączanie panelu sterowania Wykop X
+
 1. Otwórz przeglądarkę `Kiwi Browser`
 
 2. Kliknij w górnym prawym rogu na ikonkę ` ⠇ ` aby otworzyć menu
