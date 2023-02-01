@@ -22,7 +22,7 @@ Domyślna wartość to 246 piksele, dlatego okienko ustawień jest takie wąskie
 3. Ustaw dowolną wartość pomiędzy 400 a 800. Przykładowo `wpisz "600"`.  
 Maksymalnie możesz ustawić tę wartość na 800 pikseli.  
 
-4. Przycisk `Close` prawdopodobnie nie będzie u Ciebie działał, tak jak i umnie.
+4. Przycisk `Close` prawdopodobnie nie będzie u Ciebie działał, tak jak i umnie.  
 Zamknij więc okienko ustawień krzyzykiem `✖` w prawym górnym rogu.
 
 5. Gotowe. Dużo lepiej, prawda?
