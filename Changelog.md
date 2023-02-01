@@ -3,16 +3,16 @@
 
 ### [2.4.0]
 > 2023-02-01
-- `📱💻Dodaj znak + przed liczbą plusów (Wykop 1.0)`
+- `📱💻Dodaj znak + przed liczbą plusów (Wykop 1.0)`  
 Przywraca znak "+" przed liczbą plusów tak jak było to na starym wykopie  
 Porównaj:  
-![image](https://user-images.githubusercontent.com/123825950/215968870-12acdc7d-a1b4-4376-9eb2-d2cd9bc3c2ed.png)
-![image](https://user-images.githubusercontent.com/123825950/215968926-9ec91f9b-9018-4a03-8ebd-4a14cff43411.png)
+![image](https://user-images.githubusercontent.com/123825950/215968870-12acdc7d-a1b4-4376-9eb2-d2cd9bc3c2ed.png)  
+![image](https://user-images.githubusercontent.com/123825950/215968926-9ec91f9b-9018-4a03-8ebd-4a14cff43411.png)  
 
-📱💻Dodaj animację plusowania i minusowania  
+- `📱💻Dodaj animację plusowania i minusowania`  
 
 
-📱💻Styl plusów i minusów  
+- `📱💻Styl plusów i minusów`  
 Do wyboru cztery style plusów i minusów:  
 ![image](https://user-images.githubusercontent.com/123825950/215969111-ac5f7d0d-1985-4698-9715-7afa3bbc8c7d.png)  
 
@@ -25,7 +25,7 @@ Do wyboru cztery style plusów i minusów:
 
 
 
-- `❎Edytor odpowiedzi: pokazuj liczbę obserwujących tagi`
+- `❎Edytor odpowiedzi: pokazuj liczbę obserwujących tagi`  
 
 Podczas pisania komentarza po wpisaniu # i początku nazwy pojawia się lista podpowiedzi tagów wraz z liczbą obserwujących dany tag użytkowników wraz z graficzną reprezentacją
 - na czerwono - tag obserwowany przez < 100 osob
