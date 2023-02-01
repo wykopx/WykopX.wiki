@@ -1,10 +1,32 @@
-[2.3.9]
+
+
+
+### [2.4.0]
+- [fix] Naprawienie błędu uniemożliwiającego zainstalowanie Wykop X w Mozilla Firefox
+
+
+
+### [Wykop ❎ 1### .3.0]
+Podczas pisania komentarza po wpisaniu # i początku nazwy pojawia się lista podpowiedzi tagów wraz z liczbą obserwujących dany tag użytkowników wraz z graficzną reprezentacją
+- na czerwono - tag obserwowany przez < 100 osob
+- na pomarańczowo - tag obserwowany przez 100 < x < 500 osób
+- na zielono dla najpopularniejszych tagów powyżej > 500 osób
+Zakres wskaźnika to 100% = minimum 1000 osób obserwująych tag
+
+Podziękowania dla @xXdeepfriedXx, który wyraził chęć połączenia jego skryptu do Wykop X. 
+Drobne modyfikacje i dostosowanie kodu do Wykop X z mojej strony.
+
+
+
+
+
+### [2.3.9]
 - W powiadomieniu o wołaniu do wpisu/komentarza wyróżniony jest przycisk "komentarz" przenoszący bezpośrednio do komentarza, a nie na samą górę wpisu.
 
 - Naprawienie wyświetlania menu powiadomień, wiadomości i profilu gdy właczona jest opcja "Górna belka - ukryj przy przewijaniu"
 
 
-[2.3.8]
+### [2.3.8]
 Testowanie blacklist. Przy włączonej opcji wpisy, komentarze i znaleziska nie będą ukrywane, tylko wyróżnione grubą kolorową ramką. 
 Kolorowe oznaczenie oznacza, że dany wpis/komentarz/znalezisko zostało zakwalifikowane przez czarną listę i nie będzie on wyświetlany.
 
@@ -21,7 +43,7 @@ ramka zielona - brak taga we wpisie
 zmiana działania czarnolistowania tagów - po wejściu na wpis zawierający czarnolistowany tag, wpis i tak się wyświetli, nie będzie blokowany.
 
 
-[2.3.7]
+### [2.3.7]
 - W trybie "Wstydzę się wykopu" zamienia przycisk "Mój Wykop" na "Mój Serwis"
 "Zwiększenie czytelności menu konfiguracji Wykop X. 
 
@@ -32,12 +54,12 @@ Do każdej opcji zostały dodane ikonki 💻 i/lub 📱 oznaczające, że ta fun
 
 Ikonka ⭐ oznacza niedawno dodaną funkcję.
 
-[2.3.5]
+### [2.3.5]
 - fixy dotyczące górnej belki nawigacyjnej. 
 - logo wykop + wersja Wykop X
 - poprawienie zbędnego artefaktu nad liczbą znalezisk w belce górnej
 
-[2.3.4]
+### [2.3.4]
 Zmiana logo wykopu
 - nowe logo: Chomik
 - nowe logo: Mucha
@@ -54,14 +76,14 @@ Zmiana logo wykopu
 - poprawki trybu "Wstydzę się wykopu" - przycisk "vote up"
 
 
-[2.3.3]
+### [2.3.3]
 🔥 Mój Wykop - przycisk na górnej belce
 
 - poprawki przy wyświetlaniu plusów wyróżnianych Mireczków
 
 ⭐Główna: nie ucinaj długich opisów znaleziska. Wyświetlaj cały opis.
 
-[2.3.2]
+### [2.3.2]
 ⭐ Wyświetlaj menu kontekstowe wpisów i komentarzy jako przyciski obok siebie 
 - dotyczy list wybierania: 
 Gorące [2h, 6h, 12h, 24h] 
@@ -72,12 +94,12 @@ Wykopalisko [Najnowsze, aktywne, wykopywane, komentowane]
 - Po wejściu w gorące na mikroblogu wyświetla listę [2h, 6h, 12h, 24h] do wybrania zakresu
 - Do działania niezbędny jest userscript: https://greasyfork.org/en/scripts/458860-wykop-x (działa w https://www.tampermonkey.net/#download)
 
-[2.3.1]
+### [2.3.1]
 ⭐Tryb testowania blacklisty - włącz, jeśli chcesz sprawdzić co jest blokowane
 🔥 Blacklisty - blokuje znaleziska według blacklistowanych #tagów
 
 
-[2.3.0]
+### [2.3.0]
 🔥 BLACK LISTY - działająca CZARNA LISTA #tagów i użytkowników 
 - blacklistuj użytkownika (wpisy, komentarze, znaleziska na głównej)
 - blacklistuj tagi (wpisy na mikroblogu, znaleziska na głównej)
@@ -89,7 +111,7 @@ Niestety dopóki nie klikniesz w ten przycisk, w kodzie strony nie ma tego #taga
 Dlatego jeśli jest tam #tag na czarnej liście - wpis zostanie ukryty po kliknięciu przycisku "POKAŻ CAŁOŚĆ".
 
 
-[2.2.1]
+### [2.2.1]
 ⭐ ukrywanie w menu bocznym zwijaczy "Kategorie" i "Kategorie własne"
 ⭐ ukrywanie w menu bocznym przycisków "Hity", "Obserwowane", "Ulubione"
 
@@ -99,12 +121,12 @@ Dlatego jeśli jest tam #tag na czarnej liście - wpis zostanie ukryty po klikni
 -- 3. 💻 opcje polecane do włączenia na komputerze
 
 
-[2.2.0]
+### [2.2.0]
 ⭐ "Oddziel białka" - jeśli Twój wpis lub komentarz zaplusuje Michał Białek to od razu to zobaczysz
 - poprawka błędu przy najechaniu kursorem na "Wykopalisko"
 - usunięto funkcję "Sortuj 2 komentarze pod wpisem chronologicznie" - bo m__b naprawił już :)
 
-[2.0.18]
+### [2.0.18]
 - poprawki w ukrywaniu tagów w znaleziskach
 ⭐Mirko: ukryj menu akcji
 ⭐Mirko: ukryj akcję "Umieść na FB"
@@ -119,13 +141,13 @@ Dlatego jeśli jest tam #tag na czarnej liście - wpis zostanie ukryty po klikni
 ⭐można zmienić wygląd liczby wykopalisk lub całkowicie ją schować
 
 
-[2.0.17]
+### [2.0.17]
 ⭐ Sortowanie w mikroblogu 2 najbardziej plusowanych komentarzy chronologicznie, a nie wg liczby plusów
 ⭐ Ustaw nowe logo wykopu jednym z przygotowanych plików (⌐ ͡■ ͜ʖ ͡■)
 ⭐ Zmień logo na dowolny plik z internetu. 
 Ustawiając własny plik wpisz adres URL pliku ujmując go w cudzysłów np.tak: "https://i.imgur.com/VeMb5Qg.png"
 
-[2.0.16]
+### [2.0.16]
 ⭐Menu po lewej stronie: 
    - Zawsze pokazuj
    - Nie pokazuj
@@ -165,7 +187,7 @@ Zainstaluj rozszerzenie Tampermonkey w swojej przeglądarce: https://www.tamperm
 Szczegóły opisane we wpisie na Mikroblogu.
 
 
-[2.0.15]
+### [2.0.15]
 ⭐Belka: ukryj przycisk ☰ otwierający menu po lewej stronie
 ⭐Belka: ukryj przycisk"Wykopalisko" i liczbę nowych wykopalisk
 ⭐Belka: ukryj przycisk "Mikroblog"
@@ -174,20 +196,23 @@ Szczegóły opisane we wpisie na Mikroblogu.
 ⭐Belka: ukryj avatar - zamień obrazek Twojego profilu na ikonkę 🔽
 
 ❌Usunięto opcję: Ukryj przycisk "Nowości"
-[2.0.13]
+
+
+### [2.0.13]
 ⭐Główna: ukryj nick i źródło
 💻( ͡° ͜ʖ ͡°) Napraw tagi 
-[2.0.12]
+
+### [2.0.12]
 ⭐Nie zmieniaj kolorów kategorii 
 - Nie zmieniaj kolorów belki górnej i lewego menu po przejściu do jednej z domyślmych kategorii
 
 
 
-[2.0.7]
+### [2.0.7]
 ✔ możliwość ukrycia pojedynczych kategorii domyślnych 
 Na przykład: można ukryć wszystkie domyślne kategorie zostawiając tylko "Technologia" i "Ciekawostki"
 
-[2.0.5]
+### [2.0.5]
 Strona główna:
 ✔ możliwość **ukrycia tagów przy każdym znalezisku**
 ✔ możliwość ukrycia **daty dodania znaleziska** (ta data jest błędna i nie ma nic wspólnego z rzeczywistością XD)
@@ -198,11 +223,11 @@ Classic wykop (zobacz dołączony obrazek)
 ✔ Wyraźne powiadomienia w stylu klasycznego wykopu **przy powiadomieniach nowych wiadomości PM**
 
 
-*[2.0.0]*
+### [2.0.0]
 - zintegrowanie wszystkich modów "Wykop X" w jeden
 - możliwość włączenia/wyłączenia dowolnej funkcji w ustawienich stylusa
 
 
-*[1.1]*
+### [1.1]
 - Odległość między wpisami została nieco zmniejszona (była zbyt duża)
 - Zaokrąglone rogi we wpisach i komentarzach zostały przywrócon
