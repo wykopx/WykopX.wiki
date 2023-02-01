@@ -12,6 +12,8 @@ Chcesz od razu przejść do rzeczy? Zapraszam:
 - [📱 Instalacja Wykop X na Androidzie](https://github.com/wykopx/WykopX/wiki/%F0%9F%93%B1-Instalacja-Wykop-X-na-Androidzie)
 - [Lista wszystkich funkcji Wykop X](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji-Wykop-X)
 
+***
+
 Na tej stronie znajdziesz wszystko czego potrzebujesz czyli:
 - prosty i szybki opis krok po kroku jak to wszystko zainstalować czyli dodać style, skrypty i rozszerzenia  
 _(brzmi skomplikowanie, ale to naprawdę bardzo proste!_
@@ -22,6 +24,8 @@ każda z opcji jest opisana i zilustrowana grafiką lub filmikiem demonstrujący
 - odpowiedzi na najczęściej zadawane pytania i problemy
 
 - najważniejsze linki
+
+***
 
 Jeśli chcesz to zerknij od razu na mój autorski tag [#wykopwnowymstylu](https://wykop.pl/tag/wykopwnowymstylu) na Wykopie.
 
