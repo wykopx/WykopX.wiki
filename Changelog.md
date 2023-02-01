@@ -1,4 +1,7 @@
 
+### [2.4.1]
+> 2023-02-02
+- naprawienie błędu powodujące ukrycie wszystkich znalezisk w profilu użytkownika (zgłoszone przez @dos_badass)
 
 
 ### [2.4.0]
