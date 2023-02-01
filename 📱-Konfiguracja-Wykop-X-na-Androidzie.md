@@ -65,4 +65,5 @@ Jak widzisz ta opcja działać będzie tak samo na smartfonie jak i na komputerz
 
 Co dalej? Możesz wybrać jedną z czynności:
 * [✅ Lista wszystkich funkcji Wykop X](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji-Wykop-X)
+* [Co oznaczają ikonki 📱💻❎⭐ przy nazwach funkcji?](https://github.com/wykopx/WykopX/wiki/Co-oznaczaj%C4%85-ikonki-%F0%9F%93%B1%F0%9F%92%BB%E2%9D%8E%E2%AD%90-przy-nazwach-funkcji%3F)
 * [📱 Zainstaluj stronę Wykop.pl w trybie aplikacji](https://github.com/wykopx/WykopX/wiki/%F0%9F%93%B1-Strona-wykop.pl-w-trybie-aplikacji-PWA)
