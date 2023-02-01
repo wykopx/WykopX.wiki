@@ -14,7 +14,11 @@ Na tej stronie znajdziesz wszystko czego potrzebujesz czyli:
 - odpowiedzi na najczęściej zadawane pytania i problemy
 - najważniejsze linki
 
-Jeśli chcesz to zerknij od razu na mój autorski tag [#wykopwnowymstylu](https://wykop.pl/tag/wykopwnowymstylu)
+Jeśli chcesz to zerknij od razu na mój autorski tag [#wykopwnowymstylu](https://wykop.pl/tag/wykopwnowymstylu) na Wykopie.
+
+Pozdrawiam,
+Twórca Wykop X - Sebastian Dosiadłgo
+Jeśli masz dobry dzień, możesz postawić mi kawkę > ☕ hhttps://buycoffee.to/sebastiandosiadlgo
 
 
  
