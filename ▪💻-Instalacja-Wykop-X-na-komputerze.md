@@ -8,7 +8,7 @@
 [[Kiwi Browser (Android)](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)],
 
 
-### **Krok 2.** Zainstaluj skrypt Wykop ❎ ze strony:
+### **Krok 2.** Zainstaluj skrypt Wykop ❎:
 
 [Wykop ❎ na greasyfork.org](https://greasyfork.org/pl/scripts/458860-wykop-dla-wykop-pl)
 
@@ -28,7 +28,7 @@ Kliknij przycisk `Zainstaluj skrypt` i potwierdź instalację w Tampermankey
   
 __Uwaga, jeśli masz przeglądarkę Opera - nie instaluj Stylusa ze sklepu rozszerzeń Opery! [Więcej informacji](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%ABProblemy:-Opera-Browserhttps://github.com/wykopx/WykopX/wiki/%F0%9F%9A%ABProblemy:-Opera-Browser)__
 
-### **Krok 4.** Zainstaluj STYL Wykop X z tej strony: 
+### **Krok 4.** Zainstaluj STYL Wykop X: 
 
 [userstyles.world/wykop-x](https://userstyles.world/style/8174/wykop-x)
 
