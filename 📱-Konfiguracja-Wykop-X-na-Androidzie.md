@@ -12,6 +12,9 @@
 
 6. W dolnej części ekranu znajdziesz dodane style "Wykop X". Kliknij na przycisk `Skonfiguruj`
 
-7. Pojawi się dosyć wąskie (niestety) okienko "Wykop X". Jest to centrum sterowania działaniem tego dodatku.
-W tym miejscu włączysz i wyłączysz wszystkie funkcje Wykop X. Jest ich bardzo dużo, a wszystkie opisane są tutaj:
+7. Pojawi się dosyć wąskie (niestety) okienko "Wykop X". Jest to centrum sterowania działaniem tego dodatku.  
+
+W tym miejscu włączysz i wyłączysz wszystkie funkcje Wykop X.   
+Jest ich bardzo dużo, a wszystkie opisane są tutaj:  
+
 [✅ Lista wszystkich funkcji Wykop X](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji-Wykop-X)
