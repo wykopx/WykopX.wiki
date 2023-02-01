@@ -8,7 +8,7 @@ Drugi dodatek to **Wykop ❎** czyli skrypt napisany w języku JavaScript, któr
 Oba te dodatki działają na **dowolnej nowoczesnej przeglądarce na komputerze** jak i **na smartfonach** (z systemem Android)
 
 Chcesz od razu przejść do rzeczy? Zapraszam:
-- [💻 Instalacja Wykop X na komputerze](https://github.com/wykopx/WykopX/wiki/%F0%9F%92%BB-Instalacja-Wykop-X-na-komputerze)
+- [💻 Instalacja Wykop X na komputerze](https://github.com/wykopx/WykopX/wiki/%E2%96%AA%F0%9F%92%BB-Instalacja-Wykop-X-na-komputerze)
 - [📱 Instalacja Wykop X na Androidzie](https://github.com/wykopx/WykopX/wiki/%F0%9F%93%B1-Instalacja-Wykop-X-na-Androidzie)
 - [Lista wszystkich funkcji Wykop X](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji-Wykop-X)
 
