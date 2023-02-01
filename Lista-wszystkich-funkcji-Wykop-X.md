@@ -16,3 +16,4 @@ Funkcje, wprowadzane przez Wykop X, ale niemożliwe do wyłączenia z poziomu pa
 
 ![image](https://user-images.githubusercontent.com/123825950/215962170-62d4b0df-c259-40ec-b6d6-d25fc935d40d.png)
 
+3. powiększanie się edytora podczas pisania komentarza / wpisu - dostosowuje swoją wysokość do długości pisanego przez nas tekstu
