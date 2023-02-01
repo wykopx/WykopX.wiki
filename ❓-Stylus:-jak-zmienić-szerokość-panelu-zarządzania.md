@@ -1,7 +1,10 @@
 Domyślnie Stylus wyświetla bardzo wąskie okienko zarządzania stylami.  
 Warto zwiększyć szerokość tego okienka - znacząco ułatwia to wyszukiwanie opcji w Wykop X.
 
-Tak wygląda Stylus z ustawieniami domyślnymi:  
+Tak wygląda Stylus z ustawieniami domyślnymi. 
+Jak widać większość opisów funkcji Wykop X "rozjeżdza się" do następnej linijki.
+
+Na szczęście bardzo łatwo to zmienić.  
 ![image](https://user-images.githubusercontent.com/123825950/215977958-fb30ed61-a668-40ff-a604-88b58436522d.png)  
 
 
