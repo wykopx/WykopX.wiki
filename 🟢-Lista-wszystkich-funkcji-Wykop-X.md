@@ -1,3 +1,4 @@
-Lista funkcji w wersji Wykop 2.4
-![wykop 2 4](https://user-images.githubusercontent.com/123825950/215958497-e63a0b8b-8e62-4b00-8d17-dcf09155982b.png)
+### Lista funkcji w wersji Wykop 2.4  
 
+
+![wykop 2 4 tr](https://user-images.githubusercontent.com/123825950/215959189-22a3015b-7f9c-46ea-93a8-900374a14151.png)
