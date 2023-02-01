@@ -26,7 +26,7 @@ Kliknij przycisk `Zainstaluj skrypt` i potwierdź instalację w Tampermankey
 [[Opera](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)],
 [[Safari - 'Cascadea'](https://apps.apple.com/app/cascadea/id1432182561)]
   
-__ Uwaga, jeśli masz przeglądarkę Opera - nie instaluj Stylusa ze sklepu rozszerzeń Opery! [Więcej informacji](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%ABProblemy:-Opera-Browserhttps://github.com/wykopx/WykopX/wiki/%F0%9F%9A%ABProblemy:-Opera-Browser)
+__Uwaga, jeśli masz przeglądarkę Opera - nie instaluj Stylusa ze sklepu rozszerzeń Opery! [Więcej informacji](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%ABProblemy:-Opera-Browserhttps://github.com/wykopx/WykopX/wiki/%F0%9F%9A%ABProblemy:-Opera-Browser)
 
 ### **Krok 4.** Zainstaluj STYL Wykop X z tej strony: 
 
