@@ -1,11 +1,11 @@
 ### **Krok 1.** Zainstaluj w przeglądarce rozszerzenie Tampermonkey:
 
 [[Chrome](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)],
-[[Kiwi Browser (Android)](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)],
 [[Edge](https://microsoftedge.microsoft.com/addons/detail/tampermonkey/iikmkjmpaadaobahmlepeloendndfphd)],
-[[Mozilla Firefox](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/)],
+[[Firefox](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/)],
 [[Opera](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=en)],
 [[Safari](https://apps.apple.com/us/app/tampermonkey/id1482490089)]
+[[Kiwi Browser (Android)](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)],
 
 
 ### **Krok 2.** Zainstaluj skrypt Wykop ❎ ze strony:
@@ -22,7 +22,7 @@ Kliknij przycisk `Zainstaluj skrypt` i potwierdź instalację w Tampermankey
 [[Chrome](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)], 
 [[Kiwi Browser (Android)](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)], 
 [[Edge](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)], 
-[[Mozilla Firefox](https://addons.mozilla.org/en-US/firefox/addon/styl-us/)], 
+[[Firefox](https://addons.mozilla.org/en-US/firefox/addon/styl-us/)], 
 [[Opera](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)],
 [[Safari - 'Cascadea'](https://apps.apple.com/app/cascadea/id1432182561)]
   
