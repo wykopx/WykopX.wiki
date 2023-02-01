@@ -6,7 +6,7 @@
 
 
 
-### [Wykop ❎ 1### .3.0]
+### [Wykop ❎ 1.3.0]
 Podczas pisania komentarza po wpisaniu # i początku nazwy pojawia się lista podpowiedzi tagów wraz z liczbą obserwujących dany tag użytkowników wraz z graficzną reprezentacją
 - na czerwono - tag obserwowany przez < 100 osob
 - na pomarańczowo - tag obserwowany przez 100 < x < 500 osób
