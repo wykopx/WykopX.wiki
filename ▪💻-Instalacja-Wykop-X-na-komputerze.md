@@ -52,7 +52,7 @@ Kliknij na niebieski przycisk `Install`.
 ### **Krok 7.** W oknie z ustawieniami włącz lub wyłącz interesujące Cię ustawienia zmieniające Wykop.
 
 Bardzo ważne: włącz opcję 
-`⭐Tak, mam zainstalow­any "WYKOP ❎"`
+`⭐Tak, mam zainstalow­any "WYKOP ❎"` aby móc korzystać z funkcji oznaczonych znaczkiem ❎
 
 ![image](https://user-images.githubusercontent.com/123825950/216180200-ed040210-2344-4cb3-9680-218609f38150.png)
 
