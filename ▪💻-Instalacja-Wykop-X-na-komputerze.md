@@ -1,8 +1,12 @@
 ### **Krok 1.** Zainstaluj w przeglądarce rozszerzenie Tampermonkey:
 
-[[Chrome](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)], [[Kiwi Browser (Android)](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)], [[Edge](https://microsoftedge.microsoft.com/addons/detail/tampermonkey/iikmkjmpaadaobahmlepeloendndfphd)], [[Mozilla Firefox](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/)], [[Opera](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)], [[Safari](https://apps.apple.com/us/app/tampermonkey/id1482490089)]
+[[Chrome](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)],
+[[Kiwi Browser (Android)](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)],
+[[Edge](https://microsoftedge.microsoft.com/addons/detail/tampermonkey/iikmkjmpaadaobahmlepeloendndfphd)],
+[[Mozilla Firefox](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/)],
+[[Opera](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=en)],
+[[Safari](https://apps.apple.com/us/app/tampermonkey/id1482490089)]
 
-__ Uwaga, jeśli masz przeglądarkę Opera - nie instaluj Stylusa ze sklepu rozszerzeń Opery! [Więcej informacji](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%ABProblemy:-Opera-Browserhttps://github.com/wykopx/WykopX/wiki/%F0%9F%9A%ABProblemy:-Opera-Browser)
 
 ### **Krok 2.** Zainstaluj skrypt Wykop ❎ ze strony:
 
@@ -19,9 +23,10 @@ Kliknij przycisk `Zainstaluj skrypt` i potwierdź instalację w Tampermankey
 [[Kiwi Browser (Android)](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)], 
 [[Edge](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)], 
 [[Mozilla Firefox](https://addons.mozilla.org/en-US/firefox/addon/styl-us/)], 
-[[Opera](https://addons.opera.com/en/extensions/details/stylus/)],
+[[Opera](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)],
 [[Safari - 'Cascadea'](https://apps.apple.com/app/cascadea/id1432182561)]
   
+__ Uwaga, jeśli masz przeglądarkę Opera - nie instaluj Stylusa ze sklepu rozszerzeń Opery! [Więcej informacji](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%ABProblemy:-Opera-Browserhttps://github.com/wykopx/WykopX/wiki/%F0%9F%9A%ABProblemy:-Opera-Browser)
 
 ### **Krok 4.** Zainstaluj STYL Wykop X z tej strony: 
 
