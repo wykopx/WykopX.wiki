@@ -17,3 +17,12 @@ Domyślna wartość to 246 piksele, dlatego okienko ustawień jest takie wąskie
 ![image](https://user-images.githubusercontent.com/123825950/215978597-305ccd19-cf9c-432e-abdf-af2647f986e7.png)
 
 3. Ustaw dowolną wartość, przykładowo `wpisz "600"`. Maksymalnie możesz wpisać tam 800 pikseli.  
+
+4. Przycisk `Close` prawdopodobnie nie będzie u Ciebie działał, tak jak i umnie.
+Zamknij więc okienko ustawień krzyzykiem `✖` w prawym górnym rogu.
+
+5. Gotowe. Dużo lepiej, prawda?
+
+![image](https://user-images.githubusercontent.com/123825950/215979264-1cb3faa7-39bb-4291-8149-58b70bb9be79.png)
+
+Niestety nawet przy ustawieniu szerokości okienka na 800 pikseli, sam panel zarządzania stylem nie rozszerza się na całą szerokość.
