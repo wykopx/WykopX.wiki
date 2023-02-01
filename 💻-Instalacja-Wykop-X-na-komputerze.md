@@ -10,6 +10,8 @@
 Kliknij przycisk `Zainstaluj skrypt` i potwierdź instalację w Tampermankey
   
 
+***
+
 **Krok 3.** Zainstaluj w przeglądarce rozszerzenie Stylus:
 
 [[Chrome](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)], 
@@ -25,7 +27,10 @@ Kliknij przycisk `Zainstaluj skrypt` i potwierdź instalację w Tampermankey
 [userstyles.world/wykop-x](https://userstyles.world/style/8174/wykop-x)
 
 Kliknij na niebieski przycisk `Install`.
-  
+
+
+***
+
 
 **Krok 5.** Wejdź na [http://wykop.pl](wykop.pl) i kliknij w przeglądarce w ikonkę Stylusa: `{S}`
   
