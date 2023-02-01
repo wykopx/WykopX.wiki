@@ -36,7 +36,7 @@ _Wykorzystajmy to i zainstalujmy dwa rozszerzenia: **Tampermonkey** oraz **Stylu
 > Zostaniesz przeniesiony na GreasyFork ze stroną skryptu **Wykop ❎**
 
 10. Kliknij na zielony przycisk `Install this script`
-Otworzy się okienko rozszerzenia Tampermonkey, które chce zainstalować skrypt Wykop ❎
+Otworzy się okienko rozszerzenia Tampermonkey, które chce dodać skrypt Wykop ❎
 
 11. Kliknij na `Zainstaluj` 
 
@@ -44,4 +44,21 @@ Otworzy się okienko rozszerzenia Tampermonkey, które chce zainstalować skrypt
 > Zostaniesz przeniesiony na UserStyles ze stroną styli **Wykop X**
 
 13. Kliknij na niebieski przycisk `Install`
+> Pojawi się okienko rozszerzenia Stylus, które chce dodać style Wykop X
 
+14. Kliknij na `Zainstaluj styl`
+
+## Gotowe. Wykop X jest w komplecie.
+Udało nam się zainstalować Wykop X na telefonie z Androidem.  
+  
+Wykop X tak naprawdę już działa i gdy wejdziesz na Wykop zobaczysz sporo drobnych zmian - część opcji sugerowanych przeze mnie jest domyślnie włączona. Są to na przykład:
+- kanciaste rogi większości elementów
+- wygląd plusów i minusów w stylu starego Wykopu 1.0 
+- włączone blokowanie reklam
+ 
+***
+
+
+Co dalej? Możesz wybrać jedną z czynności:
+* 📱 Konfiguracja Wykop X na Androidzie
+* 📱 Zainstaluj stronę Wykop.pl w trybie aplikacji
