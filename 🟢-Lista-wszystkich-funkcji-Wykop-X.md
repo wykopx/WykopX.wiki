@@ -1,3 +1,3 @@
-Lista funkcji w wersji Wykop 2.0.18
+Lista funkcji w wersji Wykop 2.4
+![wykop 2 4](https://user-images.githubusercontent.com/123825950/215958497-e63a0b8b-8e62-4b00-8d17-dcf09155982b.png)
 
-![2 0 18 lista funkcji](https://user-images.githubusercontent.com/123825950/215941799-841c234c-b03d-4637-9f15-d2471b0f339c.png)
