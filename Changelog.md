@@ -43,7 +43,7 @@ Podczas pisania komentarza po wpisaniu # i początku nazwy pojawia się lista po
 - na zielono dla najpopularniejszych tagów powyżej > 500 osób
 Zakres wskaźnika to 100% = minimum 1000 osób obserwująych tag
 
-Podziękowania dla @xXdeepfriedXx, który wyraził chęć połączenia jego skryptu do Wykop X. 
+Podziękowania dla [@xXdeepfriedXx](https://wykop.pl/ludzie/xXdeepfriedXx), który wyraził chęć połączenia jego skryptu do Wykop X. 
 Drobne modyfikacje i dostosowanie kodu do Wykop X z mojej strony.
 
 ![image](https://user-images.githubusercontent.com/123825950/215962998-2b85bc6f-ecb2-4e66-abd7-a2daf35300cc.png)
