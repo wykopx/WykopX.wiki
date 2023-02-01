@@ -87,13 +87,13 @@ Podziękowania dla [@xXdeepfriedXx](https://wykop.pl/ludzie/xXdeepfriedXx)
 ***
 
 
-***
 
 ### [2.3.9]
 - W powiadomieniu o wołaniu do wpisu/komentarza wyróżniony jest przycisk "komentarz" przenoszący bezpośrednio do komentarza, a nie na samą górę wpisu.
 
 - Naprawienie wyświetlania menu powiadomień, wiadomości i profilu gdy właczona jest opcja "Górna belka - ukryj przy przewijaniu"
 
+***
 
 ### [2.3.8]
 Testowanie blacklist. Przy włączonej opcji wpisy, komentarze i znaleziska nie będą ukrywane, tylko wyróżnione grubą kolorową ramką. 
@@ -111,6 +111,7 @@ ramka zielona - brak taga we wpisie
 - Blacklisty: z sidebarów (aktywne, gorące itd) usunięte są wpisy z mikrobloga zawierające czarnolistowany tag
 zmiana działania czarnolistowania tagów - po wejściu na wpis zawierający czarnolistowany tag, wpis i tak się wyświetli, nie będzie blokowany.
 
+***
 
 ### [2.3.7]
 - W trybie "Wstydzę się wykopu" zamienia przycisk "Mój Wykop" na "Mój Serwis"
@@ -123,10 +124,14 @@ Do każdej opcji zostały dodane ikonki 💻 i/lub 📱 oznaczające, że ta fun
 
 Ikonka ⭐ oznacza niedawno dodaną funkcję.
 
+***
+
 ### [2.3.5]
 - fixy dotyczące górnej belki nawigacyjnej. 
 - logo wykop + wersja Wykop X
 - poprawienie zbędnego artefaktu nad liczbą znalezisk w belce górnej
+
+***
 
 ### [2.3.4]
 Zmiana logo wykopu
