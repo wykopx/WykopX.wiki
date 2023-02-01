@@ -22,18 +22,19 @@ Działanie: https://streamable.com/gi7r61
 - `❎Belka: pokaż przycisk "Hity  `
 - `❎Belka: pokaż przycisk "Mój Wykop`  
 
-- `Tak, mam zainstalowany "WYKOP ❎`
-Użytkownik powinien włączyć tę opcję, jeśli posiada zainstalowany skrypt Wykop ❎
+- `Tak, mam zainstalowany "WYKOP ❎`  
+Użytkownik powinien włączyć tę opcję, jeśli posiada zainstalowany skrypt Wykop ❎  
 Dzięki niemu działać będą dodatkowe funkcje.
 
-- `💻Belka: styl klasycznego Wykopu 1.0`
+- `💻Belka: styl klasycznego Wykopu 1.0`  
 Włączenie tego trybu ustawi kolory, wygląd, czcionkę na gornej belcej nawigacyjnej takie jakie były na starym wykopie
 
-- `💻Włącz wszystkie opcje w stylu Wykop 1.0`
+- `💻Włącz wszystkie opcje w stylu Wykop 1.0`  
 Włączenie tej opcji spowoduje jednoczesne włączenie WSZYSTKICH opcji, jakie posiada Wykop X, które zmieniają wygląd i działanie wykopu na podobieństwo starego wykopu
 m.in. kolorystyka belki, ustawienie kolorów plusów i minusów, logo wykopu, wygląd liczby wykopalisk w belce, styl powiadomień (pomarańczowy), klasyczne paski przewijania zamiast nowych, ukrycie przycisku "Główna", wyświetlenie przycisków "Mikroblog" i "Hity", dodanie "+" przed plusami w znaleziskach i.t.p.  
 
-- `📱💻Edytor odpowiedzi: ukryj przycisk WYCZYŚĆ` podczas pisania komentarza
+- `📱💻Edytor odpowiedzi: ukryj przycisk WYCZYŚĆ` podczas pisania komentarza  
+
 ![image](https://user-images.githubusercontent.com/123825950/215966626-8d327d60-67cf-4fdf-ad5b-fb1485bbaf90.png)
 
 
