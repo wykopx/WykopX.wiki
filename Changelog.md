@@ -14,9 +14,13 @@ Porównaj:
 📱💻Styl plusów i minusów  
 Do wyboru cztery style plusów i minusów:  
 ![image](https://user-images.githubusercontent.com/123825950/215969111-ac5f7d0d-1985-4698-9715-7afa3bbc8c7d.png)  
-![image](https://user-images.githubusercontent.com/123825950/215969236-8fbcb321-ca28-420c-87db-1f4fda20adf3.png)
-![image](https://user-images.githubusercontent.com/123825950/215969288-a9ebcd8b-06d3-4ea1-92b0-998483bf249b.png)
-![image](https://user-images.githubusercontent.com/123825950/215969348-d8b58202-adfb-45cd-8758-c70e40c35acc.png)
+
+![image](https://user-images.githubusercontent.com/123825950/215969236-8fbcb321-ca28-420c-87db-1f4fda20adf3.png)  
+
+![image](https://user-images.githubusercontent.com/123825950/215969288-a9ebcd8b-06d3-4ea1-92b0-998483bf249b.png)  
+
+![image](https://user-images.githubusercontent.com/123825950/215969348-d8b58202-adfb-45cd-8758-c70e40c35acc.png)  
+
 
 
 
@@ -35,10 +39,28 @@ Działanie: https://streamable.com/gi7r61
 
 ![image](https://user-images.githubusercontent.com/123825950/215962998-2b85bc6f-ecb2-4e66-abd7-a2daf35300cc.png)
 
+- `❎💻Powiadomienia: wyświetl liczbę`
+Jeśli zainstalowany jest Wykop ❎ zliczane są nieprzeczytane powiadomienia w menu (od 0 do 5) i wyświetlana jest ich liczba przy ikonce  
+
+Jeśli Wykop ❎ nie jest zainstalowany ikonki będą miały kolor biały przy powiadomieniach lub kolor jasnoniebieski przy braku jakiegokolwiek powiadomienia  
+![image](https://user-images.githubusercontent.com/123825950/215970653-c53758a9-9b15-42cf-a2c9-7ebdb4afeb18.png)  
+
+Przy wyłączonej opcji pokazują się okrągłe powiadomienia w stylu Wykop 2.0  
+![image](https://user-images.githubusercontent.com/123825950/215970902-b221a581-1643-42f9-9818-de4ace3ec37a.png)
+
+
+
 - `❎Belka: pokaż przycisk + (dodaj wpis na Mirko)`  
+
 - `❎Belka: pokaż przycisk + (dodaj Znalezisko) ` 
+
 - `❎Belka: pokaż przycisk "Hity  `
+
 - `❎Belka: pokaż przycisk "Mój Wykop`  
+
+![image](https://user-images.githubusercontent.com/123825950/215969714-33330246-b653-41d4-9513-072c1e56b27e.png)
+
+
 
 - `Tak, mam zainstalowany "WYKOP ❎`  
 Użytkownik powinien włączyć tę opcję, jeśli posiada zainstalowany skrypt Wykop ❎  
@@ -94,7 +116,10 @@ Powiadomienia nieprzeczytane (powyżej 5.) są nadal, ale trzeba i tak wejść n
 
 ### [Wykop ❎ 1.3.0]  
 ❎Edytor odpowiedzi: pokazuj liczbę obserw.tagi  
-Podziękowania dla [@xXdeepfriedXx](https://wykop.pl/ludzie/xXdeepfriedXx)  
+Podziękowania dla [@xXdeepfriedXx](https://wykop.pl/ludzie/xXdeepfriedXx) 
+
+
+ 
 ❎Belka: pokaż przycisk + (dodaj wpis na Mirko)  
 ❎Belka: pokaż przycisk + (dodaj Znalezisko)  
 ❎Belka: pokaż przycisk "Hity  
