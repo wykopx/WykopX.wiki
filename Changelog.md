@@ -82,6 +82,13 @@ Podziękowania dla [@xXdeepfriedXx](https://wykop.pl/ludzie/xXdeepfriedXx)
 ❎Belka: pokaż przycisk "Hity  
 ❎Belka: pokaż przycisk "Mój Wykop  
 
+
+
+***
+
+
+***
+
 ### [2.3.9]
 - W powiadomieniu o wołaniu do wpisu/komentarza wyróżniony jest przycisk "komentarz" przenoszący bezpośrednio do komentarza, a nie na samą górę wpisu.
 
