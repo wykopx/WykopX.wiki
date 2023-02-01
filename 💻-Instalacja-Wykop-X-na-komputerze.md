@@ -1,5 +1,3 @@
-Instrukcja jak to wszystko zainstalować:
-
 **Krok 1.** Zainstaluj w przeglądarce rozszerzenie Tampermonkey:
 
 [[Chrome](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)], [[Kiwi Browser (Android)](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)], [[Edge](https://microsoftedge.microsoft.com/addons/detail/tampermonkey/iikmkjmpaadaobahmlepeloendndfphd)], [[Mozilla Firefox](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/)], [[Opera](https://addons.opera.com/en/extensions/details/tampermonkey-beta/)], [[Safari](https://apps.apple.com/us/app/tampermonkey/id1482490089)]
