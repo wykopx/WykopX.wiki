@@ -21,8 +21,8 @@ każda z opcji jest opisana i zilustrowana grafiką lub filmikiem demonstrujący
 
 Jeśli chcesz to zerknij od razu na mój autorski tag [#wykopwnowymstylu](https://wykop.pl/tag/wykopwnowymstylu) na Wykopie.
 
-Pozdrawiam,
-Twórca Wykop X - Sebastian Dosiadłgo
+Pozdrawiam,  
+Twórca Wykop X - Sebastian Dosiadłgo  
 Jeśli masz dobry dzień, możesz postawić mi kawkę ☕ [https://buycoffee.to/sebastiandosiadlgo](https://buycoffee.to/sebastiandosiadlgo)
 
 
