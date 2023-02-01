@@ -54,7 +54,7 @@ Jak widzisz ta opcja działać będzie tak samo na smartfonie jak i na komputerz
 `Nyan Cat`
 > Po wybraniu opcji nie trzeba niczego potwierdzać ani zapisywać. Zmiany od razu zostają zastosowane.
 
-3. Otwórz więc stronę www.wykop.pl
+3. Otwórz więc stronę `ww.wykop.pl`
 
 4. Praktycznie zawsze trzeba będzie stronę **Odświeżyć**. Zrobisz to przeciągając palcem od góry do dołu.
 
