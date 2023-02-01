@@ -1,10 +1,10 @@
-**Krok 1.** Zainstaluj w przeglądarce rozszerzenie Tampermonkey:
+### **Krok 1.** Zainstaluj w przeglądarce rozszerzenie Tampermonkey:
 
 [[Chrome](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)], [[Kiwi Browser (Android)](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)], [[Edge](https://microsoftedge.microsoft.com/addons/detail/tampermonkey/iikmkjmpaadaobahmlepeloendndfphd)], [[Mozilla Firefox](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/)], [[Opera](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)], [[Safari](https://apps.apple.com/us/app/tampermonkey/id1482490089)]
 
-Uwaga, jeśli masz przeglądarkę Opera - nie instaluj Stylusa ze sklepu rozszerzeń Opery! [Więcej informacji](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%ABProblemy:-Opera-Browserhttps://github.com/wykopx/WykopX/wiki/%F0%9F%9A%ABProblemy:-Opera-Browser)
+__ Uwaga, jeśli masz przeglądarkę Opera - nie instaluj Stylusa ze sklepu rozszerzeń Opery! [Więcej informacji](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%ABProblemy:-Opera-Browserhttps://github.com/wykopx/WykopX/wiki/%F0%9F%9A%ABProblemy:-Opera-Browser)
 
-**Krok 2.** Zainstaluj skrypt czyli Wykop ❎ ze strony:
+### **Krok 2.** Zainstaluj skrypt czyli Wykop ❎ ze strony:
 
 [Wykop ❎ na greasyfork.org](https://greasyfork.org/pl/scripts/458860-wykop-dla-wykop-pl)
 
