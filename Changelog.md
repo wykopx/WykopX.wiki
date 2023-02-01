@@ -2,8 +2,17 @@
 
 
 ### [2.4.0]
-- [fix] Naprawienie błędu uniemożliwiającego zainstalowanie Wykop X w Mozilla Firefox
+- Powiadomienia [do tej funkcji potrzebny jest zainstalowany Wykop ❎]
+> Jeśli wszystkie powiadomienia z wołań/tagów w okienku powiadomień (czyli maks. 5) są przeczytane - usuwa ikonkę liczby powiadomień. 
+> Powiadomienia nieprzeczytane (powyżej 5.) są nadal, ale trzeba i tak wejść na stronę [wykop.pl/powiadomienia](http://wykop.pl/powiadomienia)
+![image](https://user-images.githubusercontent.com/123825950/215963326-440aa849-d079-4b27-8faf-7c81ee7d7241.png)
 
+- 2 nowe logo 
+![image](https://user-images.githubusercontent.com/123825950/215963536-5ad57af4-1ff7-401b-b687-8610520cfc94.png)
+
+
+- [FIX] Naprawienie błędu uniemożliwiającego zainstalowanie Wykop X w Mozilla Firefox
+- [FIX] Przy włączonej opcji 💻Główna: liczba komentarzy pod liczbą wykopów  liczba komentarzy w Wykopalisku była zbyt wysoko i najeżdzała na przycisk do głosowania i zakopywaina [[zgłoszenie](https://wykop.pl/wpis/70234085/wykop-x-2-3-12-nowe-funkcje-wykopwnowymstylu-ukryc#249237085): @ultrasonic]
 
 
 ### [Wykop ❎ 1.3.0]
@@ -16,6 +25,7 @@ Zakres wskaźnika to 100% = minimum 1000 osób obserwująych tag
 Podziękowania dla @xXdeepfriedXx, który wyraził chęć połączenia jego skryptu do Wykop X. 
 Drobne modyfikacje i dostosowanie kodu do Wykop X z mojej strony.
 
+![image](https://user-images.githubusercontent.com/123825950/215962998-2b85bc6f-ecb2-4e66-abd7-a2daf35300cc.png)
 
 
 
