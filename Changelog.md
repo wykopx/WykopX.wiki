@@ -120,6 +120,10 @@ Powiadomienia nieprzeczytane (powyżej 5.) są nadal, ale trzeba i tak wejść n
 
 - [FIX] 💻📱 Naprawienie błędu uniemożliwiającego zainstalowanie Wykop X w Mozilla Firefox  
 
+![image](https://user-images.githubusercontent.com/123825950/215972086-eb1a3188-ba17-444d-bfed-02600cf3701e.png)
+
+
+
 - [FIX] 💻 Przy włączonej opcji `💻Główna: liczba komentarzy pod liczbą wykopów` liczba komentarzy w Wykopalisku była zbyt wysoko i najeżdżała na przycisk do głosowania i zakopywania [[zgłoszenie](https://wykop.pl/wpis/70234085/wykop-x-2-3-12-nowe-funkcje-wykopwnowymstylu-ukryc#249237085): @ultrasonic]  
 
 - [FIX] Naprawienie wyświetlania menu powiadomień, wiadomości i profilu gdy właczona jest opcja "`Górna belka - ukryj przy przewijaniu`"
