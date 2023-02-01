@@ -73,6 +73,7 @@ Po wejściu w gorące na mikroblogu wyświetla listę [2h, 6h, 12h, 24h] do wybr
 [1.0.5]
 Ten prosty skrypt dodaje sortowanie dwóch najpopularniejszych komentarzy pod wpisami na mikroblogu.
 Zamiast sortowania wg liczby plusów, sortowane są od najstarszego do najnowszego.
+
 ---------------------------------------
 
 
