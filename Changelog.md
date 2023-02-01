@@ -46,6 +46,8 @@ Zakres wskaźnika to 100% = minimum 1000 osób obserwująych tag
 Podziękowania dla [@xXdeepfriedXx](https://wykop.pl/ludzie/xXdeepfriedXx), który wyraził chęć połączenia jego skryptu do Wykop X. 
 Drobne modyfikacje i dostosowanie kodu do Wykop X z mojej strony.
 
+Działanie: https://streamable.com/gi7r61
+
 ![image](https://user-images.githubusercontent.com/123825950/215962998-2b85bc6f-ecb2-4e66-abd7-a2daf35300cc.png)
 
 
