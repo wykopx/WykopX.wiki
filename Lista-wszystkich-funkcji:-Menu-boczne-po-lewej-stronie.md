@@ -29,6 +29,21 @@ Przy włączaniu jednej lub dwóch z w/w opcji:
 przyciski zajmują połowę lub całą przestrzeń, zamiast zostawiać pustą przestrzeń po wyłączonym przycisku/przyciskach.
    
 
+![image](https://user-images.githubusercontent.com/123825950/216253187-a1c7b058-9529-410d-9473-cd791af5aef4.png)   
+
+![image](https://user-images.githubusercontent.com/123825950/216254358-33b1c49b-b813-4d3c-865f-b34bf19bb5ac.png)  
+  
+  
+![image](https://user-images.githubusercontent.com/123825950/216253522-ea2e75a0-cf70-4109-867a-f058df33cc9c.png)  
+
+![image](https://user-images.githubusercontent.com/123825950/216253555-e633d230-c2ca-439a-9411-423129725289.png)  
+
+
+
+
+
+
+
 # 📱💻Menu: ukryj "Wykop.­pl"  
 # 📱💻Menu: ukryj zwijacz "Kategorie"  
 # 📱💻Menu: ukryj zwijacz "Kategorie własne"  
@@ -50,13 +65,6 @@ przyciski zajmują połowę lub całą przestrzeń, zamiast zostawiać pustą pr
   
  
 
-
-![image](https://user-images.githubusercontent.com/123825950/216253187-a1c7b058-9529-410d-9473-cd791af5aef4.png)   
-![image](https://user-images.githubusercontent.com/123825950/216254358-33b1c49b-b813-4d3c-865f-b34bf19bb5ac.png)  
-  
-  
-![image](https://user-images.githubusercontent.com/123825950/216253522-ea2e75a0-cf70-4109-867a-f058df33cc9c.png)  
-![image](https://user-images.githubusercontent.com/123825950/216253555-e633d230-c2ca-439a-9411-423129725289.png)  
 
 
 ***
