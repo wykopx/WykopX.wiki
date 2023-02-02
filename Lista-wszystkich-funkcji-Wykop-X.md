@@ -209,6 +209,12 @@ Funkcje, wprowadzane przez Wykop X, ale niemożliwe do wyłączenia z poziomu pa
 
 Powiększanie się edytora podczas pisania komentarza / wpisu - dostosowuje swoją wysokość do długości pisanego przez nas tekstu
 
+### Automatyczne aktywowanie Edytora
+
+Przy przejściu na   
+https://wykop.pl/mikroblog/#dodaj  
+od razu aktywny jest Edytor do pisania wpisu - kursor znajduje się w polu i można od razu wpisywać treść.
+
 
 ***
 
