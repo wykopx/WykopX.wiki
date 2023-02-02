@@ -1,6 +1,6 @@
-### Lista wszystkich funkcji Wykop X
+# Lista wszystkich funkcji Wykop X
 
-Ostatnio dodane funkcje:
+### Ostatnio dodane funkcje:
 * [📵Czarnolist­uj domenę (**x 10**)](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Czarne-listy#czarnolistowanie-znalezisk-z-domen-internetowych)  
 * [📱💻Mikro: Ładny i czytelny](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mikro-%C5%82adny-i-czytelny)   
 * [⭐💻Mikro: Odstępy pomiędzy wpisami [px]](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mikro-odst%C4%99py-pomi%C4%99dzy-wpisami-px)
@@ -34,15 +34,16 @@ Ostatnio dodane funkcje:
 
 
 ***
-Konfiguracja Wykop X
+### Konfiguracja Wykop X
 * 🗨 Wpisz swój login dla przyszłych funkcji  
 * Tak, mam zainstalowany skrypt "Wykop ❎"  
 
 ***
-Funkcje anonimizujące
+### Funkcje anonimizujące
 * 📱💻Ukryj wszędzie słowa "Wykop"  
 
 ***
+### Belka nawigacyjna
 Funkcje wpływające na Belgę nawigacyjną u góry strony
 
 
@@ -76,12 +77,14 @@ Funkcje wpływające na Belgę nawigacyjną u góry strony
 * 💻Belka: ukryj ❤ WOŚP  
 
 *** 
+### Powiadomienia
 Funkcje dotyczące powiadomień
 * 💻Powiadomie­nia: ukryj ikonkę wiadomości ✉  
 * 💻Powiadomie­nia: ukryj ikonkę wołania 🕭  
 
 
 ***
+### Menu boczne po lewej
 Funkcje dotyczące Menu bocznego po lewej stronie zawierającego Kategorie
 
 * 💻Menu po lewej  
@@ -107,6 +110,7 @@ Funkcje dotyczące Menu bocznego po lewej stronie zawierającego Kategorie
 * 📱💻Menu: ukryj przycisk "Utwórz kategorię"  
 
 ***
+### Główna (znaleziska)
 Funkcje dotyczące Stron wyświetlających listę znalezisk (Strona główna, strony kategorii, wykopalisko):
 
 * 📱💻Główna: ukryj "Hity wykopu"  
@@ -126,7 +130,8 @@ Funkcje dotyczące Stron wyświetlających listę znalezisk (Strona główna, st
 
 
 ***
-Funkcje dotyczące Mikrobloga:
+### Mikroblog i wpisy
+Funkcje dotyczące Mikrobloga i wpisów pisanych przez użytkowników
 
 
 * 💻Mirko: komentarze pod wpisami  
@@ -141,6 +146,8 @@ Funkcje dotyczące Mikrobloga:
 * 📱💻Mirko: ukryj akcję "Umieść na TT"  
 * 📱💻Mirko: ukryj akcję "Zgłoś"  
 
+***
+### Pozostałe opcje
 
 * 💻Paski przewijani­a  
      - Nowe (domyślne)  
@@ -163,6 +170,7 @@ Funkcje dotyczące Mikrobloga:
 
 
 ***
+## Czarne listy i wyróznianie
 Funkcje dotyczące ukrywania i wyróżniania 
 
 * 😎Wyróżniaj Mirka @ **(x 5)**  
