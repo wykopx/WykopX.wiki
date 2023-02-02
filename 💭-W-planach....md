@@ -15,5 +15,9 @@ Kilka z pomysłów znajdziesz poniżej:
 
 - usunięcie wszystkich białych podpisów z nazwami użytkowinków pod obrazkami
 
+- po podaniu w Stylusie swojego nicka, będzie on podświetlany i wyróżniany we wpisie/komentarzu w którym jesteś wołany
+![image](https://user-images.githubusercontent.com/123825950/216235453-0230691a-5586-4824-898c-8c849420f53b.png)
+
+
 Jeśli chcesz zaproponować jakiś pomysł, który według Ciebie usprawni korzystanie z Wykopu lub naprawi jego działanie, napisz na
 www.wykop.pl/tag/wykopwnowymstylu
