@@ -22,7 +22,7 @@ Dodatkowo przyciski rozmieszczone są na całą szerokość ekranu, dzięki czem
 
 Przy przejściu na 
 https://wykop.pl/mikroblog/#dodaj
-automatycznie aktywuje się Edytor do pisania wpisu
+od razu aktywny jest Edytor do pisania wpisu - kursor znajduje się w polu i można od razu wpisywać treść.
 
 
 ***
