@@ -5,9 +5,13 @@
 - Nie pokazuj komentarzy i przycisku `Pokaż komentarze`
 
 # 📱💻Mikro: Ładny i czytelny
+
+Modyfikacje wyglądu Mikrobloga zwiększające jego czytelność i wygląd. 
+
 # 📱💻Mirko: ukryj liczbę ➕ przed zaplusowan­iem  
   
 Liczba plusów pojawia się dopiero po zaplusowaniu komentarza lub wpisu.  
+
 ![Mikro odstepy miedzy wpisami23](https://user-images.githubusercontent.com/123825950/216259774-df4476b0-ece0-476c-bde1-3bc836dfc794.gif)  
 
 
