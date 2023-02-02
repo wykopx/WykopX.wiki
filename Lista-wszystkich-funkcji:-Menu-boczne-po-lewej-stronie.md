@@ -60,7 +60,7 @@ przyciski zajmują połowę lub całą przestrzeń, zamiast zostawiać pustą pr
 # 📱💻Menu: ukryj "Rozrywkę"  
 # 📱💻Menu: ukryj "Sport"  
 # 📱💻Menu: ukryj "Motoryzacj­ę"  
-* 📱💻Menu: ukryj "Technologi­ę"  
+# 📱💻Menu: ukryj "Technologi­ę"  
 # 📱💻Menu: ukryj "Ukrainę"  
 # 📱💻Menu: ukryj "Gospodarkę­"  
 # 📱💻Menu: ukryj "Podróże"  
