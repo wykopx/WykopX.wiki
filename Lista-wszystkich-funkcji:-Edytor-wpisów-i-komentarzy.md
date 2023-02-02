@@ -13,6 +13,8 @@ Dodatkowo przyciski rozmieszczone są na całą szerokość ekranu, dzięki czem
 ![image](https://user-images.githubusercontent.com/123825950/216246935-9e202ab9-169f-429b-a5d7-23b5aa882254.png)
 
 
+***
+
 # 📱💻Edytor: przycisk WYCZYŚĆ  
 - po prawej (Domyślnie)  
 - po lewej  
