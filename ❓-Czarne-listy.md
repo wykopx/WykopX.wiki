@@ -80,3 +80,25 @@ Do normalnego użytkowania `Tryb testowania czarnych list` powinien być `WYŁĄ
 ![image](https://user-images.githubusercontent.com/123825950/216201600-f699a9ad-3474-462e-ba7d-bbf7e380476e.png)
 
 
+# Czarne listy na Wykopie
+
+Wykop umożliwia czarnolistowanie użytkowników, tagów oraz domen. 
+
+Użytkownicy wielokrotnie jednak zgłaszali, że nadal wyświetlają im się:
+- znaleziska i wpisy, które zawierają czarnolistowany przez nich # tag  
+- znaleziska, wpisy i komentarze użytkowników, których zczarnolistowali
+
+Dodanie tagu, użytkownika i domeny do czarnych list w Wykop X rozwiązuje ten problem - nie zobaczysz żadnego z odfiltrowanych wyników.
+
+### Czarnolistowanie domen na Wykopie
+
+Wykop pozwala na czarnolistowanie domen oraz subdomen w znaleziskach.
+Niestety nie da się zablokować **ścieżek** na konkretnych stronach.
+
+Przykładowo, nie jest możliwe dodanie do czarnej listy znalezisk z Twittera konkretnej osoby.
+Przy takiej próbie czarnolistowana jest CAŁA DOMENA i nie zobaczymy wtedy żadnych znalezisk z Twittera
+
+![image](https://user-images.githubusercontent.com/123825950/216202413-8b23a313-c30e-4374-abba-8f95cdb72dff.png)
+
+
+![image](https://user-images.githubusercontent.com/123825950/216202488-4feebb9f-97e7-47ae-8c3b-e0890d206678.png)
