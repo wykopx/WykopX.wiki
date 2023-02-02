@@ -13,6 +13,10 @@ Wykop X zmienia kolory odnośników + możesz wybrać sobie sam każdy z tych ko
 # [2.4.3]
 > 2023-02-02 
 
+Podczas pisania komentarza wyświetlone są wszystkie przyciski do formatowania tekstu.(Pogrubienie, Kursywa, Cytat, Kod oraz Spoiler)  
+
+![image](https://user-images.githubusercontent.com/123825950/216389103-f9a35a12-c190-4368-af81-dc2740a41ea7.png)
+
 
 `📱💻Edytor: przycisk WYCZYŚĆ`  
 - po prawej (Domyślnie)  
