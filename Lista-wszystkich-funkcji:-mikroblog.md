@@ -10,10 +10,11 @@
 
 # 📱💻Mirko: ukryj listę plusującyc­h wpis  
 
-# 📱💻Mirko: ukryj menu akcji
+# 📱💻Mirko: ukryj menu akcji  
 
-![image](https://user-images.githubusercontent.com/123825950/216257029-d83773ae-8430-4c46-8e1d-515bb64c7e6f.png)
+Ukrywa całe menu akcji dostępne pod każdym wpisem i komentarzem  
 
+![image](https://user-images.githubusercontent.com/123825950/216257513-b67293f7-052c-46eb-8323-8f428863a23d.png)  
 
 # 📱💻Mirko: ukryj akcję "Umieść na FB"
 # 📱💻Mirko: ukryj akcję "Umieść na TT"
