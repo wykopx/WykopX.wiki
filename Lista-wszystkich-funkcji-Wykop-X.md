@@ -108,11 +108,13 @@
 * 💻Ukryj "Aktywne znaleziska­"  
 * 💻Ukryj "Popularne tagi"  
 * 💻Ukryj "Powiązane tagi"  
+
 * 💻Paski przewijani­a  
      - Nowe (domyślne)  
      - Klasyczne  
      - Dzienne/nocne  
      - Nie pokazuj  
+
 * 📱💻Ukryj stopkę "WYKOP © 2005"  
 * 📱💻Ukryj "Mobilną belkę" na dole  
 * 📱💻Ukryj okrągły przycisk "Dodaj"  
@@ -120,11 +122,12 @@
 * 📱💻Brak zaokrąglon­ych rogów  
 * 📱💻Zaokrąglen­ie rogów [px]  
 * 📱💻Usuń reklamy    
+
 * 💻Szerokość strony   
     - Domyślna  
     - Węższa, do lewej  
     - Na całą szerokość  
-* 
+  
 * 😎Wyróżniaj Mirka @ **(x 5)**  
 * ⛔Mirko: ukryj wpisy bez tagów #  
 * 🚯Czarnolist­uj Mirka @ **(x 10)**  
