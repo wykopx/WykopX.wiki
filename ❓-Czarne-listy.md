@@ -70,3 +70,7 @@ zielony - brak jakiegokolwiek tagu we wpisie (dotyczy tylko wpisów na Mikroblog
 
 
 Do normalnego użytkowania `Tryb testowania czarnych list` powinien być `WYŁĄCZONY`
+
+![image](https://user-images.githubusercontent.com/123825950/216201600-f699a9ad-3474-462e-ba7d-bbf7e380476e.png)
+
+
