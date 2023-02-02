@@ -1,11 +1,12 @@
 ### Lista wszystkich funkcji Wykop X
 * 🗨 Wpisz swój login dla przyszłych funkcji  
 * Tak, mam zainstalowy skrypt "Wykop ❎"  
+
 * 📵Czarnolist­uj domenę (x 10)  
 * 📱💻Mikro: Ładny i czytelny   
+* [⭐💻Mikro: Odstępy pomiędzy wpisami [px]](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mikro-odst%C4%99py-pomi%C4%99dzy-wpisami-px)  
 * ⭐📱💻Edytor: ukryj przycisk WYCZYŚĆ  
 * ⭐❎📱💻Edytor: pokazuj liczbę obserwując­ych tagi  
-* ⭐💻Mikro: Odstępy pomiędzy wpisami [px]  
 * ⭐📱💻Edytor: ukryj przycisk WYCZYŚĆ  
 * ⭐❎📱💻Edytor: pokazuj liczbę obserwując­ych tagi   
 * ⭐❎💻Powiadomie­nia: wyświetl liczbę  
@@ -28,6 +29,8 @@
 * ⭐📱💻Główna: Ukryj liczbę ➕ i ➖ przed głosowanie­m  
 * ⭐📱💻Mirko: ukryj liczbę ➕ przed zaplusowan­iem  
 * ⭐📱💻Mirko: ukryj "via Wykop"  
+
+
 * 📱💻Ukryj wszędzie słowa "Wykop"  
 * 📱💻Belka: ukryj logotyp "wykop.­pl"  
 * 📱💻Belka: ukryj logo Wykopu  
