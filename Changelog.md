@@ -1,11 +1,11 @@
-# [2.4.4]
+# [2.4.4] Zmiana kolorów trybu nocnego
 Kolory tagów, kolory @Użytkowników, kolory linków zewnętrznych i kolory linków do wykopu
 Po zmianie kolorystycznej Trybu nocnego linki, #tagi i @wołania przestały być jakkolwiek odróżniające się od tekstu. 
 Są w prawie tym samym kolorze.
 
 Wykop X zmienia kolory odnośników + możesz wybrać sobie sam każdy z tych kolorów, na przykład:
-![image](https://user-images.githubusercontent.com/123825950/216295018-aeb5a114-74f5-432e-b014-d32ecaa76c29.png)
-
+![image](https://user-images.githubusercontent.com/123825950/216320449-a741577f-4340-4acd-ae59-409bf153ad6e.png)
+![image](https://user-images.githubusercontent.com/123825950/216320484-829d937a-d36a-4cde-b69d-d2378642ed20.png)
 
 # [2.4.3]
 > 2023-02-02 
