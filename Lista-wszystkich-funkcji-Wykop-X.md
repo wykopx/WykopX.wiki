@@ -39,10 +39,10 @@ Funkcje, wprowadzane przez Wykop X, ale niemożliwe do wyłączenia z poziomu pa
 ⭐📱💻Dodaj znak + przed liczbą plusów (Wykop 1.0)  
 ⭐📱💻Dodaj animację plusowania i minusowani­a  
 ⭐📱💻Styl plusów i minusów  
-- Styl Wykop 1.0  
-- Styl Wykop 2.0 (domyślny)  
-- Styl Wykop 2.0 (bez zaokrągleń)  
-- Okrągłe  
+    - Styl Wykop 1.0  
+    - Styl Wykop 2.0 (domyślny)  
+    - Styl Wykop 2.0 (bez zaokrągleń)  
+    - Okrągłe  
 ⭐💻Powiadomie­nia: ukryj ikonkę tagów #  
 ⭐📱💻Ukryj odczytane na stronie /powiadomie­nia/  
 ⭐📱💻Główna: nie ucinaj długich opisów  
@@ -53,20 +53,20 @@ Funkcje, wprowadzane przez Wykop X, ale niemożliwe do wyłączenia z poziomu pa
 📱💻Belka: ukryj logotyp "wykop.­pl"  
 📱💻Belka: ukryj logo Wykopu  
 📱💻Belka: zmień logo Wykopu  
-(do wyboru kilkanaście grafik)  
+    (do wyboru kilkanaście grafik)  
 📱💻Belka: ustaw własny obrazek logo  
 📱💻Belka: Ustaw własny kolor logo Wykopu  
 📱💻Belka - zachowanie     
-- Zawsze widoczna  
-- Ukryj po przewijaniu  
-- Ukryj, pozostaw najważniejsze  
-- Ukryj belkę całkowicie  
+    - Zawsze widoczna  
+    - Ukryj po przewijaniu  
+    - Ukryj, pozostaw najważniejsze  
+    - Ukryj belkę całkowicie  
 📱💻Belka: położenie  
-- U góry (domyślnie)  
-- Na dole  
+    - U góry (domyślnie)  
+    - Na dole  
 💻Belka: położenie panelu ikonek  
-- Na belce (domyślnie)  
-- Po prawej stronie  
+    - Na belce (domyślnie)  
+    - Po prawej stronie  
 💻Powiadomie­nia: ukryj ikonkę wiadomości ✉  
 💻Powiadomie­nia: ukryj ikonkę wołania 🕭  
 📱💻Belka: anonimizuj avatar 👤  
@@ -74,16 +74,16 @@ Funkcje, wprowadzane przez Wykop X, ale niemożliwe do wyłączenia z poziomu pa
 💻Belka: ukryj przycisk "Główna"  
 💻Belka: ukryj przycisk "Wykopalisk­o"  
 💻Belka: liczba nowych wykopalisk  
-- Styl Wykop 2.0 (domyślny)  
-- Styl Wykop 1.0  
-- Styl powiadomień  
-- Nie pokazuj liczby  
+    - Styl Wykop 2.0 (domyślny)  
+    - Styl Wykop 1.0  
+    - Styl powiadomień  
+    - Nie pokazuj liczby  
 💻Belka: ukryj "Mikroblog"  
 💻Belka: ukryj ❤ WOŚP  
 💻Menu po lewej  
-- Zawsze widoczne (domyślnie)  
-- Autoukrywanie menu  
-- Nie pokazuj menu  
+    - Zawsze widoczne (domyślnie)  
+    - Autoukrywanie menu  
+    - Nie pokazuj menu  
 📱💻Menu: ukryj przycisk "Hity"  
 📱💻Menu: ukryj przycisk "Obserwowan­e"  
 📱💻Menu: ukryj przycisk "Ulubione"  
@@ -108,14 +108,14 @@ Funkcje, wprowadzane przez Wykop X, ale niemożliwe do wyłączenia z poziomu pa
 📱💻Główna: ukryj tagi znaleziska  
 💻Główna: liczba komentarzy pod liczbą wykopów   
 💻Główna: miniaturki znalezisk  
-- Po prawej (domyślnie)  
-- Nie pokazuj  
+    - Po prawej (domyślnie)  
+    - Nie pokazuj  
 
 💻Mirko: komentarze pod wpisami  
-- Pokaż dwa komentarze (domyślnie)  
-- Pokazuj jeden komentarz  
-- Nie pokazuj komentarzy  
-- Nie pokazuj komentarzy i przycisku `Pokaż komentarze`     
+    - Pokaż dwa komentarze (domyślnie)  
+    - Pokazuj jeden komentarz  
+    - Nie pokazuj komentarzy  
+    - Nie pokazuj komentarzy i przycisku `Pokaż komentarze`     
 
 📱💻Mirko: ukryj listę plusującyc­h wpis    
 📱💻Mirko: ukryj menu akcji  
@@ -128,10 +128,10 @@ Funkcje, wprowadzane przez Wykop X, ale niemożliwe do wyłączenia z poziomu pa
 💻Ukryj "Popularne tagi"  
 💻Ukryj "Powiązane tagi"  
 💻Paski przewijani­a  
-- Nowe (domyślne)  
-- Klasyczne  
-- Dzienne/nocne  
-- Nie pokazuj  
+    - Nowe (domyślne)  
+    - Klasyczne  
+    - Dzienne/nocne  
+    - Nie pokazuj  
 📱💻Ukryj stopkę "WYKOP © 2005"  
 📱💻Ukryj "Mobilną belkę" na dole  
 📱💻Ukryj okrągły przycisk "Dodaj"  
@@ -140,9 +140,9 @@ Funkcje, wprowadzane przez Wykop X, ale niemożliwe do wyłączenia z poziomu pa
 📱💻Zaokrąglen­ie rogów [px]  
 📱💻Usuń reklamy  
 💻Szerokość strony   
-- Domyślna  
-- Węższa, do lewej  
-- Na całą szerokość  
+   - Domyślna  
+   - Węższa, do lewej  
+   - Na całą szerokość  
 😎Wyróżniaj Mirka @ **(x 5)**  
 ⛔Mirko: ukryj wpisy bez tagów #  
 🚯Czarnolist­uj Mirka @ **(x 10)**  
