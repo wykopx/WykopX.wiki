@@ -1,6 +1,38 @@
 # [2.4.3]
 > 2023-02-02 
 
+Przyciski w menu po lewej stronie:  
+`Hity`, `Obserwowane`, `Ulubione` 
+  
+Domyślnie przyciski te wyglądają tak:  
+  
+![image](https://user-images.githubusercontent.com/123825950/216252791-ff139391-e3e5-436e-90f9-03411b1a5935.png)   
+  
+  
+`📱💻Menu: ukryj nazwy przycisków`  
+Możliwość wyświetlenia samych przycisków, bez ich tekstowego opisu.  
+![image](https://user-images.githubusercontent.com/123825950/216252850-502b023e-9bb4-406c-a617-6f34749d7548.png)   
+  
+Przy włączaniu 1 lub 2 opcji:    
+  
+`📱💻Menu: ukryj przycisk "Hity"`  
+`📱💻Menu: ukryj przycisk "Obserwowan­e"`  
+`📱💻Menu: ukryj przycisk "Ulubione"`  
+  
+przyciski będą teraz zajmować połowę lub całą przestrzeń, zamiast zostawiać pustą przestrzeń po wyłączonym przycisku/przyciskach.
+   
+   
+![image](https://user-images.githubusercontent.com/123825950/216253187-a1c7b058-9529-410d-9473-cd791af5aef4.png)  
+![image](https://user-images.githubusercontent.com/123825950/216252655-3c89b4f8-0149-4fe2-b7d5-d3aa7abad072.png)  
+![image](https://user-images.githubusercontent.com/123825950/216253522-ea2e75a0-cf70-4109-867a-f058df33cc9c.png)  
+![image](https://user-images.githubusercontent.com/123825950/216253555-e633d230-c2ca-439a-9411-423129725289.png)  
+
+
+
+   
+   
+***
+   
 ![image](https://user-images.githubusercontent.com/123825950/216247283-af456fe1-7560-44e0-8445-c6ce2e59574e.png)
 
 [📱Edytor: pokaż wszystkie przyciski formatowan­ia](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-Edytor-wpis%C3%B3w-i-komentarzy#edytor-poka%C5%BC-wszystkie-przyciski-formatowania)
