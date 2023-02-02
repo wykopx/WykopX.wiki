@@ -2,6 +2,7 @@
 
 ### Ostatnio dodane funkcje:
 * [📵Czarnolist­uj domenę (**x 10**)](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Czarne-listy#czarnolistowanie-znalezisk-z-domen-internetowych)  
+  
 * [📱💻Mikro: Ładny i czytelny](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mikro-%C5%82adny-i-czytelny)   
 * [⭐💻Mikro: Odstępy pomiędzy wpisami [px]](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mikro-odst%C4%99py-pomi%C4%99dzy-wpisami-px)
 
