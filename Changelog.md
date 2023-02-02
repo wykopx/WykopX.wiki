@@ -17,6 +17,17 @@ Dodatkowo przyciski rozmieszczone są na całą szerokość ekranu, dzięki czem
 
 ![image](https://user-images.githubusercontent.com/123825950/216246935-9e202ab9-169f-429b-a5d7-23b5aa882254.png)
 
+
+***
+
+Przy przejściu na 
+https://wykop.pl/mikroblog/#dodaj
+automatycznie aktywuje się Edytor do pisania wpisu
+
+
+***
+
+
 # [2.4.2]
 > 2023-02-02  
 
@@ -434,3 +445,5 @@ Classic wykop (zobacz dołączony obrazek)
 # [1.1]
 - Odległość między wpisami została nieco zmniejszona (była zbyt duża)
 - Zaokrąglone rogi we wpisach i komentarzach zostały przywrócone
+
+
