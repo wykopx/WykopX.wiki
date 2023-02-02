@@ -19,7 +19,7 @@ Funkcje, wprowadzane przez Wykop X, ale niemożliwe do wyłączenia z poziomu pa
 3. powiększanie się edytora podczas pisania komentarza / wpisu - dostosowuje swoją wysokość do długości pisanego przez nas tekstu
 
 
-
+# Lista wszystkich funkcji Wykop X
 * 🗨 Wpisz swój login dla przyszłych funkcji  
 * Tak, mam zainstalow1. ­any "Wykop ❎"  
 * 📵Czarnolist­uj domenę (x 10)  
