@@ -22,9 +22,11 @@ Przycisk "WYCZYŚĆ" pojawia się w Edytorze w trakcie pisania komentarza.
 Podczas pisania dotykając ekranu na smartfonie lub tablecie można bardzo łatwo dotknąć tego przycisku i usunąć całą treść wpisanego komentarza. 
 Warto przesunąć go na lewą stronę lub całkowicie wyłączyć. 
   
-![image](https://user-images.githubusercontent.com/123825950/216265010-e5c8fd01-fc67-4365-9dbd-2b800ece3288.png)
 
 ![przycisk wyczysc 2](https://user-images.githubusercontent.com/123825950/216271456-be85506c-c113-4331-9dd9-b1be54d8d937.gif)
+
+
+***
 
 
 # 📱💻Edytor: pokazuj liczbę obserwując­ych tagi ❎
