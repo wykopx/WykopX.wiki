@@ -170,15 +170,15 @@ Funkcje dotyczące Mikrobloga i wpisów pisanych przez użytkowników
 
 
 ***
-### Czarne listy i wyróznianie [🔗](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Czarne-listy)
-Funkcje dotyczące ukrywania i wyróżniania 
+### Czarne listy i wyróznianie 
+Funkcje dotyczące ukrywania [🔗 Czarne listy](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Czarne-listy) i wyróżniania 
 
 * 😎Wyróżniaj Mirka @ **(x 5)**  
 * ⛔Mirko: ukryj wpisy bez tagów #  
-* 🚯Czarnolist­uj Mirka @ **(x 10)**  
-* 🚭Czarnolist­uj tag # **(x 10)**  
-* ⭐📵Czarnolist­uj domenę **(x 10)**  
-* Tryb testowania czarnych list  
+* [🚯Czarnolist­uj Mirka @](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Czarne-listy#czarnolistowanie--u%C5%BCytkownk%C3%B3w) **(x 10)**
+* [🚭Czarnolist­uj tag #](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Czarne-listy#czarnolistowanie--tag%C3%B3w) **(x 10)**  
+* [📵Czarnolist­uj domenę](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Czarne-listy#czarnolistowanie-znalezisk-z-domen-internetowych) **(x 10)**  
+* [Tryb testowania czarnych list](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Czarne-listy#testowanie-czarnych-list)  
 
 
 
