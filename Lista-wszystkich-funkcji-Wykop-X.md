@@ -195,7 +195,7 @@ Ponad `100 opcji` dostosowania Wykopu pod swoje preferencje
 ***
 
 
-# Pozostałe funkcje
+## Pozostałe funkcje
 Funkcje, wprowadzane przez Wykop X, ale niemożliwe do wyłączenia z poziomu panelu zarządzania:
 ### Plusy na Mikroblogu są zielone zamiast czerwonych
 ### Edytor: Panel emotikonek
