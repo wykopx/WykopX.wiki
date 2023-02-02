@@ -14,7 +14,7 @@ Na przykład nie da się zablokować wyłącznie znalezisk kierujących do wpis�
 Przy próbie dodania takiego filtra zostaje zablokowana cała domena `twitter.com` 
 
 Wykop X posiada jednak taką funkcję.  
-Zobacz jak to zrobić: [Czarnolistowanie znalezisk z domen internetowych lub konkretnych ścieżek w domenie](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Czarne-listy#czarnolistowanie-znalezisk-z-domen-internetowych)
+Zobacz jak to zrobić: [❓ Czarnolistowanie znalezisk z pojedynczej ścieżki w domenie](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Czarne-listy#blokowanie-znalezisk-z-pojedynczej-%C5%9Bcie%C5%BCki-domeny)
 
 ![image](https://user-images.githubusercontent.com/123825950/216200768-8147b6e9-5173-4ac2-8f00-bfff0c5480b8.png)
 
