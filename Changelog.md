@@ -404,4 +404,4 @@ Classic wykop (zobacz dołączony obrazek)
 
 # [1.1]
 - Odległość między wpisami została nieco zmniejszona (była zbyt duża)
-- Zaokrąglone rogi we wpisach i komentarzach zostały przywrócon
+- Zaokrąglone rogi we wpisach i komentarzach zostały przywrócone
