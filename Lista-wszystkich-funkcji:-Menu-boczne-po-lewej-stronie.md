@@ -1,5 +1,27 @@
 # 📱💻Belka: ukryj przycisk menu ☰
 
+* 💻Menu po lewej  
+     - Zawsze widoczne (domyślnie)  
+     - Autoukrywanie menu  
+     - Nie pokazuj menu  
+* 📱💻Menu: ukryj przycisk "Hity"  
+* 📱💻Menu: ukryj przycisk "Obserwowan­e"  
+* 📱💻Menu: ukryj przycisk "Ulubione"  
+* 📱💻Menu: ukryj "Wykop.­pl"  
+* 📱💻Menu: ukryj zwijacz "Kategorie"  
+* 📱💻Menu: ukryj zwijacz "Kategorie własne"  
+* 📱💻Menu: ukryj kategorie domyślne  
+* 📱💻Menu: ukryj "Ciekawostk­i"  
+* 📱💻Menu: ukryj "Informacje­"  
+* 📱💻Menu: ukryj "Rozrywkę"  
+* 📱💻Menu: ukryj "Sport"  
+* 📱💻Menu: ukryj "Motoryzacj­ę"  
+* 📱💻Menu: ukryj "Technologi­ę"  
+* 📱💻Menu: ukryj "Ukrainę"  
+* 📱💻Menu: ukryj "Gospodarkę­"  
+* 📱💻Menu: ukryj "Podróże"  
+* 📱💻Menu: ukryj przycisk "Utwórz kategorię"  
+
 
 
 Przyciski w menu po lewej stronie:  
