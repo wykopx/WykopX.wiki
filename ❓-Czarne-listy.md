@@ -103,4 +103,7 @@ Przy takiej próbie czarnolistowana jest CAŁA DOMENA i nie zobaczymy wtedy żad
 
 ![image](https://user-images.githubusercontent.com/123825950/216202488-4feebb9f-97e7-47ae-8c3b-e0890d206678.png)
 
-Wykop X umożliwia czarnolistowanie także wybranych ścieżek. 
+Wykop X umożliwia czarnolistowanie samych ścieżek bez blokowania całej domeny, a więc np. blokowanie adresów typu
+`https://www.rmf24.pl/regiony/zakopane/*` czy `https://twitter.com/wolski_jaros/*`
+
+Zobacz jak to zrobić: [Czarnolistowanie znalezisk z domen internetowych lub konkretnych ścieżek w domenie](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Czarne-listy#czarnolistowanie-znalezisk-z-domen-internetowych)
