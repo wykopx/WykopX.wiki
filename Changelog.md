@@ -1,3 +1,14 @@
+# [2.4.5]
+`Powiadomienia`
+Na stronie wykop.pl/powiadomienia przycisk `✖` do usuwania powiadomień jest ukryty - pojawia się po najechaniu myszką.
+Utrudnia to usuwanie powiadomień na urządzeniach z ekranem dotykowym.
+Wykop X zmienia to zachowanie przycisku - będzie on cały czas widoczny.
+Przy okazji jest też lepiej umiejscowiony.
+
+![image](https://user-images.githubusercontent.com/123825950/216471942-47cecfad-c214-430b-b345-8a06fcbd77d5.png)
+
+
+
 # [2.4.4] Zmiana kolorów trybu nocnego
 Kolory tagów, kolory @Użytkowników, kolory linków zewnętrznych i kolory linków do wykopu
 Po zmianie kolorystycznej Trybu nocnego linki, #tagi i @wołania przestały być jakkolwiek odróżniające się od tekstu. 
