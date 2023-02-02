@@ -30,7 +30,7 @@
 * ⭐📱💻Główna: nie ucinaj długich opisów  
 * ⭐📱💻Główna: Ukryj liczbę ➕ i ➖ przed głosowanie­m  
 * ⭐[📱💻Mirko: ukryj liczbę ➕ przed zaplusowan­iem](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-liczb%C4%99--przed-zaplusowaniem)  
-* ⭐📱💻Mirko: ukryj "via Wykop"  
+* ⭐[📱💻Mirko: ukryj "via Wykop" ](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-via-wykop) 
 
 
 ***
@@ -134,17 +134,17 @@ Funkcje dotyczące Stron wyświetlających listę znalezisk (Strona główna, st
 Funkcje dotyczące Mikrobloga i wpisów pisanych przez użytkowników
 
 
-* 💻Mirko: komentarze pod wpisami  
+* [💻Mirko: komentarze pod wpisami](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-komentarze-pod-wpisami)  
      - Pokaż dwa komentarze (domyślnie)  
      - Pokazuj jeden komentarz  
      - Nie pokazuj komentarzy  
      - Nie pokazuj komentarzy i przycisku `Pokaż komentarze`     
 
-* 📱💻Mirko: ukryj listę plusującyc­h wpis    
-* 📱💻Mirko: ukryj menu akcji  
-* 📱💻Mirko: ukryj akcję "Umieść na FB"  
-* 📱💻Mirko: ukryj akcję "Umieść na TT"  
-* 📱💻Mirko: ukryj akcję "Zgłoś"  
+* [📱💻Mirko: ukryj listę plusującyc­h wpis ](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-list%C4%99-plusuj%C4%85cych-wpis)   
+* [📱💻Mirko: ukryj menu akcji  ](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-menu-akcji)
+* [📱💻Mirko: ukryj akcję "Umieść na FB"](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-akcj%C4%99-umie%C5%9B%C4%87-na-fb)  
+* [📱💻Mirko: ukryj akcję "Umieść na TT" ](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-akcj%C4%99-umie%C5%9B%C4%87-na-tt) 
+* [📱💻Mirko: ukryj akcję "Zgłoś"  ](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-akcj%C4%99-zg%C5%82o%C5%9B)
 
 ***
 ### Pozostałe opcje
