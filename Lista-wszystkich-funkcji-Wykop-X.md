@@ -219,3 +219,10 @@ od razu aktywny jest Edytor do pisania wpisu - kursor znajduje się w polu i mo�
 
 ***
 
+### Powiadomienia
+Na stronie wykop.pl/powiadomienia przycisk ✖ do usuwania powiadomień jest ukryty - pojawia się po najechaniu myszką.
+Utrudnia to usuwanie powiadomień na urządzeniach z ekranem dotykowym. Wykop X zmienia zachowanie przycisku - jest on cały czas widoczny.
+Przy okazji jest też lepiej umiejscowiony.
+
+![image](https://user-images.githubusercontent.com/123825950/216471942-47cecfad-c214-430b-b345-8a06fcbd77d5.png)
+
