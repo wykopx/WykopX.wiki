@@ -6,6 +6,9 @@ Przykład: nie chcesz widzieć komentarzy uzytkownika @paliwoda, wpisz:
 
 `"paliwoda"`
 
+![image](https://user-images.githubusercontent.com/123825950/216201820-65e73abb-4430-4892-8810-8329d899e760.png)
+
+
 
 # Czarnolistowanie # tagów
 Możesz ukryć wszystkie znaleziska i wpisy na Mikroblogu zawierające konkretny # tag.  
@@ -14,6 +17,9 @@ Wpisz samą nazwę taga, nie dodając "#" na początku.
 Przykład: nie chcesz widzieć wpisów i znalezisk dotyczących Fame MMA, wpisz:  
 
 `"famemma"`
+
+![image](https://user-images.githubusercontent.com/123825950/216201725-d7b9a2cd-28ba-4eed-ae9b-fe5237ce301a.png)
+
 
 # Czarnolistowanie znalezisk z domen internetowych
 
