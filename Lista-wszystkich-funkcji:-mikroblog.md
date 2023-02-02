@@ -10,15 +10,34 @@
 
 # 📱💻Mirko: ukryj listę plusującyc­h wpis  
 
-# 📱💻Mirko: ukryj menu akcji  
+# 📱💻Mirko: ukryj menu akcji
 
-Ukrywa całe menu akcji dostępne pod każdym wpisem i komentarzem  
+![image](https://user-images.githubusercontent.com/123825950/216257029-d83773ae-8430-4c46-8e1d-515bb64c7e6f.png)
 
-![image](https://user-images.githubusercontent.com/123825950/216257513-b67293f7-052c-46eb-8323-8f428863a23d.png)  
 
-# 📱💻Mirko: ukryj akcję "Umieść na FB"
-# 📱💻Mirko: ukryj akcję "Umieść na TT"
-# 📱💻Mirko: ukryj akcję "Zgłoś"
+# 📱💻Mirko: ukryj akcję "Umieść na FB"  
+
+Ukrywa przycisk udostępniania linka do wpisu/komentarza na Facebooku   
+  
+![image](https://user-images.githubusercontent.com/123825950/216257186-9eefd2a2-a8bd-4118-8e20-28d0c3ca276f.png)
+
+
+  
+# 📱💻Mirko: ukryj akcję "Umieść na TT"  
+  
+Ukrywa przycisk udostępniania linka do wpisu/komentarza na Twitterze
+  
+![image](https://user-images.githubusercontent.com/123825950/216257226-d88a10a0-4a78-4e8d-8d22-5190a3b62b8b.png)   
+
+
+
+# 📱💻Mirko: ukryj akcję "Zgłoś"  
+
+Ukrywa przycisk "Zgłoś" spod menu akcji we wpisie i komentarzu  
+  
+
+![image](https://user-images.githubusercontent.com/123825950/216257337-1370370b-f67d-4074-9ce3-5e4ba10f11f8.png)
+
 
 # 📱💻Mikro: Odstępy pomiędzy wpisami [px]
 
