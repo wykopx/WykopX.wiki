@@ -1,11 +1,13 @@
-### 📱💻Mikro: Ładny i czytelny
-### 📱💻Mirko: ukryj liczbę ➕ przed zaplusowan­iem
-### 📱💻Mirko: ukryj "via Wykop"
 ### 💻Mirko: komentarze pod wpisami
 - Pokaż dwa komentarze
 - Pokaż jeden komentarz
 - Nie pokazuj komentarzy
 - Nie pokazuj komentarzy i przycisku `Pokaż komentarze`
+
+### 📱💻Mikro: Ładny i czytelny
+### 📱💻Mirko: ukryj liczbę ➕ przed zaplusowan­iem
+### 📱💻Mirko: ukryj "via Wykop"
+
 ### 📱💻Mirko: ukryj listę plusującyc­h wpis
 ### 📱💻Mirko: ukryj menu akcji
 ### 📱💻Mirko: ukryj akcję "Umieść na FB"
