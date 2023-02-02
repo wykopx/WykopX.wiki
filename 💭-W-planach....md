@@ -11,7 +11,7 @@ Kilka z pomysłów znajdziesz poniżej:
 
 - Zminimalizowanie już przeczytanych powiadomień w okienku powiadomień z tagów
 
-- na smartfonie: dodatkowa ikonka pokazująca czy mamy powiadomienie z wiadomości, z wołania czy z tagu 
+- na smartfonie: dodatkowa ikonka pokazująca czy mamy powiadomienie z wiadomości, z wołania czy z tagu  (pomysł @janushek **[🔗](https://wykop.pl/wpis/70230647/fajnie-ze-powiadomienia-z-tagow-wrocily-no-ale-nie)**)
 
 
 Jeśli chcesz zaproponować jakiś pomysł, który według Ciebie usprawni korzystanie z Wykopu lub naprawi jego działanie, napisz na
