@@ -1,6 +1,4 @@
-
-
-# Lista wszystkich funkcji Wykop X
+### Lista wszystkich funkcji Wykop X
 * 🗨 Wpisz swój login dla przyszłych funkcji  
 * Tak, mam zainstalowy skrypt "Wykop ❎"  
 * 📵Czarnolist­uj domenę (x 10)  
