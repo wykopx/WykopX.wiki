@@ -6,13 +6,20 @@ Przyciski w menu po lewej stronie:
   
 Domyślnie przyciski te wyglądają tak:  
   
-![image](https://user-images.githubusercontent.com/123825950/216252791-ff139391-e3e5-436e-90f9-03411b1a5935.png)   
+  ![image](https://user-images.githubusercontent.com/123825950/216252655-3c89b4f8-0149-4fe2-b7d5-d3aa7abad072.png)  
+
+
   
   
-`📱💻Menu: ukryj nazwy przycisków`  
+### Funkcja `📱💻Menu: ukryj nazwy przycisków`  
+  
+
 Możliwość wyświetlenia samych przycisków, bez ich tekstowego opisu.  
 ![image](https://user-images.githubusercontent.com/123825950/216252850-502b023e-9bb4-406c-a617-6f34749d7548.png)   
   
+
+***
+
 Przy włączaniu 1 lub 2 opcji:    
   
 `📱💻Menu: ukryj przycisk "Hity"`  
@@ -21,12 +28,22 @@ Przy włączaniu 1 lub 2 opcji:
   
 przyciski będą teraz zajmować połowę lub całą przestrzeń, zamiast zostawiać pustą przestrzeń po wyłączonym przycisku/przyciskach.
    
-   
-![image](https://user-images.githubusercontent.com/123825950/216253187-a1c7b058-9529-410d-9473-cd791af5aef4.png)  
-![image](https://user-images.githubusercontent.com/123825950/216252655-3c89b4f8-0149-4fe2-b7d5-d3aa7abad072.png)  
+![image](https://user-images.githubusercontent.com/123825950/216253187-a1c7b058-9529-410d-9473-cd791af5aef4.png)   
+![image](https://user-images.githubusercontent.com/123825950/216254358-33b1c49b-b813-4d3c-865f-b34bf19bb5ac.png)  
+  
+  
 ![image](https://user-images.githubusercontent.com/123825950/216253522-ea2e75a0-cf70-4109-867a-f058df33cc9c.png)  
 ![image](https://user-images.githubusercontent.com/123825950/216253555-e633d230-c2ca-439a-9411-423129725289.png)  
 
+
+***
+
+### Funkcja `📱💻Menu: przyciski na dole`  
+Przeniesienie przycisków na dół lewego menu, tuż nad przycisk zmiany Trybu dziennego/nocnego  
+  
+![image](https://user-images.githubusercontent.com/123825950/216254595-e9908701-8523-4d91-aeac-ad9e3a399725.png)  
+  
+  
 
 
    
@@ -35,7 +52,7 @@ przyciski będą teraz zajmować połowę lub całą przestrzeń, zamiast zostaw
    
 ![image](https://user-images.githubusercontent.com/123825950/216247283-af456fe1-7560-44e0-8445-c6ce2e59574e.png)
 
-[📱Edytor: pokaż wszystkie przyciski formatowan­ia](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-Edytor-wpis%C3%B3w-i-komentarzy#edytor-poka%C5%BC-wszystkie-przyciski-formatowania)
+### Funkcja [`📱Edytor: pokaż wszystkie przyciski formatowan­ia`](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-Edytor-wpis%C3%B3w-i-komentarzy#edytor-poka%C5%BC-wszystkie-przyciski-formatowania)`
 
 
 Wykop na smartfonie i niektórych tabletach domyślnie pokazuje tylko przyciski  
@@ -58,7 +75,7 @@ Przy przejściu na adres z końcówką #dodaj
 https://wykop.pl/mikroblog/#dodaj  
 od razu aktywny jest Edytor do pisania wpisu - kursor znajduje się w polu i można od razu wpisywać treść nowego wpisu na Mikroblogu
 
-
+Ta funkcja jest włączona zawsze w Wykop X. Nie da się jej wyłączyć.
 
 ***
 
@@ -66,14 +83,17 @@ od razu aktywny jest Edytor do pisania wpisu - kursor znajduje się w polu i mo�
 # [2.4.2]
 > 2023-02-02  
 
-![image](https://user-images.githubusercontent.com/123825950/216212677-90047e8a-91c5-4f54-900a-e8200d2839d2.png)
+### Funkcja `💻Mikro: Odstępy pomiędzy wpisami [px]`  
+
+
+![](https://user-images.githubusercontent.com/123825950/216212677-90047e8a-91c5-4f54-900a-e8200d2839d2.png)
 
 Możliwość zmiany odstępów pomiędzy wpisami na mikroblogu
 
 ![Mikro odstepy miedzy wpisami](https://user-images.githubusercontent.com/123825950/216212620-cfac515a-8ad8-47a1-b378-f743a9a8d78c.gif)
 
 
-### Czarne listy - blokowanie domen
+### Funkcja `Czarne listy - blokowanie domen`
 Można dodać do czarnej listy pełną domenę, subdomenę lub konkretną ścieżkę w danej domenie 
 Uwaga, każdą domenę należy ująć w cudzysłów, każdą kropkę oraz ukośnik poprzedzić znakiem `\`  
 
