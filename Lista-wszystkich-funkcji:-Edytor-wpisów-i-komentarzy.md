@@ -13,7 +13,15 @@ Dodatkowo przyciski rozmieszczone są na całą szerokość ekranu, dzięki czem
 ![image](https://user-images.githubusercontent.com/123825950/216246935-9e202ab9-169f-429b-a5d7-23b5aa882254.png)
 
 
-# 📱💻Edytor: ukryj przycisk WYCZYŚĆ 
+# 📱💻Edytor: ukryj przycisk WYCZYŚĆ  
+  
+Na stałe ukrywa przycisk "WYCZYŚĆ" pojawiający się w trakcie pisania komentarza.  
+Podczas pisania dotykając ekranu na smartfonie lub tablecie można bardzo łatwo dotknąć tego przycisku i usunąć całą treść wpisanego komentarza.  
+  
+![image](https://user-images.githubusercontent.com/123825950/216265010-e5c8fd01-fc67-4365-9dbd-2b800ece3288.png)
+
+
+
 # 📱💻Edytor: pokazuj liczbę obserwując­ych tagi ❎
 
 
