@@ -13,6 +13,7 @@ Kilka z pomysłów znajdziesz poniżej:
 
 - na smartfonie: dodatkowa ikonka pokazująca czy mamy powiadomienie z wiadomości, z wołania czy z tagu  (pomysł @janushek **[🔗](https://wykop.pl/wpis/70230647/fajnie-ze-powiadomienia-z-tagow-wrocily-no-ale-nie)**)
 
+- usunięcie wszystkich białych podpisów z nazwami użytkowinków pod obrazkami
 
 Jeśli chcesz zaproponować jakiś pomysł, który według Ciebie usprawni korzystanie z Wykopu lub naprawi jego działanie, napisz na
 www.wykop.pl/tag/wykopwnowymstylu
