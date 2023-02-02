@@ -8,8 +8,13 @@
 # 📱💻Mirko: ukryj liczbę ➕ przed zaplusowan­iem
 # 📱💻Mirko: ukryj "via Wykop"
 
-# 📱💻Mirko: ukryj listę plusującyc­h wpis
+# 📱💻Mirko: ukryj listę plusującyc­h wpis  
+
 # 📱💻Mirko: ukryj menu akcji
+
+![image](https://user-images.githubusercontent.com/123825950/216257029-d83773ae-8430-4c46-8e1d-515bb64c7e6f.png)
+
+
 # 📱💻Mirko: ukryj akcję "Umieść na FB"
 # 📱💻Mirko: ukryj akcję "Umieść na TT"
 # 📱💻Mirko: ukryj akcję "Zgłoś"
