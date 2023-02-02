@@ -1,5 +1,22 @@
+# [2.4.3]
+> 2023-02-02 
 
-# [2.4.1]
+![image](https://user-images.githubusercontent.com/123825950/216247283-af456fe1-7560-44e0-8445-c6ce2e59574e.png)
+
+[📱Edytor: pokaż wszystkie przyciski formatowan­ia](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-Edytor-wpis%C3%B3w-i-komentarzy#edytor-poka%C5%BC-wszystkie-przyciski-formatowania)
+
+
+Wykop na smartfonie domyślnie pokazuje tylko przyciski `Dodaj link`, `Lenny face`, `Dodaj zdjęcie`, `Ankieta`.  
+Pozostałe 5 przycisków jest niedostępne.  
+
+Włączając tę opcję wyświetlane będą wszystkie przyciski, a więc także dodatkowo:  
+`Pogrubienie`, `Kursywa`, `Cytat`, `Kod` oraz `Spoiler`. 
+
+Dodatkowo przyciski rozmieszczone są na całą szerokość ekranu, dzięki czemu łatwiej je dotknąć.
+
+![image](https://user-images.githubusercontent.com/123825950/216246935-9e202ab9-169f-429b-a5d7-23b5aa882254.png)
+
+# [2.4.2]
 > 2023-02-02  
 
 ![image](https://user-images.githubusercontent.com/123825950/216212677-90047e8a-91c5-4f54-900a-e8200d2839d2.png)
@@ -25,6 +42,8 @@ Zobacz jak to zrobić: [❓ Czarnolistowanie znalezisk z pojedynczej ścieżki w
 
 ![image](https://user-images.githubusercontent.com/123825950/216200768-8147b6e9-5173-4ac2-8f00-bfff0c5480b8.png)
 
+# [2.4.1]
+> 2023-02-02 
 
 [fix] naprawienie błędu powodujące ukrycie wszystkich znalezisk w profilu użytkownika (zgłoszone przez @dos_badass)
 
