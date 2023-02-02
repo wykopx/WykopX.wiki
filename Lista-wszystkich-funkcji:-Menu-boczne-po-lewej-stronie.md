@@ -6,13 +6,14 @@
      - Nie pokazuj menu  
 
 
-### Funkcja `📱💻Menu: przyciski na dole`  
-Przeniesienie przycisków na dół lewego menu, tuż nad przycisk zmiany Trybu dziennego/nocnego  
-  
-![image](https://user-images.githubusercontent.com/123825950/216254595-e9908701-8523-4d91-aeac-ad9e3a399725.png)  
+# 📱💻Menu: przyciski na dole  
+
+Przeniesienie przycisków na dół lewego menu, tuż nad przycisk zmiany Trybu dziennego/nocnego    
+   
+![image](https://user-images.githubusercontent.com/123825950/216254595-e9908701-8523-4d91-aeac-ad9e3a399725.png)   
   
 
-# 📱💻Menu: ukryj nazwy przycisków   
+# 📱💻Menu: ukryj nazwy przycisków    
    
 Możliwość wyświetlenia samych przycisków, bez ich tekstowego opisu.  
 ![image](https://user-images.githubusercontent.com/123825950/216252850-502b023e-9bb4-406c-a617-6f34749d7548.png)   
