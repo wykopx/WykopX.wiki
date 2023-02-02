@@ -40,18 +40,18 @@ UWAGA
 
 `"famemma\.pl"`
 
-### blokowanie znalezisk z konkretnej subdomeny:
+### Blokowanie znalezisk z konkretnej subdomeny:
 > Przykład: chcemy widzieć wszystkie znaleziska z gazety.pl, ale nie te z radomia, należy wpisać:  
 
 `"radom\.wyborcza\.pl"`
 
-### blokowanie znalezisk z danej ścieżki domeny:
+### Blokowanie znalezisk z pojedynczej ścieżki domeny:
 > Przykład: nie chcemy widzieć znalezisk linkujących do wpisów pewnego znanego historyka na Twitterze, należy wpisać:  
 
 `"twitter\.com\/wolski_jaros"`
 (czyli dodać znak `\` przed kropką oraz przed ukośnikiem)
 
-Inne przykłady wpisów do blokowania:
+### Inne przykłady wpisów do blokowania:
 `"pudelek\.pl\/gallery"`  
 `"rmf24\.pl\/regiony\/zakopane"`
 
