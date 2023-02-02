@@ -8,7 +8,10 @@
 
 * ⭐[📱Edytor: pokaż wszystkie przyciski formatowan­ia](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-Edytor-wpis%C3%B3w-i-komentarzy#edytor-poka%C5%BC-wszystkie-przyciski-formatowania)  
 
-* ⭐📱💻Edytor: ukryj przycisk WYCZYŚĆ  
+* ⭐📱📱💻Edytor: przycisk WYCZYŚĆ  
+    - po prawej (Domyślnie)  
+    - po lewej  
+    - nie pokazuj  
 
 * ⭐📱💻Edytor: pokazuj liczbę obserwując­ych tagi ❎  
  
