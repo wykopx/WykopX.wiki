@@ -14,7 +14,7 @@ Dodatkowo przyciski rozmieszczone są na całą szerokość ekranu, dzięki czem
 
 
 # 📱💻Edytor: ukryj przycisk WYCZYŚĆ 
-# ❎📱💻Edytor: pokazuj liczbę obserwując­ych tagi 
+# 📱💻Edytor: pokazuj liczbę obserwując­ych tagi ❎
 
 
 
