@@ -1,9 +1,19 @@
 # 💻Mirko: komentarze pod wpisami
-- Pokaż dwa komentarze
-- Pokaż jeden komentarz
-- Nie pokazuj komentarzy
-- Nie pokazuj komentarzy i przycisku `Pokaż komentarze`
+Na liście wpisów z Mikrobloga domyślnie pojawia się wpis oraz dwa najwyżej plusowane komentarze oraz przycisk "Pokaż komentarze"
 
+Dzięki tej opcji możesz zmienić i wyświetlić odpowiednio dwa komentarze, jeden lub wcale ich nie wyświetlać.
+
+- Pokaż dwa komentarze (domyślnie)
+- Pokaż jeden komentarz  
+- Nie pokazuj komentarzy  
+- Nie pokazuj komentarzy i przycisku `Pokaż komentarze`  
+  
+  
+![ukryj plusy przed zaplusowaniem](https://user-images.githubusercontent.com/123825950/216260955-4e02ad9e-e017-409b-9be7-531bc700e969.gif)
+
+  
+  
+  
 # 📱💻Mikro: Ładny i czytelny
 
 Modyfikacje wyglądu Mikrobloga zwiększające jego czytelność i wygląd. 
