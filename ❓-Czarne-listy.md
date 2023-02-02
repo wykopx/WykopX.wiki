@@ -50,3 +50,23 @@ UWAGA
 Inne przykłady wpisów do blokowania:
 `"pudelek\.pl\/gallery"`  
 `"rmf24\.pl\/regiony\/zakopane"`
+
+
+![image](https://user-images.githubusercontent.com/123825950/216200768-8147b6e9-5173-4ac2-8f00-bfff0c5480b8.png)
+
+
+# Testowanie czarnych domen
+
+Jeśli chcesz sprawdzić co zostanie ukryte, możesz włączyć `Tryb testowania czarnych list`
+
+Polega on na tym, że znalezisk, wpisów oraz komentarzy, które zostały zakwalifikowane przez dodane przez Ciebie filtry czarnych list, nie ukrywa, lecz dodaje do nich grubą, kolorową ramkę. 
+
+Kolor ramki odpowiada dopasowanemu filtrowi:
+
+fioletowy - czarnolistowany tag
+czerwony - czarnolistowany użytkownik
+różowy - czarnolistowana domena (dotyczy tylko znalezisk)
+zielony - brak jakiegokolwiek tagu we wpisie (dotyczy tylko wpisów na Mikroblogu)
+
+
+Do normalnego użytkowania `Tryb testowania czarnych list` powinien być `WYŁĄCZONY`
