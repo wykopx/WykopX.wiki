@@ -1,6 +1,21 @@
 # [2.4.3]
 > 2023-02-02 
 
+
+### 📱💻Edytor: przycisk WYCZYŚĆ  
+- po prawej (Domyślnie)  
+- po lewej  
+- nie pokazuj  
+  
+Przycisk "WYCZYŚĆ" pojawia się w Edytorze w trakcie pisania komentarza.  
+Podczas pisania dotykając ekranu na smartfonie lub tablecie można bardzo łatwo dotknąć tego przycisku i usunąć całą treść wpisanego komentarza. 
+Warto przesunąć go na lewą stronę lub całkowicie wyłączyć. 
+  
+
+![przycisk wyczysc 2](https://user-images.githubusercontent.com/123825950/216271456-be85506c-c113-4331-9dd9-b1be54d8d937.gif)
+
+
+
 Przyciski w menu po lewej stronie:  
 `Hity`, `Obserwowane`, `Ulubione` 
   
