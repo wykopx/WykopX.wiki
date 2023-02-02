@@ -9,6 +9,7 @@ Kilka z pomysłów znajdziesz poniżej:
 
 - ukrywanie powiadomień dotyczących Znalezisk w okienku powiadomień z obserwowanych tagów (pomysł @bgsCh3gJQD **[🔗](https://wykop.pl/wpis/70250915/wykop-x-changelog-wersja-2-4-wierzcie-lub-nie-ale-/strona/2#249274643)**)
 
+- Zminimalizowanie już przeczytanych powiadomień w okienku powiadomień z tagów
 
 Jeśli chcesz zaproponować jakiś pomysł, który według Ciebie usprawni korzystanie z Wykopu lub naprawi jego działanie, napisz na
 www.wykop.pl/tag/wykopwnowymstylu
