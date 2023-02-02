@@ -170,7 +170,7 @@ Funkcje dotyczące Mikrobloga i wpisów pisanych przez użytkowników
 
 
 ***
-## Czarne listy i wyróznianie
+### Czarne listy i wyróznianie
 Funkcje dotyczące ukrywania i wyróżniania 
 
 * 😎Wyróżniaj Mirka @ **(x 5)**  
