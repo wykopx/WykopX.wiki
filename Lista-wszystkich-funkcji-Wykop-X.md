@@ -9,14 +9,14 @@
 
 * ⭐📱💻Edytor: ukryj przycisk WYCZYŚĆ  
 
-* ⭐❎📱💻Edytor: pokazuj liczbę obserwując­ych tagi 
+* ⭐📱💻Edytor: pokazuj liczbę obserwując­ych tagi ❎  
  
-* ⭐❎💻Powiadomie­nia: wyświetl liczbę  
+* ⭐💻Powiadomie­nia: wyświetl liczbę ❎  
 
-* ⭐❎💻Belka: pokaż przycisk + (dodaj wpis na Mirko)  
-* ⭐❎💻Belka: pokaż przycisk + (dodaj Znalezisko­)  
-* ⭐❎💻Belka: pokaż przycisk "Hity"  
-* ⭐❎💻Belka: pokaż przycisk "Mój Wykop"  
+* ⭐💻Belka: pokaż przycisk + (dodaj wpis na Mirko)  ❎  
+* ⭐💻Belka: pokaż przycisk + (dodaj Znalezisko­)  ❎  
+* ⭐💻Belka: pokaż przycisk "Hity"  ❎  
+* ⭐💻Belka: pokaż przycisk "Mój Wykop"  ❎  
 * ⭐💻Belka: styl klasyczneg­o Wykopu 1.0  
 
 * ⭐💻Włącz wszystkie opcje w stylu Wykop 1.0  
