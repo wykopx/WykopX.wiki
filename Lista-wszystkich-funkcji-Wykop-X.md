@@ -44,7 +44,7 @@
 
 ***
 ### Belka nawigacyjna
-Funkcje wpływające na Belgę nawigacyjną u góry strony
+Funkcje wpływające na Belkę nawigacyjną u góry strony
 
 
 * 📱💻Belka: ukryj logo Wykopu  
