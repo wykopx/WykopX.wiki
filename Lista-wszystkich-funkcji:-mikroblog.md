@@ -8,13 +8,13 @@
 # 📱💻Mirko: ukryj liczbę ➕ przed zaplusowan­iem
 # 📱💻Mirko: ukryj "via Wykop"
 
-### 📱💻Mirko: ukryj listę plusującyc­h wpis
-### 📱💻Mirko: ukryj menu akcji
-### 📱💻Mirko: ukryj akcję "Umieść na FB"
-### 📱💻Mirko: ukryj akcję "Umieść na TT"
-### 📱💻Mirko: ukryj akcję "Zgłoś"
+# 📱💻Mirko: ukryj listę plusującyc­h wpis
+# 📱💻Mirko: ukryj menu akcji
+# 📱💻Mirko: ukryj akcję "Umieść na FB"
+# 📱💻Mirko: ukryj akcję "Umieść na TT"
+# 📱💻Mirko: ukryj akcję "Zgłoś"
 
-### 📱💻Mikro: Odstępy pomiędzy wpisami [px]
+# 📱💻Mikro: Odstępy pomiędzy wpisami [px]
 
 ![image](https://user-images.githubusercontent.com/123825950/216212677-90047e8a-91c5-4f54-900a-e8200d2839d2.png)
 
