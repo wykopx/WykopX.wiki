@@ -171,7 +171,7 @@ Funkcje dotyczące Mikrobloga i wpisów pisanych przez użytkowników
 
 ***
 ### Czarne listy i wyróznianie 
-Funkcje dotyczące ukrywania [🔗 Czarne listy](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Czarne-listy) i wyróżniania 
+Funkcje dotyczące ukrywania [🔗 Czarnych list (blokowanie)](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Czarne-listy) i wyróżniania 
 
 * 😎Wyróżniaj Mirka @ **(x 5)**  
 * ⛔Mirko: ukryj wpisy bez tagów #  
