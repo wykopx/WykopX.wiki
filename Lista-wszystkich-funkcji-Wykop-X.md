@@ -1,5 +1,3 @@
-# Lista wszystkich funkcji Wykop X
-
 ### Ostatnio dodane funkcje:
 * [📵Czarnolist­uj domenę (**x 10**)](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Czarne-listy#czarnolistowanie-znalezisk-z-domen-internetowych)  
   
