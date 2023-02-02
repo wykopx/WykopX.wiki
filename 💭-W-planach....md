@@ -18,6 +18,25 @@ Kilka z pomysłów znajdziesz poniżej:
 - po podaniu w Stylusie swojego nicka, będzie on podświetlany i wyróżniany we wpisie/komentarzu w którym jesteś wołany
 ![image](https://user-images.githubusercontent.com/123825950/216235453-0230691a-5586-4824-898c-8c849420f53b.png)
 
+- Ukrycie dolnego menu nawigacyjnego podczas pisania (np.. Komentarza, wpisu na mirko) (pomysł @choosewisely**[🔗](https://wykop.pl/wpis/70208561/sluchajcie-geniusze-od-projektowania-aplikacji-mob)**)
+
 
 Jeśli chcesz zaproponować jakiś pomysł, który według Ciebie usprawni korzystanie z Wykopu lub naprawi jego działanie, napisz na
 www.wykop.pl/tag/wykopwnowymstylu
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
