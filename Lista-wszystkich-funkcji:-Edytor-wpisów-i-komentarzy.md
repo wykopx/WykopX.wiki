@@ -18,7 +18,7 @@ Dodatkowo przyciski rozmieszczone są na całą szerokość ekranu, dzięki czem
 - po lewej  
 - nie pokazuj  
   
-Przycisk "WYCZYŚĆ" pojawi się w trakcie pisania komentarza.  
+Przycisk "WYCZYŚĆ" pojawia się w Edytorze w trakcie pisania komentarza.  
 Podczas pisania dotykając ekranu na smartfonie lub tablecie można bardzo łatwo dotknąć tego przycisku i usunąć całą treść wpisanego komentarza. 
 Warto przesunąć go na lewą stronę lub całkowicie wyłączyć. 
   
