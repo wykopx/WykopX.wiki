@@ -2,19 +2,21 @@
 # [2.4.1]
 > 2023-02-02
 
-### Czarne listy
+### Czarne listy - blokowanie domen
 Można dodać do czarnej listy pełną domenę, subdomenę lub konkretną ścieżkę w danej domenie 
-Uwaga, każdą domenę należy ująć w cudzysłów, każdą kropkę oraz ukośnik poprzedzić znakiem `\`
+Uwaga, każdą domenę należy ująć w cudzysłów, każdą kropkę oraz ukośnik poprzedzić znakiem `\`  
+
 Instrukcja blokowania domen tutaj: [❓ Czarne listy](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Czarne-listy)
 
-![image](https://user-images.githubusercontent.com/123825950/216200768-8147b6e9-5173-4ac2-8f00-bfff0c5480b8.png)
-
+### Blokowanie wybranych ścieżek w domenie
 Wykop nie ma funkcji blokowania jedynie wybranych ścieżek.  
 Na przykład nie da się zablokować wyłącznie znalezisk kierujących do wpisów: `https://twitter.com/wolski_jaros/*`.  
 Przy próbie dodania takiego filtra zostaje zablokowana cała domena `twitter.com` 
 
 Wykop X posiada jednak taką funkcję.  
 Zobacz jak to zrobić: [Czarnolistowanie znalezisk z domen internetowych lub konkretnych ścieżek w domenie](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Czarne-listy#czarnolistowanie-znalezisk-z-domen-internetowych)
+
+![image](https://user-images.githubusercontent.com/123825950/216200768-8147b6e9-5173-4ac2-8f00-bfff0c5480b8.png)
 
 
 [fix] naprawienie błędu powodujące ukrycie wszystkich znalezisk w profilu użytkownika (zgłoszone przez @dos_badass)
