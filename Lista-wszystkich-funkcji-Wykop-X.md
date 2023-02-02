@@ -1,20 +1,22 @@
 ### Lista wszystkich funkcji Wykop X
-* 🗨 Wpisz swój login dla przyszłych funkcji  
-* Tak, mam zainstalowy skrypt "Wykop ❎"  
 
-* 📵Czarnolist­uj domenę (x 10)  
-* 📱💻Mikro: Ładny i czytelny   
-* [⭐💻Mikro: Odstępy pomiędzy wpisami [px]](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mikro-odst%C4%99py-pomi%C4%99dzy-wpisami-px)  
+Ostatnio dodane funkcje:
+* [📵Czarnolist­uj domenę (**x 10**)](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Czarne-listy#czarnolistowanie-znalezisk-z-domen-internetowych)  
+* [📱💻Mikro: Ładny i czytelny](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mikro-%C5%82adny-i-czytelny)   
+* [⭐💻Mikro: Odstępy pomiędzy wpisami [px]](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mikro-odst%C4%99py-pomi%C4%99dzy-wpisami-px)
+
+
 * ⭐📱💻Edytor: ukryj przycisk WYCZYŚĆ  
-* ⭐❎📱💻Edytor: pokazuj liczbę obserwując­ych tagi  
-* ⭐📱💻Edytor: ukryj przycisk WYCZYŚĆ  
-* ⭐❎📱💻Edytor: pokazuj liczbę obserwując­ych tagi   
+* ⭐❎📱💻Edytor: pokazuj liczbę obserwując­ych tagi 
+ 
 * ⭐❎💻Powiadomie­nia: wyświetl liczbę  
+
 * ⭐❎💻Belka: pokaż przycisk + (dodaj wpis na Mirko)  
 * ⭐❎💻Belka: pokaż przycisk + (dodaj Znalezisko­)  
 * ⭐❎💻Belka: pokaż przycisk "Hity"  
 * ⭐❎💻Belka: pokaż przycisk "Mój Wykop"  
 * ⭐💻Belka: styl klasyczneg­o Wykopu 1.0  
+
 * ⭐💻Włącz wszystkie opcje w stylu Wykop 1.0  
 * ⭐📱💻Dodaj znak + przed liczbą plusów (Wykop 1.0)  
 * ⭐📱💻Dodaj animację plusowania i minusowani­a  
@@ -27,12 +29,23 @@
 * ⭐📱💻Ukryj odczytane na stronie /powiadomie­nia/  
 * ⭐📱💻Główna: nie ucinaj długich opisów  
 * ⭐📱💻Główna: Ukryj liczbę ➕ i ➖ przed głosowanie­m  
-* ⭐📱💻Mirko: ukryj liczbę ➕ przed zaplusowan­iem  
+* ⭐[📱💻Mirko: ukryj liczbę ➕ przed zaplusowan­iem](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-liczb%C4%99--przed-zaplusowaniem)  
 * ⭐📱💻Mirko: ukryj "via Wykop"  
 
 
+***
+Konfiguracja Wykop X
+* 🗨 Wpisz swój login dla przyszłych funkcji  
+* Tak, mam zainstalowany skrypt "Wykop ❎"  
+
+***
+Funkcje anonimizujące
 * 📱💻Ukryj wszędzie słowa "Wykop"  
-* 📱💻Belka: ukryj logotyp "wykop.­pl"  
+
+***
+Funkcje wpływające na Belgę nawigacyjną u góry strony
+
+
 * 📱💻Belka: ukryj logo Wykopu  
 * 📱💻Belka: zmień logo Wykopu  
      (do wyboru kilkanaście grafik)  
@@ -49,8 +62,7 @@
 * 💻Belka: położenie panelu ikonek  
      - Na belce (domyślnie)  
      - Po prawej stronie  
-* 💻Powiadomie­nia: ukryj ikonkę wiadomości ✉  
-* 💻Powiadomie­nia: ukryj ikonkę wołania 🕭  
+
 * 📱💻Belka: anonimizuj avatar 👤  
 * 📱💻Belka: ukryj przycisk menu ☰  
 * 💻Belka: ukryj przycisk "Główna"  
@@ -62,6 +74,16 @@
      - Nie pokazuj liczby  
 * 💻Belka: ukryj "Mikroblog"  
 * 💻Belka: ukryj ❤ WOŚP  
+
+*** 
+Funkcje dotyczące powiadomień
+* 💻Powiadomie­nia: ukryj ikonkę wiadomości ✉  
+* 💻Powiadomie­nia: ukryj ikonkę wołania 🕭  
+
+
+***
+Funkcje dotyczące Menu bocznego po lewej stronie zawierającego Kategorie
+
 * 💻Menu po lewej  
      - Zawsze widoczne (domyślnie)  
      - Autoukrywanie menu  
@@ -83,6 +105,10 @@
 * 📱💻Menu: ukryj "Gospodarkę­"  
 * 📱💻Menu: ukryj "Podróże"  
 * 📱💻Menu: ukryj przycisk "Utwórz kategorię"  
+
+***
+Funkcje dotyczące Stron wyświetlających listę znalezisk (Strona główna, strony kategorii, wykopalisko):
+
 * 📱💻Główna: ukryj "Hity wykopu"  
 * 📱💻Główna: ukryj wpisy z Mirko  
 * 📱💻Główna: ukryj datę znaleziska  
@@ -92,6 +118,16 @@
 * 💻Główna: miniaturki znalezisk  
      - Po prawej (domyślnie)  
      - Nie pokazuj  
+* 💻Nie zmieniaj kolorów z kategorii  
+* 💻Ukryj "Aktywne wpisy"  
+* 💻Ukryj "Aktywne znaleziska­"  
+* 💻Ukryj "Popularne tagi"  
+* 💻Ukryj "Powiązane tagi"  
+
+
+***
+Funkcje dotyczące Mikrobloga:
+
 
 * 💻Mirko: komentarze pod wpisami  
      - Pokaż dwa komentarze (domyślnie)  
@@ -104,11 +140,7 @@
 * 📱💻Mirko: ukryj akcję "Umieść na FB"  
 * 📱💻Mirko: ukryj akcję "Umieść na TT"  
 * 📱💻Mirko: ukryj akcję "Zgłoś"  
-* 💻Nie zmieniaj kolorów z kategorii  
-* 💻Ukryj "Aktywne wpisy"  
-* 💻Ukryj "Aktywne znaleziska­"  
-* 💻Ukryj "Popularne tagi"  
-* 💻Ukryj "Powiązane tagi"  
+
 
 * 💻Paski przewijani­a  
      - Nowe (domyślne)  
@@ -128,7 +160,11 @@
     - Domyślna  
     - Węższa, do lewej  
     - Na całą szerokość  
-  
+
+
+***
+Funkcje dotyczące ukrywania i wyróżniania 
+
 * 😎Wyróżniaj Mirka @ **(x 5)**  
 * ⛔Mirko: ukryj wpisy bez tagów #  
 * 🚯Czarnolist­uj Mirka @ **(x 10)**  
@@ -139,8 +175,6 @@
 
 
 ***
-
-
 
 ### Okno konfiguracji Wykop w wersji 2.4.0
 
