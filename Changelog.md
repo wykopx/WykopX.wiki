@@ -2,7 +2,7 @@
 > 2023-02-02 
 
 
-### 📱💻Edytor: przycisk WYCZYŚĆ  
+`📱💻Edytor: przycisk WYCZYŚĆ`  
 - po prawej (Domyślnie)  
 - po lewej  
 - nie pokazuj  
@@ -14,6 +14,8 @@ Warto przesunąć go na lewą stronę lub całkowicie wyłączyć.
 
 ![przycisk wyczysc 2](https://user-images.githubusercontent.com/123825950/216271456-be85506c-c113-4331-9dd9-b1be54d8d937.gif)
 
+
+***
 
 
 Przyciski w menu po lewej stronie:  
@@ -68,7 +70,7 @@ Przeniesienie przycisków na dół lewego menu, tuż nad przycisk zmiany Trybu d
    
 ![image](https://user-images.githubusercontent.com/123825950/216247283-af456fe1-7560-44e0-8445-c6ce2e59574e.png)
 
-### Funkcja [`📱Edytor: pokaż wszystkie przyciski formatowan­ia`](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-Edytor-wpis%C3%B3w-i-komentarzy#edytor-poka%C5%BC-wszystkie-przyciski-formatowania)`
+Funkcja [`📱Edytor: pokaż wszystkie przyciski formatowan­ia`](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-Edytor-wpis%C3%B3w-i-komentarzy#edytor-poka%C5%BC-wszystkie-przyciski-formatowania)`
 
 
 Wykop na smartfonie i niektórych tabletach domyślnie pokazuje tylko przyciski  
