@@ -91,13 +91,13 @@
 * 💻Główna: miniaturki znalezisk  
      - Po prawej (domyślnie)  
      - Nie pokazuj  
-* 
+
 * 💻Mirko: komentarze pod wpisami  
      - Pokaż dwa komentarze (domyślnie)  
      - Pokazuj jeden komentarz  
      - Nie pokazuj komentarzy  
      - Nie pokazuj komentarzy i przycisku `Pokaż komentarze`     
-* 
+
 * 📱💻Mirko: ukryj listę plusującyc­h wpis    
 * 📱💻Mirko: ukryj menu akcji  
 * 📱💻Mirko: ukryj akcję "Umieść na FB"  
