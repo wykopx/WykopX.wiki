@@ -11,3 +11,19 @@ Włączając tę opcję wyświetlane będą wszystkie przyciski, a więc także 
 Dodatkowo przyciski rozmieszczone są na całą szerokość ekranu, dzięki czemu łatwiej je dotknąć.
 
 ![image](https://user-images.githubusercontent.com/123825950/216246935-9e202ab9-169f-429b-a5d7-23b5aa882254.png)
+
+
+# 📱💻Edytor: ukryj przycisk WYCZYŚĆ 
+# ❎📱💻Edytor: pokazuj liczbę obserwując­ych tagi 
+
+
+
+# Inne
+
+## Edytor: Panel emotikonek
+
+![image](https://user-images.githubusercontent.com/123825950/215962170-62d4b0df-c259-40ec-b6d6-d25fc935d40d.png)
+
+
+### Edytor: wysokość edytora
+Powiększanie się edytora podczas pisania komentarza / wpisu - dostosowuje swoją wysokość do długości pisanego przez nas tekstu
