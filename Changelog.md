@@ -55,7 +55,7 @@ przyciski będą teraz zajmować połowę lub całą przestrzeń, zamiast zostaw
 
 ***
 
-### Funkcja `📱💻Menu: przyciski na dole`  
+Funkcja `📱💻Menu: przyciski na dole`  
 Przeniesienie przycisków na dół lewego menu, tuż nad przycisk zmiany Trybu dziennego/nocnego  
   
 ![image](https://user-images.githubusercontent.com/123825950/216254595-e9908701-8523-4d91-aeac-ad9e3a399725.png)  
@@ -87,7 +87,7 @@ Dodatkowo przyciski rozmieszczone są na całą szerokość ekranu, dzięki czem
 
 ***
 
-### Automatyczne aktywowanie Edytora 
+`Automatyczne aktywowanie Edytora`
 
 Przy przejściu na adres z końcówką #dodaj
 https://wykop.pl/mikroblog/#dodaj  
