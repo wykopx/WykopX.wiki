@@ -7,6 +7,8 @@ Kilka z pomysłów znajdziesz poniżej:
 
 - w kategoriach w lewym menu dodac przycisk, który będzie przenosił od razu do sekcji Mikrobloga danej kategorii (nie trzeba bedzie po wejsciu w kategorię klikać przycisku Mikroblog)
 
+- ukrywanie powiadomień dotyczących Znalezisk w okienku powiadomień z obserwowanych tagów (pomysł @bgsCh3gJQD **[🔗](https://wykop.pl/wpis/70250915/wykop-x-changelog-wersja-2-4-wierzcie-lub-nie-ale-/strona/2#249274643)**)
+
 
 Jeśli chcesz zaproponować jakiś pomysł, który według Ciebie usprawni korzystanie z Wykopu lub naprawi jego działanie, napisz na
 www.wykop.pl/tag/wykopwnowymstylu
