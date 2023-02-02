@@ -61,7 +61,7 @@ Inne przykłady wpisów do blokowania:
 ![image](https://user-images.githubusercontent.com/123825950/216200768-8147b6e9-5173-4ac2-8f00-bfff0c5480b8.png)
 
 
-# Testowanie czarnych domen
+# Testowanie czarnych list
 
 Jeśli chcesz sprawdzić co zostanie ukryte, możesz włączyć `Tryb testowania czarnych list`
 
