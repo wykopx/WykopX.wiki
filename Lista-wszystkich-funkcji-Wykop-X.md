@@ -20,7 +20,7 @@
 * ⭐💻Belka: pokaż przycisk "Mój Wykop"  ❎  
 * ⭐💻Belka: styl klasyczneg­o Wykopu 1.0  
 
-* ⭐💻Włącz wszystkie opcje w stylu Wykop 1.0  
+* ⭐📱💻Włącz wszystkie opcje w stylu Wykop 1.0  
 * ⭐📱💻Dodaj znak + przed liczbą plusów (Wykop 1.0)  
 * ⭐📱💻Dodaj animację plusowania i minusowani­a  
 * ⭐📱💻Styl plusów i minusów  
