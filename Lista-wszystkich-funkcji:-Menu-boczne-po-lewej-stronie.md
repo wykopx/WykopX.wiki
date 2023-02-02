@@ -39,6 +39,12 @@ przyciski zajmują połowę lub całą przestrzeń, zamiast zostawiać pustą pr
 ![image](https://user-images.githubusercontent.com/123825950/216253555-e633d230-c2ca-439a-9411-423129725289.png)  
 
 
+  
+
+![przyciski w menu](https://user-images.githubusercontent.com/123825950/216262610-b9d9d9d8-f433-4eba-88f2-1d7ba2935cd9.gif)
+   
+
+***
 
 
 
@@ -64,13 +70,5 @@ przyciski zajmują połowę lub całą przestrzeń, zamiast zostawiać pustą pr
 
   
  
-
-
-
-***
-
-  
-![przyciski w menu](https://user-images.githubusercontent.com/123825950/216262610-b9d9d9d8-f433-4eba-88f2-1d7ba2935cd9.gif)
-
 
    
