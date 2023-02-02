@@ -2,7 +2,7 @@
 
 Aby ukryć wszystkie znaleziska, wpisy oraz komentarze wybranego użytkownika wpisz jego nick ujmując go w cudzysłów. Wpisz sam nick, nie dodawaj "@" na początku.  
 
-Przykład: nie chcesz widzieć komentarzy uzytkownika paliwoda, wpisz:  
+Przykład: nie chcesz widzieć komentarzy uzytkownika @paliwoda, wpisz:  
 
 `"paliwoda"`
 
