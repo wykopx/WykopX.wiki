@@ -44,6 +44,7 @@ Przeniesienie przycisków na dół lewego menu, tuż nad przycisk zmiany Trybu d
 ![image](https://user-images.githubusercontent.com/123825950/216254595-e9908701-8523-4d91-aeac-ad9e3a399725.png)  
   
   
+![przyciski w menu](https://user-images.githubusercontent.com/123825950/216262610-b9d9d9d8-f433-4eba-88f2-1d7ba2935cd9.gif)
 
 
    
