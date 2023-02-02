@@ -5,8 +5,10 @@
 * [📱💻Mikro: Ładny i czytelny](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mikro-%C5%82adny-i-czytelny)   
 * [⭐💻Mikro: Odstępy pomiędzy wpisami [px]](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mikro-odst%C4%99py-pomi%C4%99dzy-wpisami-px)
 
+* ⭐[📱Edytor: pokaż wszystkie przyciski formatowan­ia](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-Edytor-wpis%C3%B3w-i-komentarzy#edytor-poka%C5%BC-wszystkie-przyciski-formatowania)  
 
 * ⭐📱💻Edytor: ukryj przycisk WYCZYŚĆ  
+
 * ⭐❎📱💻Edytor: pokazuj liczbę obserwując­ych tagi 
  
 * ⭐❎💻Powiadomie­nia: wyświetl liczbę  
