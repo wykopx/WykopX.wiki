@@ -102,3 +102,5 @@ Przy takiej próbie czarnolistowana jest CAŁA DOMENA i nie zobaczymy wtedy żad
 
 
 ![image](https://user-images.githubusercontent.com/123825950/216202488-4feebb9f-97e7-47ae-8c3b-e0890d206678.png)
+
+Wykop X umożliwia czarnolistowanie także wybranych ścieżek. 
