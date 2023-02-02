@@ -5,7 +5,10 @@ Są w prawie tym samym kolorze.
 
 Wykop X zmienia kolory odnośników + możesz wybrać sobie sam każdy z tych kolorów, na przykład:
 ![image](https://user-images.githubusercontent.com/123825950/216320449-a741577f-4340-4acd-ae59-409bf153ad6e.png)
+
 ![image](https://user-images.githubusercontent.com/123825950/216320484-829d937a-d36a-4cde-b69d-d2378642ed20.png)
+
+![colors_gif](https://user-images.githubusercontent.com/123825950/216321555-8ea6bc80-df95-4f20-84a2-b919ef71aed0.gif)
 
 # [2.4.3]
 > 2023-02-02 
