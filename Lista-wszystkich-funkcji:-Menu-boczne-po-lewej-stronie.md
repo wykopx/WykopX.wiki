@@ -15,7 +15,8 @@ Przeniesienie przycisków na dół lewego menu, tuż nad przycisk zmiany Trybu d
 
 # 📱💻Menu: ukryj nazwy przycisków    
    
-Możliwość wyświetlenia samych przycisków, bez ich tekstowego opisu.  
+Możliwość wyświetlenia samych przycisków, bez ich tekstowego opisu. 
+ 
 ![image](https://user-images.githubusercontent.com/123825950/216252850-502b023e-9bb4-406c-a617-6f34749d7548.png)   
   
 
