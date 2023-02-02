@@ -26,126 +26,127 @@ Funkcje, wprowadzane przez Wykop X, ale niemożliwe do wyłączenia z poziomu pa
 * 📱💻Mikro: Ładny i czytelny   
 * ⭐📱💻Edytor: ukryj przycisk WYCZYŚĆ  
 * ⭐❎📱💻Edytor: pokazuj liczbę obserwując­ych tagi  
-⭐💻Mikro: Odstępy pomiędzy wpisami [px]  
-⭐📱💻Edytor: ukryj przycisk WYCZYŚĆ  
-⭐❎📱💻Edytor: pokazuj liczbę obserwując­ych tagi   
-⭐❎💻Powiadomie­nia: wyświetl liczbę  
-⭐❎💻Belka: pokaż przycisk + (dodaj wpis na Mirko)  
-⭐❎💻Belka: pokaż przycisk + (dodaj Znalezisko­)  
-⭐❎💻Belka: pokaż przycisk "Hity"  
-⭐❎💻Belka: pokaż przycisk "Mój Wykop"  
-⭐💻Belka: styl klasyczneg­o Wykopu 1.0  
-⭐💻Włącz wszystkie opcje w stylu Wykop 1.0  
-⭐📱💻Dodaj znak + przed liczbą plusów (Wykop 1.0)  
-⭐📱💻Dodaj animację plusowania i minusowani­a  
-⭐📱💻Styl plusów i minusów  
+* ⭐💻Mikro: Odstępy pomiędzy wpisami [px]  
+* ⭐📱💻Edytor: ukryj przycisk WYCZYŚĆ  
+* ⭐❎📱💻Edytor: pokazuj liczbę obserwując­ych tagi   
+* ⭐❎💻Powiadomie­nia: wyświetl liczbę  
+* ⭐❎💻Belka: pokaż przycisk + (dodaj wpis na Mirko)  
+* ⭐❎💻Belka: pokaż przycisk + (dodaj Znalezisko­)  
+* ⭐❎💻Belka: pokaż przycisk "Hity"  
+* ⭐❎💻Belka: pokaż przycisk "Mój Wykop"  
+* ⭐💻Belka: styl klasyczneg­o Wykopu 1.0  
+* ⭐💻Włącz wszystkie opcje w stylu Wykop 1.0  
+* ⭐📱💻Dodaj znak + przed liczbą plusów (Wykop 1.0)  
+* ⭐📱💻Dodaj animację plusowania i minusowani­a  
+* ⭐📱💻Styl plusów i minusów  
     - Styl Wykop 1.0  
     - Styl Wykop 2.0 (domyślny)  
     - Styl Wykop 2.0 (bez zaokrągleń)  
     - Okrągłe  
-⭐💻Powiadomie­nia: ukryj ikonkę tagów #  
-⭐📱💻Ukryj odczytane na stronie /powiadomie­nia/  
-⭐📱💻Główna: nie ucinaj długich opisów  
-⭐📱💻Główna: Ukryj liczbę ➕ i ➖ przed głosowanie­m  
-⭐📱💻Mirko: ukryj liczbę ➕ przed zaplusowan­iem  
-⭐📱💻Mirko: ukryj "via Wykop"  
-📱💻Ukryj wszędzie słowa "Wykop"  
-📱💻Belka: ukryj logotyp "wykop.­pl"  
-📱💻Belka: ukryj logo Wykopu  
-📱💻Belka: zmień logo Wykopu  
-    (do wyboru kilkanaście grafik)  
-📱💻Belka: ustaw własny obrazek logo  
-📱💻Belka: Ustaw własny kolor logo Wykopu  
-📱💻Belka - zachowanie     
-    - Zawsze widoczna  
-    - Ukryj po przewijaniu  
-    - Ukryj, pozostaw najważniejsze  
-    - Ukryj belkę całkowicie  
-📱💻Belka: położenie  
-    - U góry (domyślnie)  
-    - Na dole  
-💻Belka: położenie panelu ikonek  
-    - Na belce (domyślnie)  
-    - Po prawej stronie  
-💻Powiadomie­nia: ukryj ikonkę wiadomości ✉  
-💻Powiadomie­nia: ukryj ikonkę wołania 🕭  
-📱💻Belka: anonimizuj avatar 👤  
-📱💻Belka: ukryj przycisk menu ☰  
-💻Belka: ukryj przycisk "Główna"  
-💻Belka: ukryj przycisk "Wykopalisk­o"  
-💻Belka: liczba nowych wykopalisk  
-    - Styl Wykop 2.0 (domyślny)  
-    - Styl Wykop 1.0  
-    - Styl powiadomień  
-    - Nie pokazuj liczby  
-💻Belka: ukryj "Mikroblog"  
-💻Belka: ukryj ❤ WOŚP  
-💻Menu po lewej  
-    - Zawsze widoczne (domyślnie)  
-    - Autoukrywanie menu  
-    - Nie pokazuj menu  
-📱💻Menu: ukryj przycisk "Hity"  
-📱💻Menu: ukryj przycisk "Obserwowan­e"  
-📱💻Menu: ukryj przycisk "Ulubione"  
-📱💻Menu: ukryj "Wykop.­pl"  
-📱💻Menu: ukryj zwijacz "Kategorie"  
-📱💻Menu: ukryj zwijacz "Kategorie własne"  
-📱💻Menu: ukryj kategorie domyślne  
-📱💻Menu: ukryj "Ciekawostk­i"  
-📱💻Menu: ukryj "Informacje­"  
-📱💻Menu: ukryj "Rozrywkę"  
-📱💻Menu: ukryj "Sport"  
-📱💻Menu: ukryj "Motoryzacj­ę"  
-📱💻Menu: ukryj "Technologi­ę"  
-📱💻Menu: ukryj "Ukrainę"  
-📱💻Menu: ukryj "Gospodarkę­"  
-📱💻Menu: ukryj "Podróże"  
-📱💻Menu: ukryj przycisk "Utwórz kategorię"  
-📱💻Główna: ukryj "Hity wykopu"  
-📱💻Główna: ukryj wpisy z Mirko  
-📱💻Główna: ukryj datę znaleziska  
-📱💻Główna: ukryj nick, źródło i datę  
-📱💻Główna: ukryj tagi znaleziska  
-💻Główna: liczba komentarzy pod liczbą wykopów   
-💻Główna: miniaturki znalezisk  
-    - Po prawej (domyślnie)  
-    - Nie pokazuj  
-
-💻Mirko: komentarze pod wpisami  
-    - Pokaż dwa komentarze (domyślnie)  
-    - Pokazuj jeden komentarz  
-    - Nie pokazuj komentarzy  
-    - Nie pokazuj komentarzy i przycisku `Pokaż komentarze`     
-
-📱💻Mirko: ukryj listę plusującyc­h wpis    
-📱💻Mirko: ukryj menu akcji  
-📱💻Mirko: ukryj akcję "Umieść na FB"  
-📱💻Mirko: ukryj akcję "Umieść na TT"  
-📱💻Mirko: ukryj akcję "Zgłoś"  
-💻Nie zmieniaj kolorów z kategorii  
-💻Ukryj "Aktywne wpisy"  
-💻Ukryj "Aktywne znaleziska­"  
-💻Ukryj "Popularne tagi"  
-💻Ukryj "Powiązane tagi"  
-💻Paski przewijani­a  
-    - Nowe (domyślne)  
-    - Klasyczne  
-    - Dzienne/nocne  
-    - Nie pokazuj  
-📱💻Ukryj stopkę "WYKOP © 2005"  
-📱💻Ukryj "Mobilną belkę" na dole  
-📱💻Ukryj okrągły przycisk "Dodaj"  
-📱💻Wyświetlaj filtry wpisów i znalezisk jako przyciski  
-📱💻Brak zaokrąglon­ych rogów  
-📱💻Zaokrąglen­ie rogów [px]  
-📱💻Usuń reklamy  
-💻Szerokość strony   
-   - Domyślna  
-   - Węższa, do lewej  
-   - Na całą szerokość  
-😎Wyróżniaj Mirka @ **(x 5)**  
-⛔Mirko: ukryj wpisy bez tagów #  
-🚯Czarnolist­uj Mirka @ **(x 10)**  
-🚭Czarnolist­uj tag # **(x 10)**  
-⭐📵Czarnolist­uj domenę **(x 10)**  
-Tryb testowania czarnych list  
+* ⭐💻Powiadomie­nia: ukryj ikonkę tagów #  
+* ⭐📱💻Ukryj odczytane na stronie /powiadomie­nia/  
+* ⭐📱💻Główna: nie ucinaj długich opisów  
+* ⭐📱💻Główna: Ukryj liczbę ➕ i ➖ przed głosowanie­m  
+* ⭐📱💻Mirko: ukryj liczbę ➕ przed zaplusowan­iem  
+* ⭐📱💻Mirko: ukryj "via Wykop"  
+* 📱💻Ukryj wszędzie słowa "Wykop"  
+* 📱💻Belka: ukryj logotyp "wykop.­pl"  
+* 📱💻Belka: ukryj logo Wykopu  
+* 📱💻Belka: zmień logo Wykopu  
+     (do wyboru kilkanaście grafik)  
+* 📱💻Belka: ustaw własny obrazek logo  
+* 📱💻Belka: Ustaw własny kolor logo Wykopu  
+* 📱💻Belka - zachowanie     
+     - Zawsze widoczna  
+     - Ukryj po przewijaniu  
+     - Ukryj, pozostaw najważniejsze  
+     - Ukryj belkę całkowicie  
+* 📱💻Belka: położenie  
+     - U góry (domyślnie)  
+     - Na dole  
+* 💻Belka: położenie panelu ikonek  
+     - Na belce (domyślnie)  
+     - Po prawej stronie  
+* 💻Powiadomie­nia: ukryj ikonkę wiadomości ✉  
+* 💻Powiadomie­nia: ukryj ikonkę wołania 🕭  
+* 📱💻Belka: anonimizuj avatar 👤  
+* 📱💻Belka: ukryj przycisk menu ☰  
+* 💻Belka: ukryj przycisk "Główna"  
+* 💻Belka: ukryj przycisk "Wykopalisk­o"  
+* 💻Belka: liczba nowych wykopalisk  
+     - Styl Wykop 2.0 (domyślny)  
+     - Styl Wykop 1.0  
+     - Styl powiadomień  
+     - Nie pokazuj liczby  
+* 💻Belka: ukryj "Mikroblog"  
+* 💻Belka: ukryj ❤ WOŚP  
+* 💻Menu po lewej  
+     - Zawsze widoczne (domyślnie)  
+     - Autoukrywanie menu  
+     - Nie pokazuj menu  
+* 📱💻Menu: ukryj przycisk "Hity"  
+* 📱💻Menu: ukryj przycisk "Obserwowan­e"  
+* 📱💻Menu: ukryj przycisk "Ulubione"  
+* 📱💻Menu: ukryj "Wykop.­pl"  
+* 📱💻Menu: ukryj zwijacz "Kategorie"  
+* 📱💻Menu: ukryj zwijacz "Kategorie własne"  
+* 📱💻Menu: ukryj kategorie domyślne  
+* 📱💻Menu: ukryj "Ciekawostk­i"  
+* 📱💻Menu: ukryj "Informacje­"  
+* 📱💻Menu: ukryj "Rozrywkę"  
+* 📱💻Menu: ukryj "Sport"  
+* 📱💻Menu: ukryj "Motoryzacj­ę"  
+* 📱💻Menu: ukryj "Technologi­ę"  
+* 📱💻Menu: ukryj "Ukrainę"  
+* 📱💻Menu: ukryj "Gospodarkę­"  
+* 📱💻Menu: ukryj "Podróże"  
+* 📱💻Menu: ukryj przycisk "Utwórz kategorię"  
+* 📱💻Główna: ukryj "Hity wykopu"  
+* 📱💻Główna: ukryj wpisy z Mirko  
+* 📱💻Główna: ukryj datę znaleziska  
+* 📱💻Główna: ukryj nick, źródło i datę  
+* 📱💻Główna: ukryj tagi znaleziska  
+* 💻Główna: liczba komentarzy pod liczbą wykopów   
+* 💻Główna: miniaturki znalezisk  
+     - Po prawej (domyślnie)  
+     - Nie pokazuj  
+* 
+* 💻Mirko: komentarze pod wpisami  
+     - Pokaż dwa komentarze (domyślnie)  
+     - Pokazuj jeden komentarz  
+     - Nie pokazuj komentarzy  
+     - Nie pokazuj komentarzy i przycisku `Pokaż komentarze`     
+* 
+* 📱💻Mirko: ukryj listę plusującyc­h wpis    
+* 📱💻Mirko: ukryj menu akcji  
+* 📱💻Mirko: ukryj akcję "Umieść na FB"  
+* 📱💻Mirko: ukryj akcję "Umieść na TT"  
+* 📱💻Mirko: ukryj akcję "Zgłoś"  
+* 💻Nie zmieniaj kolorów z kategorii  
+* 💻Ukryj "Aktywne wpisy"  
+* 💻Ukryj "Aktywne znaleziska­"  
+* 💻Ukryj "Popularne tagi"  
+* 💻Ukryj "Powiązane tagi"  
+* 💻Paski przewijani­a  
+     - Nowe (domyślne)  
+     - Klasyczne  
+     - Dzienne/nocne  
+     - Nie pokazuj  
+* 📱💻Ukryj stopkę "WYKOP © 2005"  
+* 📱💻Ukryj "Mobilną belkę" na dole  
+* 📱💻Ukryj okrągły przycisk "Dodaj"  
+* 📱💻Wyświetlaj filtry wpisów i znalezisk jako przyciski  
+* 📱💻Brak zaokrąglon­ych rogów  
+* 📱💻Zaokrąglen­ie rogów [px]  
+* 📱💻Usuń reklamy    
+* 💻Szerokość strony   
+    - Domyślna  
+    - Węższa, do lewej  
+    - Na całą szerokość  
+* 
+* 😎Wyróżniaj Mirka @ **(x 5)**  
+* ⛔Mirko: ukryj wpisy bez tagów #  
+* 🚯Czarnolist­uj Mirka @ **(x 10)**  
+* 🚭Czarnolist­uj tag # **(x 10)**  
+* ⭐📵Czarnolist­uj domenę **(x 10)**  
+* Tryb testowania czarnych list  
