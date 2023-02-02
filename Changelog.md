@@ -6,7 +6,8 @@
 [📱Edytor: pokaż wszystkie przyciski formatowan­ia](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-Edytor-wpis%C3%B3w-i-komentarzy#edytor-poka%C5%BC-wszystkie-przyciski-formatowania)
 
 
-Wykop na smartfonie domyślnie pokazuje tylko przyciski `Dodaj link`, `Lenny face`, `Dodaj zdjęcie`, `Ankieta`.  
+Wykop na smartfonie i niektórych tabletach domyślnie pokazuje tylko przyciski  
+`Dodaj link`, `Lenny face`, `Dodaj zdjęcie`, `Ankieta`.  
 Pozostałe 5 przycisków jest niedostępne.  
 
 Włączając tę opcję wyświetlane będą wszystkie przyciski, a więc także dodatkowo:  
