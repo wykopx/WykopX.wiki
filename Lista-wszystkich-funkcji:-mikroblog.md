@@ -8,7 +8,16 @@
 # 📱💻Mirko: ukryj liczbę ➕ przed zaplusowan­iem
 # 📱💻Mirko: ukryj "via Wykop"
 
+Ukrywa informację przy każdym wpisie i komentarzu z jakiego urządzenia został on wysłany.  
+
+![image](https://user-images.githubusercontent.com/123825950/216259255-0ddfd86a-5795-4c4b-b9c1-af698e9c046d.png)
+
+
 # 📱💻Mirko: ukryj listę plusującyc­h wpis  
+
+
+![image](https://user-images.githubusercontent.com/123825950/216259023-1c799329-b260-483c-9d4f-7aaf625c72ac.png)
+
 
 # 📱💻Mirko: ukryj menu akcji  
 
