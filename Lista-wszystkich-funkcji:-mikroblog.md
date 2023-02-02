@@ -21,7 +21,7 @@ Ukrywa całe menu akcji dostępne pod każdym wpisem i komentarzem
 
 Ukrywa przycisk udostępniania linka do wpisu/komentarza na Facebooku   
   
-![image](https://user-images.githubusercontent.com/123825950/216257186-9eefd2a2-a8bd-4118-8e20-28d0c3ca276f.png)
+![image](https://user-images.githubusercontent.com/123825950/216257835-e6400933-f160-453e-bbd9-9bdc6fbab969.png)  
 
 
   
@@ -29,17 +29,16 @@ Ukrywa przycisk udostępniania linka do wpisu/komentarza na Facebooku
   
 Ukrywa przycisk udostępniania linka do wpisu/komentarza na Twitterze
   
-![image](https://user-images.githubusercontent.com/123825950/216257226-d88a10a0-4a78-4e8d-8d22-5190a3b62b8b.png)   
-
-
+![image](https://user-images.githubusercontent.com/123825950/216257939-59a5bab7-53f7-490c-bb25-89d85564dea6.png)  
+  
 
 # 📱💻Mirko: ukryj akcję "Zgłoś"  
 
 Ukrywa przycisk "Zgłoś" spod menu akcji we wpisie i komentarzu  
   
 
-![image](https://user-images.githubusercontent.com/123825950/216257337-1370370b-f67d-4074-9ce3-5e4ba10f11f8.png)
-
+![image](https://user-images.githubusercontent.com/123825950/216258111-e3040a81-1032-4360-81ad-d80e772411ab.png)  
+  
 
 # 📱💻Mikro: Odstępy pomiędzy wpisami [px]
 
