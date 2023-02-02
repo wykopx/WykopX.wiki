@@ -1,3 +1,8 @@
+### 📱💻Mikro: Ładny i czytelny
+
+
+
+### 📱💻Mikro: Odstępy pomiędzy wpisami [px]
 
 ![image](https://user-images.githubusercontent.com/123825950/216212677-90047e8a-91c5-4f54-900a-e8200d2839d2.png)
 
