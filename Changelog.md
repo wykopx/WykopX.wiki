@@ -81,6 +81,8 @@ Można ustawić, która grupa wyświetla się jako pierwsza.
 
 Możliwość nie wyświetlania powiadomień z wybranej grupy
 na przykład jeśli interesują nas powiadomienia tylko z #tagów na mirko
+![grupowanie i ukrywanie powiadomien z tagow2](https://user-images.githubusercontent.com/123825950/216725915-335e549c-34cc-4cf3-9493-86c743cbd707.gif)
+
 
 
 ***
