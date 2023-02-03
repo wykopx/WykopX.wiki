@@ -1,12 +1,12 @@
 # [2.5.0]
 Funkcja `📱 Powiadomienia: ukryj kropkę nad avatarem`   
-Funkcja `📱Powiadomienia: **@ ✉ #** podsumowanie`     ❎
-Funkcja `💻📱 Belka: wyszukiwarka 🔎`
+Funkcja `📱Powiadomienia: **@ ✉ #** podsumowanie`     ❎  
+Funkcja `💻📱 Belka: wyszukiwarka 🔎`  
  - 💻 Pole wyszukiwania
  - Pokaż tylko ikonkę 🔎
  - Nie pokazuj wyszukiwarki
 
-Funkcja `📱 Powiadomienia: ukryj kropkę nad avatarem`
+Funkcja `📱 Powiadomienia: ukryj kropkę nad avatarem`  
 
 Funkcja `💻Powiadomienia z #tagów`  
 - Znaleziska i wpisy wymieszane (domyślnie)  
