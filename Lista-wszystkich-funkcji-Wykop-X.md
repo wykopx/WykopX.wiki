@@ -43,50 +43,49 @@ Funkcje wpływające na belkę nawigacyjną u góry strony oraz na powiadomienia
      - Ukryj po przewijaniu  
      - Ukryj, pozostaw najważniejsze  
      - Ukryj belkę całkowicie  
+
 * 💻📱Belka: położenie  
      - U góry (domyślnie)  
      - Na dole  
 
-* 💻Belka: styl klasyczneg­o Wykopu 1.0  
+* 💻Belka: wygląd klasyczneg­o Wykopu 1.0  
 
 * 💻Belka: pokaż przycisk + (dodaj wpis na Mirko)  ❎  
 * 💻Belka: pokaż przycisk + (dodaj Znalezisko­)  ❎  
 * 💻Belka: pokaż przycisk "Hity"  ❎  
 * 💻Belka: pokaż przycisk "Mój Wykop"  ❎  
+* 💻📱Belka: ukryj przycisk menu ☰
 * 💻Belka: ukryj przycisk "Główna"  
+* 💻Belka: ukryj przycisk "Mikroblog"  
 * 💻Belka: ukryj przycisk "Wykopalisk­o"  
 * 💻Belka: liczba nowych wykopalisk  
      - Styl Wykop 2.0 (domyślny)  
      - Styl Wykop 1.0  
      - Styl powiadomień  
      - Nie pokazuj liczby  
-
-
 * 💻📱Belka: ukryj logo Wykopu  
 * 💻📱Belka: zmień logo Wykopu  
-     (do wyboru kilkanaście grafik)  
-* 💻📱Belka: ustaw własny obrazek logo  
-* 💻📱Belka: Ustaw własny kolor logo Wykopu  
-
-* 💻Belka: położenie panelu ikonek  
-     - Na belce (domyślnie)  
-     - Po prawej stronie  
-
-* 💻📱Belka: anonimizuj avatar 👤  
-* 💻📱Belka: ukryj przycisk menu ☰
+* 💻📱Belka: ustaw własny obrazek logo
+* 💻📱Belka: ukryj logotyp "wykop.­pl"
+* 💻📱Belka: ustaw kolor logotypu "wykop.­pl"  
 
 
-* 💻Belka: ukryj "Mikroblog"  
+
+
 * 💻Belka: ukryj ❤ WOŚP  
 
 *** 
-## Powiadomienia
+## POWIADOMIENIA
 
-Funkcje dotyczące powiadomień
+Funkcje dotyczące powiadomień i ikonek powiadomień na górnej belce
 
 * 💻Powiadomie­nia: ukryj ikonkę wiadomości ✉  
 * 💻Powiadomie­nia: ukryj ikonkę wołania 🕭  
 * 💻Powiadomie­nia: ukryj ikonkę tagów #  
+* 💻Powiadomienia: położenie ikonek
+     - Na belce (domyślnie)  
+     - Po prawej stronie  
+* 💻📱Powiadomienia: anonimizuj avatar 👤  
 
 
 ***  
