@@ -3,8 +3,7 @@
 Funkcja `📱💻Ukryj podpisy pod wszystkimi obrazkami`  
 pozbywa się podpisów pod obrazkami dodawanymi automatycznie do zdjęć, wrzucanych przez użytkowników, którzy nie wyłączyli opcji w ustawieniach.
 
-
-https://user-images.githubusercontent.com/123825950/216496653-0ee87359-9d1c-43d2-a9b9-543c7975b374.mp4
+![ukrywanie podpisow pod obrazkami](https://user-images.githubusercontent.com/123825950/216497013-e4dfd1a9-cea7-4322-9c4f-a4f57cc8b606.gif)
 
 
   
