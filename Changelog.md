@@ -1,5 +1,4 @@
 # [2.5.0]
-Funkcja `📱 Powiadomienia: ukryj kropkę nad avatarem`   
 Funkcja `📱Powiadomienia: **@ ✉ #** podsumowanie`     ❎  
 Funkcja `💻📱 Belka: wyszukiwarka 🔎`  
  - 💻 Pole wyszukiwania
@@ -12,6 +11,7 @@ Funkcja `💻Powiadomienia z #tagów`
 - Znaleziska i wpisy wymieszane (domyślnie)  
 - Grupuj (wpisy pierwsze)  
 - Grupuj (znaleziska pierwsze)  
+- Ukryj powiadomienia o znaleziskach  
 - Ukryj powiadomienia o wpisach  
   
 Funkcja `📱💻 Wyróżniaj #tagi autorskie`  
@@ -20,6 +20,41 @@ Funkcja `📱💻 Ukryj podpisy pod obrazkami`
 Zmiany wyświetlania `Powiadomień` na stronie wykop.pl/powiadomienia     
 
   
+***
+Funkcja `💻📱 Belka: wyszukiwarka 🔎`  
+ - 💻 Pole wyszukiwania (tylko na komputerze)
+ - Pokaż tylko ikonkę 🔎 
+ - Nie pokazuj wyszukiwarki
+
+Możliwość ukrycia lub zmniejszenia wyszukiwarki jedynie do ikonki.
+Po najechaniu na ikonkę 🔎 kursorem pokazuje się pole wyszukiwania.
+
+![ukrywanie wyszukiwarki](https://user-images.githubusercontent.com/123825950/216704809-fdcb7d14-f24e-4832-9f33-417f664ef0c1.gif)
+
+
+***  
+
+Funkcja `📱 Powiadomienia: ukryj kropkę nad avatarem`
+
+Na telefonie wykop.pl wyświetla irytującą ikonkę.
+Teraz można ją wyłączyć.
+
+![image](https://user-images.githubusercontent.com/123825950/216703814-8d39f514-2874-4655-ab17-2c615178bef8.png)
+
+
+***  
+
+Funkcja `💻Powiadomienia z #tagów`  
+
+Możliwość **grupowania powiadomień** z #tagów
+- osobna grupa powiadomień z wpisów
+- osobna grupa powiadomień z nowych znalezisk
+
+Można ustawić, która grupa wyświetla się jako pierwsza.
+
+Możliwość nie wyświetlania powiadomień z wybranej grupy
+na przykład jeśli interesują nas powiadomienia tylko z #tagów na mirko
+
 
 ***
 
