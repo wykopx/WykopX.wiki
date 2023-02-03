@@ -1,13 +1,13 @@
 # [2.4.5]
-Większość użytkowników nie wyłączyła na stronie funkcji  
- 
-`📱💻Ukryj podpisy pod wszystkimi obrazkami`  
+
+Funkcja `📱💻Ukryj podpisy pod wszystkimi obrazkami`  
+pozbywa się podpisów pod obrazkami dodawanymi automatycznie do zdjęć, wrzucanych przez użytkowników, którzy nie wyłączyli opcji w ustawieniach.
+
   
 https://wykop.pl/ustawienia/ogolne   
   
 ![image](https://user-images.githubusercontent.com/123825950/216488098-a8a5b254-9614-46f0-a2d3-fb1e60a27b8a.png)
 
-Funkcja `Ukryj podpisy pod wszystkimi obrazkami` pozbywa się tych podpisów, już więcej ich nie zobaczysz.
 
 
 ***
