@@ -7,6 +7,7 @@ Funkcja `💻Powiadomienia z tagów`
 - Grupuj (wpisy pierwsze)  
 - Grupuj (znaleziska pierwsze)  
 - Ukryj powiadomienia o wpisach  
+  
 Funkcja `📱💻 Wyróżniaj #tagi autorskie`  
 Funkcja `📱💻Ukryj podpisy pod obrazkami`   
 Zmiany wyświetlania `Powiadomień` na stronie wykop.pl/powiadomienia     
