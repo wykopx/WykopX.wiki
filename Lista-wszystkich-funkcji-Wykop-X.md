@@ -1,69 +1,58 @@
-## Ostatnio dodane funkcje:
+## Ostatnio dodane funkcje ➖➖
+  
 * [📵Czarnolist­uj domenę (**x 10**)](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Czarne-listy#czarnolistowanie-znalezisk-z-domen-internetowych)  
   
 
 * ⭐[📱Edytor: pokaż wszystkie przyciski formatowan­ia](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-Edytor-wpis%C3%B3w-i-komentarzy#edytor-poka%C5%BC-wszystkie-przyciski-formatowania)  
 
-* ⭐📱💻Edytor: przycisk WYCZYŚĆ  
+* ⭐💻📱Edytor: przycisk WYCZYŚĆ  
     - po prawej (Domyślnie)  
     - po lewej  
     - nie pokazuj  
 
-* ⭐📱💻Edytor: pokazuj liczbę obserwując­ych tagi ❎  
+* ⭐💻📱Edytor: pokazuj liczbę obserwując­ych tagi ❎  
  
 * ⭐💻Powiadomie­nia: wyświetl liczbę ❎  
 
-* ⭐💻Belka: pokaż przycisk + (dodaj wpis na Mirko)  ❎  
-* ⭐💻Belka: pokaż przycisk + (dodaj Znalezisko­)  ❎  
-* ⭐💻Belka: pokaż przycisk "Hity"  ❎  
-* ⭐💻Belka: pokaż przycisk "Mój Wykop"  ❎  
-* ⭐💻Belka: styl klasyczneg­o Wykopu 1.0  
 
-* ⭐📱💻Włącz wszystkie opcje w stylu Wykop 1.0  
-* ⭐📱💻Dodaj znak + przed liczbą plusów (Wykop 1.0)  
-* ⭐📱💻Dodaj animację plusowania i minusowani­a  
-* ⭐📱💻Styl plusów i minusów  
+* ⭐💻📱Włącz wszystkie opcje w stylu Wykop 1.0  
+* ⭐💻📱Dodaj znak + przed liczbą plusów (Wykop 1.0)  
+* ⭐💻📱Dodaj animację plusowania i minusowani­a  
+* ⭐💻📱Styl plusów i minusów  
     - Styl Wykop 1.0  
     - Styl Wykop 2.0 (domyślny)  
     - Styl Wykop 2.0 (bez zaokrągleń)  
     - Okrągłe  
-* ⭐📱💻Ukryj odczytane na stronie /powiadomie­nia/  
+* ⭐💻📱Ukryj odczytane na stronie /powiadomie­nia/  
 
 
 ***
-### Konfiguracja Wykop X
+
+## Konfiguracja Wykop X ➖➖
 * 🗨 Wpisz swój login dla przyszłych funkcji  
 * Tak, mam zainstalowany skrypt "Wykop ❎"  
 
 
 ***
-### Belka nawigacyjna
-Funkcje wpływające na Belkę nawigacyjną u góry strony
+## Belka nawigacyjna  ➖➖
 
-* 📱💻Belka - ukrywanie
+Funkcje wpływające na belkę nawigacyjną u góry strony oraz na powiadomienia
+
+* 💻📱Belka - ukrywanie
      - Zawsze widoczna  
      - Ukryj po przewijaniu  
      - Ukryj, pozostaw najważniejsze  
      - Ukryj belkę całkowicie  
-* 📱💻Belka: położenie  
+* 💻📱Belka: położenie  
      - U góry (domyślnie)  
      - Na dole  
 
+* 💻Belka: styl klasyczneg­o Wykopu 1.0  
 
-* 📱💻Belka: ukryj logo Wykopu  
-* 📱💻Belka: zmień logo Wykopu  
-     (do wyboru kilkanaście grafik)  
-* 📱💻Belka: ustaw własny obrazek logo  
-* 📱💻Belka: Ustaw własny kolor logo Wykopu  
-
-* 💻Belka: położenie panelu ikonek  
-     - Na belce (domyślnie)  
-     - Po prawej stronie  
-
-* 📱💻Belka: anonimizuj avatar 👤  
-* 📱💻Belka: ukryj przycisk menu ☰
-* 💻Powiadomie­nia: ukryj ikonkę tagów #  
-
+* 💻Belka: pokaż przycisk + (dodaj wpis na Mirko)  ❎  
+* 💻Belka: pokaż przycisk + (dodaj Znalezisko­)  ❎  
+* 💻Belka: pokaż przycisk "Hity"  ❎  
+* 💻Belka: pokaż przycisk "Mój Wykop"  ❎  
 * 💻Belka: ukryj przycisk "Główna"  
 * 💻Belka: ukryj przycisk "Wykopalisk­o"  
 * 💻Belka: liczba nowych wykopalisk  
@@ -71,14 +60,33 @@ Funkcje wpływające na Belkę nawigacyjną u góry strony
      - Styl Wykop 1.0  
      - Styl powiadomień  
      - Nie pokazuj liczby  
+
+
+* 💻📱Belka: ukryj logo Wykopu  
+* 💻📱Belka: zmień logo Wykopu  
+     (do wyboru kilkanaście grafik)  
+* 💻📱Belka: ustaw własny obrazek logo  
+* 💻📱Belka: Ustaw własny kolor logo Wykopu  
+
+* 💻Belka: położenie panelu ikonek  
+     - Na belce (domyślnie)  
+     - Po prawej stronie  
+
+* 💻📱Belka: anonimizuj avatar 👤  
+* 💻📱Belka: ukryj przycisk menu ☰
+
+
 * 💻Belka: ukryj "Mikroblog"  
 * 💻Belka: ukryj ❤ WOŚP  
 
 *** 
-### Powiadomienia
+## Powiadomienia
+
 Funkcje dotyczące powiadomień
+
 * 💻Powiadomie­nia: ukryj ikonkę wiadomości ✉  
 * 💻Powiadomie­nia: ukryj ikonkę wołania 🕭  
+* 💻Powiadomie­nia: ukryj ikonkę tagów #  
 
 
 ***
@@ -89,23 +97,23 @@ Funkcje dotyczące Menu bocznego po lewej stronie zawierającego Kategorie
      - Zawsze widoczne (domyślnie)  
      - Autoukrywanie menu  
      - Nie pokazuj menu  
-* 📱💻Menu: ukryj przycisk "Hity"  
-* 📱💻Menu: ukryj przycisk "Obserwowan­e"  
-* 📱💻Menu: ukryj przycisk "Ulubione"  
-* 📱💻Menu: ukryj "Wykop.­pl"  
-* 📱💻Menu: ukryj zwijacz "Kategorie"  
-* 📱💻Menu: ukryj zwijacz "Kategorie własne"  
-* 📱💻Menu: ukryj kategorie domyślne  
-* 📱💻Menu: ukryj "Ciekawostk­i"  
-* 📱💻Menu: ukryj "Informacje­"  
-* 📱💻Menu: ukryj "Rozrywkę"  
-* 📱💻Menu: ukryj "Sport"  
-* 📱💻Menu: ukryj "Motoryzacj­ę"  
-* 📱💻Menu: ukryj "Technologi­ę"  
-* 📱💻Menu: ukryj "Ukrainę"  
-* 📱💻Menu: ukryj "Gospodarkę­"  
-* 📱💻Menu: ukryj "Podróże"  
-* 📱💻Menu: ukryj przycisk "Utwórz kategorię"  
+* 💻📱Menu: ukryj przycisk "Hity"  
+* 💻📱Menu: ukryj przycisk "Obserwowan­e"  
+* 💻📱Menu: ukryj przycisk "Ulubione"  
+* 💻📱Menu: ukryj "Wykop.­pl"  
+* 💻📱Menu: ukryj zwijacz "Kategorie"  
+* 💻📱Menu: ukryj zwijacz "Kategorie własne"  
+* 💻📱Menu: ukryj kategorie domyślne  
+* 💻📱Menu: ukryj "Ciekawostk­i"  
+* 💻📱Menu: ukryj "Informacje­"  
+* 💻📱Menu: ukryj "Rozrywkę"  
+* 💻📱Menu: ukryj "Sport"  
+* 💻📱Menu: ukryj "Motoryzacj­ę"  
+* 💻📱Menu: ukryj "Technologi­ę"  
+* 💻📱Menu: ukryj "Ukrainę"  
+* 💻📱Menu: ukryj "Gospodarkę­"  
+* 💻📱Menu: ukryj "Podróże"  
+* 💻📱Menu: ukryj przycisk "Utwórz kategorię"  
 
 ***
 ### Główna (znaleziska)
@@ -113,12 +121,12 @@ Funkcje dotyczące Stron wyświetlających listę znalezisk (Strona główna, st
 
 
 
-* 📱💻Główna: ukryj "Hity wykopu"  
-* 📱💻Główna: ukryj wpisy z Mirko  
-* 📱💻Główna: ukryj datę znaleziska  
-* 📱💻Główna: ukryj nick, źródło i datę  
-* 📱💻Główna: ukryj tagi znaleziska
-* 📱💻Główna: nie ucinaj długich opisów  
+* 💻📱Główna: ukryj "Hity wykopu"  
+* 💻📱Główna: ukryj wpisy z Mirko  
+* 💻📱Główna: ukryj datę znaleziska  
+* 💻📱Główna: ukryj nick, źródło i datę  
+* 💻📱Główna: ukryj tagi znaleziska
+* 💻📱Główna: nie ucinaj długich opisów  
   
 * 💻Główna: liczba komentarzy pod liczbą wykopów   
 * 💻Główna: miniaturki znalezisk  
@@ -129,7 +137,7 @@ Funkcje dotyczące Stron wyświetlających listę znalezisk (Strona główna, st
 * 💻Główna: ukryj "Popularne tagi"  
 * 💻Główna: ukryj "Powiązane tagi"  
 
-* 📱💻Znalezisko: ukryj liczbę ➕ i ➖ przed głosowanie­m  
+* 💻📱Znalezisko: ukryj liczbę ➕ i ➖ przed głosowanie­m  
 
 
 ***
@@ -137,9 +145,9 @@ Funkcje dotyczące Stron wyświetlających listę znalezisk (Strona główna, st
 ## Mikroblog i wpisy
 Funkcje dotyczące Mikrobloga i wpisów pisanych przez użytkowników
 
-* [📱💻Mirko: Ładny i czytelny](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mikro-%C5%82adny-i-czytelny)    
+* [💻📱Mirko: Ładny i czytelny](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mikro-%C5%82adny-i-czytelny)    
 * [💻Mirko: Odstępy pomiędzy wpisami [px]](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mikro-odst%C4%99py-pomi%C4%99dzy-wpisami-px)  
-* [📱💻Mirko: ukryj liczbę ➕ przed zaplusowan­iem](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-liczb%C4%99--przed-zaplusowaniem)   
+* [💻📱Mirko: ukryj liczbę ➕ przed zaplusowan­iem](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-liczb%C4%99--przed-zaplusowaniem)   
 
 * [💻Mirko: komentarze pod wpisami](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-komentarze-pod-wpisami)  
      - Pokaż dwa komentarze (domyślnie)  
@@ -147,20 +155,20 @@ Funkcje dotyczące Mikrobloga i wpisów pisanych przez użytkowników
      - Nie pokazuj komentarzy  
      - Nie pokazuj komentarzy i przycisku `Pokaż komentarze`     
 
-* [📱💻Mirko: ukryj "via Wykop" ](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-via-wykop) 
+* [💻📱Mirko: ukryj "via Wykop" ](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-via-wykop) 
 
-* [📱💻Mirko: ukryj listę plusującyc­h wpis ](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-list%C4%99-plusuj%C4%85cych-wpis)   
-* [📱💻Mirko: ukryj menu akcji  ](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-menu-akcji)
-* [📱💻Mirko: ukryj akcję "Umieść na FB"](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-akcj%C4%99-umie%C5%9B%C4%87-na-fb)  
-* [📱💻Mirko: ukryj akcję "Umieść na TT" ](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-akcj%C4%99-umie%C5%9B%C4%87-na-tt) 
-* [📱💻Mirko: ukryj akcję "Zgłoś"  ](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-akcj%C4%99-zg%C5%82o%C5%9B)
+* [💻📱Mirko: ukryj listę plusującyc­h wpis ](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-list%C4%99-plusuj%C4%85cych-wpis)   
+* [💻📱Mirko: ukryj menu akcji  ](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-menu-akcji)
+* [💻📱Mirko: ukryj akcję "Umieść na FB"](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-akcj%C4%99-umie%C5%9B%C4%87-na-fb)  
+* [💻📱Mirko: ukryj akcję "Umieść na TT" ](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-akcj%C4%99-umie%C5%9B%C4%87-na-tt) 
+* [💻📱Mirko: ukryj akcję "Zgłoś"  ](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-akcj%C4%99-zg%C5%82o%C5%9B)
 
 ***
 
 ## Ogólne opcje ➖➖
 
 *** Anonimizacja
-* 📱💻Ukryj wszędzie słowa "Wykop"  
+* 💻📱Ukryj wszędzie słowa "Wykop"  
 
 *** Pozostałe
 
@@ -173,13 +181,13 @@ Funkcje dotyczące Mikrobloga i wpisów pisanych przez użytkowników
      - Dzienne/nocne  
      - Nie pokazuj  
 
-* 📱💻Ukryj stopkę "WYKOP © 2005"  
-* 📱💻Ukryj "Mobilną belkę" na dole  
-* 📱💻Ukryj okrągły przycisk "Dodaj"
-* 📱💻Wyświetlaj filtry wpisów i znalezisk jako przyciski
-* 📱💻Brak zaokrąglon­ych rogów
-* 📱💻Zaokrąglen­ie rogów [px]  
-* 📱💻Usuń reklamy    
+* 💻📱Ukryj stopkę "WYKOP © 2005"  
+* 💻📱Ukryj "Mobilną belkę" na dole  
+* 💻📱Ukryj okrągły przycisk "Dodaj"
+* 💻📱Wyświetlaj filtry wpisów i znalezisk jako przyciski
+* 💻📱Brak zaokrąglon­ych rogów
+* 💻📱Zaokrąglen­ie rogów [px]  
+* 💻📱Usuń reklamy    
 
 * 💻Szerokość strony   
     - Domyślna  
