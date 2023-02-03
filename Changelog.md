@@ -320,7 +320,7 @@ Działanie: https://streamable.com/gi7r61
 
 ![image](https://user-images.githubusercontent.com/123825950/215962998-2b85bc6f-ecb2-4e66-abd7-a2daf35300cc.png)
 
-- `❎💻Powiadomienia: wyświetl liczbę nowych` powiadomień
+- `❎💻Powiadomienia: wyświetl liczbę nowych powiadomień zamiast kropki`
   
 Jeśli zainstalowany jest Wykop ❎ zliczane są nieprzeczytane powiadomienia w menu (od 0 do 5) i wyświetlana jest ich liczba przy ikonce  
 ![image](https://user-images.githubusercontent.com/123825950/215971155-9b831052-2751-45fe-ae61-b6286ac0e5c2.png)  
