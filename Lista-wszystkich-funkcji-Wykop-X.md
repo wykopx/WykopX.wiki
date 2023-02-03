@@ -1,8 +1,6 @@
 ## Ostatnio dodane funkcje:
 * [📵Czarnolist­uj domenę (**x 10**)](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Czarne-listy#czarnolistowanie-znalezisk-z-domen-internetowych)  
   
-* [📱💻Mikro: Ładny i czytelny](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mikro-%C5%82adny-i-czytelny)   
-* [⭐💻Mikro: Odstępy pomiędzy wpisami [px]](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mikro-odst%C4%99py-pomi%C4%99dzy-wpisami-px)
 
 * ⭐[📱Edytor: pokaż wszystkie przyciski formatowan­ia](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-Edytor-wpis%C3%B3w-i-komentarzy#edytor-poka%C5%BC-wszystkie-przyciski-formatowania)  
 
@@ -34,7 +32,6 @@
 * ⭐📱💻Główna: nie ucinaj długich opisów  
 * ⭐📱💻Główna: Ukryj liczbę ➕ i ➖ przed głosowanie­m  
 * ⭐[📱💻Mirko: ukryj liczbę ➕ przed zaplusowan­iem](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-liczb%C4%99--przed-zaplusowaniem)  
-* ⭐[📱💻Mirko: ukryj "via Wykop" ](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-via-wykop) 
 
 
 ***
@@ -137,12 +134,16 @@ Funkcje dotyczące Stron wyświetlających listę znalezisk (Strona główna, st
 ### Mikroblog i wpisy
 Funkcje dotyczące Mikrobloga i wpisów pisanych przez użytkowników
 
+* [📱💻Mirko: Ładny i czytelny](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mikro-%C5%82adny-i-czytelny)   
+* [💻Mirko: Odstępy pomiędzy wpisami [px]](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mikro-odst%C4%99py-pomi%C4%99dzy-wpisami-px)
 
 * [💻Mirko: komentarze pod wpisami](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-komentarze-pod-wpisami)  
      - Pokaż dwa komentarze (domyślnie)  
      - Pokazuj jeden komentarz  
      - Nie pokazuj komentarzy  
      - Nie pokazuj komentarzy i przycisku `Pokaż komentarze`     
+
+* [📱💻Mirko: ukryj "via Wykop" ](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-via-wykop) 
 
 * [📱💻Mirko: ukryj listę plusującyc­h wpis ](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-list%C4%99-plusuj%C4%85cych-wpis)   
 * [📱💻Mirko: ukryj menu akcji  ](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-menu-akcji)
