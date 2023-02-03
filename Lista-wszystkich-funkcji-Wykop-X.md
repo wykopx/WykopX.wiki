@@ -90,7 +90,8 @@ Funkcje dotyczące powiadomień
 
 
 ***
-### [Menu boczne po lewej](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-Menu-boczne-po-lewej-stronie)
+### [Menu boczne po lewej](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-Menu-boczne-po-lewej-stronie)  
+
 Funkcje dotyczące Menu bocznego po lewej stronie zawierającego Kategorie
 
 * 💻Menu po lewej  
