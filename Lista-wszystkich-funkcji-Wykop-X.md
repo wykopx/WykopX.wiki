@@ -89,8 +89,9 @@ Funkcje dotyczące powiadomień
 * 💻Powiadomie­nia: ukryj ikonkę tagów #  
 
 
-***
-### [Menu boczne po lewej](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-Menu-boczne-po-lewej-stronie)  
+***  
+
+## [Menu boczne po lewej](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-Menu-boczne-po-lewej-stronie)  
 
 Funkcje dotyczące Menu bocznego po lewej stronie zawierającego Kategorie
 
@@ -117,7 +118,7 @@ Funkcje dotyczące Menu bocznego po lewej stronie zawierającego Kategorie
 * 💻📱Menu: ukryj przycisk "Utwórz kategorię"  
 
 ***
-### Główna (znaleziska)
+## Główna (znaleziska)
 Funkcje dotyczące Stron wyświetlających listę znalezisk (Strona główna, strony kategorii, wykopalisko):
 
 
