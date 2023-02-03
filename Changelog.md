@@ -1,5 +1,6 @@
 # [2.4.5]
-Większość użytkowników nie wyłączyła na stronie funkcji   
+Większość użytkowników nie wyłączyła na stronie funkcji  
+ 
 `📱💻Ukryj podpisy pod wszystkimi obrazkami`  
   
 https://wykop.pl/ustawienia/ogolne   
