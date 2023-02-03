@@ -1,4 +1,4 @@
-## Ostatnio dodane funkcje ➖➖
+## Ostatnio dodane funkcje
   
 * [📵Czarnolist­uj domenę (**x 10**)](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Czarne-listy#czarnolistowanie-znalezisk-z-domen-internetowych)  
   
@@ -28,13 +28,13 @@
 
 ***
 
-## Konfiguracja Wykop X ➖➖
+## Konfiguracja Wykop X
 * 🗨 Wpisz swój login dla przyszłych funkcji  
 * Tak, mam zainstalowany skrypt "Wykop ❎"  
 
 
 ***
-## Belka nawigacyjna  ➖➖
+## Belka nawigacyjna 
 
 Funkcje wpływające na belkę nawigacyjną u góry strony oraz na powiadomienia
 
@@ -165,7 +165,7 @@ Funkcje dotyczące Mikrobloga i wpisów pisanych przez użytkowników
 
 ***
 
-## Ogólne opcje ➖➖
+## Ogólne opcje
 
 *** Anonimizacja
 * 💻📱Ukryj wszędzie słowa "Wykop"  
