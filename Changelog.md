@@ -1,5 +1,6 @@
 # [2.5.0]
-Funkcja `📱Powiadomienia: **@ ✉ #** podsumowanie`     ❎  
+Funkcja `📱Powiadomienia: @ ✉ # podsumowanie`     ❎  
+Funkcja `📱Powiadomienia: MW (Mój Wykop) koło avatara`     ❎  
 Funkcja `💻📱 Belka: wyszukiwarka 🔎`  
  - 💻 Pole wyszukiwania
  - Pokaż tylko ikonkę 🔎
@@ -19,7 +20,30 @@ Funkcja `📱💻 Ukryj podpisy pod obrazkami`
 
 Zmiany wyświetlania `Powiadomień` na stronie wykop.pl/powiadomienia     
 
-  
+
+
+***
+Funkcja `📱Powiadomienia: @ ✉ # podsumowanie`     ❎  
+
+Na telefonie brakuje ikonek z powiadomieniami, które są na komputerze i niestety na telefonie wykop całkowicie usuwa je z kodu, nie da się więc ich tam "przesunąć" z powrotem. 
+
+Dodajemy ikonkę, która w zależności od tego jakie mamy nowe powiadomienia (wiadomości, wołanie i z #tagów) wyświetla trzy, dwie lub jedną ikonkę symbolizujące rodzaj aktywnych powiadomień:
+
+
+![image](https://user-images.githubusercontent.com/123825950/216706976-6ad582ac-40e7-4f62-9393-aa3654df21ce.png)  
+![image](https://user-images.githubusercontent.com/123825950/216707038-5f457769-aea9-447d-ab5f-87eec4301584.png)  
+![image](https://user-images.githubusercontent.com/123825950/216707146-e46d115a-8413-4207-b4cf-b0fa59b24be5.png)  
+![image](https://user-images.githubusercontent.com/123825950/216706844-bdfad8d6-cf51-42d2-b7a2-1269f871351a.png)  
+![image](https://user-images.githubusercontent.com/123825950/216707369-aa2eebcc-a585-4b41-9624-25c86801a27b.png)   
+
+
+***
+Funkcja `📱Belka: MW (Mój Wykop) koło avatara` ❎
+ 
+Dodanie do górnej belki ikonki przenoszącej na "Mój Wykop". Przydatne w szczególności na telefonach.
+
+![image](https://user-images.githubusercontent.com/123825950/216706165-afc84966-e8fd-4843-b307-568fdfbb3464.png)
+
 ***
 Funkcja `💻📱 Belka: wyszukiwarka 🔎`  
  - 💻 Pole wyszukiwania (tylko na komputerze)
@@ -29,10 +53,13 @@ Funkcja `💻📱 Belka: wyszukiwarka 🔎`
 Możliwość ukrycia lub zmniejszenia wyszukiwarki jedynie do ikonki.
 Po najechaniu na ikonkę 🔎 kursorem pokazuje się pole wyszukiwania.
 
-![ukrywanie wyszukiwarki](https://user-images.githubusercontent.com/123825950/216704809-fdcb7d14-f24e-4832-9f33-417f664ef0c1.gif)
+![ukrywanie wyszukiwarki](https://user-images.githubusercontent.com/123825950/216705188-c3211c75-a48f-4d64-bbff-f2eec23b81e3.gif)
 
 
 ***  
+Funkcja `📱Powiadomienia: @ ✉ # podsumowanie`     ❎  
+
+
 
 Funkcja `📱 Powiadomienia: ukryj kropkę nad avatarem`
 
