@@ -1,15 +1,15 @@
 # [2.4.5]
-Funkcja `📱Powiadomienia: ukryj kropkę nad avatarem`  
-Funkcja `📱Powiadomienia: ikonka podsumowania 🕭✉#`
-Funkcja `📱Powiadomienia: pokaż czy są powiadomienia`  
-Funkcja `💻Powiadomienia z tagów`
-- Znaleziska i wpisy wymieszane (domyślnie)
-- Grupuj (wpisy pierwsze)
-- Grupuj (znaleziska pierwsze)
-- Ukryj powiadomienia o wpisach
+Funkcja `📱Powiadomienia: ukryj kropkę nad avatarem`   
+Funkcja `📱Powiadomienia: ikonka podsumowania 🕭✉#`   
+Funkcja `📱Powiadomienia: pokaż czy są powiadomienia`    
+Funkcja `💻Powiadomienia z tagów`  
+- Znaleziska i wpisy wymieszane (domyślnie)  
+- Grupuj (wpisy pierwsze)  
+- Grupuj (znaleziska pierwsze)  
+- Ukryj powiadomienia o wpisach  
 Funkcja `📱💻 Wyróżniaj #tagi autorskie`  
-Funkcja `📱💻Ukryj podpisy pod obrazkami`
-Zmiany wyświetlania `Powiadomień` na stronie wykop.pl/powiadomienia  
+Funkcja `📱💻Ukryj podpisy pod obrazkami`   
+Zmiany wyświetlania `Powiadomień` na stronie wykop.pl/powiadomienia     
 
   
 
