@@ -1,6 +1,17 @@
 # [2.4.5]
 
+Funkcja `📱💻 Wyróżniaj #tagi autorskie`
+  
+  
+![image](https://user-images.githubusercontent.com/123825950/216638241-9f5d8210-4644-472c-9aa1-af7f25c4dadb.png)
+
+  
+***
+
+  
+
 Funkcja `📱💻Ukryj podpisy pod wszystkimi obrazkami`  
+
 pozbywa się podpisów pod obrazkami dodawanymi automatycznie do zdjęć, wrzucanych przez użytkowników, którzy nie wyłączyli opcji w ustawieniach.
 
 ![ukrywanie podpisow pod obrazkami](https://user-images.githubusercontent.com/123825950/216497013-e4dfd1a9-cea7-4322-9c4f-a4f57cc8b606.gif)
@@ -15,9 +26,9 @@ https://wykop.pl/ustawienia/ogolne
 
 ***
 
-`Powiadomienia`   
+Zmiany wyświetlania `Powiadomień` na stronie wykop.pl/powiadomienia
    
-Na stronie wykop.pl/powiadomienia przycisk `✖` do usuwania powiadomień jest ukryty - pojawia się po najechaniu myszką.
+Przycisk `✖` do usuwania powiadomień jest ukryty - pojawia się po najechaniu myszką.
 Utrudnia to usuwanie powiadomień na urządzeniach z ekranem dotykowym.
 Wykop X zmienia to zachowanie przycisku - będzie on cały czas widoczny.
 Przy okazji jest też lepiej umiejscowiony.
