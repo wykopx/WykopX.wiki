@@ -1,10 +1,10 @@
 1. Otwórz stronę www.wykop.pl w Kiwi Browser
 
-2. Otwórz menu przeglądarki
+2. Otwórz menu wybierając w górnym prawym rogu ikonkę `⠇`
 
-3. Wybierz "Zainstaluj aplikację"
+3. Wybierz `Zainstaluj aplikację`
 
-4. Wybierz "Zastosuj"
+4. Wybierz `Zastosuj`
 
 Na ekranie głównym znajdziesz Ikonę wykopu. 
 Jest to skrót do otwarcia aplikacji PWA z Wykopem.
