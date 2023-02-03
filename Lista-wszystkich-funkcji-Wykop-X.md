@@ -2,9 +2,9 @@
   
   
 * ⭐💻📱Ukryj podpisy pod obrazkami   
-* ⭐📱❎Powiadomi­enia: @ ✉ # podsumowan­ie   
-* ⭐💻❎Powiadomi­enia: liczba zamiast kropki   
-* ⭐💻❎📱Belka: MW (Mój Wykop) koło avatara   
+* ⭐📱Powiadomi­enia: @ ✉ # podsumowan­ie   ❎
+* ⭐💻Powiadomi­enia: liczba zamiast kropki   ❎
+* ⭐💻📱Belka: MW (Mój Wykop) koło avatara   ❎
 * ⭐💻📱 Belka: wyszukiwar­ka 🔎   
     - Pole wyszukiwania  
     - Pokaż ikonkę 🔎  
