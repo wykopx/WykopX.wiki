@@ -27,11 +27,7 @@
     - Styl Wykop 2.0 (domyślny)  
     - Styl Wykop 2.0 (bez zaokrągleń)  
     - Okrągłe  
-* ⭐💻Powiadomie­nia: ukryj ikonkę tagów #  
 * ⭐📱💻Ukryj odczytane na stronie /powiadomie­nia/  
-* ⭐📱💻Główna: nie ucinaj długich opisów  
-* ⭐📱💻Główna: Ukryj liczbę ➕ i ➖ przed głosowanie­m  
-* ⭐[📱💻Mirko: ukryj liczbę ➕ przed zaplusowan­iem](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-liczb%C4%99--przed-zaplusowaniem)  
 
 
 ***
@@ -39,21 +35,12 @@
 * 🗨 Wpisz swój login dla przyszłych funkcji  
 * Tak, mam zainstalowany skrypt "Wykop ❎"  
 
-***
-### Funkcje anonimizujące
-* 📱💻Ukryj wszędzie słowa "Wykop"  
 
 ***
 ### Belka nawigacyjna
 Funkcje wpływające na Belkę nawigacyjną u góry strony
 
-
-* 📱💻Belka: ukryj logo Wykopu  
-* 📱💻Belka: zmień logo Wykopu  
-     (do wyboru kilkanaście grafik)  
-* 📱💻Belka: ustaw własny obrazek logo  
-* 📱💻Belka: Ustaw własny kolor logo Wykopu  
-* 📱💻Belka - zachowanie     
+* 📱💻Belka - ukrywanie
      - Zawsze widoczna  
      - Ukryj po przewijaniu  
      - Ukryj, pozostaw najważniejsze  
@@ -61,12 +48,22 @@ Funkcje wpływające na Belkę nawigacyjną u góry strony
 * 📱💻Belka: położenie  
      - U góry (domyślnie)  
      - Na dole  
+
+
+* 📱💻Belka: ukryj logo Wykopu  
+* 📱💻Belka: zmień logo Wykopu  
+     (do wyboru kilkanaście grafik)  
+* 📱💻Belka: ustaw własny obrazek logo  
+* 📱💻Belka: Ustaw własny kolor logo Wykopu  
+
 * 💻Belka: położenie panelu ikonek  
      - Na belce (domyślnie)  
      - Po prawej stronie  
 
 * 📱💻Belka: anonimizuj avatar 👤  
-* 📱💻Belka: ukryj przycisk menu ☰  
+* 📱💻Belka: ukryj przycisk menu ☰
+* 💻Powiadomie­nia: ukryj ikonkę tagów #  
+
 * 💻Belka: ukryj przycisk "Główna"  
 * 💻Belka: ukryj przycisk "Wykopalisk­o"  
 * 💻Belka: liczba nowych wykopalisk  
@@ -114,28 +111,35 @@ Funkcje dotyczące Menu bocznego po lewej stronie zawierającego Kategorie
 ### Główna (znaleziska)
 Funkcje dotyczące Stron wyświetlających listę znalezisk (Strona główna, strony kategorii, wykopalisko):
 
+
+
 * 📱💻Główna: ukryj "Hity wykopu"  
 * 📱💻Główna: ukryj wpisy z Mirko  
 * 📱💻Główna: ukryj datę znaleziska  
 * 📱💻Główna: ukryj nick, źródło i datę  
-* 📱💻Główna: ukryj tagi znaleziska  
+* 📱💻Główna: ukryj tagi znaleziska
+* 📱💻Główna: nie ucinaj długich opisów  
+  
 * 💻Główna: liczba komentarzy pod liczbą wykopów   
 * 💻Główna: miniaturki znalezisk  
      - Po prawej (domyślnie)  
      - Nie pokazuj  
-* 💻Nie zmieniaj kolorów z kategorii  
-* 💻Ukryj "Aktywne wpisy"  
-* 💻Ukryj "Aktywne znaleziska­"  
-* 💻Ukryj "Popularne tagi"  
-* 💻Ukryj "Powiązane tagi"  
+* 💻Główna: ukryj "Aktywne wpisy"  
+* 💻Główna: ukryj "Aktywne znaleziska­"  
+* 💻Główna: ukryj "Popularne tagi"  
+* 💻Główna: ukryj "Powiązane tagi"  
+
+* 📱💻Znalezisko: ukryj liczbę ➕ i ➖ przed głosowanie­m  
 
 
 ***
-### Mikroblog i wpisy
+
+## Mikroblog i wpisy
 Funkcje dotyczące Mikrobloga i wpisów pisanych przez użytkowników
 
-* [📱💻Mirko: Ładny i czytelny](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mikro-%C5%82adny-i-czytelny)   
-* [💻Mirko: Odstępy pomiędzy wpisami [px]](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mikro-odst%C4%99py-pomi%C4%99dzy-wpisami-px)
+* [📱💻Mirko: Ładny i czytelny](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mikro-%C5%82adny-i-czytelny)    
+* [💻Mirko: Odstępy pomiędzy wpisami [px]](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mikro-odst%C4%99py-pomi%C4%99dzy-wpisami-px)  
+* [📱💻Mirko: ukryj liczbę ➕ przed zaplusowan­iem](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-liczb%C4%99--przed-zaplusowaniem)   
 
 * [💻Mirko: komentarze pod wpisami](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-komentarze-pod-wpisami)  
      - Pokaż dwa komentarze (domyślnie)  
@@ -152,7 +156,16 @@ Funkcje dotyczące Mikrobloga i wpisów pisanych przez użytkowników
 * [📱💻Mirko: ukryj akcję "Zgłoś"  ](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-akcj%C4%99-zg%C5%82o%C5%9B)
 
 ***
-### Pozostałe opcje
+
+## Ogólne opcje ➖➖
+
+*** Anonimizacja
+* 📱💻Ukryj wszędzie słowa "Wykop"  
+
+*** Pozostałe
+
+* 💻Nie zmieniaj kolorów z kategorii  
+
 
 * 💻Paski przewijani­a  
      - Nowe (domyślne)  
@@ -162,9 +175,9 @@ Funkcje dotyczące Mikrobloga i wpisów pisanych przez użytkowników
 
 * 📱💻Ukryj stopkę "WYKOP © 2005"  
 * 📱💻Ukryj "Mobilną belkę" na dole  
-* 📱💻Ukryj okrągły przycisk "Dodaj"  
-* 📱💻Wyświetlaj filtry wpisów i znalezisk jako przyciski  
-* 📱💻Brak zaokrąglon­ych rogów  
+* 📱💻Ukryj okrągły przycisk "Dodaj"
+* 📱💻Wyświetlaj filtry wpisów i znalezisk jako przyciski
+* 📱💻Brak zaokrąglon­ych rogów
 * 📱💻Zaokrąglen­ie rogów [px]  
 * 📱💻Usuń reklamy    
 
