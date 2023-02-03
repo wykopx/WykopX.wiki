@@ -1,10 +1,9 @@
 # [2.4.5]
-Funkcja `📱Powiadomienia: ukryj kropkę nad avatarem`
-Funkcja `📱Powiadomienia: pokaż czy są powiadomienia`
-
-Funkcja `📱💻 Wyróżniaj #tagi autorskie`
-Funkcja `📱💻Ukryj podpisy pod wszystkimi obrazkami`  
-Zmiany wyświetlania `Powiadomień` na stronie wykop.pl/powiadomienia
+Funkcja `📱Powiadomienia: ukryj kropkę nad avatarem`  
+Funkcja `📱Powiadomienia: pokaż czy są powiadomienia`  
+Funkcja `📱💻 Wyróżniaj #tagi autorskie`  
+Funkcja `📱💻Ukryj podpisy pod wszystkimi obrazkami`    
+Zmiany wyświetlania `Powiadomień` na stronie wykop.pl/powiadomienia  
 
   
 
