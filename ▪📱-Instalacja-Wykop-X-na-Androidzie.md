@@ -16,14 +16,14 @@ https://play.google.com/store/apps/details?id=com.kiwibrowser.browser
 _Zainstalowaliśmy Kiwi Browser, ponieważ jest to jedyna przeglądarka, która bez problemu obsługuje rozszerzenia znane w przeglądarkach na komputerze._  
 _Wykorzystajmy to i zainstalujmy dwa rozszerzenia: **Tampermonkey** oraz **Stylus**_
 
-3. W przeglądarce Kiwi Browser otwórz stronę: `[www.bit.ly/wykopx1](www.bit.ly/wykopx1)`
+3. W przeglądarce Kiwi Browser otwórz stronę: [www.bit.ly/wykopx1](www.bit.ly/wykopx1)
 > Zostaniesz przeniesiony do Chrome Web Store ze stroną rozszerzenia Tampermonkey
 
 4. Kliknij na stronie przycisk `Dodaj do Chrome`
 
 5. W oknie, które się pojawi kliknij `OK`
 
-6. W przeglądarce Kiwi Browser otwórz stronę: `[www.bit.ly/wykopx2](www.bit.ly/wykopx2)`
+6. W przeglądarce Kiwi Browser otwórz stronę: [www.bit.ly/wykopx2](www.bit.ly/wykopx2)
 > Zostaniesz przeniesiony do Chrome Web Store ze stroną rozszerzenia Stylus
 
 7. Kliknij na stronie przycisk `Dodaj do Chrome`
@@ -32,21 +32,21 @@ _Wykorzystajmy to i zainstalujmy dwa rozszerzenia: **Tampermonkey** oraz **Stylu
 
 ### Zainstaluj **Wykop X** oraz **Wykop ❎**
 
-9. W przeglądarce Kiwi Browser otwórz stronę: `www.bit.ly/wykopx3` 
-> Zostaniesz przeniesiony na GreasyFork ze stroną skryptu **Wykop ❎**
+9. W przeglądarce Kiwi Browser otwórz stronę: www.bit.ly/wykopx3  
+> Zostaniesz przeniesiony na GreasyFork ze stroną skryptu **Wykop ❎**  
+  
+10. Kliknij na zielony przycisk `Install this script`  
+Otworzy się okienko rozszerzenia Tampermonkey, które chce dodać skrypt Wykop ❎  
+  
+11. Kliknij na `Zainstaluj`  
 
-10. Kliknij na zielony przycisk `Install this script`
-Otworzy się okienko rozszerzenia Tampermonkey, które chce dodać skrypt Wykop ❎
+12. W przeglądarce Kiwi Browser otwórz stronę: www.bit.ly/wykopx4    
+> Zostaniesz przeniesiony na UserStyles ze stroną styli **Wykop X**  
 
-11. Kliknij na `Zainstaluj` 
+13. Kliknij na niebieski przycisk `Install`  
+> Pojawi się okienko rozszerzenia Stylus, które chce dodać style Wykop X  
 
-12. W przeglądarce Kiwi Browser otwórz stronę: `www.bit.ly/wykopx4`
-> Zostaniesz przeniesiony na UserStyles ze stroną styli **Wykop X**
-
-13. Kliknij na niebieski przycisk `Install`
-> Pojawi się okienko rozszerzenia Stylus, które chce dodać style Wykop X
-
-14. Kliknij na `Zainstaluj styl`
+14. Kliknij na `Zainstaluj styl`  
 
 ## Gotowe. Wykop X działa!
 Udało nam się zainstalować Wykop X na telefonie z Androidem.  
