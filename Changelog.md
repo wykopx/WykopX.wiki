@@ -7,8 +7,7 @@ Funkcja `📱💻 Wyróżniaj #tagi autorskie`
 
   
 ***
-
-  
+ 
 
 Funkcja `📱💻Ukryj podpisy pod wszystkimi obrazkami`  
 
@@ -35,6 +34,10 @@ Przy okazji jest też lepiej umiejscowiony.
 
 ![image](https://user-images.githubusercontent.com/123825950/216471942-47cecfad-c214-430b-b345-8a06fcbd77d5.png)
 
+***
+
+Poprawki
+- poprawienie wyglądu ikon powiadomień po najechaniu kursorem
 
 
 # [2.4.4] Zmiana kolorów trybu nocnego
