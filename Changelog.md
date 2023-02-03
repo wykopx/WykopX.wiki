@@ -1,8 +1,14 @@
 # [2.4.5]
 Funkcja `📱Powiadomienia: ukryj kropkę nad avatarem`  
+Funkcja `📱Powiadomienia: ikonka podsumowania 🕭✉#`
 Funkcja `📱Powiadomienia: pokaż czy są powiadomienia`  
+Funkcja `💻Powiadomienia z tagów`
+- Znaleziska i wpisy wymieszane (domyślnie)
+- Grupuj (wpisy pierwsze)
+- Grupuj (znaleziska pierwsze)
+- Ukryj powiadomienia o wpisach
 Funkcja `📱💻 Wyróżniaj #tagi autorskie`  
-Funkcja `📱💻Ukryj podpisy pod wszystkimi obrazkami`    
+Funkcja `📱💻Ukryj podpisy pod obrazkami`
 Zmiany wyświetlania `Powiadomień` na stronie wykop.pl/powiadomienia  
 
   
@@ -17,7 +23,7 @@ Funkcja `📱💻 Wyróżniaj #tagi autorskie`
 ***
  
 
-Funkcja `📱💻Ukryj podpisy pod wszystkimi obrazkami`  
+Funkcja `📱💻Ukryj podpisy pod obrazkami`  
 
 pozbywa się podpisów pod obrazkami dodawanymi automatycznie do zdjęć, wrzucanych przez użytkowników, którzy nie wyłączyli opcji w ustawieniach.
 
@@ -244,7 +250,8 @@ Działanie: https://streamable.com/gi7r61
 
 ![image](https://user-images.githubusercontent.com/123825950/215962998-2b85bc6f-ecb2-4e66-abd7-a2daf35300cc.png)
 
-- `❎💻Powiadomienia: wyświetl liczbę`  
+- `❎💻Powiadomienia: wyświetl liczbę nowych` powiadomień
+  
 Jeśli zainstalowany jest Wykop ❎ zliczane są nieprzeczytane powiadomienia w menu (od 0 do 5) i wyświetlana jest ich liczba przy ikonce  
 ![image](https://user-images.githubusercontent.com/123825950/215971155-9b831052-2751-45fe-ae61-b6286ac0e5c2.png)  
 
