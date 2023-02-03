@@ -34,7 +34,7 @@ Kolory tagów, kolory @Użytkowników, kolory linków zewnętrznych i kolory lin
 Po zmianie kolorystycznej Trybu nocnego linki, #tagi i @wołania przestały być jakkolwiek odróżniające się od tekstu. 
 Są w prawie tym samym kolorze.
 
-Wykop X zmienia kolory odnośników + możesz wybrać własne kolory, na przykład:
+Wykop X zmienia kolory na bardziej czytelne. Każdy z kolorów możesz ustawić własnoręcznie, na przykład:
 ![image](https://user-images.githubusercontent.com/123825950/216320449-a741577f-4340-4acd-ae59-409bf153ad6e.png)
 
 ![image](https://user-images.githubusercontent.com/123825950/216320484-829d937a-d36a-4cde-b69d-d2378642ed20.png)
