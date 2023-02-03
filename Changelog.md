@@ -7,6 +7,8 @@ Zmiany wyświetlania `Powiadomień` na stronie wykop.pl/powiadomienia
 
   
 
+***
+
 Funkcja `📱💻 Wyróżniaj #tagi autorskie`
 
 ![image](https://user-images.githubusercontent.com/123825950/216638241-9f5d8210-4644-472c-9aa1-af7f25c4dadb.png)
