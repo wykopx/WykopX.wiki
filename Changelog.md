@@ -1,6 +1,6 @@
 # [2.4.5]
 Większość użytkowników nie wyłączyła na stronie funkcji   
-"Dodaj podpis pod obrazkami"   
+`📱💻Ukryj podpisy pod wszystkimi obrazkami`  
 https://wykop.pl/ustawienia/ogolne   
 ![image](https://user-images.githubusercontent.com/123825950/216488098-a8a5b254-9614-46f0-a2d3-fb1e60a27b8a.png)
 
