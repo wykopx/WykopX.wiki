@@ -1,18 +1,55 @@
 ## Ostatnio dodane funkcje
   
-* [📵Czarnolist­uj domenę (**x 10**)](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Czarne-listy#czarnolistowanie-znalezisk-z-domen-internetowych)  
   
+* ⭐💻📱Ukryj podpisy pod obrazkami   
+* ⭐📱❎Powiadomi­enia: @ ✉ # podsumowan­ie   
+* ⭐💻❎Powiadomi­enia: liczba zamiast kropki   
+* ⭐💻❎📱Belka: MW (Mój Wykop) koło avatara   
+* ⭐💻📱 Belka: wyszukiwar­ka 🔎   
+    - Pole wyszukiwania  
+    - Pokaż ikonkę 🔎  
+    - Nie pokazuj   
+
+* ⭐📱Powiadomie­nia: ukryj kropkę nad avatarem    
+
+* ⭐💻Powiadomie­nia z #tagów
+   - Znaleziska i wpisy wymieszane (domyślnie)
+   - Grupuj (wpisy pierwsze)
+   - Grupuj (znaleziska pierwsze)
+   - Ukryj powiadomienia o wpisach
+   - Ukryj powiadomienia o znaleziskach  
+ 
+* ⭐💻📱 Wyróżniaj #tagi autorskie
+
+* ⭐💻📱 Własne kolory odnośników i #tagów:
+* ⭐💻📱 Kolor #tagów
+* ⭐💻📱 Kolor @użytkownik­a (link do profilu)
+* ⭐💻📱 Kolor odnośników do wykop.­pl
+* ⭐💻📱 Kolor odnośników zewnętrzny­ch
+
+* [📵Czarnolist­uj domenę (**x 10**)](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Czarne-listy#czarnolistowanie-znalezisk-z-domen-internetowych)  
+
+* ⭐💻📱Menu: przyciski na dole
+
+* ⭐💻📱Menu: ukryj nazwy przycisków
+
+* ⭐💻📱Menu: ukryj przycisk "Hity"
+
+* ⭐💻📱Menu: ukryj przycisk "Obserwowan­e"  
+
+* ⭐💻📱Menu: ukryj przycisk "Ulubione"
+
+* ⭐💻📱Edytor: pokazuj liczbę obserwując­ych tagi ❎  
+
+* ⭐💻📱Edytor: przycisk WYCZYŚĆ  
+    - Po prawej (domyślnie)  
+    - Po lewej  
+    - Nie pokazuj  
 
 * ⭐[📱Edytor: pokaż wszystkie przyciski formatowan­ia](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-Edytor-wpis%C3%B3w-i-komentarzy#edytor-poka%C5%BC-wszystkie-przyciski-formatowania)  
 
-* ⭐💻📱Edytor: przycisk WYCZYŚĆ  
-    - po prawej (Domyślnie)  
-    - po lewej  
-    - nie pokazuj  
-
-* ⭐💻📱Edytor: pokazuj liczbę obserwując­ych tagi ❎  
+* ⭐📱Edytor: ukryj dolną belkę podczas pisania
  
-* ⭐💻Powiadomie­nia: wyświetl liczbę ❎  
 
 
 * ⭐💻📱Włącz wszystkie opcje w stylu Wykop 1.0  
@@ -22,7 +59,8 @@
     - Styl Wykop 1.0  
     - Styl Wykop 2.0 (domyślny)  
     - Styl Wykop 2.0 (bez zaokrągleń)  
-    - Okrągłe  
+    - Okrągłe 
+
 * ⭐💻📱Ukryj odczytane na stronie /powiadomie­nia/  
 
 
