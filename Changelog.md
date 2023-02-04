@@ -1,8 +1,18 @@
 # [2.5.5]
+
+
 `💻Powiadomienia: położenie ikonek` > `Po prawej stronie`  
 
 `⭐💻❎📱Belka: Mikroblog koło avatara`
 
+`💻📱Mirko: opisy "via Wykop"­, "via Android"`
+   - Kolor zielony (domyślny)
+   - Kolor szary
+   - Prawie niewidoczne
+   - Pokaż po najechaniu na komentarz
+   - Nie pokazuj
+
+Infinite scroll dla wpisów na Mikroblogu (brak paginacji)
 
 # [2.5.0]
 Funkcja `📱Powiadomienia: @ ✉ # podsumowanie`     ❎  
