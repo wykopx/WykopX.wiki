@@ -1,4 +1,11 @@
 # [2.5.5]
+Na telefonie belka mobilna (na dole):
+- nowy przycisk `Mój Wykop`
+- nowy przycisk `Wiadomości`
+- sama ikonka - brak opisu słownego "Główna", "Wykopalisko", "Mikroblog"
+- zmieniona kolorystyka
+
+
 Automatyczne ukrywanie znalezisk rumuna na stronie Wykopaliska [update g.7 rano] xD
 
 `💻Powiadomienia: położenie ikonek` > `Po prawej stronie`  
