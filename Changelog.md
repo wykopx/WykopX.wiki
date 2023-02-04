@@ -41,6 +41,9 @@ Zmiany wyświetlania `Powiadomień` na stronie wykop.pl/powiadomienia
 ***
 Funkcja `📱Powiadomienia: @ ✉ # podsumowanie`     ❎  
 
+![powiadomienia podsumowanie](https://user-images.githubusercontent.com/123825950/216750943-9c1971af-8875-4f1a-94f4-52f356784fa3.gif)
+
+
 Na telefonie brakuje ikonek z powiadomieniami, które są na komputerze i niestety na telefonie wykop całkowicie usuwa je z kodu, nie da się więc ich tam "przesunąć" z powrotem. 
 
 Dodajemy ikonkę, która w zależności od tego jakie mamy nowe powiadomienia (wiadomości, wołanie i z #tagów) wyświetla trzy, dwie lub jedną ikonkę symbolizujące rodzaj aktywnych powiadomień:
