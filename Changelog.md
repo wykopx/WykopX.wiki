@@ -1,4 +1,7 @@
 # [2.5.5]
+
+Uwaga, do poprawnego działania zaktualizować należy również [skrypt Wykop XS](https://greasyfork.org/en/scripts/458860-wykop-dla-wykop-pl)
+
 Na telefonie belka mobilna (na dole):
 - nowy przycisk `Mój Wykop`
 - nowy przycisk `Wiadomości`
