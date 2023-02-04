@@ -11,14 +11,13 @@ Kilka z pomysłów znajdziesz poniżej:
 
 - Zminimalizowanie już przeczytanych powiadomień w okienku powiadomień z tagów
 
-- na smartfonie: dodatkowa ikonka pokazująca czy mamy powiadomienie z wiadomości, z wołania czy z tagu  (pomysł @janushek **[🔗](https://wykop.pl/wpis/70230647/fajnie-ze-powiadomienia-z-tagow-wrocily-no-ale-nie)**)
+
 
 - usunięcie wszystkich białych podpisów z nazwami użytkowinków pod obrazkami
 
 - po podaniu w Stylusie swojego nicka, będzie on podświetlany i wyróżniany we wpisie/komentarzu w którym jesteś wołany
 ![image](https://user-images.githubusercontent.com/123825950/216235453-0230691a-5586-4824-898c-8c849420f53b.png)
 
-- Ukrycie dolnego menu nawigacyjnego podczas pisania (np.. Komentarza, wpisu na mirko) (pomysł @choosewisely**[🔗](https://wykop.pl/wpis/70208561/sluchajcie-geniusze-od-projektowania-aplikacji-mob)**)
 
 - Dla niezalogowanych / bez konta
 - ukrywanie wpisów 18+ których i tak nie da sie obejrzeć:  
@@ -34,9 +33,12 @@ www.wykop.pl/tag/wykopwnowymstylu lub zgłoś go jako Issue tytułując go jako
 
 
 
+ZREALIZOWANE Z TEJ LiSTY ([więcej w Changelogu](https://github.com/wykopx/WykopX/wiki/Changelog))
+
+- Ukrycie dolnego menu nawigacyjnego podczas pisania (np.. Komentarza, wpisu na mirko) (pomysł @choosewisely**[🔗](https://wykop.pl/wpis/70208561/sluchajcie-geniusze-od-projektowania-aplikacji-mob)**)
 
 
-
+- na smartfonie: dodatkowa ikonka pokazująca czy mamy powiadomienie z wiadomości, z wołania czy z tagu  (pomysł @janushek **[🔗](https://wykop.pl/wpis/70230647/fajnie-ze-powiadomienia-z-tagow-wrocily-no-ale-nie)**)
 
 
 
