@@ -1,5 +1,5 @@
 # [2.5.5]
-Automatyczne ukrywanie znalezisk rumuna na stronie Wykopaliska
+Automatyczne ukrywanie znalezisk rumuna na stronie Wykopaliska [update g.7 rano] xD
 
 `💻Powiadomienia: położenie ikonek` > `Po prawej stronie`  
 
