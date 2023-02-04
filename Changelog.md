@@ -5,6 +5,8 @@ Na telefonie belka mobilna (na dole):
 - sama ikonka - brak opisu słownego "Główna", "Wykopalisko", "Mikroblog"
 - zmieniona kolorystyka
 
+![ezgif-1-1f62bf8416](https://user-images.githubusercontent.com/123825950/216776532-60c535c8-3270-4107-979e-ad6adb5327c0.gif)
+
 
 Automatyczne ukrywanie znalezisk rumuna na stronie Wykopaliska [update g.7 rano] xD
 
