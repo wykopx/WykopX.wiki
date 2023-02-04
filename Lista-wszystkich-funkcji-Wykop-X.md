@@ -1,5 +1,13 @@
 ## Ostatnio dodane funkcje
-  
+
+* ⭐💻❎📱Belka: Mikroblog koło avatara`
+
+* ⭐💻📱Mirko: opisy "via Wykop"­, "via Android"`
+   - Kolor zielony (domyślny)
+   - Kolor szary
+   - Prawie niewidoczne
+   - Pokaż po najechaniu na komentarz
+   - Nie pokazuj
   
 * ⭐💻📱Ukryj podpisy pod obrazkami   
 * ⭐📱Powiadomi­enia: @ ✉ # podsumowan­ie   ❎
