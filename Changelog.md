@@ -1,5 +1,5 @@
 # [2.5.5]
-
+Automatyczne ukrywanie znalezisk rumuna na stronie Wykopaliska
 
 `💻Powiadomienia: położenie ikonek` > `Po prawej stronie`  
 
