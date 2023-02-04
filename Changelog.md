@@ -1,3 +1,9 @@
+# [2.5.5]
+`💻Powiadomienia: położenie ikonek` > `Po prawej stronie`  
+
+`⭐💻❎📱Belka: Mikroblog koło avatara`
+
+
 # [2.5.0]
 Funkcja `📱Powiadomienia: @ ✉ # podsumowanie`     ❎  
 Funkcja `📱Powiadomienia: MW (Mój Wykop) koło avatara`     ❎  
