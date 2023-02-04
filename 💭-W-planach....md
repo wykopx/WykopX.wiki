@@ -20,9 +20,16 @@ Kilka z pomysłów znajdziesz poniżej:
 
 - Ukrycie dolnego menu nawigacyjnego podczas pisania (np.. Komentarza, wpisu na mirko) (pomysł @choosewisely**[🔗](https://wykop.pl/wpis/70208561/sluchajcie-geniusze-od-projektowania-aplikacji-mob)**)
 
+- Dla niezalogowanych / bez konta
+- ukrywanie wpisów 18+ których i tak nie da sie obejrzeć:  
+
+![image](https://user-images.githubusercontent.com/123825950/216746232-c102584a-50c5-4b42-8c54-75a40f50f0a1.png)
+
+
 
 Jeśli chcesz zaproponować jakiś pomysł, który według Ciebie usprawni korzystanie z Wykopu lub naprawi jego działanie, napisz na
-www.wykop.pl/tag/wykopwnowymstylu
+www.wykop.pl/tag/wykopwnowymstylu lub zgłoś go jako Issue tytułując go jako   
+`[Request] Tytuł lub nazwa funkcji / pomysłu `
 
 
 
