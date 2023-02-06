@@ -9,7 +9,7 @@ Nie trzeba nic ustawiać, no może oprócz upewnienia się, że jest automatyczn
 
 
 Uwaga.
-Do 6 lutego używana była nazwa Wykop ❎ i możliwe, że masz ten skrypt zainstalowany już u siebie.
+Do 6 lutego używana była nazwa `Wykop ❎` i możliwe, że masz ten skrypt zainstalowany już u siebie.
 
 Ikonka emoji ❎ wyświetlana jest przy opcjach, które **wymagają do poprawnego działania** skryptu _Wykop XS_.
 Opcje bez tej ikonki (80% opcji jej nie ma) nie wymagają tego skryptu, jednak jest on nadal zalecany do zainstalowania.
@@ -38,8 +38,14 @@ Dwa z najbardziej znanych i popularnych to
 
 Zainstaluj jeden z nich.  
 Oba dostępne na wszystkie przeglądarki internetowe na komputerach, a także na Androidzie.  
-  
+ 
 Po zainstalowaniu rozszerzenia Tampermonkey (lub Violentmonkey, obojętnie) dodaj skrypt **Wykop XS**:  
+
+
+UWAGA! Jeśli masz już zainstalowaną wersję "Wykop ❎" w wersji 2.5.5 lub wcześniejszej - zaktualizuj ją ręcznie. Możliwe, że Tampermonkey nie zaktualizuje tego dodatku. Pomimo, że jest to ten sam skrypt, dostepny pod tym samym adresem - Możliwe jest, że trzeba będzie usunąć `Wykop ❎` i wtedy zainstalować raz jeszcze **Wykop XS**.
+
+## Jak zainstalowaćWykop XS
+
 1. Wejdź na [Wykop XS na greasyfork.org](https://greasyfork.org/pl/scripts/458860-wykop-dla-wykop-pl) 
 https://greasyfork.org/pl/scripts/458860-wykop-dla-wykop-pl
 
@@ -70,7 +76,6 @@ albo
 ![image](https://user-images.githubusercontent.com/123825950/216910686-623901c5-53a2-4f58-a648-261bfbb70bd1.png)
 
 
-Uwaga, jeśli masz zainstalowaną wersję "Wykop ❎" w wersji 2.5.5 lub wcześniejszej - być może Tampermonkey nie zaktualizuje jej automatycznie. 
-Pomimo, że jest to ten sam skrypt, dostepny pod tym samym adresem - Możliwe jest, że trzeba będzie go usunąć i wtedy zainstalować raz jeszcze.
+
 
  
