@@ -77,11 +77,10 @@ albo
 ![image](https://user-images.githubusercontent.com/123825950/216914523-5d367850-89b2-445b-b92d-eb8bb99b539a.png)
 
 
-4. 
+4. Wybieramy Wykop XS znajdujący się na liście
 ![image](https://user-images.githubusercontent.com/123825950/216914469-465823da-3bd6-42b4-a271-e983bf2be52f.png)
 
-5. Wybieramy Wykop XS znajdujący się na liście
-
+![image](https://user-images.githubusercontent.com/123825950/216914929-6cad5d84-5c6b-4f61-be17-a6f092aac8ff.png)
 
 
 
