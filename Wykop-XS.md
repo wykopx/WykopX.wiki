@@ -1,20 +1,26 @@
-Wykop XS to prosty i mały skrypt, który wspomaga działanie głównego i rozbudowanego dodatku Wykop X.
+## Czym jest Wykop XS
 
-Wykop XS umożliwia włączenie dodatkowych kilkunastu funkcji, który nie da się dodać do wykopu za pomocą samych stylów CSS (czyli dodatku Wykop X).
+**Wykop XS** to prosty i mały skrypt, który wspomaga działanie głównego i rozbudowanego dodatku _Wykop X_.
 
-Wykop XS nie potrzebuje żadnej konfiguracji. Wystarczy go dodać. Nie trzeba nic ustawiać, no może oprócz upewnienia się, że jest automatycznie aktualizowany minimum raz dziennie. 
+**Wykop XS** umożliwia włączenie dodatkowych kilkunastu funkcji, który nie da się dodać do wykopu za pomocą samych stylów CSS (czyli dodatku głónego _Wykop X_).
+
+**Wykop XS** nie potrzebuje żadnej konfiguracji. Wystarczy go dodać.  
+Nie trzeba nic ustawiać, no może oprócz upewnienia się, że jest automatycznie aktualizowany minimum raz dziennie. 
 
 
 Uwaga.
 Do 6 lutego używana była nazwa Wykop ❎ i możliwe, że masz ten skrypt zainstalowany już u siebie.
 
-Od teraz ikonka emoji ❎ będzie wyświetlana przy opcjach, które **wymagają do poprawnego działania** skryptu Wykop XS.
-Opcje, które tej ikonki nie mają (90% opcji jej nie ma) nie wymagają tego skryptu, jednak jest on zalecany.
+Ikonka emoji ❎ wyświetlana jest przy opcjach, które **wymagają do poprawnego działania** skryptu _Wykop XS_.
+Opcje bez tej ikonki (80% opcji jej nie ma) nie wymagają tego skryptu, jednak jest on nadal zalecany do zainstalowania.
 
 
+## Instalacja Wykop XS
+  
 Aby zainstalować skrypt **Wykop XS** musisz mieć w przeglądarce rozszerzenie, które interpretuje takie skrypty i osadza je na stronie wykop.pl.
 
 Dwa z najbardziej znanych i popularnych to 
+
 - Tampermonkey 
 [Chrome](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=pl),   
 [Edge](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=pl),   
@@ -30,13 +36,38 @@ Dwa z najbardziej znanych i popularnych to
 [Opera](hhttps://chrome.google.com/webstore/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag?hl=pl),  
 [Firefox](https://addons.mozilla.org/en-US/firefox/addon/violentmonkey/)  
 
-
-
-
+Zainstaluj jeden z nich.  
 Oba dostępne na wszystkie przeglądarki internetowe na komputerach, a także na Androidzie.  
   
-Po zainstalowaniu rozszerzenia Tampermonkey (lub Violentmonkey, obojętnie) dodaj skrypt Wykop XS:  
-1. Wejdź na https://greasyfork.org/en/scripts/458860-wykop-dla-wykop-pl  
+Po zainstalowaniu rozszerzenia Tampermonkey (lub Violentmonkey, obojętnie) dodaj skrypt **Wykop XS**:  
+1. Wejdź na [Wykop XS na greasyfork.org](https://greasyfork.org/pl/scripts/458860-wykop-dla-wykop-pl) 
+https://greasyfork.org/pl/scripts/458860-wykop-dla-wykop-pl
+
+2. Kliknij na przycisk `Zainstaluj skrypt`
+
+3. Kliknij na `Install` w Tampermonkey:
+
+![image](https://user-images.githubusercontent.com/123825950/216910790-6f3e3770-6ad5-4a25-8472-f20fbc59b541.png)
+
+Gotowe :)
+
+
+## Ustawienie automatycznych aktualizacji Tampermonkey
+1. Jeśli ikonki Tampermonkey nie ma w pasku, kliknij znaczek otwierając menu z wszystkimi dodatkami
+![image](https://user-images.githubusercontent.com/123825950/216911620-ef7696bb-117f-48d0-a8bc-634b9233e70e.png)
+
+albo
+
+![image](https://user-images.githubusercontent.com/123825950/216911775-873c2b77-8eae-4185-b885-748282eafe2f.png)
+
+
+
+2. Znajdź ikonkę Tampermonkey i kliknij ją. Wyświetli się menu kontekstowe.
+
+
+
+
+![image](https://user-images.githubusercontent.com/123825950/216910686-623901c5-53a2-4f58-a648-261bfbb70bd1.png)
 
 
 Uwaga, jeśli masz zainstalowaną wersję "Wykop ❎" w wersji 2.5.5 lub wcześniejszej - być może Tampermonkey nie zaktualizuje jej automatycznie. 
