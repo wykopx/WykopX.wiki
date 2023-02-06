@@ -87,3 +87,10 @@ albo
 6. Zaznaczamy pole wyboru przy
  
 ![image](https://user-images.githubusercontent.com/123825950/216915384-4f4c875a-15a6-4950-b554-6821ded309d3.png)
+
+7. W ustawieniach głównych Tampermonkey - kolejny przycisk `Settings`, tym razem z prawej strony
+
+![image](https://user-images.githubusercontent.com/123825950/216916285-d89ee3db-e19b-4c91-a6fe-138e9b6e903e.png)
+
+
+8. W sekcji `Userscript Update` znajdujemy opcję `Check Interval` i wybieramy z listy dowolną wartość przedziału czasu między automatycznymi aktualizacjami np. `Every 6 Hours`. 
