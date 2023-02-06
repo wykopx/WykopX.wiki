@@ -1,3 +1,15 @@
+# [2.5.6]
+
+Funkcja `💻📱Edytor: pokazuj liczbę obserwując­ych tagi ❎`
+
+Od teraz nie tylko w edytorze, ale także w wyszukiwarce po wpisaniu #tagu pojawi się liczba obserwujących tagi osób  
+
+![image](https://user-images.githubusercontent.com/123825950/216903016-e401cb53-668a-469b-92c0-5895359e1487.png)  
+
+![image](https://user-images.githubusercontent.com/123825950/216903849-7972e90d-5133-480a-a967-509598853671.png)  
+
+
+
 # [2.5.5]
 
 Uwaga, do poprawnego działania zaktualizować należy również [skrypt Wykop XS](https://greasyfork.org/en/scripts/458860-wykop-dla-wykop-pl)
