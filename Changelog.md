@@ -1,3 +1,18 @@
+# [2.6.0]  
+
+Informacje o przyszłych nowych aktualizacjach skryptu Wykop XS  
+
+![image](https://user-images.githubusercontent.com/123825950/217108146-00330117-ab1a-4c83-80eb-b2691df4cdda.png)  
+
+Jeśli nie jest zainstalowany Wykop X pojawi się delikatne przypomnienie o instalacji:  
+
+![image](https://user-images.githubusercontent.com/123825950/217108281-1630ce3f-5185-4d1d-9763-ac356b1ae2a1.png)  
+
+Jeśli nie jest zainstalowany skrypt Wykop XS pojawi się delikatne przypomnienie o instalacji:  
+
+![image](https://user-images.githubusercontent.com/123825950/217108348-49f99c0d-7d69-4866-8347-217c2ee024ed.png)
+
+
 # [2.5.7]
 
 Funkcja `💻📱Edytor: pokazuj liczbę obserwując­ych tagi ❎`
