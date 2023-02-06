@@ -21,7 +21,7 @@ Aby zainstalować skrypt **Wykop XS** musisz mieć w przeglądarce rozszerzenie,
 
 Dwa z najbardziej znanych i popularnych to 
 
-- Tampermonkey 
+- Tampermonkey  b 
 [Chrome](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=pl),   
 [Edge](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=pl),   
 [Opera](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=pl),  
@@ -30,10 +30,10 @@ Dwa z najbardziej znanych i popularnych to
 [Opera](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=pl)  
 
 
-- Violentmonkey
+- Violentmonkey   
 [Chrome](https://chrome.google.com/webstore/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag?hl=pl),   
-[Edge](hhttps://chrome.google.com/webstore/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag?hl=pl),   
-[Opera](hhttps://chrome.google.com/webstore/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag?hl=pl),  
+[Edge](hhttps://chrome.google.com/webstore/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag?hl=pl&edge),   
+[Opera](hhttps://chrome.google.com/webstore/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag?hl=pl&opera),  
 [Firefox](https://addons.mozilla.org/en-US/firefox/addon/violentmonkey/)  
 
 Zainstaluj jeden z nich.  
