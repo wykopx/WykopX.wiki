@@ -15,13 +15,13 @@ Ikonka emoji ❎ wyświetlana jest przy opcjach, które **wymagają do poprawneg
 Opcje bez tej ikonki (80% opcji jej nie ma) nie wymagają tego skryptu, jednak jest on nadal zalecany do zainstalowania.
 
 
-## Instalacja Wykop XS
+## Jak zainstalować Wykop XS
   
 Aby zainstalować skrypt **Wykop XS** musisz mieć w przeglądarce rozszerzenie, które interpretuje takie skrypty i osadza je na stronie wykop.pl.
 
 Dwa z najbardziej znanych i popularnych to 
 
-- Tampermonkey  b 
+- Tampermonkey
 [Chrome](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=pl),   
 [Edge](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=pl),   
 [Opera](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=pl),  
@@ -30,10 +30,10 @@ Dwa z najbardziej znanych i popularnych to
 [Opera](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=pl)  
 
 
-- Violentmonkey   
+- Violentmonkey  
 [Chrome](https://chrome.google.com/webstore/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag?hl=pl),   
-[Edge](hhttps://chrome.google.com/webstore/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag?hl=pl&edge),   
-[Opera](hhttps://chrome.google.com/webstore/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag?hl=pl&opera),  
+[Edge](https://chrome.google.com/webstore/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag?hl=pl&edge),   
+[Opera](https://chrome.google.com/webstore/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag?hl=pl&opera),  
 [Firefox](https://addons.mozilla.org/en-US/firefox/addon/violentmonkey/)  
 
 Zainstaluj jeden z nich.  
@@ -44,7 +44,7 @@ Po zainstalowaniu rozszerzenia Tampermonkey (lub Violentmonkey, obojętnie) doda
 
 UWAGA! Jeśli masz już zainstalowaną wersję "Wykop ❎" w wersji 2.5.5 lub wcześniejszej - zaktualizuj ją ręcznie. Możliwe, że Tampermonkey nie zaktualizuje tego dodatku. Pomimo, że jest to ten sam skrypt, dostepny pod tym samym adresem - Możliwe jest, że trzeba będzie usunąć `Wykop ❎` i wtedy zainstalować raz jeszcze **Wykop XS**.
 
-## Jak zainstalowaćWykop XS
+## Dodawanie Wykop XS
 
 1. Wejdź na [Wykop XS na greasyfork.org](https://greasyfork.org/pl/scripts/458860-wykop-dla-wykop-pl) 
 https://greasyfork.org/pl/scripts/458860-wykop-dla-wykop-pl
@@ -56,12 +56,12 @@ https://greasyfork.org/pl/scripts/458860-wykop-dla-wykop-pl
 
 3. Kliknij na `Install` w Tampermonkey:
 
-![image](https://user-images.githubusercontent.com/123825950/216910790-6f3e3770-6ad5-4a25-8472-f20fbc59b541.png)
+![image](https://user-images.githubusercontent.com/123825950/216913429-afc9006f-5c03-474e-801b-96145aec61bd.png)
 
 Gotowe :)
 
 
-## Ustawienie automatycznych aktualizacji Tampermonkey
+## Włącz utomatyczne aktualizacje skryptu w Tampermonkey
 1. Jeśli ikonki Tampermonkey nie ma w pasku, kliknij znaczek otwierając menu z wszystkimi dodatkami
 ![image](https://user-images.githubusercontent.com/123825950/216911620-ef7696bb-117f-48d0-a8bc-634b9233e70e.png)
 
@@ -73,7 +73,14 @@ albo
 
 2. Znajdź ikonkę Tampermonkey i kliknij ją. Wyświetli się menu kontekstowe.
 
+3. Wybierz `Dashboard`
+![image](https://user-images.githubusercontent.com/123825950/216914523-5d367850-89b2-445b-b92d-eb8bb99b539a.png)
 
+
+4. 
+![image](https://user-images.githubusercontent.com/123825950/216914469-465823da-3bd6-42b4-a271-e983bf2be52f.png)
+
+5. Wybieramy Wykop XS znajdujący się na liście
 
 
 
