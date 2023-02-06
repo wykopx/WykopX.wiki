@@ -1,4 +1,4 @@
-# [2.5.6]
+# [2.5.7]
 
 Funkcja `💻📱Edytor: pokazuj liczbę obserwując­ych tagi ❎`
 
