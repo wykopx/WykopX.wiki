@@ -78,12 +78,12 @@ albo
 
 
 4. Wybieramy Wykop XS znajdujący się na liście
-![image](https://user-images.githubusercontent.com/123825950/216914469-465823da-3bd6-42b4-a271-e983bf2be52f.png)
 
 ![image](https://user-images.githubusercontent.com/123825950/216914929-6cad5d84-5c6b-4f61-be17-a6f092aac8ff.png)
 
 
+5. Przchodzimy na zakładkę "Settings"
 
-
-
+6. Zaznaczamy pole wyboru przy
  
+![image](https://user-images.githubusercontent.com/123825950/216915384-4f4c875a-15a6-4950-b554-6821ded309d3.png)
