@@ -94,3 +94,12 @@ albo
 
 
 8. W sekcji `Userscript Update` znajdujemy opcję `Check Interval` i wybieramy z listy dowolną wartość przedziału czasu między automatycznymi aktualizacjami np. `Every 6 Hours`. 
+
+
+
+***
+
+Ta strona dostępna jest pod skróconym URL: https://bit.ly/wykopxs
+
+***
+
