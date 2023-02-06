@@ -463,8 +463,8 @@ Powiadomienia nieprzeczytane (powyżej 5.) są nadal, ale trzeba i tak wejść n
 
 
 
-# [Wykop ❎ 1.3.0]  
-- `❎Edytor odpowiedzi: pokazuj liczbę obserwujących tagi`
+# [Wykop XS 1.3.0]  
+- `❎ Edytor odpowiedzi: pokazuj liczbę obserwujących tagi`
 
 Podczas pisania komentarza po wpisaniu # i początku nazwy pojawia się lista podpowiedzi tagów wraz z liczbą obserwujących dany tag użytkowników wraz z graficzną reprezentacją
 - na czerwono - tag obserwowany przez < 100 osob
