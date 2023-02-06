@@ -1,11 +1,14 @@
 # [2.6.0]    
 Jeśli nie jest zainstalowany Wykop XS informacja podczas wpisywania tagu o możliwości wyświetlenia liczby obserwujących tag osób:  
 
+W wyszukiwarce:  
 ![image](https://user-images.githubusercontent.com/123825950/217108575-3a30e55a-967b-4467-a176-7230894a77d6.png)  
 
-
+Podczas edycji wpisu/komentarza:  
 ![image](https://user-images.githubusercontent.com/123825950/217108616-53ef922f-e5fc-4755-bae6-1801d9cb6614.png)  
 
+
+***
 
 
 Informacje o przyszłych nowych aktualizacjach skryptu Wykop XS  
