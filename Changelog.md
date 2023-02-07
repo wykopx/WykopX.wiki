@@ -1,7 +1,7 @@
 # [2.6.4]
 Uwaga, do poprawnego działania zaktualizować należy również [skrypt Wykop XS](https://greasyfork.org/en/scripts/458860-wykop-dla-wykop-pl)
 
-Funkcja `⭐❎💻Kategorie: pokaż przyciski Mirko`
+Funkcja `❎📱💻Kategorie: pokaż przyciski Mirko`
 
 Przy każdej kategorii pojawia się przycisk "Mikroblog" ![image](https://user-images.githubusercontent.com/123825950/217260612-c3760687-7284-48e5-ac29-702a0dace81c.png) . Kliknij go, aby przejść od razu do sekcji mikrobloga dla kategorii. Do tej pory po kliknięciu kategorii otwierała się strona znalezisk z danej kategorii i trzeba było kliknąć przycisk "Mikroblog" znajdujący się w belce (górnej lub dolnej). 
 Teraz wystarczy jedno wygodne kliknięcie nowego przycisku.
