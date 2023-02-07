@@ -1,4 +1,9 @@
 # [2.6.0]    
+Rumun znowu zaatakował, więc aktualizacja filtrów anty-rumun.  
+
+![image](https://user-images.githubusercontent.com/123825950/217127109-1f091b6d-9d48-40e1-a7fc-1a27736561de.png)
+
+***
 
 Poprawione wyświetlanie przycisków menu przeniesionych na dół:  
 ![image](https://user-images.githubusercontent.com/123825950/217119174-3193501b-cbd1-4a25-952a-b551d9512311.png)
