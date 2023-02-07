@@ -37,15 +37,7 @@
 
 * [📵Czarnolist­uj domenę (**x 10**)](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Czarne-listy#czarnolistowanie-znalezisk-z-domen-internetowych)  
 
-* ⭐💻📱Menu: przyciski na dole
 
-* ⭐💻📱Menu: ukryj nazwy przycisków
-
-* ⭐💻📱Menu: ukryj przycisk "Hity"
-
-* ⭐💻📱Menu: ukryj przycisk "Obserwowan­e"  
-
-* ⭐💻📱Menu: ukryj przycisk "Ulubione"
 
 * ⭐💻📱Edytor: pokazuj liczbę obserwując­ych tagi ❎  
 
@@ -140,6 +132,16 @@ Funkcje dotyczące powiadomień i ikonek powiadomień na górnej belce
 
 Funkcje dotyczące Menu bocznego po lewej stronie zawierającego Kategorie
 
+* 💻📱Menu: przyciski na dole
+
+* 💻📱Menu: ukryj nazwy przycisków
+
+* 💻📱Menu: ukryj przycisk "Hity"
+
+* 💻📱Menu: ukryj przycisk "Obserwowan­e"  
+
+* 💻📱Menu: ukryj przycisk "Ulubione"
+
 * 💻Menu po lewej  
      - Zawsze widoczne (domyślnie)  
      - Autoukrywanie menu  
@@ -161,6 +163,10 @@ Funkcje dotyczące Menu bocznego po lewej stronie zawierającego Kategorie
 * 💻📱Menu: ukryj "Gospodarkę­"  
 * 💻📱Menu: ukryj "Podróże"  
 * 💻📱Menu: ukryj przycisk "Utwórz kategorię"  
+
+
+
+
 
 ***
 ## Główna (znaleziska)
