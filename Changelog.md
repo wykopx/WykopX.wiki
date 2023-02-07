@@ -1,3 +1,18 @@
+# [2.6.4]
+Uwaga, do poprawnego działania zaktualizować należy również [skrypt Wykop XS](https://greasyfork.org/en/scripts/458860-wykop-dla-wykop-pl)
+
+[FIX z wersji 2.5.6]
+Na telefonie belka mobilna (na dole):
+- nowy przycisk `Mój Wykop`
+- nowy przycisk `Wiadomości`
+- sama ikonka - brak opisu słownego "Główna", "Wykopalisko", "Mikroblog"
+- zmieniona kolorystyka
+
+![ezgif-1-1f62bf8416](https://user-images.githubusercontent.com/123825950/216776532-60c535c8-3270-4107-979e-ad6adb5327c0.gif)
+
+
+***
+
 # [2.6.0]    
 Rumun znowu zaatakował, więc aktualizacja filtrów anty-rumun.  
 
@@ -60,6 +75,9 @@ Na telefonie belka mobilna (na dole):
 - zmieniona kolorystyka
 
 ![ezgif-1-1f62bf8416](https://user-images.githubusercontent.com/123825950/216776532-60c535c8-3270-4107-979e-ad6adb5327c0.gif)
+
+
+***
 
 
 Automatyczne ukrywanie znalezisk rumuna na stronie Wykopaliska [update g.7 rano] xD
