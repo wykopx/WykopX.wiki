@@ -1,4 +1,12 @@
 # [2.6.0]    
+
+Poprawione wyświetlanie przycisków menu przeniesionych na dół:  
+![image](https://user-images.githubusercontent.com/123825950/217119174-3193501b-cbd1-4a25-952a-b551d9512311.png)
+
+
+***
+
+
 Jeśli nie jest zainstalowany Wykop XS informacja podczas wpisywania tagu o możliwości wyświetlenia liczby obserwujących tag osób:  
 
 W wyszukiwarce:  
