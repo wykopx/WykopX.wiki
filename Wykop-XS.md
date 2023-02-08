@@ -56,59 +56,70 @@ UWAGA! Jeśli masz już zainstalowaną wersję "Wykop ❎" w wersji 2.5.5 lub wc
 1. Wejdź na stronę skryptu Wykop XS na [greasyfork.org](https://greasyfork.org/pl/scripts/458860-wykop-dla-wykop-pl) 
 https://greasyfork.org/pl/scripts/458860-wykop-dla-wykop-pl
 
-2. Kliknij na przycisk ![image](https://user-images.githubusercontent.com/123825950/217402986-4ca7a8e4-e07e-4910-9604-31aab4a33f98.png)  
+2. Kliknij na przycisk  
+![image](https://user-images.githubusercontent.com/123825950/217402986-4ca7a8e4-e07e-4910-9604-31aab4a33f98.png)  
 
 ![image](https://user-images.githubusercontent.com/123825950/217402891-f5f2b38c-5b86-4e63-9757-fc862e5a1307.png)
 
-3. Kliknij na `Install` w Tampermonkey:
+3. Kliknij na `Zainstaluj` w Tampermonkey:
 
-![image](https://user-images.githubusercontent.com/123825950/216913429-afc9006f-5c03-474e-801b-96145aec61bd.png)
+![image](https://user-images.githubusercontent.com/123825950/217635248-8482c9c1-acd1-4f20-a1c0-123355be428a.png)
 
+Albo zamiast kroków 1-3 po prostu wejdź na http://wykopxs.wykopx.pl  
+Pojawi się od razu to samo okno co w punkcie 3.   
+   
+  
+Gotowe :)   
+  
 
-Albo zamiast kroków 1-3 po prostu wejdź na http://wykopxs.wykopx.pl
-Pojawi się od razu to samo okno co w punkcie 3. 
+  
+***  
+  
 
-
-Gotowe :)
-
-
-***
 
 
 ## Włącz utomatyczne aktualizacje skryptu w Tampermonkey
-1. Jeśli ikonki Tampermonkey nie ma w pasku, kliknij znaczek otwierając menu z wszystkimi dodatkami
-![image](https://user-images.githubusercontent.com/123825950/216911620-ef7696bb-117f-48d0-a8bc-634b9233e70e.png)
+1. Jeśli ikonki Tampermonkey nie ma w pasku, kliknij otwórz menu z Rozszerzeniami/dodatkami w Twojej przeglądarce. 
 
-albo
+W menu rozszerzeń wybierz Tampermonkey:  
+  
+![image](https://user-images.githubusercontent.com/123825950/217636162-8e19910b-ccd2-4692-ba36-57436a535fcf.png)  
 
-![image](https://user-images.githubusercontent.com/123825950/216911775-873c2b77-8eae-4185-b885-748282eafe2f.png)
+2. Znajdź ikonkę Tampermonkey i kliknij ją. 
 
-
-
-2. Znajdź ikonkę Tampermonkey i kliknij ją. Wyświetli się menu kontekstowe.
-
-3. Wybierz `Dashboard`
-![image](https://user-images.githubusercontent.com/123825950/216914523-5d367850-89b2-445b-b92d-eb8bb99b539a.png)
+![image](https://user-images.githubusercontent.com/123825950/217636446-1feeb456-8b43-4dc7-9878-c01bb0552846.png)
 
 
-4. Wybieramy Wykop XS znajdujący się na liście
+3. Wyświetli się menu kontekstowe. Wybierz `Panel sterowania`  
 
-![image](https://user-images.githubusercontent.com/123825950/216914929-6cad5d84-5c6b-4f61-be17-a6f092aac8ff.png)
+![image](https://user-images.githubusercontent.com/123825950/217636672-d7fb029e-6485-4201-a551-9566a0ee3a1a.png)  
 
+4. Wybierz Wykop XS znajdujący się na liście
 
-5. Przchodzimy na zakładkę "Settings"
-
-6. Zaznaczamy pole wyboru przy
- 
-![image](https://user-images.githubusercontent.com/123825950/216915384-4f4c875a-15a6-4950-b554-6821ded309d3.png)
-
-7. W ustawieniach głównych Tampermonkey - kolejny przycisk `Settings`, tym razem z prawej strony
-
-![image](https://user-images.githubusercontent.com/123825950/216916285-d89ee3db-e19b-4c91-a6fe-138e9b6e903e.png)
+![image](https://user-images.githubusercontent.com/123825950/217636852-d29c572a-6ff0-47c3-b685-7f62a38e8a2f.png)  
 
 
-8. W sekcji `Userscript Update` znajdujemy opcję `Check Interval` i wybieramy z listy dowolną wartość przedziału czasu między automatycznymi aktualizacjami np. `Every 6 Hours`. 
+5. Przchodzimy na zakładkę "Ustawienia" po lewej stronie
 
+![image](https://user-images.githubusercontent.com/123825950/217637110-5380a37f-baf2-48f7-9545-f6e9677ce51d.png)  
+
+  
+6. Zaznaczamy pole wyboru przy `Sprawdzaj dostępność aktualizacji` i klikamy na przycisk `Zapisz`  
+   
+![image](https://user-images.githubusercontent.com/123825950/217637297-1feaab47-566d-4f20-bf99-13ab7ef1567b.png)  
+   
+  
+7. W ustawieniach głównych Tampermonkey - kolejny przycisk `Ustawienia`, tym razem z prawej strony  
+   
+![image](https://user-images.githubusercontent.com/123825950/217637440-e2ecdfa8-d857-49c9-9690-6434c9b9cf1a.png)  
+  
+  
+8. W sekcji `Aktualizacje skryptów` znajdujemy opcję `CZęśtość` i wybieramy z listy dowolną wartość przedziału czasu między automatycznymi aktualizacjami np. `Co 6 godzin`. 
+
+![image](https://user-images.githubusercontent.com/123825950/217637586-096eb273-3922-449d-85e8-aa69ce4c6340.png)
+
+
+Gotowe. Gdy pojawi się nowa wersja, skrypt Wykop XS będzie aktualizował się sam :)
 
 
 ***
