@@ -19,6 +19,11 @@ Widok na komputerze:
 Menu na telefonie:  
 ![image](https://user-images.githubusercontent.com/123825950/217423013-32efda08-9130-45c5-b610-8942fbd1a634.png)
 
+![image](https://user-images.githubusercontent.com/123825950/217542068-91f9af68-aac9-442e-ab46-7ef0d1df24d4.png)  
+
+![image](https://user-images.githubusercontent.com/123825950/217542129-1bce6904-3150-4f24-819c-f73cb7ce4e5e.png)  
+
+
 ***
 
 Poprawione działanie przycisku podsumowania powiadomień @ ✉ # wyświetlanego na telefonach.  
