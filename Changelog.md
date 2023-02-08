@@ -1,3 +1,10 @@
+# [2.6.6]
+Zamiana miejscami przycisków TAK i NIE w oknach dialogowych np. podczas usuwania wszystkich powiadomień. sugestia [Szary_Anon](https://wykop.pl/ludzie/Szary_Anon)https://wykop.pl/wpis/70335373/wykop]
+
+![image](https://user-images.githubusercontent.com/123825950/217606317-d653d65b-b79b-48c6-9ef3-a0c8acf6b14f.png)
+
+
+
 # [2.6.5]
 Uwaga, do poprawnego działania zaktualizować należy również [skrypt Wykop XS](https://greasyfork.org/en/scripts/458860-wykop-dla-wykop-pl)
 
