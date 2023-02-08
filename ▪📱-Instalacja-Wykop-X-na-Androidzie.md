@@ -30,13 +30,13 @@ _Wykorzystajmy to i zainstalujmy dwa rozszerzenia: **Tampermonkey** oraz **Stylu
 
 8. W oknie, które się pojawi kliknij `OK`
 
-### Zainstaluj **Wykop X** oraz **Wykop ❎**
+### Zainstaluj **Wykop X** oraz **Wykop XS**
 
 9. W przeglądarce Kiwi Browser otwórz stronę: www.bit.ly/wykopx3  
-> Zostaniesz przeniesiony na GreasyFork ze stroną skryptu **Wykop ❎**  
+> Zostaniesz przeniesiony na GreasyFork ze stroną skryptu **Wykop XS**  
   
 10. Kliknij na zielony przycisk `Install this script`  
-Otworzy się okienko rozszerzenia Tampermonkey, które chce dodać skrypt Wykop ❎  
+Otworzy się okienko rozszerzenia Tampermonkey, które chce dodać skrypt Wykop XS  
   
 11. Kliknij na `Zainstaluj`  
 
