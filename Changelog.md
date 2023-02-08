@@ -3,8 +3,8 @@
 Funkcja `📱💻Przyciski głównych akcji po lewej`
 
 
-Zamiana miejscami przycisków TAK i NIE w oknach dialogowych np. podczas usuwania wszystkich powiadomień.  
-Sugestia [@Szary_Anon](https://wykop.pl/wpis/70335373/wykop-czy-przy-odznaczaniu-wszystkich-powiadomien-)
+Ta opcja zmienia położenie głównego przycisku akcji (np. przycisków TAK i NIE w oknach dialogowych podczas usuwania wszystkich powiadomień).  
+Jest to sugestia [@Szary_Anon](https://wykop.pl/wpis/70335373/wykop-czy-przy-odznaczaniu-wszystkich-powiadomien-)
 
 
 ![image](https://user-images.githubusercontent.com/123825950/217621298-fb9584dc-57c4-4c89-9c43-84f155557eab.png)  
@@ -12,7 +12,7 @@ Sugestia [@Szary_Anon](https://wykop.pl/wpis/70335373/wykop-czy-przy-odznaczaniu
 
 ![image](https://user-images.githubusercontent.com/123825950/217621081-e1dcf53c-6d20-44fa-baa5-6536de23bd15.png)  
 
-W edytorze przycisk "Wyślij" po lewej stronie:  
+W edytorze przycisk "Wyślij" wyświetla się wtedy po lewej stronie:  
 
 ![image](https://user-images.githubusercontent.com/123825950/217620864-b06e4629-dfb7-4d21-a162-2c281697ea5b.png)
 
@@ -21,6 +21,13 @@ Przycisk "Wyczyść" pozostaje nadal po prawej stronie:
 ![image](https://user-images.githubusercontent.com/123825950/217621792-080310cd-edf7-46ed-9a84-2428f520564f.png)
 
 
+
+
+***
+
+Dodano czytelne komunikaty w konsoli deweloperskiej dla ciekawskich użytkowników  ( ͡° ͜ʖ ͡°)  `CTRL`+`SHIFT`+`J`
+
+![image](https://user-images.githubusercontent.com/123825950/217638997-77c257d5-b9a3-47ee-a605-6354e0bb3710.png)
 
 
 ***
