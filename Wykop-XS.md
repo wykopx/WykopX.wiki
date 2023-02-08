@@ -15,6 +15,8 @@ Opcje bez tej ikonki (80% opcji jej nie ma) nie wymagają tego skryptu, jednak j
 ![image](https://user-images.githubusercontent.com/123825950/217633598-2c0daeba-6b3b-4966-9d48-b54be3d42356.png)
 
   
+***
+
 ## Jak zainstalować Wykop XS
   
 Aby zainstalować skrypt **Wykop XS** musisz mieć w przeglądarce rozszerzenie, które interpretuje takie skrypty i osadza je na stronie wykop.pl.
@@ -68,6 +70,9 @@ Pojawi się od razu to samo okno co w punkcie 3.
 
 
 Gotowe :)
+
+
+***
 
 
 ## Włącz utomatyczne aktualizacje skryptu w Tampermonkey
