@@ -1,10 +1,11 @@
-# [2.6.4]
+# [2.6.5]
 Uwaga, do poprawnego działania zaktualizować należy również [skrypt Wykop XS](https://greasyfork.org/en/scripts/458860-wykop-dla-wykop-pl)
 
 W menu profilu (po kliknięciu obrazka profilowego)  pojawia się informacja o liczbie nowych powiadomień:  
 
 ![image](https://user-images.githubusercontent.com/123825950/217417817-3ad59e51-f030-4e96-b03a-90ff8f9f890a.png)
 
+# [2.6.4]  
 
 Funkcja `❎📱💻Kategorie: pokaż przyciski Mirko`
 
