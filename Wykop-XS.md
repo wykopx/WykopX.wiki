@@ -12,6 +12,8 @@ _Uwaga. Do 6 lutego używana była nazwa `Wykop ❎` i możliwe, że masz ten sk
 Ikonka emoji ❎ wyświetlana jest przy opcjach, które **wymagają do poprawnego działania** skryptu _Wykop XS_.
 Opcje bez tej ikonki (80% opcji jej nie ma) nie wymagają tego skryptu, jednak jest on nadal zalecany do zainstalowania.
 
+![image](https://user-images.githubusercontent.com/123825950/217633429-24e0bcec-b367-470f-89ec-ddd6e61145d6.png)
+
 
 ## Jak zainstalować Wykop XS
   
