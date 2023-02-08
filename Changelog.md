@@ -29,8 +29,7 @@ Funkcja `❎📱Belka mobilna: Dodaj przycisk 👤`
 
 Na belce mobilnej pojawi się przycisk przenoszący na profil użytkownika.   
 
-![image](https://user-images.githubusercontent.com/123825950/217433353-0f776511-f847-48ca-b394-e90d3831027c.png)  
-
+![image](https://user-images.githubusercontent.com/123825950/217622067-8eb95a0f-7093-47b2-a65a-226c78448523.png)
 
 ***
 
