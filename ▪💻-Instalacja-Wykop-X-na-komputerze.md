@@ -8,13 +8,13 @@
 [[Kiwi Browser (Android)](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)],
 
 
-### **Krok 2.** Zainstaluj skrypt Wykop ❎:
+### **Krok 2.** Zainstaluj skrypt Wykop XS:
 
-[Wykop ❎ na greasyfork.org](https://greasyfork.org/pl/scripts/458860-wykop-dla-wykop-pl)   
+[Wykop XS na greasyfork.org](https://greasyfork.org/pl/scripts/458860-wykop-dla-wykop-pl): https://greasyfork.org/pl/scripts/458860-Wykop-XS  
 
 ![image](https://user-images.githubusercontent.com/123825950/216179880-cc92411c-784e-4dd5-a5e7-27636a985c14.png)
 
-Kliknij przycisk `Zainstaluj skrypt` i potwierdź instalację w Tampermankey
+Kliknij przycisk `Zainstaluj skrypt` i potwierdź instalację w Tampermonkey
   
 
 ***
