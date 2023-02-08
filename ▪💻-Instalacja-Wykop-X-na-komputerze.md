@@ -12,7 +12,7 @@
 
 [Wykop XS na greasyfork.org](https://greasyfork.org/pl/scripts/458860-wykop-dla-wykop-pl): https://greasyfork.org/pl/scripts/458860-Wykop-XS  
 
-![image](https://user-images.githubusercontent.com/123825950/216179880-cc92411c-784e-4dd5-a5e7-27636a985c14.png)
+![image](https://user-images.githubusercontent.com/123825950/217402891-f5f2b38c-5b86-4e63-9757-fc862e5a1307.png)
 
 Kliknij przycisk `Zainstaluj skrypt` i potwierdź instalację w Tampermonkey
   
