@@ -2,13 +2,24 @@
 Zamiana miejscami przycisków TAK i NIE w oknach dialogowych np. podczas usuwania wszystkich powiadomień.  
 Sugestia [@Szary_Anon](https://wykop.pl/wpis/70335373/wykop-czy-przy-odznaczaniu-wszystkich-powiadomien-)
 
-![image](https://user-images.githubusercontent.com/123825950/217606317-d653d65b-b79b-48c6-9ef3-a0c8acf6b14f.png)
 
+![image](https://user-images.githubusercontent.com/123825950/217621298-fb9584dc-57c4-4c89-9c43-84f155557eab.png)  
+  
 
-![image](https://user-images.githubusercontent.com/123825950/217621081-e1dcf53c-6d20-44fa-baa5-6536de23bd15.png)
+![image](https://user-images.githubusercontent.com/123825950/217621081-e1dcf53c-6d20-44fa-baa5-6536de23bd15.png)  
 
-W edytorze przycisk "Wyślij" po lewej stronie:
+W edytorze przycisk "Wyślij" po lewej stronie:  
+
 ![image](https://user-images.githubusercontent.com/123825950/217620864-b06e4629-dfb7-4d21-a162-2c281697ea5b.png)
+
+Przycisk "Wyczyść" pozostaje nadal po prawej stronie:  
+
+![image](https://user-images.githubusercontent.com/123825950/217621792-080310cd-edf7-46ed-9a84-2428f520564f.png)
+
+
+
+
+***
 
 
 # [2.6.5]
