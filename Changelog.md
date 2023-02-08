@@ -3,7 +3,11 @@ Uwaga, do poprawnego działania zaktualizować należy również [skrypt Wykop X
 
 W menu profilu (po kliknięciu obrazka profilowego)  pojawia się informacja o liczbie nowych powiadomień:  
 
+Widok na komputerze:  
 ![image](https://user-images.githubusercontent.com/123825950/217417817-3ad59e51-f030-4e96-b03a-90ff8f9f890a.png)
+
+Menu na telefonie:  
+![image](https://user-images.githubusercontent.com/123825950/217423013-32efda08-9130-45c5-b610-8942fbd1a634.png)
 
 
 ***
