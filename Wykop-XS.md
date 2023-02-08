@@ -21,7 +21,7 @@ Aby zainstalować skrypt **Wykop XS** musisz mieć w przeglądarce rozszerzenie,
 
 Dwa z najbardziej znanych i popularnych to 
 
-- Tampermonkey
+- Tampermonkey  
 [Chrome](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=pl),   
 [Edge](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=pl),   
 [Opera](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=pl),  
@@ -46,7 +46,7 @@ UWAGA! Jeśli masz już zainstalowaną wersję "Wykop ❎" w wersji 2.5.5 lub wc
 
 ## Dodawanie Wykop XS
 
-1. Wejdź na [Wykop XS na greasyfork.org](https://greasyfork.org/pl/scripts/458860-wykop-dla-wykop-pl) 
+1. Wejdź na stronę skryptu Wykop XS na [greasyfork.org](https://greasyfork.org/pl/scripts/458860-wykop-dla-wykop-pl) 
 https://greasyfork.org/pl/scripts/458860-wykop-dla-wykop-pl
 
 2. Kliknij na przycisk ![image](https://user-images.githubusercontent.com/123825950/217402986-4ca7a8e4-e07e-4910-9604-31aab4a33f98.png)  
@@ -56,6 +56,11 @@ https://greasyfork.org/pl/scripts/458860-wykop-dla-wykop-pl
 3. Kliknij na `Install` w Tampermonkey:
 
 ![image](https://user-images.githubusercontent.com/123825950/216913429-afc9006f-5c03-474e-801b-96145aec61bd.png)
+
+
+Albo zamiast kroków 1-3 po prostu wejdź na http://wykopxs.wykopx.pl
+Pojawi się od razu to samo okno co w punkcie 3. 
+
 
 Gotowe :)
 
