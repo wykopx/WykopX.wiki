@@ -1,4 +1,8 @@
 # [2.6.6]
+
+Funkcja `📱💻Przycisk głównej akcji po lewej`
+
+
 Zamiana miejscami przycisków TAK i NIE w oknach dialogowych np. podczas usuwania wszystkich powiadomień.  
 Sugestia [@Szary_Anon](https://wykop.pl/wpis/70335373/wykop-czy-przy-odznaczaniu-wszystkich-powiadomien-)
 
