@@ -1,6 +1,6 @@
 # [2.6.6]
 
-Funkcja `📱💻Przycisk głównej akcji po lewej`
+Funkcja `📱💻Przyciski głównych akcji po lewej`
 
 
 Zamiana miejscami przycisków TAK i NIE w oknach dialogowych np. podczas usuwania wszystkich powiadomień.  
