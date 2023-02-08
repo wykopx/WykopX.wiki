@@ -3,7 +3,8 @@
 
 Funkcja `❎📱💻Automatycz­nie "pokaż całość" długich treści`
 
-Jeśli ta opcja jest włączona Wykop X będzie automatycznie rozwijał wszystkie długie komentarze, w których występuje przycisk `POKAŻ CAŁOŚĆ`  
+Jeśli ta opcja jest włączona Wykop X będzie automatycznie rozwijał wszystkie długie komentarze,   
+w których występuje przycisk `POKAŻ CAŁOŚĆ`  
 
 
 ![image](https://user-images.githubusercontent.com/123825950/217640236-03e6c357-b0b1-47e1-b7e7-83393383b974.png)  
