@@ -5,6 +5,11 @@ Sugestia [@Szary_Anon](https://wykop.pl/wpis/70335373/wykop-czy-przy-odznaczaniu
 ![image](https://user-images.githubusercontent.com/123825950/217606317-d653d65b-b79b-48c6-9ef3-a0c8acf6b14f.png)
 
 
+![image](https://user-images.githubusercontent.com/123825950/217621081-e1dcf53c-6d20-44fa-baa5-6536de23bd15.png)
+
+W edytorze przycisk "Wyślij" po lewej stronie:
+![image](https://user-images.githubusercontent.com/123825950/217620864-b06e4629-dfb7-4d21-a162-2c281697ea5b.png)
+
 
 # [2.6.5]
 Uwaga, do poprawnego działania zaktualizować należy również [skrypt Wykop XS](https://greasyfork.org/en/scripts/458860-wykop-dla-wykop-pl)
