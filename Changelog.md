@@ -10,6 +10,15 @@ Menu na telefonie:
 ![image](https://user-images.githubusercontent.com/123825950/217423013-32efda08-9130-45c5-b610-8942fbd1a634.png)
 
 
+
+Poprawione działanie przycisku  podsumowania powiadomień @ ✉ # wyświetlanego na telefonach.
+
+Do tej pory przycisk przekierowywyał zawsze na /powiadomienia/moje
+Teraz, jeśli nie będzie żadnych zawołań do komentarza, a jedynie powiadomienia o obserwowanych tagach ![image](https://user-images.githubusercontent.com/123825950/217423863-d810d159-3522-4b81-9fd6-bdba7817016e.png) - kliknięcie w przycisk przekieruje na stronę https://wykop.pl/powiadomienia/tagi
+
+![image](https://user-images.githubusercontent.com/123825950/217423321-d47a8b22-78ad-430b-9a7d-51089dfa7e96.png)
+
+
 ***
 
 # [2.6.4]  
