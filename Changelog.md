@@ -1,6 +1,16 @@
 # [2.6.5]
 Uwaga, do poprawnego działania zaktualizować należy również [skrypt Wykop XS](https://greasyfork.org/en/scripts/458860-wykop-dla-wykop-pl)
 
+Funkcja `❎📱Belka mobilna: Dodaj przycisk 👤`  
+
+Na belce mobilnej pojawi się przycisk przenoszący na profil użytkownika.   
+
+![image](https://user-images.githubusercontent.com/123825950/217433353-0f776511-f847-48ca-b394-e90d3831027c.png)  
+
+
+***
+
+
 W menu profilu (po kliknięciu obrazka profilowego)  pojawia się informacja o liczbie nowych powiadomień:  
 
 Widok na komputerze:  
@@ -9,7 +19,7 @@ Widok na komputerze:
 Menu na telefonie:  
 ![image](https://user-images.githubusercontent.com/123825950/217423013-32efda08-9130-45c5-b610-8942fbd1a634.png)
 
-
+***
 
 Poprawione działanie przycisku podsumowania powiadomień @ ✉ # wyświetlanego na telefonach.  
 
