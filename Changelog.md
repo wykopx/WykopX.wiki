@@ -1,5 +1,5 @@
 # [2.6.6]
-Zamiana miejscami przycisków TAK i NIE w oknach dialogowych np. podczas usuwania wszystkich powiadomień. sugestia [Szary_Anon](https://wykop.pl/ludzie/Szary_Anon)https://wykop.pl/wpis/70335373/wykop]
+Zamiana miejscami przycisków TAK i NIE w oknach dialogowych np. podczas usuwania wszystkich powiadomień. Sugestia [@Szary_Anon](https://wykop.pl/wpis/70335373/wykop-czy-przy-odznaczaniu-wszystkich-powiadomien-)
 
 ![image](https://user-images.githubusercontent.com/123825950/217606317-d653d65b-b79b-48c6-9ef3-a0c8acf6b14f.png)
 
