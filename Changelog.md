@@ -1,6 +1,11 @@
 # [2.6.4]
 Uwaga, do poprawnego działania zaktualizować należy również [skrypt Wykop XS](https://greasyfork.org/en/scripts/458860-wykop-dla-wykop-pl)
 
+W menu profilu (po kliknięciu obrazka profilowego)  pojawia się informacja o liczbie nowych powiadomień:  
+
+![image](https://user-images.githubusercontent.com/123825950/217417817-3ad59e51-f030-4e96-b03a-90ff8f9f890a.png)
+
+
 Funkcja `❎📱💻Kategorie: pokaż przyciski Mirko`
 
 Przy każdej kategorii pojawia się przycisk "Mikroblog" ![image](https://user-images.githubusercontent.com/123825950/217260612-c3760687-7284-48e5-ac29-702a0dace81c.png) . Kliknij go, aby przejść od razu do sekcji mikrobloga dla kategorii. Do tej pory po kliknięciu kategorii otwierała się strona znalezisk z danej kategorii i trzeba było kliknąć przycisk "Mikroblog" znajdujący się w belce (górnej lub dolnej). 
