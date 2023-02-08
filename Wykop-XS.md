@@ -51,8 +51,7 @@ https://greasyfork.org/pl/scripts/458860-wykop-dla-wykop-pl
 
 2. Kliknij na przycisk `Zainstaluj skrypt`
 
-![image](https://user-images.githubusercontent.com/123825950/216910686-623901c5-53a2-4f58-a648-261bfbb70bd1.png)  
-
+![image](https://user-images.githubusercontent.com/123825950/217402891-f5f2b38c-5b86-4e63-9757-fc862e5a1307.png)
 
 3. Kliknij na `Install` w Tampermonkey:
 
