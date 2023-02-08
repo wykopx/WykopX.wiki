@@ -49,7 +49,7 @@ UWAGA! Jeśli masz już zainstalowaną wersję "Wykop ❎" w wersji 2.5.5 lub wc
 1. Wejdź na [Wykop XS na greasyfork.org](https://greasyfork.org/pl/scripts/458860-wykop-dla-wykop-pl) 
 https://greasyfork.org/pl/scripts/458860-wykop-dla-wykop-pl
 
-2. Kliknij na przycisk `Zainstaluj skrypt`
+2. Kliknij na przycisk ![image](https://user-images.githubusercontent.com/123825950/217402986-4ca7a8e4-e07e-4910-9604-31aab4a33f98.png)  
 
 ![image](https://user-images.githubusercontent.com/123825950/217402891-f5f2b38c-5b86-4e63-9757-fc862e5a1307.png)
 
