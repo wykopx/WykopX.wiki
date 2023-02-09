@@ -23,7 +23,7 @@ _Wykorzystajmy to i zainstalujmy dwa rozszerzenia: **Tampermonkey** oraz **Stylu
 
 5. W oknie, które się pojawi kliknij `OK`
 
-6. W przeglądarce Kiwi Browser otwórz stronę: [www.bit.ly/wykopx2](www.bit.ly/wykopx2)
+6. W przeglądarce Kiwi Browser otwórz stronę: [www.bit.ly/wykopx2](http://bit.ly/wykopx2)
 > Zostaniesz przeniesiony do Chrome Web Store ze stroną rozszerzenia Stylus
 
 7. Kliknij na stronie przycisk `Dodaj do Chrome`
@@ -32,7 +32,7 @@ _Wykorzystajmy to i zainstalujmy dwa rozszerzenia: **Tampermonkey** oraz **Stylu
 
 ### Zainstaluj **Wykop X** oraz **Wykop XS**
 
-9. W przeglądarce Kiwi Browser otwórz stronę: www.bit.ly/wykopx3  
+9. W przeglądarce Kiwi Browser otwórz stronę: [www.bit.ly/wykopx3](http://bit.ly/wykopx3)
 > Zostaniesz przeniesiony na GreasyFork ze stroną skryptu **Wykop XS**  
   
 10. Kliknij na zielony przycisk `Install this script`  
@@ -40,7 +40,7 @@ Otworzy się okienko rozszerzenia Tampermonkey, które chce dodać skrypt Wykop 
   
 11. Kliknij na `Zainstaluj`  
 
-12. W przeglądarce Kiwi Browser otwórz stronę: www.bit.ly/wykopx4    
+12. W przeglądarce Kiwi Browser otwórz stronę: [www.bit.ly/wykopx4](http://bit.ly/wykopx4)  
 > Zostaniesz przeniesiony na UserStyles ze stroną styli **Wykop X**  
 
 13. Kliknij na niebieski przycisk `Install`  
