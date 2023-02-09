@@ -1,4 +1,12 @@
 # [2.6.6]
+💻📱 Ukryj menu akcji
+
+
+![image](https://user-images.githubusercontent.com/123825950/217906157-c8b84669-d04e-467f-9aed-cb5f9897083a.png)
+![image](https://user-images.githubusercontent.com/123825950/217906825-8909e669-1e4c-441e-81ee-94852f5f3e62.png)
+
+
+# [2.6.6]
 
 Funkcja `📱Edytor: ukryj dolną belkę podczas pisania`
 
