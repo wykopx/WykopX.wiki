@@ -16,7 +16,7 @@ https://play.google.com/store/apps/details?id=com.kiwibrowser.browser
 _Zainstalowaliśmy Kiwi Browser, ponieważ jest to jedyna przeglądarka, która bez problemu obsługuje rozszerzenia znane w przeglądarkach na komputerze._  
 _Wykorzystajmy to i zainstalujmy dwa rozszerzenia: **Tampermonkey** oraz **Stylus**_
 
-3. W przeglądarce Kiwi Browser otwórz stronę: [http://www.bit.ly/wykopx1](www.bit.ly/wykopx1)
+3. W przeglądarce Kiwi Browser otwórz stronę: [www.bit.ly/wykopx1](http://bit.ly/wykopx1)
 > Zostaniesz przeniesiony do Chrome Web Store ze stroną rozszerzenia Tampermonkey
 
 4. Kliknij na stronie przycisk `Dodaj do Chrome`
