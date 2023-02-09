@@ -7,10 +7,9 @@ Skonfigurujemy stronę Wykopu tak, że będzie działać jak zwyczajna aplikacja
 
 ### Zainstaluj przeglądarkę Kiwi Browser
 1. Wejdź do sklepu Google Play i wyszukaj przeglądarkę `Kiwi Browser`
-> Link do niej to: 
-https://play.google.com/store/apps/details?id=com.kiwibrowser.browser
+> Link do Kiwi Browser w przeglądarce Play: [wykopx.pl/kiwi](http://wykopx.pl/kiwi)
 
-2. `Zainstaluj` ją i `Otwórz`.
+2. Wybierz `Zainstaluj`, a następnie `Otwórz`.
 
 ### Zainstaluj niezbędne rozszerzenia przeglądarki
 _Zainstalowaliśmy Kiwi Browser, ponieważ jest to jedyna przeglądarka, która bez problemu obsługuje rozszerzenia znane w przeglądarkach na komputerze._  
