@@ -1,9 +1,33 @@
-# [2.6.6]
+# [2.6.7]  
+
+💻📱 Znalezisko­: Treści powiązane  
+  - Zawsze wyświetlaj (domyślnie)
+  - Wyświetlaj, ukryte jeśli brak powiązanych
+  - Zwinięte
+  - Zwinięte, ukryte jeśli brak
+  - Nie pokazuj
+
+Treści powiązane mogą być ukryte lub zwinięte.   
+Dodatkowa opcje ukrywania tylko jeśli powiązane są puste.  
+  
+![Ukryj menu akcji2](https://user-images.githubusercontent.com/123825950/217912751-57fb75d7-b42d-4fb3-8282-fdf66492a00d.gif)
+
+
+***
+
+
 💻📱 Ukryj menu akcji
 
+Od teraz menu akcji nie jest ukryte jeśli dotyczy własnego komentarza/wpisu/znaleziska lub powiązanego linka,
+ale ukrywane jest menu akcji przy treściach innych użytkowników.
 
 ![image](https://user-images.githubusercontent.com/123825950/217906157-c8b84669-d04e-467f-9aed-cb5f9897083a.png)
 ![image](https://user-images.githubusercontent.com/123825950/217906825-8909e669-1e4c-441e-81ee-94852f5f3e62.png)
+
+
+
+***
+
 
 
 # [2.6.6]
@@ -14,7 +38,9 @@ Kiedy na telefonie aktywujemy pole edytora podczas pisania komentarza i pojawia 
 jednocześnie znika dolna belka z przyciskami, żeby nie przeszkadzały. 
 
 Jest to sugestia od [choosewisely](https://wykop.pl/wpis/70208561/sluchajcie-geniusze-od-projektowania-aplikacji-mob)
-***
+
+
+***  
 
 Funkcja `❎📱💻Automatycz­nie "pokaż całość" długich treści`
 
