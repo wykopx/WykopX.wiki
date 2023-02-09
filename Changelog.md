@@ -1,5 +1,12 @@
 # [2.6.6]
 
+Funkcja `📱Edytor: ukryj dolną belkę podczas pisania`
+
+Kiedy na telefonie aktywujemy pole edytora podczas pisania komentarza i pojawia się klawiatura do pisania, 
+jednocześnie znika dolna belka z przyciskami, żeby nie przeszkadzały. 
+
+Jest to sugestia od [choosewisely](https://wykop.pl/wpis/70208561/sluchajcie-geniusze-od-projektowania-aplikacji-mob)
+***
 
 Funkcja `❎📱💻Automatycz­nie "pokaż całość" długich treści`
 
