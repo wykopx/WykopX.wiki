@@ -29,8 +29,9 @@ Inne funkcje:
 
 ## Konfiguracja
 
-**Wykop XS** nie potrzebuje żadnej konfiguracji. Wystarczy go dodać (instrukcja niżej). Nie trzeba nic ustawiać, no może oprócz upewnienia się, że jest automatycznie aktualizowany minimum raz dziennie. 
-
+**Wykop XS** nie potrzebuje żadnej konfiguracji. Wystarczy go dodać (instrukcja niżej).  
+Nie trzeba nic ustawiać! 
+Upewnij się tylko, że Tampermonkey automatycznie aktualizuje go do nowych wersji.
 
 _Uwaga. Do 6 lutego używana była nazwa `Wykop ❎` i możliwe, że masz ten skrypt zainstalowany już u siebie._
 
