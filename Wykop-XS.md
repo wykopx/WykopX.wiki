@@ -5,7 +5,7 @@ Umożliwia włączenie dodatkowych kilkunastu funkcji, który nie da się dodać
 
 ***
 
-## Najciekawsze funkcje Wykop XS:
+## Najciekawsze funkcje:
 - **Mirkoukrywacz** - przycisk do ukrywania wpisów/komentarzy/znalezisk
 - **Infinite Scroll** - usuwa paginację przy wpisach z dużą liczbą komentarzy - wszystkie komentarze są na jednej stronie
 - **Kategorie z Mirko** - do każdej kategorii w bocznym menu dodaje przycisk "M" przenoszący od razu do Mikrobloga danej kategorii zamiast do Wykopaliska
