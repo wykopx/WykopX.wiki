@@ -949,3 +949,10 @@ Classic wykop (zobacz dołączony obrazek)
 
 
 
+
+***
+
+Ta strona dostępna jest pod skróconym URL:   
+http://changelog.wykopx.pl  
+
+***
