@@ -66,4 +66,4 @@ Co dalej? Możesz wybrać jedną z czynności:
 ***
 
 Ta strona dostępna jest pod skróconym URL:  
-https://android.wykopx.pl/  
+http://android.wykopx.pl/  
