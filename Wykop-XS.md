@@ -27,7 +27,7 @@ Inne funkcje:
 
 ***
 
-### Konfiguracja
+## Konfiguracja
 
 **Wykop XS** nie potrzebuje żadnej konfiguracji. Wystarczy go dodać (instrukcja niżej). Nie trzeba nic ustawiać, no może oprócz upewnienia się, że jest automatycznie aktualizowany minimum raz dziennie. 
 
