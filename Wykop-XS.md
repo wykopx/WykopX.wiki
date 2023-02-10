@@ -31,7 +31,7 @@ Inne funkcje:
 
 **Wykop XS** nie potrzebuje żadnej konfiguracji. Wystarczy go dodać (instrukcja niżej).  
 Nie trzeba nic ustawiać! 
-Upewnij się tylko, że Tampermonkey automatycznie aktualizuje go do nowych wersji.
+Upewnij się tylko, że Tampermonkey [automatycznie aktualizuje go do nowych wersji](https://github.com/wykopx/WykopX/wiki/Wykop-XS#w%C5%82%C4%85cz-utomatyczne-aktualizacje-skryptu-w-tampermonkey).
 
 _Uwaga. Do 6 lutego używana była nazwa `Wykop ❎` i możliwe, że masz ten skrypt zainstalowany już u siebie._
 
