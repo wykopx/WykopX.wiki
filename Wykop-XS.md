@@ -150,7 +150,9 @@ Gotowe. Gdy pojawi się nowa wersja, skrypt Wykop XS będzie aktualizował się 
 
 ***
 
-Ta strona dostępna jest pod skróconym URL: https://bit.ly/wykopxs
+Ta strona dostępna jest pod skróconym URL: 
+https://xs.wykopx.pl
+https://bit.ly/wykopxs
 
 ***
 
