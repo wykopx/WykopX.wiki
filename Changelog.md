@@ -8,6 +8,10 @@ https://github.com/wykopx/WykopX/issues/5#issuecomment-1425302604
 ![image](https://user-images.githubusercontent.com/123825950/218097555-c650c50e-898d-47e6-ab96-ed62d4880ba5.png)
 
 
+***
+
+
+
 # [2.6.8]  
 [FIX] Naprawienie błędu na telefonach, gdzie menu akcji przy komentarzach jeśli wyłączona jest stopka wykopu było zakryte przez belkę mobilną.
 
