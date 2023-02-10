@@ -1,3 +1,11 @@
+# [2.6.8]  
+[FIX] Naprawienie błędu na telefonach, gdzie menu akcji przy komentarzach jeśli wyłączona jest stopka wykopu było zakryte przez belkę mobilną.
+
+![image](https://user-images.githubusercontent.com/123825950/217977307-d303aef9-5a7a-4288-8c8a-d02afdab3d68.png)
+
+
+***
+
 # [2.6.7]  
 
 💻📱 Znalezisko­: Treści powiązane  
