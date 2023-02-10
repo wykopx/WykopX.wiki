@@ -61,4 +61,4 @@ Bardzo ważne: włącz opcję
 ***
 
 Ta strona dostępna jest pod skróconym URL:  
-https://pc.wykopx.pl/
+http://pc.wykopx.pl/
