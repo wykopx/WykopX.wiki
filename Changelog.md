@@ -1,7 +1,25 @@
 # [2.6.8]  
 [FIX] Naprawienie błędu na telefonach, gdzie menu akcji przy komentarzach jeśli wyłączona jest stopka wykopu było zakryte przez belkę mobilną.
 
-![image](https://user-images.githubusercontent.com/123825950/217977307-d303aef9-5a7a-4288-8c8a-d02afdab3d68.png)
+![image](https://user-images.githubusercontent.com/123825950/217977307-d303aef9-5a7a-4288-8c8a-d02afdab3d68.png)  
+ 
+***
+
+
+Naprawienie na telefonach łamiącej się nazwy kategorii, jeśli ustawionych jest na górnej belce więcej ikonek.  
+
+![image](https://user-images.githubusercontent.com/123825950/217989297-f51ee880-dc6d-4ffc-98ed-46d54a0082f3.png)  
+![image](https://user-images.githubusercontent.com/123825950/217989324-ee08312d-d3ac-42d0-ac07-6573ef23703a.png)  
+![image](https://user-images.githubusercontent.com/123825950/217989390-ee370c16-0d84-4405-be86-982114a54014.png)  
+  
+Zmiana wielkości czcionki nazw kategorii, wielkości całego logo + usunięcie ".pl" w logotypie:  
+
+![image](https://user-images.githubusercontent.com/123825950/217989492-1804646a-ffab-4ed1-9368-45cc013c078c.png)  
+  
+W przypadku długich nazw kategorii tekst nie jest łamany tylko ukrywany:  
+
+![image](https://user-images.githubusercontent.com/123825950/217989594-05f6e931-5c03-4942-b769-01a1de8911a5.png)  
+![image](https://user-images.githubusercontent.com/123825950/217989628-a12ceed8-6b37-4d58-a652-69fc8c772708.png)  
 
 
 ***
