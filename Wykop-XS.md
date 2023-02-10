@@ -1,8 +1,33 @@
 ## Czym jest Wykop XS
 
 **Wykop XS** to prosty i mały skrypt, który wspomaga działanie głównego i rozbudowanego dodatku _Wykop X_.
+Umożliwia włączenie dodatkowych kilkunastu funkcji, który nie da się dodać do wykopu za pomocą samych stylów CSS (czyli dodatku głónego _Wykop X_).
 
-**Wykop XS** umożliwia włączenie dodatkowych kilkunastu funkcji, który nie da się dodać do wykopu za pomocą samych stylów CSS (czyli dodatku głónego _Wykop X_).
+***
+
+### Najciekawsze funkcje Wykop XS:
+- **Mirkoukrywacz** - przycisk do ukrywania wpisów/komentarzy/znalezisk
+- **Infinite Scroll** - usuwa paginację przy wpisach z dużą liczbą komentarzy - wszystkie komentarze są na jednej stronie
+- **Kategorie z Mirko** - do każdej kategorii w bocznym menu dodaje przycisk "M" przenoszący od razu do Mikrobloga danej kategorii zamiast do Wykopaliska
+- **Pokaż całość** - automatycznie klika na wszystkie przyciski we wpisach i komentarzach rozwijając ukrytą treść
+- **Mój Wykop** - przywraca na górną belkę przyciski "Mój Wykop" oraz "Hity" - jak w starym Wykopie
+- **Liczba obserwowanych** - przy wpisywaniu taga dodaje do wyświetlonych podpowiedzi informację o liczbie obserwujących dany tag osób
+- **Liczba powiadomień** - pokazuje przy ikonkach powiadomień liczbę nieprzeczytanych powiadomień
+- **Przycisk "+ dodaj znalezisko"** - dodaje "+" do przycisku "Znaleziska", który przenosi na dodawanie nowego znaleziska lub artykułu
+- **Przycisk "+ dodaj wpis"** - dodaje "+" do przycisku "Mikroblog" - który przenosi od razu na dodawanie nowego wpisu na Mirko
+
+
+Inne funkcje:
+- wyświetla listy typu [Najnowsze, Aktywne, Gorące] czy [2h, 6h, 12h, 24h] jako przyciski zamiast menu kontekstowego
+- dodaje ikonę Mikrobloga koło avatara profilowego oraz na dolnej belce mobilnej
+- dodaje do dolnej belki mobilnej przycisk MW otwierający "Mój Wykop"
+- dodaje do dolnej belki mobilnej przycisk ✉ otwierający stronę wiadomości prywatnych
+- dodaje do dolnej belki mobilnej przycisk 👤 otwierający stronę profilu użytkownika
+
+
+***
+
+### Konfiguracja
 
 **Wykop XS** nie potrzebuje żadnej konfiguracji. Wystarczy go dodać (instrukcja niżej). Nie trzeba nic ustawiać, no może oprócz upewnienia się, że jest automatycznie aktualizowany minimum raz dziennie. 
 
@@ -14,6 +39,7 @@ Opcje bez tej ikonki (80% opcji jej nie ma) nie wymagają tego skryptu, jednak j
 
 ![image](https://user-images.githubusercontent.com/123825950/218106788-189129fd-9488-4e44-8779-16b8508a4703.png)
   
+
 ***
 
 ## Jak zainstalować Wykop XS
