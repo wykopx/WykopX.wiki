@@ -19,7 +19,7 @@ Przenosi od razu na profil użytkownika (styl Twitterowy)
 Działa także z dodatkowymi parametrami np. wykop.pl/@uzytkownik/znaleziska i.t.p/  
 
 
-![przekierowania](https://user-images.githubusercontent.com/123825950/218269667-4ab93cd1-7488-4e52-ac27-e057d07b2ea7.gif)
+![przekierowaniauzytkownikow2](https://user-images.githubusercontent.com/123825950/218269741-f6b13582-8f30-440f-8061-ec0fce1fae9b.gif)
 
 
 ***
