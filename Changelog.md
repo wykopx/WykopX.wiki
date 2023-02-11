@@ -15,9 +15,11 @@ https://github.com/wykopx/WykopX/issues/5#issuecomment-1425302604
 Otwiera mikroblog z od razu aktywowanym polem edytora do pisania nowego wpisu na Mirko  
   
 - wykop.pl/**@uzytkownik**  
-Przenosi od razu na profil użytkownika (styl Twitterowy)  
-Działa także z dodatkowymi parametrami np. wykop.pl/@uzytkownik/znaleziska i.t.p/  
-
+Otwiera profil użytkownika (styl Twitterowy)  
+Działa także z dodatkowymi parametrami np. 
+--  wykop.pl/@uzytkownik/znaleziska   
+--  wykop.pl/@uzytkownik/obserwowane/tagi   
+--  wykop.pl/@uzytkownik/wpisy/plusowane   
 
 ![przekierowaniauzytkownikow2](https://user-images.githubusercontent.com/123825950/218269741-f6b13582-8f30-440f-8061-ec0fce1fae9b.gif)
 
