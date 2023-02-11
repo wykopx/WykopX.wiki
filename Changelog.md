@@ -17,9 +17,9 @@ Otwiera mikroblog z od razu aktywowanym polem edytora do pisania nowego wpisu na
 - wykop.pl/**@uzytkownik**  
 Otwiera profil użytkownika (styl Twitterowy)  
 Działa także z dodatkowymi parametrami, przykładowo:   
---  wykop.pl/@uzytkownik/znaleziska    
---  wykop.pl/@uzytkownik/obserwowane/tagi   
---  wykop.pl/@uzytkownik/wpisy/plusowane   
+--  wykop.pl/**@uzytkownik/znaleziska**    
+--  wykop.pl/**@uzytkownik/obserwowane/tagi**   
+--  wykop.pl/**@uzytkownik/wpisy/plusowane**   
 
 ![przekierowaniauzytkownikow2](https://user-images.githubusercontent.com/123825950/218269741-f6b13582-8f30-440f-8061-ec0fce1fae9b.gif)
 
