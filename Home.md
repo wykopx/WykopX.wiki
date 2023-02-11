@@ -18,10 +18,12 @@ WykopX zawiera filtry blokujące wyświetlanie pornograficznych znalezisk hakera
 Domyślnie blokowanie znalezisk z dodawanymi przez niego filmami jest **WŁĄCZONA**.   
 
 ![image](https://user-images.githubusercontent.com/123825950/218279788-33205217-8c73-4954-8f21-e180b16b9997.png)
-
-
-
-Na tej stronie znajdziesz wszystko czego potrzebujesz czyli:
+  
+  
+***  
+  
+  
+Na tej stronie Wiki znajdziesz wszystko czego potrzebujesz czyli:
 - prosty i szybki opis krok po kroku jak to wszystko zainstalować czyli dodać style, skrypty i rozszerzenia  
 _(brzmi skomplikowanie, ale to naprawdę bardzo proste!_
 
