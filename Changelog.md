@@ -16,8 +16,8 @@ Otwiera mikroblog z od razu aktywowanym polem edytora do pisania nowego wpisu na
   
 - wykop.pl/**@uzytkownik**  
 Otwiera profil użytkownika (styl Twitterowy)  
-Działa także z dodatkowymi parametrami np. 
---  wykop.pl/@uzytkownik/znaleziska   
+Działa także z dodatkowymi parametrami, przykładowo:
+--  wykop.pl/@uzytkownik/znaleziska    
 --  wykop.pl/@uzytkownik/obserwowane/tagi   
 --  wykop.pl/@uzytkownik/wpisy/plusowane   
 
