@@ -33,7 +33,7 @@ Działa także z dodatkowymi parametrami, przykładowo:
 
 ![przekierowaniauzytkownikow2](https://user-images.githubusercontent.com/123825950/218269741-f6b13582-8f30-440f-8061-ec0fce1fae9b.gif)
 
-
+Sugestia od @look997 na https://github.com/Wykop-pl/Issues/issues/45
 ***
 
 
