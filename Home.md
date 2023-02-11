@@ -12,16 +12,21 @@ Chcesz od razu przejść do rzeczy? Zapraszam:
 - [📱 Instalacja Wykop X na Androidzie](https://github.com/wykopx/WykopX/wiki/%E2%96%AA%F0%9F%93%B1-Instalacja-Wykop-X-na-Androidzie)
 - [🟢 Lista wszystkich funkcji Wykop X](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji-Wykop-X)
 
-***
+***  
+  
+### Blokowanie pornografii 
 
-WykopX zawiera filtry blokujące wyświetlanie pornograficznych znalezisk hakera tzw. "Rumuna".   
+Wykop X zawiera **filtry blokujące wyświetlanie pornograficznych znalezisk** hakera tzw. "Rumuna".   
 Domyślnie blokowanie znalezisk z dodawanymi przez niego filmami jest **WŁĄCZONA**.   
 
 ![image](https://user-images.githubusercontent.com/123825950/218279788-33205217-8c73-4954-8f21-e180b16b9997.png)
   
+Niestety ze względu na architekturę Wykopu blokowane są wyłącznie znaleziska.   
+Nie ma możliwości blokowania i ukrycia takich treści na Mikroblogu.  
+  
   
 ***  
-  
+   
   
 Na tej stronie Wiki znajdziesz wszystko czego potrzebujesz czyli:
 - prosty i szybki opis krok po kroku jak to wszystko zainstalować czyli dodać style, skrypty i rozszerzenia  
