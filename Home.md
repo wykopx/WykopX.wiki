@@ -16,7 +16,7 @@ Chcesz od razu przejść do rzeczy? Zapraszam:
   
 ### Blokowanie pornografii 
 
-Wykop X zawiera **filtry blokujące wyświetlanie pornograficznych znalezisk** hakera tzw. "Rumuna".   
+Wykop X od wersji 2.5.5 zawiera **filtry blokujące wyświetlanie pornograficznych znalezisk** hakera tzw. "Rumuna".   
 Domyślnie blokowanie znalezisk z dodawanymi przez niego filmami jest **WŁĄCZONA**.   
 
 ![image](https://user-images.githubusercontent.com/123825950/218279788-33205217-8c73-4954-8f21-e180b16b9997.png)
