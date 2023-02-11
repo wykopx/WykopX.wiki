@@ -5,13 +5,17 @@
 Narzędzie do ukrywania postów, komentarzy i znalezisk. Klikasz i znika na zawsze!
 https://github.com/wykopx/WykopX/issues/5#issuecomment-1425302604
 
-![image](https://user-images.githubusercontent.com/123825950/218097555-c650c50e-898d-47e6-ab96-ed62d4880ba5.png)  
+![image](https://user-images.githubusercontent.com/123825950/218097555-c650c50e-898d-47e6-ab96-ed62d4880ba5.png)    
   
-![image](https://user-images.githubusercontent.com/123825950/218270030-a0f9a83f-ed4b-45bf-8d76-d6e5e6bdae1e.png)
+![image](https://user-images.githubusercontent.com/123825950/218270030-a0f9a83f-ed4b-45bf-8d76-d6e5e6bdae1e.png)  
 
-![image](https://user-images.githubusercontent.com/123825950/218269954-976886d3-3e39-4b3f-8ac1-e3232f06353a.png)  
+![image](https://user-images.githubusercontent.com/123825950/218269954-976886d3-3e39-4b3f-8ac1-e3232f06353a.png)    
    
-![image](https://user-images.githubusercontent.com/123825950/218269982-d05367bd-e379-4c3e-992b-dd5852f67981.png)
+![image](https://user-images.githubusercontent.com/123825950/218270086-762bba22-153b-471f-bd48-0d326e787efd.png)  
+
+
+![image](https://user-images.githubusercontent.com/123825950/218270108-ab68af97-7b12-4384-be35-3c98f2f4fca5.png)   
+
 
 
 ***
