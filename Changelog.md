@@ -9,6 +9,20 @@ https://github.com/wykopx/WykopX/issues/5#issuecomment-1425302604
 
 
 ***
+  
+**Przekierowania**  
+- wykop.pl/**mikroblog/#dodaj**  
+Otwiera mikroblog z od razu aktywowanym polem edytora do pisania nowego wpisu na Mirko  
+  
+- wykop.pl/**@uzytkownik**  
+Przenosi od razu na profil użytkownika (styl Twitterowy)  
+Działa także z dodatkowymi parametrami np. wykop.pl/@uzytkownik/znaleziska i.t.p/  
+
+
+![przekierowania uzytkownikow1](https://user-images.githubusercontent.com/123825950/218269579-212d1df0-dd68-41f3-b75c-cfbe69f033c9.gif)
+
+
+***
 
 
 
