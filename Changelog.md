@@ -10,7 +10,7 @@ https://github.com/wykopx/WykopX/issues/5#issuecomment-1425302604
 
 ***
   
-**Przekierowania**  
+**Przekierowania adresów URL**  
 - wykop.pl/**mikroblog/#dodaj**  
 Otwiera mikroblog z od razu aktywowanym polem edytora do pisania nowego wpisu na Mirko  
   
