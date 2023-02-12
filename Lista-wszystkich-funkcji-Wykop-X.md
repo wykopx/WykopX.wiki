@@ -64,9 +64,12 @@
 * ⭐💻📱Ukryj odczytane na stronie /powiadomie­nia/  
 
 
-***
+***  
+  
+# 𝗞𝗢𝗡𝗙𝗜𝗚𝗨𝗥𝗔𝗖𝗝𝗔 𝗪𝗬𝗞𝗢𝗣 𝗫  
+  
+  
 
-## Konfiguracja Wykop X
 * 🗨 Wpisz swój login dla przyszłych funkcji  
 * Tak, mam zainstalowany skrypt "Wykop ❎"  
 
