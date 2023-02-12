@@ -77,15 +77,15 @@ Przykłady
 - http://wykop.pl/@NadiaFrance/wpisy/plusowane
 
 Przejdź na stronę tagu wpisując go z "#"  
-  
+    
 - wykop.pl/**#nazwatagu**  
-
+  
 - http://wykop.pl/#wykopwnowymstylu  
-
+  
 Wyszukaj wpisy i znaleziska konkretnego @użytkownika z konkretnym #tagiem
-- http://wykop.pl/@uzytkownik/#nazwatagu
-- http://wykop.pl/#nazwatagu/@uzytkownik
-
+- wykop.pl/**@uzytkownik**/**#nazwatagu**
+- wykop.pl/**#nazwatagu**/**@uzytkownik**
+  
 - http://wykop.pl/@SebastianDosiadlgo/#wykopwnowymstylu
 - http://wykop.pl/#wykopwnowymstylu/@SebastianDosiadlgo
 
