@@ -5,7 +5,7 @@
 * ⭐💻📱 Przyciski głównych akcji po lewej
 * ⭐💻📱 Blokuj znaleziska rumuna
 * ⭐💻📱 Ukryj podpisy pod obrazkami
-* ⭐💻📱 Włącz wszystkie opcje w stylu Wykop 1.0
+
 
 
 ***  
@@ -265,13 +265,15 @@ Edytor pisania nowych wpisów na Mikroblogu oraz komentarzy w całym serwisie
 
 
 # 𝗢𝗚𝗢𝗟𝗡𝗘 𝗢𝗣𝗖𝗝𝗘    
-     
+   
+* 💻📱 Włącz wszystkie dostępne opcje stylizujące na Wykop 1.0
+  
 *** Anonimizacja     
 * 💻📱 Ukryj wszędzie słowa "Wykop", "Wykopalisko" itp.   
 
 
 *** Pozostałe  
-  
+
 * 💻📱Styl plusów i minusów  
     - Styl Wykop 1.0  
     - Styl Wykop 2.0 (domyślny)  
