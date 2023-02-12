@@ -63,7 +63,8 @@ Przejdź na profil użytkownika wpisując jego nick z "@"
 
 - wykop.pl/**@uzytkownik**
 
-Przykłady:  
+Przykłady
+- http://wykop.pl/@NadiaFrance
 - http://wykop.pl/@NadiaFrance/znaleziska
 - http://wykop.pl/@NadiaFrance/obserwowane/tagi
 - http://wykop.pl/@NadiaFrance/wpisy/plusowane
@@ -71,44 +72,25 @@ Przykłady:
 Przejdź na stronę tagu wpisując go z "#"  
   
 - wykop.pl/**#nazwatagu**  
-Przykład:   
+
 - http://wykop.pl/#wykopwnowymstylu  
 
 Wyszukaj wpisy i znaleziska konkretnego @użytkownika z konkretnym #tagiem
 - http://wykop.pl/@uzytkownik/#nazwatagu
 - http://wykop.pl/#nazwatagu/@uzytkownik
 
-Przykłady:
 - http://wykop.pl/@SebastianDosiadlgo/#wykopwnowymstylu
 - http://wykop.pl/#wykopwnowymstylu/@SebastianDosiadlgo
 
 
-- http://wykop.pl/mikroblog/#dodaj
+
+Przy przejściu na adres   
+- http://wykop.pl/mikroblog/#dodaj   
+od razu aktywny jest Edytor do pisania wpisu -   
+kursor znajduje się w polu i można od razu wpisywać treść nowego wpisu na Mikroblogu  
 
 
-Przy przejściu na adres 
-- http://wykop.pl/mikroblog/#dodaj 
-od razu aktywny jest Edytor do pisania wpisu - kursor znajduje się w polu i można od razu wpisywać treść nowego wpisu na Mikroblogu
-
-
-
-- `wykop.pl/@uzytkownik`  
-Otwiera profil użytkownika (styl Twitterowy)  
-Działa także z dodatkowymi parametrami, przykładowo:   
---  `wykop.pl/@uzytkownik/znaleziska`    
---  `wykop.pl/@uzytkownik/obserwowane/tagi`   
---  `wykop.pl/@uzytkownik/wpisy/plusowane`    
-
-- `wykop.pl/#nazwatagu`   
-Przenosi na podany po ukośniku tag    
-
-- `wykop.pl/@uzytkownik/#nazwatagu`   albo     
-- `wykop.pl/#nazwatagu/@uzytkownik`   
-  
-Wyszukuje wszystkie znaleziska i wpisy konkretnej osoby w danym tagu.  
-
-- `wykop.pl/mikroblog/#dodaj`
-Otwiera mikroblog z od razu aktywowanym polem edytora do pisania nowego wpisu na Mirko  
+Przykład działania aliasów URL w praktyce:  
 
 ![przekierowaniauzytkownikow2](https://user-images.githubusercontent.com/123825950/218269741-f6b13582-8f30-440f-8061-ec0fce1fae9b.gif)
 
