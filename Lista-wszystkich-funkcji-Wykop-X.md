@@ -1,13 +1,6 @@
 # Ostatnio dodane opcje
 
 
-* ⭐💻📱Mirko: opisy "via Wykop"­, "via Android"`
-   - Kolor zielony (domyślny)
-   - Kolor szary
-   - Prawie niewidoczne
-   - Pokaż po najechaniu na komentarz
-   - Nie pokazuj
-  
 
 * ⭐💻📱Ukryj podpisy pod obrazkami   
 
@@ -37,6 +30,12 @@ Belka mobilna to pasek z ikonami pojawiający się telefonie na dole ekranu
 ![image](https://user-images.githubusercontent.com/123825950/218310332-f917ff0b-b546-4594-8ef7-5b1baf515ae0.png)  
 
 
+* 📱 Pokaż przycisk profilu 👤 ❎
+* 📱 Pokaż przycisk 𝗠𝗪 (Mój Wykop) ❎
+* 📱 Pokaż przycisk ✉ (Wiadomości) ❎
+
+* 📱 Ukryj Belkę mobilną
+* 📱 Ukryj Belkę podczas pisania komentarzy
 
 ***
 # 𝗕𝗘𝗟𝗞𝗔 𝗡𝗔𝗪𝗜𝗚𝗔𝗖𝗬𝗝𝗡𝗔
@@ -99,8 +98,8 @@ Panel powiadomień to fragment górnej belki nawigacyjnej po prawej stronie
 
 * 📱 Pokaż ikonki @ ✉ # powiadomień ❎
 * 💻 Liczba zamiast kropki ❎
-* 💻📱 Dodaj przycisk 𝗠𝗪 (Mój Wykop) ❎
-* 💻📱 Dodaj przycisk 𝗠𝗶𝗸𝗿𝗼𝗯𝗹𝗼𝗴 ❎
+* 💻📱 Pokaż przycisk 𝗠𝗪 (Mój Wykop) ❎
+* 💻📱 Pokaż przycisk 𝗠𝗶𝗸𝗿𝗼𝗯𝗹𝗼𝗴 ❎
 
 * 💻📱 Belka: wyszukiwar­ka 🔎   
     - Pole wyszukiwania  
@@ -202,30 +201,39 @@ Funkcje dotyczące wyświetlania pojedynczego znaleziska oraz list znalezisk (St
 # 𝗠𝗜𝗞𝗥𝗢𝗕𝗟𝗢𝗚 𝗜 𝗪𝗣𝗜𝗦𝗬  
 Funkcje dotyczące Mikrobloga i wpisów pisanych przez użytkowników  
   
-* [💻📱Mirko: Ładny i czytelny](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mikro-%C5%82adny-i-czytelny)    
-* [💻Mirko: Odstępy pomiędzy wpisami [px]](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mikro-odst%C4%99py-pomi%C4%99dzy-wpisami-px)  
-* [💻📱Mirko: ukryj liczbę ➕ przed zaplusowan­iem](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-liczb%C4%99--przed-zaplusowaniem)   
+* [💻📱 Ładny i czytelny Mikroblog](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mikro-%C5%82adny-i-czytelny)    
 
-* [💻Mirko: komentarze pod wpisami](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-komentarze-pod-wpisami)  
+* [💻📱 Odstępy pomiędzy wpisami [px]](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mikro-odst%C4%99py-pomi%C4%99dzy-wpisami-px) 
+
+* [💻 Najlepsze komentarze](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-komentarze-pod-wpisami)  
      - Pokaż dwa komentarze (domyślnie)  
      - Pokazuj jeden komentarz  
      - Nie pokazuj komentarzy  
      - Nie pokazuj komentarzy i przycisku `Pokaż komentarze`     
 
-* [💻📱Mirko: ukryj "via Wykop" ](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-via-wykop) 
 
-* [💻📱Mirko: ukryj listę plusującyc­h wpis ](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-list%C4%99-plusuj%C4%85cych-wpis)   
+* [💻📱 Ukryj liczbę plusów przed zaplusowaniem](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-liczb%C4%99--przed-zaplusowaniem)   
+
+* [💻📱 Ukryj listę plusujących wpis](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-list%C4%99-plusuj%C4%85cych-wpis)   
+
+* [💻📱 Opisy 𝘃𝗶𝗮 𝗪𝘆𝗸𝗼𝗽, 𝘃𝗶𝗮 𝗔𝗻𝗱𝗿𝗼𝗶𝗱](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-via-wykop) 
+
+* 💻📱 Wyróżniaj #tagi autorskie
 
 
 
 
-
-* [💻📱Mirko: ukryj menu akcji  ](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-menu-akcji)
-* [💻📱Mirko: ukryj akcję "Umieść na FB"](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-akcj%C4%99-umie%C5%9B%C4%87-na-fb)  
-* [💻📱Mirko: ukryj akcję "Umieść na TT" ](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-akcj%C4%99-umie%C5%9B%C4%87-na-tt) 
-* [💻📱Mirko: ukryj akcję "Zgłoś"  ](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-akcj%C4%99-zg%C5%82o%C5%9B)
+* ⭐💻📱Mirko: opisy "via Wykop"­, "via Android"`
+   - Kolor zielony (domyślny)
+   - Kolor szary
+   - Prawie niewidoczne
+   - Pokaż po najechaniu na komentarz
+   - Nie pokazuj
   
-* 💻📱 Wyróżniaj #tagi autorskie   
+
+
+
+
 
 
 ***  
@@ -239,7 +247,7 @@ Funkcje dotyczące Mikrobloga i wpisów pisanych przez użytkowników
     - Po lewej  
     - Nie pokazuj  
 * [📱Edytor: pokaż wszystkie przyciski formatowan­ia](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-Edytor-wpis%C3%B3w-i-komentarzy#edytor-poka%C5%BC-wszystkie-przyciski-formatowania)  
-* 📱Edytor: ukryj dolną belkę podczas pisania
+
  
 
 
@@ -262,11 +270,20 @@ Funkcje dotyczące Mikrobloga i wpisów pisanych przez użytkowników
 * 💻📱Dodaj animację plusowania i minusowani­a  
 
 
+
 * 💻📱 Własne kolory odnośników i #tagów:
 * 💻📱 Kolor #tagów
 * 💻📱 Kolor @użytkownik­a (link do profilu)
 * 💻📱 Kolor odnośników do wykop.­pl
 * 💻📱 Kolor odnośników zewnętrzny­ch
+
+* [💻📱Mirko: ukryj menu akcji  ](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-menu-akcji)
+
+* [💻📱 Ukryj udostępnianie na Facebooku](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-akcj%C4%99-umie%C5%9B%C4%87-na-fb)  
+
+* [💻📱 Ukryj udostępnianie na Twitterze](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-akcj%C4%99-umie%C5%9B%C4%87-na-tt) 
+
+* [💻📱 Ukryj akcję "Zgłoś"](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-akcj%C4%99-zg%C5%82o%C5%9B)
 
 
 * 💻Nie zmieniaj kolorów z kategorii  
@@ -278,8 +295,8 @@ Funkcje dotyczące Mikrobloga i wpisów pisanych przez użytkowników
      - Dzienne/nocne  
      - Nie pokazuj  
 
-* 💻📱Ukryj stopkę "WYKOP © 2005"  
-* 💻📱Ukryj "Mobilną belkę" na dole  
+* 💻📱Ukryj stopkę 𝗪𝗬𝗞𝗢𝗣 © 𝟮𝟬𝟬𝟱  
+
 * 💻📱Ukryj okrągły przycisk "Dodaj"
 * 💻📱Wyświetlaj filtry wpisów i znalezisk jako przyciski
 * 💻📱Brak zaokrąglon­ych rogów
