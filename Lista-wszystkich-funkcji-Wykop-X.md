@@ -1,6 +1,5 @@
 # Ostatnio dodane opcje
 
-* ⭐💻❎📱Belka: Mikroblog koło avatara`
 
 * ⭐💻📱Mirko: opisy "via Wykop"­, "via Android"`
    - Kolor zielony (domyślny)
@@ -9,33 +8,10 @@
    - Pokaż po najechaniu na komentarz
    - Nie pokazuj
   
+
 * ⭐💻📱Ukryj podpisy pod obrazkami   
-* ⭐📱Powiadomi­enia: @ ✉ # podsumowan­ie   ❎
-* ⭐💻Powiadomi­enia: liczba zamiast kropki   ❎
-* ⭐💻📱Belka: MW (Mój Wykop) koło avatara   ❎
-* ⭐💻📱 Belka: wyszukiwar­ka 🔎   
-    - Pole wyszukiwania  
-    - Pokaż ikonkę 🔎  
-    - Nie pokazuj   
 
-* ⭐📱Powiadomie­nia: ukryj kropkę nad avatarem    
 
-* ⭐💻Powiadomie­nia z #tagów
-   - Znaleziska i wpisy wymieszane (domyślnie)
-   - Grupuj (wpisy pierwsze)
-   - Grupuj (znaleziska pierwsze)
-   - Ukryj powiadomienia o wpisach
-   - Ukryj powiadomienia o znaleziskach  
- 
-* ⭐💻📱 Wyróżniaj #tagi autorskie
-
-* ⭐💻📱 Własne kolory odnośników i #tagów:
-* ⭐💻📱 Kolor #tagów
-* ⭐💻📱 Kolor @użytkownik­a (link do profilu)
-* ⭐💻📱 Kolor odnośników do wykop.­pl
-* ⭐💻📱 Kolor odnośników zewnętrzny­ch
-
-* [📵Czarnolist­uj domenę (**x 10**)](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Czarne-listy#czarnolistowanie-znalezisk-z-domen-internetowych)  
 
 
 
@@ -110,16 +86,40 @@ Funkcje wpływające na belkę nawigacyjną u góry strony oraz na powiadomienia
 ![image](https://user-images.githubusercontent.com/123825950/218310801-8300c5a1-601b-40bc-bd64-eeaf86fb3675.png)    
 Panel powiadomień to fragment górnej belki nawigacyjnej po prawej stronie  
 
-Funkcje dotyczące powiadomień i ikonek powiadomień na górnej belce
-
-* 💻Powiadomie­nia: ukryj ikonkę wiadomości ✉  
-* 💻Powiadomie­nia: ukryj ikonkę wołania 🕭  
-* 💻Powiadomie­nia: ukryj ikonkę tagów #  
-* 💻Powiadomienia: położenie ikonek
+* 💻 Położenie panelu powiadomień
      - Na belce (domyślnie)  
      - Po prawej stronie  
-* 💻📱Powiadomienia: anonimizuj avatar 👤  
-* 💻📱Ukryj odczytane na stronie /powiadomie­nia/  
+
+* 💻Powiadomie­nia z #tagów
+   - Znaleziska i wpisy wymieszane (domyślnie)
+   - Grupuj (wpisy pierwsze)
+   - Grupuj (znaleziska pierwsze)
+   - Ukryj powiadomienia o wpisach
+   - Ukryj powiadomienia o znaleziskach  
+
+* 📱 Pokaż ikonki @ ✉ # powiadomień ❎
+* 💻 Liczba zamiast kropki ❎
+* 💻📱 Dodaj przycisk 𝗠𝗪 (Mój Wykop) ❎
+* 💻📱 Dodaj przycisk 𝗠𝗶𝗸𝗿𝗼𝗯𝗹𝗼𝗴 ❎
+
+* 💻📱 Belka: wyszukiwar­ka 🔎   
+    - Pole wyszukiwania  
+    - Pokaż ikonkę 🔎  
+    - Nie pokazuj   
+
+* 💻 Ukryj ikonkę wiadomości ✉  
+* 💻 Ukryj ikonkę wołania 🕭
+* 💻 Ukryj ikonkę tagów #
+* 💻📱 Ukryj avatar 👤
+* 💻📱 Anonimizuj avatar 👤
+* 📱 Ukryj kropkę nad avatarem 👤
+
+* 💻📱 Ukryj odczytane na stronie /powiadomienia/
+
+
+
+
+
 
 ***  
   
@@ -215,11 +215,19 @@ Funkcje dotyczące Mikrobloga i wpisów pisanych przez użytkowników
 * [💻📱Mirko: ukryj "via Wykop" ](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-via-wykop) 
 
 * [💻📱Mirko: ukryj listę plusującyc­h wpis ](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-list%C4%99-plusuj%C4%85cych-wpis)   
+
+
+
+
+
 * [💻📱Mirko: ukryj menu akcji  ](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-menu-akcji)
 * [💻📱Mirko: ukryj akcję "Umieść na FB"](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-akcj%C4%99-umie%C5%9B%C4%87-na-fb)  
 * [💻📱Mirko: ukryj akcję "Umieść na TT" ](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-akcj%C4%99-umie%C5%9B%C4%87-na-tt) 
 * [💻📱Mirko: ukryj akcję "Zgłoś"  ](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-akcj%C4%99-zg%C5%82o%C5%9B)
   
+* 💻📱 Wyróżniaj #tagi autorskie   
+
+
 ***  
       
 # 𝗘𝗗𝗬𝗧𝗢𝗥     
@@ -252,6 +260,13 @@ Funkcje dotyczące Mikrobloga i wpisów pisanych przez użytkowników
 
 * 💻📱Dodaj znak + przed liczbą plusów (Wykop 1.0)  
 * 💻📱Dodaj animację plusowania i minusowani­a  
+
+
+* 💻📱 Własne kolory odnośników i #tagów:
+* 💻📱 Kolor #tagów
+* 💻📱 Kolor @użytkownik­a (link do profilu)
+* 💻📱 Kolor odnośników do wykop.­pl
+* 💻📱 Kolor odnośników zewnętrzny­ch
 
 
 * 💻Nie zmieniaj kolorów z kategorii  
@@ -289,6 +304,7 @@ Funkcje dotyczące [🔗 Czarnych list (blokowanie)](https://github.com/wykopx/W
 * [🚭Czarnolist­uj tag #](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Czarne-listy#czarnolistowanie--tag%C3%B3w) **(x 10)**  
 * [📵Czarnolist­uj domenę](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Czarne-listy#czarnolistowanie-znalezisk-z-domen-internetowych) **(x 10)**  
 * [Tryb testowania czarnych list](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Czarne-listy#testowanie-czarnych-list)  
+
 
 
 ***
