@@ -1,86 +1,78 @@
-# Ostatnio dodane opcje
+# Najnowsze funkcje
 
-
-
-* ⭐💻📱Ukryj podpisy pod obrazkami   
-
-
-
-
-
-
-
-
-* ⭐💻📱Włącz wszystkie opcje w stylu Wykop 1.0  
-
+🔥 Mirkoukrywacz ❎
+⭐💻📱 Automatycznie "pokaż całość" długich treści ❎
+⭐💻📱 Przyciski głównych akcji po lewej
+⭐💻📱 Blokuj znaleziska rumuna
+⭐💻📱 Ukryj podpisy pod obrazkami
+⭐💻📱 Włącz wszystkie opcje w stylu Wykop 1.0
 
 
 ***  
-  
+
 # 𝗞𝗢𝗡𝗙𝗜𝗚𝗨𝗥𝗔𝗖𝗝𝗔 𝗪𝗬𝗞𝗢𝗣 𝗫  
   
-  
-
 * 🗨 Wpisz swój login dla przyszłych funkcji  
 * Tak, mam zainstalowany skrypt "Wykop ❎"  
+   
+   
 
-***
+***   
+   
+   
+
 # 𝗕𝗘𝗟𝗞𝗔 𝗠𝗢𝗕𝗜𝗟𝗡𝗔  
 Belka mobilna to pasek z ikonami pojawiający się telefonie na dole ekranu   
 ![image](https://user-images.githubusercontent.com/123825950/218310332-f917ff0b-b546-4594-8ef7-5b1baf515ae0.png)  
 
-
-* 📱 Pokaż przycisk profilu 👤 ❎
 * 📱 Pokaż przycisk 𝗠𝗪 (Mój Wykop) ❎
 * 📱 Pokaż przycisk ✉ (Wiadomości) ❎
+* 📱 Pokaż przycisk profilu 👤 ❎
 
 * 📱 Ukryj Belkę mobilną
 * 📱 Ukryj Belkę podczas pisania komentarzy
 
-***
-# 𝗕𝗘𝗟𝗞𝗔 𝗡𝗔𝗪𝗜𝗚𝗔𝗖𝗬𝗝𝗡𝗔
 
-Funkcje wpływające na belkę nawigacyjną u góry strony oraz na powiadomienia
-
-* 💻📱Belka - ukrywanie
+   
+   
+***   
+# 𝗕𝗘𝗟𝗞𝗔 𝗡𝗔𝗪𝗜𝗚𝗔𝗖𝗬𝗝𝗡𝗔  
+![image](https://user-images.githubusercontent.com/123825950/218315272-13d2fd8f-1cad-4552-ac0f-72fd219e6719.png)  
+     
+* 💻📱 Autoukrywanie Belki
      - Zawsze widoczna  
      - Ukryj po przewijaniu  
      - Ukryj, pozostaw najważniejsze  
      - Ukryj belkę całkowicie  
 
-* 💻📱Belka: położenie  
+* 💻📱 Położenie Belki
      - U góry (domyślnie)  
      - Na dole  
 
-* 💻Belka: wygląd klasyczneg­o Wykopu 1.0  
+* 💻 Wygląd klasyczneg­o Wykopu 1.0  
 
-* 💻Belka: pokaż przycisk + (dodaj wpis na Mirko)  ❎  
-* 💻Belka: pokaż przycisk + (dodaj Znalezisko­)  ❎  
-* 💻Belka: pokaż przycisk "Hity"  ❎  
-* 💻Belka: pokaż przycisk "Mój Wykop"  ❎  
-* 💻📱Belka: ukryj przycisk menu ☰
-* 💻Belka: ukryj przycisk "Główna"  
-* 💻Belka: ukryj przycisk "Mikroblog"  
-* 💻Belka: ukryj przycisk "Wykopalisk­o"  
-* 💻Belka: liczba nowych wykopalisk  
+* 💻 Pokaż przycisk 𝗠𝗼𝗷 𝘄𝘆𝗸𝗼𝗽 ❎
+* 💻 Pokaż przycisk 𝗛𝗶𝘁𝘆 ❎
+* 💻 Pokaż przycisk + (dodaj Znalezisko) ❎ 
+* 💻 Pokaż przycisk + (dodaj wpis na Mirko) ❎
+* 💻📱 Ukryj przycisk menu ☰
+* 💻 Ukryj przycisk "Główna" 
+* 💻 Ukryj przycisk "Mikroblog"  
+* 💻 Ukryj przycisk "Wykopalisko"  
+* 💻 Liczba nowych wykopalisk  
      - Styl Wykop 2.0 (domyślny)  
      - Styl Wykop 1.0  
      - Styl powiadomień  
      - Nie pokazuj liczby  
-* 💻📱Belka: ukryj logo Wykopu  
-* 💻📱Belka: zmień logo Wykopu  
-* 💻📱Belka: ustaw własny obrazek logo
-* 💻📱Belka: ukryj logotyp "wykop.­pl"
-* 💻📱Belka: ustaw kolor logotypu "wykop.­pl"  
+* 💻📱 Ukryj logo Wykopu
+* 💻📱 Zmień logo Wykopu
+* 💻📱 Własny obrazek logo 
+* 💻📱 Ukryj logotyp 𝘄𝘆𝗸𝗼𝗽.𝗽𝗹
+* 💻📱 Ustaw kolor logotypu 𝘄𝘆𝗸𝗼𝗽.𝗽𝗹
 
-
-
-
-* 💻Belka: ukryj ❤ WOŚP  
-
-  
-***   
    
+***      
+     
 # 𝗣𝗔𝗡𝗘𝗟 𝗣𝗢𝗪𝗜𝗔𝗗𝗢𝗠𝗜𝗘𝗡   
 ![image](https://user-images.githubusercontent.com/123825950/218310801-8300c5a1-601b-40bc-bd64-eeaf86fb3675.png)    
 Panel powiadomień to fragment górnej belki nawigacyjnej po prawej stronie  
@@ -126,77 +118,102 @@ Panel powiadomień to fragment górnej belki nawigacyjnej po prawej stronie
  
 Funkcje dotyczące Menu bocznego po lewej stronie zawierającego Kategorie  
   
-* 💻📱Menu: przyciski na dole  
-
-* 💻📱Menu: ukryj nazwy przycisków  
-
-* 💻📱Menu: ukryj przycisk "Hity"
-
-* 💻📱Menu: ukryj przycisk "Obserwowan­e"  
-
-* 💻📱Menu: ukryj przycisk "Ulubione"
-
-* 💻Menu po lewej  
+* 💻 Autoukrywanie Menu
      - Zawsze widoczne (domyślnie)  
      - Autoukrywanie menu  
      - Nie pokazuj menu  
-* 💻📱Menu: ukryj przycisk "Hity"  
-* 💻📱Menu: ukryj przycisk "Obserwowan­e"  
-* 💻📱Menu: ukryj przycisk "Ulubione"  
-* 💻📱Menu: ukryj "Wykop.­pl"  
-* 💻📱Menu: ukryj zwijacz "Kategorie"  
-* 💻📱Menu: ukryj zwijacz "Kategorie własne"  
-* 💻📱Menu: ukryj kategorie domyślne  
-* 💻📱Menu: ukryj "Ciekawostk­i"  
-* 💻📱Menu: ukryj "Informacje­"  
-* 💻📱Menu: ukryj "Rozrywkę"  
-* 💻📱Menu: ukryj "Sport"  
-* 💻📱Menu: ukryj "Motoryzacj­ę"  
-* 💻📱Menu: ukryj "Technologi­ę"  
-* 💻📱Menu: ukryj "Ukrainę"  
-* 💻📱Menu: ukryj "Gospodarkę­"  
-* 💻📱Menu: ukryj "Podróże"  
-* 💻📱Menu: ukryj przycisk "Utwórz kategorię"  
+* 💻📱 Zmniejsz rozmiar tekstu
+* 💻 Ukryj pasek przewijania
+* 💻 Przyciski na dole
+* 💻 Ukryj nazwy przycisków
+* 💻📱 Ukryj przycisk 𝗛𝗶𝘁𝘆
+* 💻📱 Ukryj przycisk 𝗢𝗯𝘀𝗲𝗿𝘄𝗼𝘄𝗮𝗻𝗲
+* 💻📱 Ukryj przycisk 𝗨𝗹𝘂𝗯𝗶𝗼𝗻𝗲
+* 💻📱 Ukryj przycisk 𝗪𝘆𝗸𝗼𝗽.𝗽𝗹
 
 
 
+# 𝗞𝗔𝗧𝗘𝗚𝗢𝗥𝗜𝗘
 
-  
+* 💻📱 Pokaż przyciski 𝗠𝗜𝗥𝗞𝗢 ❎
+
+* 💻📱 Ukryj wszystkie kategorie domyślne
+
+* 💻📱 Ukryj "Ciekawostk­i"  
+* 💻📱 Ukryj "Informacje­"  
+* 💻📱 Ukryj "Rozrywkę"  
+* 💻📱 Ukryj "Sport"  
+* 💻📱 Ukryj "Motoryzacj­ę"  
+* 💻📱 Ukryj "Technologi­ę"  
+* 💻📱 Ukryj "Ukrainę"  
+* 💻📱 Ukryj "Gospodarkę­"  
+* 💻📱 Ukryj "Podróże"  
+
+* 💻📱 Ukryj zwijacz 𝗞𝗮𝘁𝗲𝗴𝗼𝗿𝗶𝗲
+* 💻📱 Ukryj zwijacz 𝗞𝗮𝘁𝗲𝗴𝗼𝗿𝗶𝗲 𝘄ł𝗮𝘀𝗻𝗲
+* 💻📱 Ukryj przycisk 𝗨𝘁𝘄𝗼𝗿𝘇 𝗸𝗮𝘁𝗲𝗴𝗼𝗿𝗶𝗲
+
+* 💻📱 Kropka powiadomienia
+    - Kropka po lewej (domyślnie)
+    - Kropka po prawej
+    - Nie pokazuj powiadomień
+
+* 💻📱 Wygląd kropki
+    - 🟠 Pomarańczowa (domyślna)
+    - 🔵 Niebieska
+    - 🔴 Czerwone kółko (styl iPhone)
+    - 🟧 Pomarańczowy kwadrat (styl Wykop 1.0)
+
+* 💻📱 Animacja kropki
+
+* 💻 Nie zmieniaj kolorystyki w kategoriach 
+
+
+
 ***  
   
    
-# 𝗭𝗡𝗔𝗟𝗘𝗭𝗜𝗦𝗞𝗔 𝗜 𝗚𝗟𝗢𝗪𝗡𝗔  
-Funkcje dotyczące wyświetlania pojedynczego znaleziska oraz list znalezisk (Strona główna, strony kategorii, wykopalisko):  
+# 𝗭𝗡𝗔𝗟𝗘𝗭𝗜𝗦𝗞𝗔 
+Funkcje dotyczące wyświetlania pojedynczego znaleziska 
   
+* 💻📱 Ukryj liczbę ➕/➖ przed zagłosowaniem
+
   
+* 💻📱 Ukryj "Hity wykopu" na głównej
+
+* 💻📱 Ukryj gorące wpisy na głównej
+
+💻📱 Nie ucinaj długich opisów znalezisk
+
+* 💻 Miniaturki obrazków 
+     - Po prawej (domyślnie)  
+     - Nie pokazuj  
+
   
-* 💻📱Główna: ukryj "Hity wykopu"  
-* 💻📱Główna: ukryj wpisy z Mirko  
+* 💻 Liczba komentarzy pod liczbą wykopów
 * 💻📱Główna: ukryj datę znaleziska  
 * 💻📱Główna: ukryj nick, źródło i datę  
 * 💻📱Główna: ukryj tagi znaleziska
 * 💻📱Główna: nie ucinaj długich opisów  
   
-* 💻Główna: liczba komentarzy pod liczbą wykopów   
-* 💻Główna: miniaturki znalezisk  
-     - Po prawej (domyślnie)  
-     - Nie pokazuj  
+
 * 💻Główna: ukryj "Aktywne wpisy"  
 * 💻Główna: ukryj "Aktywne znaleziska­"  
 * 💻Główna: ukryj "Popularne tagi"  
 * 💻Główna: ukryj "Powiązane tagi"  
 
-* 💻📱Znalezisko: ukryj liczbę ➕ i ➖ przed głosowanie­m  
 
 
 
 
 
 ***
+# 𝗚𝗟𝗢𝗪𝗡𝗔
+Dotyczy wszystkich stron wyświetlające listy znalezisk czyli: 
+Strona główna, strony kategorii, strony wykopaliska
 
 
-
-
+***
 
 # 𝗠𝗜𝗞𝗥𝗢𝗕𝗟𝗢𝗚 𝗜 𝗪𝗣𝗜𝗦𝗬  
 Funkcje dotyczące Mikrobloga i wpisów pisanych przez użytkowników  
@@ -285,8 +302,6 @@ Funkcje dotyczące Mikrobloga i wpisów pisanych przez użytkowników
 
 * [💻📱 Ukryj akcję "Zgłoś"](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-akcj%C4%99-zg%C5%82o%C5%9B)
 
-
-* 💻Nie zmieniaj kolorów z kategorii  
 
 
 * 💻Paski przewijani­a  
