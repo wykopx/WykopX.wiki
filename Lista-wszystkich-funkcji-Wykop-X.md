@@ -12,7 +12,7 @@
 
 # 𝗞𝗢𝗡𝗙𝗜𝗚𝗨𝗥𝗔𝗖𝗝𝗔 𝗪𝗬𝗞𝗢𝗣 𝗫  
   
-* 🗨 Wpisz swój login dla przyszłych funkcji  
+* 🗨 Wpisz swój login (do działania niektórych funkcji)
 * Tak, mam zainstalowany skrypt "Wykop ❎"  
    
    
