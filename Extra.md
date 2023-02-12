@@ -55,3 +55,16 @@ Modyfikacje i dostosowanie kodu do Wykop X oraz dodanie graficznego wskażnika z
 
 Działanie: https://streamable.com/gi7r61
 
+
+# Przekierowania URL  
+  
+wykop.pl/@uzytkownik
+wykop.pl/@uzytkownik/znaleziska
+wykop.pl/@uzytkownik/obserwowane/tagi
+wykop.pl/@uzytkownik/wpisy/plusowane
+wykop.pl/#nazwatagu
+wykop.pl/@uzytkownik/#nazwatagu
+wykop.pl/#nazwatagu/@uzytkownik
+wykop.pl/mikroblog/#dodaj
+Przy przejściu na adres z końcówką /#dodaj od razu aktywny jest Edytor do pisania wpisu - kursor znajduje się w polu i można od razu wpisywać treść nowego wpisu na Mikroblogu
+
