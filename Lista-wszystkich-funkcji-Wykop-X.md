@@ -71,11 +71,11 @@
 * Tak, mam zainstalowany skrypt "Wykop ❎"  
 
 ***
-# BELKA　ＭＯＢＩＬＮＡ
+# 𝗕𝗘𝗟𝗞𝗔 𝗠𝗢𝗕𝗜𝗟𝗡𝗔
 
 
 ***
-# BELKA　ＮＡＷＩＧＡＣＹＪＮＡ
+# 𝗕𝗘𝗟𝗞𝗔 𝗡𝗔𝗪𝗜𝗚𝗔𝗖𝗬𝗝𝗡𝗔
 
 Funkcje wpływające na belkę nawigacyjną u góry strony oraz na powiadomienia
 
@@ -131,7 +131,7 @@ Funkcje dotyczące powiadomień i ikonek powiadomień na górnej belce
 
 ***  
 
-## [Menu boczne po lewej](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-Menu-boczne-po-lewej-stronie)  
+## [𝗠𝗘𝗡𝗨 𝗕𝗢𝗖𝗭𝗡𝗘 𝗣𝗢 𝗟𝗘𝗪𝗘𝗝](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-Menu-boczne-po-lewej-stronie)  
 
 Funkcje dotyczące Menu bocznego po lewej stronie zawierającego Kategorie
 
@@ -172,7 +172,7 @@ Funkcje dotyczące Menu bocznego po lewej stronie zawierającego Kategorie
 
 
 ***
-## Główna (znaleziska)
+## 𝗭𝗡𝗔𝗟𝗘𝗭𝗜𝗦𝗞𝗔 𝗜 𝗚𝗟Ł𝗢𝗪𝗡𝗔
 Funkcje dotyczące Stron wyświetlających listę znalezisk (Strona główna, strony kategorii, wykopalisko):
 
 
@@ -198,7 +198,7 @@ Funkcje dotyczące Stron wyświetlających listę znalezisk (Strona główna, st
 
 ***
 
-## Mikroblog i wpisy
+## 𝗠𝗜𝗞𝗥𝗢𝗕𝗟𝗢𝗚 𝗜 𝗪𝗣𝗜𝗦𝗬
 Funkcje dotyczące Mikrobloga i wpisów pisanych przez użytkowników
 
 * [💻📱Mirko: Ładny i czytelny](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mikro-%C5%82adny-i-czytelny)    
@@ -221,7 +221,7 @@ Funkcje dotyczące Mikrobloga i wpisów pisanych przez użytkowników
 
 ***
 
-## Ogólne opcje
+## 𝗢𝗚𝗢𝗟𝗡𝗘 𝗢𝗣𝗖𝗝𝗘
 
 *** Anonimizacja
 * 💻📱Ukryj wszędzie słowa "Wykop"  
@@ -252,7 +252,7 @@ Funkcje dotyczące Mikrobloga i wpisów pisanych przez użytkowników
 
 
 ***
-## Czarne listy i wyróznianie  
+## 𝗖𝗭𝗔𝗥𝗡𝗘 𝗟𝗜𝗦𝗧𝗬 𝗜 𝗪𝗬𝗥𝗢𝗭𝗡𝗜𝗔𝗡𝗜𝗘
 
 Funkcje dotyczące [🔗 Czarnych list (blokowanie)](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Czarne-listy) i wyróżniania 
 
