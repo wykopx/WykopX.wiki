@@ -310,7 +310,7 @@ Edytor pisania nowych wpisów na Mikroblogu oraz komentarzy w całym serwisie
 * 💻📱 Ukryj stopkę 𝗪𝗬𝗞𝗢𝗣 © 𝟮𝟬𝟬𝟱  
 
 * 💻📱 Ukryj okrągły przycisk "Dodaj"
-* 💻📱 Wyświetlaj filtry wpisów i znalezisk jako przyciski
+* 💻📱 Filtry wpisów i znalezisk jako przyciski
 * 💻📱 Brak zaokrąglon­ych rogów
 * 💻📱 Zaokrąglen­ie rogów [px]  
 * 💻📱 Usuń reklamy    
