@@ -71,11 +71,11 @@
 * Tak, mam zainstalowany skrypt "Wykop ❎"  
 
 ***
-# ＢＥＬＫＡ　ＭＯＢＩＬＮＡ
+# BELKA　ＭＯＢＩＬＮＡ
 
 
 ***
-# ＢＥＬＫＡ　NAWIGACYJNA
+# BELKA　ＮＡＷＩＧＡＣＹＪＮＡ
 
 Funkcje wpływające na belkę nawigacyjną u góry strony oraz na powiadomienia
 
