@@ -250,7 +250,7 @@ Funkcje dotyczące Mikrobloga i wpisów pisanych przez użytkowników
 Edytor pisania nowych wpisów na Mikroblogu oraz komentarzy w całym serwisie
   
   
-* 🔥💻📱 Liczba obserwujących #tagi w podpowiedziach ❎ 
+* 🔥💻📱 Liczba obserwujących podpowiadane #tagi ❎ 
 
 * 💻📱 Przycisk WYCZYŚĆ w trakcie pisania 
     - Po prawej (domyślnie)  
