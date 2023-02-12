@@ -23,6 +23,8 @@ Klikając na ❌ możesz usunąć dowolny element z listy aby ponownie wyświetl
 ![image](https://user-images.githubusercontent.com/123825950/218318960-f318c30c-050b-46da-b6fd-410cb683ae3f.png)
 
 
+***
+
 
 # InfiniteScroll   
 Jeśli we wpisie jest ponad 50 komentarzy, wykop tworzy kolejne podstrony z komentarzami (paginacja) 
@@ -34,6 +36,8 @@ Jeśli we wpisie jest ponad 50 komentarzy, wykop tworzy kolejne podstrony z kome
 Wykop XS po wejściu we wpis automatycznie ładuje wszystkie komentarze z kolejnych podstron i umieszcza je bezpośrednio pod wpisem na jednej stronie.
 
 
+
+***
 
 
 # Liczba obserwujących tagi   
@@ -54,6 +58,9 @@ który wyraził chęć połączenia jego skryptu do Wykop X.
 Modyfikacje i dostosowanie kodu do Wykop X oraz dodanie graficznego wskażnika z mojej strony.
 
 Działanie: https://streamable.com/gi7r61
+
+
+***
 
 
 # Przekierowania URL  
