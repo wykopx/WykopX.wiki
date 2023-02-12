@@ -70,9 +70,12 @@
 * 🗨 Wpisz swój login dla przyszłych funkcji  
 * Tak, mam zainstalowany skrypt "Wykop ❎"  
 
+***
+## ＢＥＬＫＡ　ＭＯＢＩＬＮＡ
+
 
 ***
-## Belka nawigacyjna 
+## ＢＥＬＫＡ　ＮＡＷＩＧＡＣＹＪＮＡ
 
 Funkcje wpływające na belkę nawigacyjną u góry strony oraz na powiadomienia
 
