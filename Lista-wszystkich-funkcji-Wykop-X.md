@@ -1,4 +1,4 @@
-# Ostatnio dodane funkcje
+# Ostatnio dodane opcje
 
 * ⭐💻❎📱Belka: Mikroblog koło avatara`
 
