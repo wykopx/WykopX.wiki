@@ -20,7 +20,7 @@ https://github.com/wykopx/WykopX/issues/5#issuecomment-1425302604
 
 ***
   
-**Przekierowania adresów URL**  
+**[Przekierowania adresów URL](https://github.com/wykopx/WykopX/wiki/Extra#przekierowania-url)**   
 
   
 - `wykop.pl/@uzytkownik`  
