@@ -5,7 +5,7 @@
 Narzędzie do ukrywania postów, komentarzy i znalezisk. Klikasz i znika na zawsze!
 https://github.com/wykopx/WykopX/issues/5#issuecomment-1425302604
 
-![image](https://user-images.githubusercontent.com/123825950/218097555-c650c50e-898d-47e6-ab96-ed62d4880ba5.png)    
+![image](https://user-images.githubusercontent.com/123825950/218318767-e39fea56-80b8-4603-ad9d-0123d161b49f.png)    
   
 ![image](https://user-images.githubusercontent.com/123825950/218270030-a0f9a83f-ed4b-45bf-8d76-d6e5e6bdae1e.png)  
 
