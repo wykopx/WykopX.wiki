@@ -12,7 +12,7 @@ Możesz ukryć pojedynczy komentarz lub cały wpis razem ze wszystkimi komentarz
 W menu znajdującym się pod przyciskiem obrazka profilowego znajdziesz nową opcję:
 `Wykop X - Mirkoukrywacz`
 
-![image](https://user-images.githubusercontent.com/123825950/218318940-a41dd063-4b77-4bba-9199-36837d49ae58.png)
+![image](https://user-images.githubusercontent.com/123825950/218269954-976886d3-3e39-4b3f-8ac1-e3232f06353a.png)
 
 Otworzy się panel wyświetlający listę wszystkich ukrytych wpisów i komentarzy.   
 Klikając na ❌ możesz usunąć dowolny element z listy aby ponownie wyświetlał się na wykopie.
