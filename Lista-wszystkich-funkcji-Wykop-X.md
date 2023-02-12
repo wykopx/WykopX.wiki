@@ -105,7 +105,7 @@ Panel powiadomień to fragment górnej belki nawigacyjnej po prawej stronie
 * 💻📱 Anonimizuj avatar 👤
 * 📱 Ukryj kropkę nad avatarem 👤
 
-* 💻📱 Ukryj odczytane na stronie /powiadomienia/
+* 💻📱 Ukryj odczytane na stronie /powiadomienia/ [[YouTube](https://youtu.be/A8OvYLem4io)]
 
 
 
