@@ -75,6 +75,9 @@
 
 ***
 # 𝗕𝗘𝗟𝗞𝗔 𝗠𝗢𝗕𝗜𝗟𝗡𝗔
+Belka mobilna to pasek z ikonami pojawiający się telefonie na dole ekranu 
+![image](https://user-images.githubusercontent.com/123825950/218310332-f917ff0b-b546-4594-8ef7-5b1baf515ae0.png)
+
 
 
 ***
