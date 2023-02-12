@@ -7,16 +7,36 @@ Każdy wpis i komentarz możesz ukryć. Nie zobaczysz go więcej wyświetlanego 
 ![image](https://user-images.githubusercontent.com/123825950/218318851-5c3c0a13-fa91-4506-86ad-216e9ec6b57f.png)    
 
 W menu znajdującym się pod przyciskiem obrazka profilowego znajdziesz nową opcję:
+`Wykop X - Mirkoukrywacz`
 
 ![image](https://user-images.githubusercontent.com/123825950/218318940-a41dd063-4b77-4bba-9199-36837d49ae58.png)
+
+Otworzy się panel wyświetlający listę wszystkich ukrytych wpisów i komentarzy.   
+Klikając na ❌ możesz usunąć dowolny element z listy aby ponownie wyświetlał się na wykopie.
+  
+![image](https://user-images.githubusercontent.com/123825950/218319000-140cb7e5-139f-4781-96cc-0161769cefca.png)
+  
 
 ![image](https://user-images.githubusercontent.com/123825950/218318960-f318c30c-050b-46da-b6fd-410cb683ae3f.png)
 
 
 
 # InfiniteScroll   
-   
+Jeśli we wpisie jest ponad 50 komentarzy, wykop tworzy kolejne podstrony z komentarzami (paginacja) 
+  
+![image](https://user-images.githubusercontent.com/123825950/218319139-35db04e2-c2da-4844-a00b-c09a88e02813.png)
+  
+
+
+Wykop XS po wejściu we wpis automatycznie ładuje wszystkie komentarze z kolejnych podstron i umieszcza je bezpośrednio pod wpisem na jednej stronie.
+
+
+
+
 # Liczba obserwujących tagi   
    
+Podczas wpisywania #tagów w edytorze pojawia się okienko z podpowiadanymi tagami. 
+Wykop XS dodaje liczbę osób oraz graficzny wskażnik obserwujących każdy z zaproponowanych tagów.
+
 ![image](https://user-images.githubusercontent.com/123825950/218249018-a1da696b-1ba5-4766-a621-7ad382b26e4f.png)    
    
