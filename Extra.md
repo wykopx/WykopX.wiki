@@ -46,7 +46,6 @@ Podczas wpisywania #tagów w edytorze pojawia się okienko z podpowiadanymi taga
 Wykop X dodaje liczbę osób oraz graficzny wskażnik obserwujących każdy z zaproponowanych tagów.
 
 
-https://user-images.githubusercontent.com/123825950/218322891-d335bdb1-2528-4d07-a347-73473044f147.mp4
 
 
 
