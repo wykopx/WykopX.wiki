@@ -116,7 +116,7 @@ Funkcje wpływające na belkę nawigacyjną u góry strony oraz na powiadomienia
 * 💻Belka: ukryj ❤ WOŚP  
 
 *** 
-## POWIADOMIENIA
+## 𝗣𝗢𝗪𝗜𝗔𝗗𝗢𝗠𝗜𝗘𝗡𝗜𝗔
 
 Funkcje dotyczące powiadomień i ikonek powiadomień na górnej belce
 
