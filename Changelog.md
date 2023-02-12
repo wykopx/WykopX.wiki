@@ -172,6 +172,9 @@ Funkcja `❎📱Belka mobilna: Dodaj przycisk 👤`
 
 Na belce mobilnej pojawi się przycisk przenoszący na profil użytkownika.   
 
+![image](https://user-images.githubusercontent.com/123825950/218308795-9d977cb5-3394-4182-933e-492328a8a526.png)
+
+
 ![image](https://user-images.githubusercontent.com/123825950/217622067-8eb95a0f-7093-47b2-a65a-226c78448523.png)
 
 ***
@@ -760,6 +763,8 @@ Działanie: https://streamable.com/gi7r61
 ❎Belka: pokaż przycisk + (dodaj Znalezisko)  
 ❎Belka: pokaż przycisk "Hity  
 ❎Belka: pokaż przycisk "Mój Wykop  
+
+![image](https://user-images.githubusercontent.com/123825950/218308652-dfe71fe7-2519-4137-bcfd-06855779e6af.png)
 
 
 
