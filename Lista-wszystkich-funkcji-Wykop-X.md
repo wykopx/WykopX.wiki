@@ -291,10 +291,18 @@ Plusy na Mikroblogu są zielone zamiast czerwonych
 
 Powiększanie się edytora podczas pisania komentarza / wpisu - dostosowuje swoją wysokość do długości pisanego przez nas tekstu
 
-### Automatyczne aktywowanie Edytora 
+### Przekierowania URL
 
-Przy przejściu na adres z końcówką #dodaj
-https://wykop.pl/mikroblog/#dodaj  
+- wykop.pl/@uzytkownik
+- wykop.pl/@uzytkownik/znaleziska
+- wykop.pl/@uzytkownik/obserwowane/tagi
+- wykop.pl/@uzytkownik/wpisy/plusowane
+- wykop.pl/#nazwatagu
+- wykop.pl/@uzytkownik/#nazwatagu
+- wykop.pl/#nazwatagu/@uzytkownik
+- wykop.pl/mikroblog/#dodaj
+
+Przy przejściu na adres z końcówką /#dodaj 
 od razu aktywny jest Edytor do pisania wpisu - kursor znajduje się w polu i można od razu wpisywać treść nowego wpisu na Mikroblogu
 
 ![image](https://user-images.githubusercontent.com/123825950/216472130-650d3dd0-aa0d-42d5-873a-58a0d349f0bc.png)
