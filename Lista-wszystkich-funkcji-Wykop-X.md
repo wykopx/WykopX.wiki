@@ -74,9 +74,9 @@
 * Tak, mam zainstalowany skrypt "Wykop ❎"  
 
 ***
-# 𝗕𝗘𝗟𝗞𝗔 𝗠𝗢𝗕𝗜𝗟𝗡𝗔
-Belka mobilna to pasek z ikonami pojawiający się telefonie na dole ekranu 
-![image](https://user-images.githubusercontent.com/123825950/218310332-f917ff0b-b546-4594-8ef7-5b1baf515ae0.png)
+# 𝗕𝗘𝗟𝗞𝗔 𝗠𝗢𝗕𝗜𝗟𝗡𝗔  
+Belka mobilna to pasek z ikonami pojawiający się telefonie na dole ekranu   
+![image](https://user-images.githubusercontent.com/123825950/218310332-f917ff0b-b546-4594-8ef7-5b1baf515ae0.png)  
 
 
 
@@ -124,8 +124,9 @@ Funkcje wpływające na belkę nawigacyjną u góry strony oraz na powiadomienia
   
 ***   
    
-# 𝗣𝗔𝗡𝗘𝗟 𝗣𝗢𝗪𝗜𝗔𝗗𝗢𝗠𝗜𝗘𝗡
-Panel powiadomień to fragment górnej belki nawigacyjnej po prawej stronie
+# 𝗣𝗔𝗡𝗘𝗟 𝗣𝗢𝗪𝗜𝗔𝗗𝗢𝗠𝗜𝗘𝗡   
+![image](https://user-images.githubusercontent.com/123825950/218310801-8300c5a1-601b-40bc-bd64-eeaf86fb3675.png)    
+Panel powiadomień to fragment górnej belki nawigacyjnej po prawej stronie  
 
 Funkcje dotyczące powiadomień i ikonek powiadomień na górnej belce
 
@@ -141,7 +142,7 @@ Funkcje dotyczące powiadomień i ikonek powiadomień na górnej belce
 ***  
   
 # [𝗠𝗘𝗡𝗨 𝗕𝗢𝗖𝗭𝗡𝗘 𝗣𝗢 𝗟𝗘𝗪𝗘𝗝](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-Menu-boczne-po-lewej-stronie)  
-  
+ 
 Funkcje dotyczące Menu bocznego po lewej stronie zawierającego Kategorie  
   
 * 💻📱Menu: przyciski na dole  
