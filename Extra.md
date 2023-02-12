@@ -69,9 +69,9 @@ Wykop X ułatwia korzystanie z wykopu dodając aliasy URL.
 | Alias URL  | Przykład  | Opis |
 | ------------- | ------------- | ------------- |
 | /**@uzytkownik**  | [wykop.pl/@NadiaFrance](http://wykop.pl/@NadiaFrance)  | Przejdź na profil użytkownika wpisując jego nick z "@" 
-| /**@uzytkownik**/znaleziska | [wykop.pl/@NadiaFrance/znaleziska](http://wykop.pl/@NadiaFrance/znaleziska) | parametr |
-| /**@uzytkownik**/obserwowane/tagi| [wykop.pl/@NadiaFrance/obserwowane/tagi](http://wykop.pl/@NadiaFrance/obserwowane/tagi) | parametr |
-| /**@uzytkownik**/wpisy/plusowane | [wykop.pl/@NadiaFrance/wpisy/plusowane](http://wykop.pl/@NadiaFrance/wpisy/plusowane) | parametr |
+| /**@uzytkownik**/znaleziska | [wykop.pl/@NadiaFrance/znaleziska](http://wykop.pl/@NadiaFrance/znaleziska) | |
+| /**@uzytkownik**/obserwowane/tagi| [wykop.pl/@NadiaFrance/obserwowane/tagi](http://wykop.pl/@NadiaFrance/obserwowane/tagi) | |
+| /**@uzytkownik**/wpisy/plusowane | [wykop.pl/@NadiaFrance/wpisy/plusowane](http://wykop.pl/@NadiaFrance/wpisy/plusowane) | |
 | /**#nazwatagu**   | [wykop.pl/#wykopwnowymstylu](http://wykop.pl/#wykopwnowymstylu)  | Przejdź na stronę tagu wpisując go z "#"  |
 | /**@uzytkownik**/**#nazwatagu** | [wykop.pl/@m__b/#wykop](http://wykop.pl/@m__b/#wykop) | Wyszukaj wpisy i znaleziska @użytkownika z konkretnym #tagiem |
 | /**#nazwatagu**/**@uzytkownik** | [wykop.pl/#wykop/@m__b](http://wykop.pl/#wykop/@m__b) | Wyszukaj wpisy i znaleziska @użytkownika z konkretnym #tagiem |
