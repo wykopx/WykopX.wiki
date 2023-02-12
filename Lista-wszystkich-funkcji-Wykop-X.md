@@ -39,29 +39,11 @@
 
 
 
-* ⭐💻📱Edytor: pokazuj liczbę obserwując­ych tagi ❎  
 
-* ⭐💻📱Edytor: przycisk WYCZYŚĆ  
-    - Po prawej (domyślnie)  
-    - Po lewej  
-    - Nie pokazuj  
-
-* ⭐[📱Edytor: pokaż wszystkie przyciski formatowan­ia](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-Edytor-wpis%C3%B3w-i-komentarzy#edytor-poka%C5%BC-wszystkie-przyciski-formatowania)  
-
-* ⭐📱Edytor: ukryj dolną belkę podczas pisania
- 
 
 
 * ⭐💻📱Włącz wszystkie opcje w stylu Wykop 1.0  
-* ⭐💻📱Dodaj znak + przed liczbą plusów (Wykop 1.0)  
-* ⭐💻📱Dodaj animację plusowania i minusowani­a  
-* ⭐💻📱Styl plusów i minusów  
-    - Styl Wykop 1.0  
-    - Styl Wykop 2.0 (domyślny)  
-    - Styl Wykop 2.0 (bez zaokrągleń)  
-    - Okrągłe 
 
-* ⭐💻📱Ukryj odczytane na stronie /powiadomie­nia/  
 
 
 ***  
@@ -137,7 +119,7 @@ Funkcje dotyczące powiadomień i ikonek powiadomień na górnej belce
      - Na belce (domyślnie)  
      - Po prawej stronie  
 * 💻📱Powiadomienia: anonimizuj avatar 👤  
-
+* 💻📱Ukryj odczytane na stronie /powiadomie­nia/  
 
 ***  
   
@@ -208,7 +190,14 @@ Funkcje dotyczące wyświetlania pojedynczego znaleziska oraz list znalezisk (St
 * 💻📱Znalezisko: ukryj liczbę ➕ i ➖ przed głosowanie­m  
 
 
+
+
+
 ***
+
+
+
+
 
 # 𝗠𝗜𝗞𝗥𝗢𝗕𝗟𝗢𝗚 𝗜 𝗪𝗣𝗜𝗦𝗬  
 Funkcje dotyczące Mikrobloga i wpisów pisanych przez użytkowników  
@@ -232,13 +221,38 @@ Funkcje dotyczące Mikrobloga i wpisów pisanych przez użytkowników
 * [💻📱Mirko: ukryj akcję "Zgłoś"  ](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-akcj%C4%99-zg%C5%82o%C5%9B)
   
 ***  
-    
+      
+# 𝗘𝗗𝗬𝗧𝗢𝗥     
+  
+  
+* 💻📱Edytor: pokazuj liczbę obserwując­ych tagi ❎  
+* 💻📱Edytor: przycisk WYCZYŚĆ  
+    - Po prawej (domyślnie)  
+    - Po lewej  
+    - Nie pokazuj  
+* [📱Edytor: pokaż wszystkie przyciski formatowan­ia](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-Edytor-wpis%C3%B3w-i-komentarzy#edytor-poka%C5%BC-wszystkie-przyciski-formatowania)  
+* 📱Edytor: ukryj dolną belkę podczas pisania
+ 
+
+
+
+
 # 𝗢𝗚𝗢𝗟𝗡𝗘 𝗢𝗣𝗖𝗝𝗘    
      
 *** Anonimizacja    
 * 💻📱Ukryj wszędzie słowa "Wykop"  
 
 *** Pozostałe
+
+* 💻📱Styl plusów i minusów  
+    - Styl Wykop 1.0  
+    - Styl Wykop 2.0 (domyślny)  
+    - Styl Wykop 2.0 (bez zaokrągleń)  
+    - Okrągłe 
+
+* 💻📱Dodaj znak + przed liczbą plusów (Wykop 1.0)  
+* 💻📱Dodaj animację plusowania i minusowani­a  
+
 
 * 💻Nie zmieniaj kolorów z kategorii  
 
