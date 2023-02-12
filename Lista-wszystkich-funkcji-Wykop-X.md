@@ -274,7 +274,7 @@ Edytor pisania nowych wpisów na Mikroblogu oraz komentarzy w całym serwisie
 
 *** Pozostałe  
 
-* 💻📱Styl plusów i minusów  ([YouTube](https://youtu.be/EREW_dLok6I))
+* 💻📱Styl plusów i minusów  ([Zobacz wideo](https://user-images.githubusercontent.com/123825950/218322891-d335bdb1-2528-4d07-a347-73473044f147.mp4))
     - Styl Wykop 1.0  
     - Styl Wykop 2.0 (domyślny)  
     - Styl Wykop 2.0 (bez zaokrągleń)  
