@@ -45,6 +45,11 @@ Wykop XS po wejściu we wpis automatycznie ładuje wszystkie komentarze z kolejn
 Podczas wpisywania #tagów w edytorze pojawia się okienko z podpowiadanymi tagami. 
 Wykop X dodaje liczbę osób oraz graficzny wskażnik obserwujących każdy z zaproponowanych tagów.
 
+
+https://user-images.githubusercontent.com/123825950/218322891-d335bdb1-2528-4d07-a347-73473044f147.mp4
+
+
+
 ![image](https://user-images.githubusercontent.com/123825950/218249018-a1da696b-1ba5-4766-a621-7ad382b26e4f.png)    
    
 
@@ -59,7 +64,7 @@ który wyraził chęć połączenia jego skryptu do Wykop X.
 
 Modyfikacje i dostosowanie kodu do Wykop X oraz dodanie graficznego wskażnika z mojej strony.
 
-Działanie: https://streamable.com/gi7r61
+
 
 
 ***
