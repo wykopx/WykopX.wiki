@@ -48,7 +48,8 @@ Sugestia od @look997 na https://github.com/Wykop-pl/Issues/issues/45
   
 ***
 Ulepszenie działania funkcji `❎📱💻 Automatycz­nie "pokaż całość" długich treści`
-
+Rearanżacja opcji oraz dodanie kategorii w okienku konfiguracyjnym Wykop X: Wykopx/Extra/Belka mobilna/Znaleziska/Główna/Edytor
+Aktualizacja strony [Lista wszystkich funkcji Wykop X](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji-Wykop-X)
 ***
 
 
