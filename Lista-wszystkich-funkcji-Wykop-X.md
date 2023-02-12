@@ -1,11 +1,11 @@
 # Najnowsze funkcje
 
-🔥 Mirkoukrywacz ❎
-⭐💻📱 Automatycznie "pokaż całość" długich treści ❎
-⭐💻📱 Przyciski głównych akcji po lewej
-⭐💻📱 Blokuj znaleziska rumuna
-⭐💻📱 Ukryj podpisy pod obrazkami
-⭐💻📱 Włącz wszystkie opcje w stylu Wykop 1.0
+* 🔥 Mirkoukrywacz ❎
+* ⭐💻📱 Automatycznie "pokaż całość" długich treści ❎
+* ⭐💻📱 Przyciski głównych akcji po lewej
+* ⭐💻📱 Blokuj znaleziska rumuna
+* ⭐💻📱 Ukryj podpisy pod obrazkami
+* ⭐💻📱 Włącz wszystkie opcje w stylu Wykop 1.0
 
 
 ***  
@@ -177,33 +177,16 @@ Funkcje dotyczące Menu bocznego po lewej stronie zawierającego Kategorie
 Funkcje dotyczące wyświetlania pojedynczego znaleziska 
   
 * 💻📱 Ukryj liczbę ➕/➖ przed zagłosowaniem
+* 💻📱 Ukryj datę znaleziska
+* 💻📱 Ukryj nick, źródło i datę
+* 💻📱 Ukryj tagi znaleziska
 
-  
-* 💻📱 Ukryj "Hity wykopu" na głównej
-
-* 💻📱 Ukryj gorące wpisy na głównej
-
-💻📱 Nie ucinaj długich opisów znalezisk
-
-* 💻 Miniaturki obrazków 
-     - Po prawej (domyślnie)  
-     - Nie pokazuj  
-
-  
-* 💻 Liczba komentarzy pod liczbą wykopów
-* 💻📱Główna: ukryj datę znaleziska  
-* 💻📱Główna: ukryj nick, źródło i datę  
-* 💻📱Główna: ukryj tagi znaleziska
-* 💻📱Główna: nie ucinaj długich opisów  
-  
-
-* 💻Główna: ukryj "Aktywne wpisy"  
-* 💻Główna: ukryj "Aktywne znaleziska­"  
-* 💻Główna: ukryj "Popularne tagi"  
-* 💻Główna: ukryj "Powiązane tagi"  
-
-
-
+* 💻📱 Treści powiązane
+     - Zawsze wyświetlaj (domyślnie)
+     - Wyświetlaj. Ukryj jeśli brak powiązanych
+     - Zwinięte
+     - Zwinięte. Ukryj jeśli brak powiązanych
+     - Nie pokazuj
 
 
 
@@ -211,10 +194,24 @@ Funkcje dotyczące wyświetlania pojedynczego znaleziska
 # 𝗚𝗟𝗢𝗪𝗡𝗔
 Dotyczy wszystkich stron wyświetlające listy znalezisk czyli: 
 Strona główna, strony kategorii, strony wykopaliska
+* 💻📱 Ukryj "Hity wykopu" na głównej
+* 💻📱 Ukryj gorące wpisy na głównej
+* 💻📱 Nie ucinaj długich opisów znalezisk
 
+* 💻📱 Miniaturki obrazków 
+     - Po prawej (domyślnie)  
+     - Nie pokazuj  
 
-***
+* 💻 Liczba komentarzy pod liczbą wykopów
 
+* 💻 Ukryj "Aktywne wpisy"  
+* 💻 Ukryj "Aktywne znaleziska­"  
+* 💻 Ukryj "Popularne tagi"  
+* 💻 Ukryj "Powiązane tagi"  
+  
+  
+***  
+  
 # 𝗠𝗜𝗞𝗥𝗢𝗕𝗟𝗢𝗚 𝗜 𝗪𝗣𝗜𝗦𝗬  
 Funkcje dotyczące Mikrobloga i wpisów pisanych przez użytkowników  
   
@@ -234,36 +231,33 @@ Funkcje dotyczące Mikrobloga i wpisów pisanych przez użytkowników
 * [💻📱 Ukryj listę plusujących wpis](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-list%C4%99-plusuj%C4%85cych-wpis)   
 
 * [💻📱 Opisy 𝘃𝗶𝗮 𝗪𝘆𝗸𝗼𝗽, 𝘃𝗶𝗮 𝗔𝗻𝗱𝗿𝗼𝗶𝗱](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-via-wykop) 
-
-* 💻📱 Wyróżniaj #tagi autorskie
-
-
-
-
-* ⭐💻📱Mirko: opisy "via Wykop"­, "via Android"`
    - Kolor zielony (domyślny)
    - Kolor szary
    - Prawie niewidoczne
    - Pokaż po najechaniu na komentarz
    - Nie pokazuj
+
+* 💻📱 Wyróżniaj #tagi autorskie
+
+* 💻📱 Ukrywaj wpisy bez tagów #  
   
-
-
-
-
-
 
 ***  
       
-# 𝗘𝗗𝗬𝗧𝗢𝗥     
+# 𝗘𝗗𝗬𝗧𝗢𝗥   
+![image](https://user-images.githubusercontent.com/123825950/218317169-ec69fccb-6e65-4ead-b6e8-c0dbed69aaee.png)  
+     
+Edytor pisania nowych wpisów na Mikroblogu oraz komentarzy w całym serwisie
   
   
-* 💻📱Edytor: pokazuj liczbę obserwując­ych tagi ❎  
-* 💻📱Edytor: przycisk WYCZYŚĆ  
+* 💻📱 Liczba obserwujących #tagi w podpowiedziach ❎ 
+
+* 💻📱 Przycisk WYCZYŚĆ w trakcie pisania 
     - Po prawej (domyślnie)  
     - Po lewej  
     - Nie pokazuj  
-* [📱Edytor: pokaż wszystkie przyciski formatowan­ia](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-Edytor-wpis%C3%B3w-i-komentarzy#edytor-poka%C5%BC-wszystkie-przyciski-formatowania)  
+
+* [📱 Pokaż wszystkie przyciski formatowan­ia](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-Edytor-wpis%C3%B3w-i-komentarzy#edytor-poka%C5%BC-wszystkie-przyciski-formatowania)  
 
  
 
@@ -272,11 +266,12 @@ Funkcje dotyczące Mikrobloga i wpisów pisanych przez użytkowników
 
 # 𝗢𝗚𝗢𝗟𝗡𝗘 𝗢𝗣𝗖𝗝𝗘    
      
-*** Anonimizacja    
-* 💻📱Ukryj wszędzie słowa "Wykop"  
+*** Anonimizacja     
+* 💻📱 Ukryj wszędzie słowa "Wykop", "Wykopalisko" itp.   
 
-*** Pozostałe
 
+*** Pozostałe  
+  
 * 💻📱Styl plusów i minusów  
     - Styl Wykop 1.0  
     - Styl Wykop 2.0 (domyślny)  
@@ -310,15 +305,15 @@ Funkcje dotyczące Mikrobloga i wpisów pisanych przez użytkowników
      - Dzienne/nocne  
      - Nie pokazuj  
 
-* 💻📱Ukryj stopkę 𝗪𝗬𝗞𝗢𝗣 © 𝟮𝟬𝟬𝟱  
+* 💻📱 Ukryj stopkę 𝗪𝗬𝗞𝗢𝗣 © 𝟮𝟬𝟬𝟱  
 
-* 💻📱Ukryj okrągły przycisk "Dodaj"
-* 💻📱Wyświetlaj filtry wpisów i znalezisk jako przyciski
-* 💻📱Brak zaokrąglon­ych rogów
-* 💻📱Zaokrąglen­ie rogów [px]  
-* 💻📱Usuń reklamy    
+* 💻📱 Ukryj okrągły przycisk "Dodaj"
+* 💻📱 Wyświetlaj filtry wpisów i znalezisk jako przyciski
+* 💻📱 Brak zaokrąglon­ych rogów
+* 💻📱 Zaokrąglen­ie rogów [px]  
+* 💻📱 Usuń reklamy    
 
-* 💻Szerokość strony   
+* 💻 Szerokość strony   
     - Domyślna  
     - Węższa, do lewej  
     - Na całą szerokość  
@@ -330,17 +325,20 @@ Funkcje dotyczące Mikrobloga i wpisów pisanych przez użytkowników
   
 Funkcje dotyczące [🔗 Czarnych list (blokowanie)](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Czarne-listy) i wyróżniania 
 
-* 😎Wyróżniaj Mirka @ **(x 5)**  
-* ⛔Mirko: ukryj wpisy bez tagów #  
-* [🚯Czarnolist­uj Mirka @](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Czarne-listy#czarnolistowanie--u%C5%BCytkownk%C3%B3w) **(x 10)**
-* [🚭Czarnolist­uj tag #](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Czarne-listy#czarnolistowanie--tag%C3%B3w) **(x 10)**  
-* [📵Czarnolist­uj domenę](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Czarne-listy#czarnolistowanie-znalezisk-z-domen-internetowych) **(x 10)**  
-* [Tryb testowania czarnych list](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Czarne-listy#testowanie-czarnych-list)  
+* 😎 Wyróżniaj Mirka @ **(x 5)**  
 
+* [🚯 Czarnolist­uj Mirka @](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Czarne-listy#czarnolistowanie--u%C5%BCytkownk%C3%B3w) **(x 10)**
+* [🚭 Czarnolist­uj tag #](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Czarne-listy#czarnolistowanie--tag%C3%B3w) **(x 10)**  
+* [📵 Czarnolist­uj domenę](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Czarne-listy#czarnolistowanie-znalezisk-z-domen-internetowych) **(x 10)**  
 
+* [Tryb sprawdzania czarnych list](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Czarne-listy#testowanie-czarnych-list)  
 
-***
-
+* Tryb developerski do testowania  
+  
+  
+***  
+  
+  
 ## Okno konfiguracji Wykop w wersji 2.4.0
 
 Ponad `100 opcji` dostosowania Wykopu pod swoje preferencje
