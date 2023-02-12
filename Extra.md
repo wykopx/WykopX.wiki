@@ -66,29 +66,20 @@ Działanie: https://streamable.com/gi7r61
 # Przekierowania URL  
 Wykop X ułatwia korzystanie z wykopu dodając aliasy URL.  
 
-Przejdź na profil użytkownika wpisując jego nick z "@"  
+| Alias URL  | Przykład  | Opis |
+| ------------- | ------------- | ------------- |
+| wykop.pl/**@uzytkownik**  | http://wykop.pl/@NadiaFrance  | Przejdź na profil użytkownika wpisując jego nick z "@" 
+| | http://wykop.pl/@NadiaFrance/znaleziska | parametr |
+| | http://wykop.pl/@NadiaFrance/obserwowane/tagi | parametr |
+| | http://wykop.pl/@NadiaFrance/wpisy/plusowane | parametr |
+| wykop.pl/**#nazwatagu**   | http://wykop.pl/#wykopwnowymstylu  | Przejdź na stronę tagu wpisując go z "#"  |
+| wykop.pl/**@uzytkownik**/**#nazwatagu** | http://wykop.pl/@SebastianDosiadlgo/#wykopwnowymstylu | Wyszukaj wpisy i znaleziska @użytkownika z konkretnym #tagiem |
+| wykop.pl/**#nazwatagu**/**@uzytkownik** | http://wykop.pl/#wykopwnowymstylu/@SebastianDosiadlgo | Wyszukaj wpisy i znaleziska @użytkownika z konkretnym #tagiem |
+| http://wykop.pl/mikroblog/#dodaj  | |  Edytor gotowy do pisania nowego wpisu na Mikroblogu |
 
-- wykop.pl/**@uzytkownik**
 
-Przykłady
-- http://wykop.pl/@NadiaFrance
-- http://wykop.pl/@NadiaFrance/znaleziska
-- http://wykop.pl/@NadiaFrance/obserwowane/tagi
-- http://wykop.pl/@NadiaFrance/wpisy/plusowane
 
-Przejdź na stronę tagu wpisując go z "#"  
-    
-- wykop.pl/**#nazwatagu**  
-  
-- http://wykop.pl/#wykopwnowymstylu  
-  
-Wyszukaj wpisy i znaleziska konkretnego @użytkownika z konkretnym #tagiem
-- wykop.pl/**@uzytkownik**/**#nazwatagu**
-- wykop.pl/**#nazwatagu**/**@uzytkownik**
-  
-- http://wykop.pl/@SebastianDosiadlgo/#wykopwnowymstylu
-- http://wykop.pl/#wykopwnowymstylu/@SebastianDosiadlgo
-
+ 
 
 
 Przy przejściu na adres   
