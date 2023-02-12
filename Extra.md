@@ -1,7 +1,10 @@
 Wszystkie poniższe funkcje wymagają do działania zainstalowanego skryptu [Wykop XS](https://github.com/wykopx/WykopX/wiki/Wykop-XS)   
    
 # Mirkoukrywacz   
-Każdy wpis i komentarz możesz ukryć. Nie zobaczysz go więcej wyświetlanego na Mikroblogu czy pod znaleziskiem.
+Każdy wpis i komentarz możesz ukryć. 
+Nie zobaczysz go więcej wyświetlanego na Mikroblogu czy pod znaleziskiem.
+
+Możesz ukryć pojedynczy komentarz lub cały wpis razem ze wszystkimi komentarzami pod nim.
 
 ![image](https://user-images.githubusercontent.com/123825950/218318767-e39fea56-80b8-4603-ad9d-0123d161b49f.png)     
 ![image](https://user-images.githubusercontent.com/123825950/218318851-5c3c0a13-fa91-4506-86ad-216e9ec6b57f.png)    
