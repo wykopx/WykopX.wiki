@@ -75,7 +75,7 @@
 
 
 ***
-# ＢＥＬＫＡ　ＮＡＷＩＧＡＣＹＪＮＡ
+# ＢＥＬＫＡ　NAWIGACYJNA
 
 Funkcje wpływające na belkę nawigacyjną u góry strony oraz na powiadomienia
 
