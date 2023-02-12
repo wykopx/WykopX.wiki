@@ -1,4 +1,4 @@
-## Ostatnio dodane funkcje
+# Ostatnio dodane funkcje
 
 * ⭐💻❎📱Belka: Mikroblog koło avatara`
 
@@ -71,11 +71,11 @@
 * Tak, mam zainstalowany skrypt "Wykop ❎"  
 
 ***
-## ＢＥＬＫＡ　ＭＯＢＩＬＮＡ
+# ＢＥＬＫＡ　ＭＯＢＩＬＮＡ
 
 
 ***
-## ＢＥＬＫＡ　ＮＡＷＩＧＡＣＹＪＮＡ
+# ＢＥＬＫＡ　ＮＡＷＩＧＡＣＹＪＮＡ
 
 Funkcje wpływające na belkę nawigacyjną u góry strony oraz na powiadomienia
 
