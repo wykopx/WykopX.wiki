@@ -274,7 +274,7 @@ Funkcje dotyczące [🔗 Czarnych list (blokowanie)](https://github.com/wykopx/W
 
 ***
 
-# Okno konfiguracji Wykop w wersji 2.4.0
+## Okno konfiguracji Wykop w wersji 2.4.0
 
 Ponad `100 opcji` dostosowania Wykopu pod swoje preferencje
 
