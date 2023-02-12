@@ -68,14 +68,14 @@ Wykop X ułatwia korzystanie z wykopu dodając aliasy URL.
 
 | Alias URL  | Przykład  | Opis |
 | ------------- | ------------- | ------------- |
-| wykop.pl/**@uzytkownik**  | http://wykop.pl/@NadiaFrance  | Przejdź na profil użytkownika wpisując jego nick z "@" 
-| | http://wykop.pl/@NadiaFrance/znaleziska | parametr |
-| | http://wykop.pl/@NadiaFrance/obserwowane/tagi | parametr |
-| | http://wykop.pl/@NadiaFrance/wpisy/plusowane | parametr |
-| wykop.pl/**#nazwatagu**   | http://wykop.pl/#wykopwnowymstylu  | Przejdź na stronę tagu wpisując go z "#"  |
-| wykop.pl/**@uzytkownik**/**#nazwatagu** | http://wykop.pl/@SebastianDosiadlgo/#wykopwnowymstylu | Wyszukaj wpisy i znaleziska @użytkownika z konkretnym #tagiem |
-| wykop.pl/**#nazwatagu**/**@uzytkownik** | http://wykop.pl/#wykopwnowymstylu/@SebastianDosiadlgo | Wyszukaj wpisy i znaleziska @użytkownika z konkretnym #tagiem |
-| http://wykop.pl/mikroblog/#dodaj  | |  Edytor gotowy do pisania nowego wpisu na Mikroblogu |
+| /**@uzytkownik**  | http://wykop.pl/@NadiaFrance  | Przejdź na profil użytkownika wpisując jego nick z "@" 
+| /**@uzytkownik**/znaleziska | http://wykop.pl/@NadiaFrance/znaleziska | parametr |
+| /**@uzytkownik**/obserwowane/tagi| http://wykop.pl/@NadiaFrance/obserwowane/tagi | parametr |
+| /**@uzytkownik**/wpisy/plusowane | http://wykop.pl/@NadiaFrance/wpisy/plusowane | parametr |
+| /**#nazwatagu**   | http://wykop.pl/#wykopwnowymstylu  | Przejdź na stronę tagu wpisując go z "#"  |
+| /**@uzytkownik**/**#nazwatagu** | http://wykop.pl/@m__b/#wykop | Wyszukaj wpisy i znaleziska @użytkownika z konkretnym #tagiem |
+| /**#nazwatagu**/**@uzytkownik** | http://wykop.pl/#wykop /@m__b| Wyszukaj wpisy i znaleziska @użytkownika z konkretnym #tagiem |
+| /mikroblog/#dodaj  | http://wykop.pl/mikroblog/#dodaj |  Edytor gotowy do pisania nowego wpisu na Mikroblogu |
 
 
 
