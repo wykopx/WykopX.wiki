@@ -21,15 +21,15 @@ https://github.com/wykopx/WykopX/issues/5#issuecomment-1425302604
 ***
   
 **Przekierowania adresów URL**  
-- wykop.pl/**mikroblog/#dodaj**  
+- `wykop.pl/**mikroblog/#dodaj**`
 Otwiera mikroblog z od razu aktywowanym polem edytora do pisania nowego wpisu na Mirko  
   
-- wykop.pl/**@uzytkownik**  
+- `wykop.pl/**@uzytkownik**`  
 Otwiera profil użytkownika (styl Twitterowy)  
 Działa także z dodatkowymi parametrami, przykładowo:   
---  wykop.pl/**@uzytkownik/znaleziska**    
---  wykop.pl/**@uzytkownik/obserwowane/tagi**   
---  wykop.pl/**@uzytkownik/wpisy/plusowane**   
+--  `wykop.pl/**@uzytkownik/znaleziska**`    
+--  `wykop.pl/**@uzytkownik/obserwowane/tagi**`   
+--  `wykop.pl/**@uzytkownik/wpisy/plusowane**`   
 
 - wykop.pl/**#nazwatagu ** 
 Przenosi na podany po ukośniku tag  
