@@ -29,13 +29,13 @@ Otwiera profil użytkownika (styl Twitterowy)
 Działa także z dodatkowymi parametrami, przykładowo:   
 --  `wykop.pl/**@uzytkownik/znaleziska**`    
 --  `wykop.pl/**@uzytkownik/obserwowane/tagi**`   
---  `wykop.pl/**@uzytkownik/wpisy/plusowane**`   
+--  `wykop.pl/**@uzytkownik/wpisy/plusowane**`    
 
-- wykop.pl/**#nazwatagu ** 
-Przenosi na podany po ukośniku tag  
+- `wykop.pl/**#nazwatagu**`   
+Przenosi na podany po ukośniku tag    
 
-- wykop.pl/**@uzytkownik/#nazwatagu**   albo     
-- wykop.pl/**#nazwatagu/@@uzytkownik**   
+- `wykop.pl/**@uzytkownik/#nazwatagu**`   albo     
+- `wykop.pl/**#nazwatagu/@@uzytkownik**`   
   
 Wyszukuje wszystkie znaleziska i wpisy konkretnej osoby w danym tagu.  
 
