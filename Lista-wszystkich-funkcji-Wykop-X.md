@@ -115,8 +115,10 @@ Funkcje wpływające na belkę nawigacyjną u góry strony oraz na powiadomienia
 
 * 💻Belka: ukryj ❤ WOŚP  
 
-*** 
-## 𝗣𝗢𝗪𝗜𝗔𝗗𝗢𝗠𝗜𝗘𝗡𝗜𝗔
+  
+***   
+   
+# 𝗣𝗢𝗪𝗜𝗔𝗗𝗢𝗠𝗜𝗘𝗡𝗜𝗔
 
 Funkcje dotyczące powiadomień i ikonek powiadomień na górnej belce
 
@@ -130,14 +132,14 @@ Funkcje dotyczące powiadomień i ikonek powiadomień na górnej belce
 
 
 ***  
+  
+# [𝗠𝗘𝗡𝗨 𝗕𝗢𝗖𝗭𝗡𝗘 𝗣𝗢 𝗟𝗘𝗪𝗘𝗝](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-Menu-boczne-po-lewej-stronie)  
+  
+Funkcje dotyczące Menu bocznego po lewej stronie zawierającego Kategorie  
+  
+* 💻📱Menu: przyciski na dole  
 
-## [𝗠𝗘𝗡𝗨 𝗕𝗢𝗖𝗭𝗡𝗘 𝗣𝗢 𝗟𝗘𝗪𝗘𝗝](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-Menu-boczne-po-lewej-stronie)  
-
-Funkcje dotyczące Menu bocznego po lewej stronie zawierającego Kategorie
-
-* 💻📱Menu: przyciski na dole
-
-* 💻📱Menu: ukryj nazwy przycisków
+* 💻📱Menu: ukryj nazwy przycisków  
 
 * 💻📱Menu: ukryj przycisk "Hity"
 
@@ -170,13 +172,15 @@ Funkcje dotyczące Menu bocznego po lewej stronie zawierającego Kategorie
 
 
 
-
-***
-## 𝗭𝗡𝗔𝗟𝗘𝗭𝗜𝗦𝗞𝗔 𝗜 𝗚𝗟Ł𝗢𝗪𝗡𝗔
-Funkcje dotyczące Stron wyświetlających listę znalezisk (Strona główna, strony kategorii, wykopalisko):
-
-
-
+  
+***  
+  
+   
+# 𝗭𝗡𝗔𝗟𝗘𝗭𝗜𝗦𝗞𝗔 𝗜 𝗚𝗟Ł𝗢𝗪𝗡𝗔  
+Funkcje dotyczące Stron wyświetlających listę znalezisk (Strona główna, strony kategorii, wykopalisko):  
+  
+  
+  
 * 💻📱Główna: ukryj "Hity wykopu"  
 * 💻📱Główna: ukryj wpisy z Mirko  
 * 💻📱Główna: ukryj datę znaleziska  
@@ -198,9 +202,9 @@ Funkcje dotyczące Stron wyświetlających listę znalezisk (Strona główna, st
 
 ***
 
-## 𝗠𝗜𝗞𝗥𝗢𝗕𝗟𝗢𝗚 𝗜 𝗪𝗣𝗜𝗦𝗬
-Funkcje dotyczące Mikrobloga i wpisów pisanych przez użytkowników
-
+# 𝗠𝗜𝗞𝗥𝗢𝗕𝗟𝗢𝗚 𝗜 𝗪𝗣𝗜𝗦𝗬  
+Funkcje dotyczące Mikrobloga i wpisów pisanych przez użytkowników  
+  
 * [💻📱Mirko: Ładny i czytelny](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mikro-%C5%82adny-i-czytelny)    
 * [💻Mirko: Odstępy pomiędzy wpisami [px]](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mikro-odst%C4%99py-pomi%C4%99dzy-wpisami-px)  
 * [💻📱Mirko: ukryj liczbę ➕ przed zaplusowan­iem](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-liczb%C4%99--przed-zaplusowaniem)   
@@ -218,12 +222,12 @@ Funkcje dotyczące Mikrobloga i wpisów pisanych przez użytkowników
 * [💻📱Mirko: ukryj akcję "Umieść na FB"](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-akcj%C4%99-umie%C5%9B%C4%87-na-fb)  
 * [💻📱Mirko: ukryj akcję "Umieść na TT" ](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-akcj%C4%99-umie%C5%9B%C4%87-na-tt) 
 * [💻📱Mirko: ukryj akcję "Zgłoś"  ](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji:-mikroblog#mirko-ukryj-akcj%C4%99-zg%C5%82o%C5%9B)
-
-***
-
-## 𝗢𝗚𝗢𝗟𝗡𝗘 𝗢𝗣𝗖𝗝𝗘
-
-*** Anonimizacja
+  
+***  
+    
+# 𝗢𝗚𝗢𝗟𝗡𝗘 𝗢𝗣𝗖𝗝𝗘    
+     
+*** Anonimizacja    
 * 💻📱Ukryj wszędzie słowa "Wykop"  
 
 *** Pozostałe
@@ -250,10 +254,11 @@ Funkcje dotyczące Mikrobloga i wpisów pisanych przez użytkowników
     - Węższa, do lewej  
     - Na całą szerokość  
 
-
-***
-## 𝗖𝗭𝗔𝗥𝗡𝗘 𝗟𝗜𝗦𝗧𝗬 𝗜 𝗪𝗬𝗥𝗢𝗭𝗡𝗜𝗔𝗡𝗜𝗘
-
+  
+***    
+   
+# 𝗖𝗭𝗔𝗥𝗡𝗘 𝗟𝗜𝗦𝗧𝗬 𝗜 𝗪𝗬𝗥𝗢𝗭𝗡𝗜𝗔𝗡𝗜𝗘  
+  
 Funkcje dotyczące [🔗 Czarnych list (blokowanie)](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Czarne-listy) i wyróżniania 
 
 * 😎Wyróżniaj Mirka @ **(x 5)**  
@@ -262,7 +267,6 @@ Funkcje dotyczące [🔗 Czarnych list (blokowanie)](https://github.com/wykopx/W
 * [🚭Czarnolist­uj tag #](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Czarne-listy#czarnolistowanie--tag%C3%B3w) **(x 10)**  
 * [📵Czarnolist­uj domenę](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Czarne-listy#czarnolistowanie-znalezisk-z-domen-internetowych) **(x 10)**  
 * [Tryb testowania czarnych list](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Czarne-listy#testowanie-czarnych-list)  
-
 
 
 ***
