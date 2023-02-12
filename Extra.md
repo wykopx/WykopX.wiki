@@ -27,7 +27,8 @@ Klikając na ❌ możesz usunąć dowolny element z listy aby ponownie wyświetl
 
 
 # InfiniteScroll   
-Jeśli we wpisie jest ponad 50 komentarzy, wykop tworzy kolejne podstrony z komentarzami (paginacja) 
+Jeśli we wpisie jest ponad 50 komentarzy, wykop tworzy kolejne podstrony z komentarzami (paginacja)   
+Zobacz wideo o [InfiniteScroll na YouTubie](https://youtu.be/HETC95nDzow)
   
 ![image](https://user-images.githubusercontent.com/123825950/218319139-35db04e2-c2da-4844-a00b-c09a88e02813.png)
   
