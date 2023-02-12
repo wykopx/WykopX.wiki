@@ -1,6 +1,6 @@
 # Najnowsze funkcje
 
-* 🔥 Mirkoukrywacz ❎
+* 🔥 [Mirkoukrywacz](https://github.com/wykopx/WykopX/wiki/Extra#mirkoukrywacz) ❎
 * ⭐💻📱 Automatycznie "pokaż całość" długich treści ❎
 * ⭐💻📱 Przyciski głównych akcji po lewej
 * ⭐💻📱 Blokuj znaleziska rumuna
@@ -64,7 +64,7 @@ Belka mobilna to pasek z ikonami pojawiający się telefonie na dole ekranu
      - Styl Wykop 1.0  
      - Styl powiadomień  
      - Nie pokazuj liczby  
-* 💻📱 Ukryj logo Wykopu
+* 🔥💻📱 Ukryj logo Wykopu
 * 💻📱 Zmień logo Wykopu
 * 💻📱 Własny obrazek logo 
 * 💻📱 Ukryj logotyp 𝘄𝘆𝗸𝗼𝗽.𝗽𝗹
@@ -76,19 +76,19 @@ Belka mobilna to pasek z ikonami pojawiający się telefonie na dole ekranu
 # 𝗣𝗔𝗡𝗘𝗟 𝗣𝗢𝗪𝗜𝗔𝗗𝗢𝗠𝗜𝗘𝗡   
 ![image](https://user-images.githubusercontent.com/123825950/218310801-8300c5a1-601b-40bc-bd64-eeaf86fb3675.png)    
 Panel powiadomień to fragment górnej belki nawigacyjnej po prawej stronie  
-
-* 💻 Położenie panelu powiadomień
-     - Na belce (domyślnie)  
-     - Po prawej stronie  
-
-* 💻Powiadomie­nia z #tagów
+  
+* 🔥💻 Grupuj powiadomie­nia z #tagów
    - Znaleziska i wpisy wymieszane (domyślnie)
    - Grupuj (wpisy pierwsze)
    - Grupuj (znaleziska pierwsze)
    - Ukryj powiadomienia o wpisach
    - Ukryj powiadomienia o znaleziskach  
-
-* 📱 Pokaż ikonki @ ✉ # powiadomień ❎
+  
+* 💻 Położenie panelu powiadomień
+     - Na belce (domyślnie)  
+     - Po prawej stronie  
+  
+* 🔥📱 Pokaż ikonki @ ✉ # powiadomień ❎
 * 💻 Liczba zamiast kropki ❎
 * 💻📱 Pokaż przycisk 𝗠𝗪 (Mój Wykop) ❎
 * 💻📱 Pokaż przycisk 𝗠𝗶𝗸𝗿𝗼𝗯𝗹𝗼𝗴 ❎
@@ -118,7 +118,7 @@ Panel powiadomień to fragment górnej belki nawigacyjnej po prawej stronie
  
 Funkcje dotyczące Menu bocznego po lewej stronie zawierającego Kategorie  
   
-* 💻 Autoukrywanie Menu
+* 🔥💻 Autoukrywanie Menu
      - Zawsze widoczne (domyślnie)  
      - Autoukrywanie menu  
      - Nie pokazuj menu  
@@ -135,7 +135,7 @@ Funkcje dotyczące Menu bocznego po lewej stronie zawierającego Kategorie
 
 # 𝗞𝗔𝗧𝗘𝗚𝗢𝗥𝗜𝗘
 
-* 💻📱 Pokaż przyciski 𝗠𝗜𝗥𝗞𝗢 ❎
+* 🔥💻📱 Pokaż przyciski 𝗠𝗜𝗥𝗞𝗢 ❎
 
 * 💻📱 Ukryj wszystkie kategorie domyślne
 
@@ -250,7 +250,7 @@ Funkcje dotyczące Mikrobloga i wpisów pisanych przez użytkowników
 Edytor pisania nowych wpisów na Mikroblogu oraz komentarzy w całym serwisie
   
   
-* 💻📱 Liczba obserwujących #tagi w podpowiedziach ❎ 
+* 🔥💻📱 Liczba obserwujących #tagi w podpowiedziach ❎ 
 
 * 💻📱 Przycisk WYCZYŚĆ w trakcie pisania 
     - Po prawej (domyślnie)  
