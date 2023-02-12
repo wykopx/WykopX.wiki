@@ -1,6 +1,6 @@
 # [2.7.0]  
 
-💻📱 Mirkoukrywacz
+### 💻📱 Mirkoukrywacz
 
 Narzędzie do ukrywania postów, komentarzy i znalezisk. Klikasz i znika na zawsze!
 https://github.com/wykopx/WykopX/issues/5#issuecomment-1425302604
