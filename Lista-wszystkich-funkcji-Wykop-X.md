@@ -124,7 +124,8 @@ Funkcje wpływające na belkę nawigacyjną u góry strony oraz na powiadomienia
   
 ***   
    
-# 𝗣𝗢𝗪𝗜𝗔𝗗𝗢𝗠𝗜𝗘𝗡𝗜𝗔
+# 𝗣𝗔𝗡𝗘𝗟 𝗣𝗢𝗪𝗜𝗔𝗗𝗢𝗠𝗜𝗘𝗡
+Panel powiadomień to fragment górnej belki nawigacyjnej po prawej stronie
 
 Funkcje dotyczące powiadomień i ikonek powiadomień na górnej belce
 
@@ -182,8 +183,8 @@ Funkcje dotyczące Menu bocznego po lewej stronie zawierającego Kategorie
 ***  
   
    
-# 𝗭𝗡𝗔𝗟𝗘𝗭𝗜𝗦𝗞𝗔 𝗜 𝗚𝗟Ł𝗢𝗪𝗡𝗔  
-Funkcje dotyczące Stron wyświetlających listę znalezisk (Strona główna, strony kategorii, wykopalisko):  
+# 𝗭𝗡𝗔𝗟𝗘𝗭𝗜𝗦𝗞𝗔 𝗜 𝗚𝗟𝗢𝗪𝗡𝗔  
+Funkcje dotyczące wyświetlania pojedynczego znaleziska oraz list znalezisk (Strona główna, strony kategorii, wykopalisko):  
   
   
   
