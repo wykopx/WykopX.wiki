@@ -31,9 +31,20 @@ Działa także z dodatkowymi parametrami, przykładowo:
 --  wykop.pl/**@uzytkownik/obserwowane/tagi**   
 --  wykop.pl/**@uzytkownik/wpisy/plusowane**   
 
+- wykop.pl/**#nazwatagu ** 
+Przenosi na podany po ukośniku tag  
+
+- wykop.pl/**@uzytkownik/#nazwatagu**   albo     
+- wykop.pl/**#nazwatagu/@@uzytkownik**   
+  
+Wyszukuje wszystkie znaleziska i wpisy konkretnej osoby w danym tagu.  
+
+
 ![przekierowaniauzytkownikow2](https://user-images.githubusercontent.com/123825950/218269741-f6b13582-8f30-440f-8061-ec0fce1fae9b.gif)
 
-Sugestia od @look997 na https://github.com/Wykop-pl/Issues/issues/45
+Sugestia od @look997 na https://github.com/Wykop-pl/Issues/issues/45  
+
+  
 ***
 
 
