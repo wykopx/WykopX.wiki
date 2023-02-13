@@ -1,9 +1,12 @@
 # [2.7.1]  
 Funkcja `⭐Środkowy przycisk otwiera obrazek w nowej karcie`   
 Funkcja `⭐Środkowy przycisk otwiera powiadomienie w nowej karcie`   
-Funkcja `⭐Powiadomienie o wołaniu przenosi bezpośrednio do komentarza z wołaniem`   
+Funkcja `⭐Powiadomienie o wołaniu przenosi bezpośrednio do komentarza z wołaniem`    
+  b
 
-![image](https://user-images.githubusercontent.com/123825950/218517514-1a06c320-dcf0-4966-af78-ec1ad93ab932.png)
+
+![image](https://user-images.githubusercontent.com/123825950/218517759-e00cf7d8-b634-44dc-ad5e-3b579cd3ec55.png)
+
 
 - poprawka przekierowania URL aktywująca pisanie wpisu na mikroblogu wykop.pl/mikroblog/#dodaj
 - poprawienie wyświetlania kolorów nicków zielony/bordo
