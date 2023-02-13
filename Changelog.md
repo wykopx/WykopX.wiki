@@ -1,3 +1,12 @@
+# [2.7.3]
+
+Funkcja `⭐ Przycisk do pobierania obrazków` [Request #29](https://github.com/wykopx/WykopX/issues/29) 
+
+Pod każdym obrazkiem są dwa przyciski. Jeden otwierający obrazek w nowej karcie, drugi - pobierający obrazek na dysk (działa zarówno na komputerze jak i na telefonie).
+
+![image](https://user-images.githubusercontent.com/123825950/218592110-ef02123e-0b09-4663-ae92-e045edd26473.png)
+
+
 # [2.7.2]  
   
 Funkcja `⭐ Kliknięcie w logo wykopu odświeża stronę ❎`     [Request #19](https://github.com/wykopx/WykopX/issues/19)  
