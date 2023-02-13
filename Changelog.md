@@ -1,6 +1,6 @@
 # [2.7.2]  
   
-Funkcja `⭐ Kliknięcie w logo wykopu odświeża stronę ❎`     [Request #19](https://github.com/wykopx/WykopX/issues/26)  
+Funkcja `⭐ Kliknięcie w logo wykopu odświeża stronę ❎`     [Request #19](https://github.com/wykopx/WykopX/issues/19)  
 Funkcja `⭐ Kliknięcie w Mikroblog odświeża stronę ❎`   [Request #13](https://github.com/wykopx/WykopX/issues/13)    
   
 
