@@ -1,14 +1,14 @@
 # [2.7.2]  
   
-Funkcja `⭐ Kliknięcie w logo wykopu odświeża stronę ❎`   Request #19    
-Funkcja `⭐ Kliknięcie w Mikroblog odświeża stronę ❎`   Request #13     
+Funkcja `⭐ Kliknięcie w logo wykopu odświeża stronę ❎`     [Request #19](https://github.com/wykopx/WykopX/issues/26)  
+Funkcja `⭐ Kliknięcie w Mikroblog odświeża stronę ❎`   [Request #13](https://github.com/wykopx/WykopX/issues/13)    
   
 
 ***
 
 # [2.7.1]  
-Funkcja `⭐Środkowy przycisk otwiera obrazek w nowej karcie`    Request #26   
-Funkcja `⭐Środkowy przycisk otwiera powiadomienie w nowej karcie`   Request #22   
+Funkcja `⭐Środkowy przycisk otwiera obrazek w nowej karcie`    [Request #26](https://github.com/wykopx/WykopX/issues/26)    
+Funkcja `⭐Środkowy przycisk otwiera powiadomienie w nowej karcie`   [Request #22](https://github.com/wykopx/WykopX/issues/22)     
 Funkcja `⭐Powiadomienie o wołaniu przenosi bezpośrednio do komentarza z wołaniem`       
 
 https://wykop.pl/wpis/70400107/wykop-x-v-2-7-1-wykopwnowymstylu-wykopx
@@ -34,7 +34,7 @@ Funkcja `💻📱 Główna: opis znaleziska wyjustowan­y`
 
 # [2.7.0]  
 
-### 💻📱 Mirkoukrywacz  Request #5
+### 💻📱 Mirkoukrywacz  [Request #5](https://github.com/wykopx/WykopX/issues/5)  
 
 Narzędzie do ukrywania postów, komentarzy i znalezisk. Klikasz i znika na zawsze!
 https://github.com/wykopx/WykopX/issues/5#issuecomment-1425302604
