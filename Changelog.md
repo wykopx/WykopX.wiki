@@ -2,7 +2,7 @@
 Funkcja `⭐Środkowy przycisk otwiera obrazek w nowej karcie`   
 Funkcja `⭐Środkowy przycisk otwiera powiadomienie w nowej karcie`   
 Funkcja `⭐Powiadomienie o wołaniu przenosi bezpośrednio do komentarza z wołaniem`    
-  b
+
 
 
 ![image](https://user-images.githubusercontent.com/123825950/218517759-e00cf7d8-b634-44dc-ad5e-3b579cd3ec55.png)
