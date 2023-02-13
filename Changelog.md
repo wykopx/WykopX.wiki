@@ -1,3 +1,8 @@
+# [2.7.2]  
+
+Funkcja `⭐ Kliknięcie w logo wykopu odświeża stronę ❎`
+Funkcja `⭐ Kliknięcie w Mikroblog odświeża stronę ❎`
+
 # [2.7.1]  
 Funkcja `⭐Środkowy przycisk otwiera obrazek w nowej karcie`   
 Funkcja `⭐Środkowy przycisk otwiera powiadomienie w nowej karcie`   
