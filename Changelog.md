@@ -1,3 +1,9 @@
+# [2.7.1]  
+- poprawka przekierowania URL aktywująca pisanie wpisu na mikroblogu wykop.pl/mikroblog/#dodaj
+- poprawienie wyświetlania kolorów nicków zielony/bordo
+- poprawki wyświetlania własnych kolorów odnośników, tagów i użytkowników w treściach wpisów i w komentarzach
+- poprawki kolorów czcionki na stronie profilu
+
 # [2.7.0]  
 
 ### 💻📱 Mirkoukrywacz
