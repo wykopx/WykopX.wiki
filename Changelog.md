@@ -1,13 +1,15 @@
 # [2.7.2]  
+  
+Funkcja `⭐ Kliknięcie w logo wykopu odświeża stronę ❎`   Request #19    
+Funkcja `⭐ Kliknięcie w Mikroblog odświeża stronę ❎`   Request #13     
+  
 
-Funkcja `⭐ Kliknięcie w logo wykopu odświeża stronę ❎`   Request #19
-Funkcja `⭐ Kliknięcie w Mikroblog odświeża stronę ❎`   Request #13
-
+***
 
 # [2.7.1]  
-Funkcja `⭐Środkowy przycisk otwiera obrazek w nowej karcie`    Request #26
-Funkcja `⭐Środkowy przycisk otwiera powiadomienie w nowej karcie`   Request #22
-Funkcja `⭐Powiadomienie o wołaniu przenosi bezpośrednio do komentarza z wołaniem`    
+Funkcja `⭐Środkowy przycisk otwiera obrazek w nowej karcie`    Request #26   
+Funkcja `⭐Środkowy przycisk otwiera powiadomienie w nowej karcie`   Request #22   
+Funkcja `⭐Powiadomienie o wołaniu przenosi bezpośrednio do komentarza z wołaniem`       
 
 https://wykop.pl/wpis/70400107/wykop-x-v-2-7-1-wykopwnowymstylu-wykopx
 
