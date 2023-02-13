@@ -9,6 +9,15 @@ https://wykop.pl/wpis/70400107/wykop-x-v-2-7-1-wykopwnowymstylu-wykopx
 ![image](https://user-images.githubusercontent.com/123825950/218517759-e00cf7d8-b634-44dc-ad5e-3b579cd3ec55.png)
 
 
+***
+
+Funkcja `💻📱 Główna: opis znaleziska wyjustowan­y`
+
+![image](https://user-images.githubusercontent.com/123825950/218547057-898a875e-36cc-47da-89a7-37accad16103.png)
+
+
+***
+
 - poprawka przekierowania URL aktywująca pisanie wpisu na mikroblogu wykop.pl/mikroblog/#dodaj
 - poprawienie wyświetlania kolorów nicków zielony/bordo
 - poprawki wyświetlania własnych kolorów odnośników, tagów i użytkowników w treściach wpisów i w komentarzach
