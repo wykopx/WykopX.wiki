@@ -91,7 +91,7 @@ https://greasyfork.org/pl/scripts/458860-wykop-dla-wykop-pl
 
 ![image](https://user-images.githubusercontent.com/123825950/217635248-8482c9c1-acd1-4f20-a1c0-123355be428a.png)
 
-Albo zamiast kroków 1-3 po prostu wejdź na http://wykopxs.wykopx.pl  
+Albo zamiast kroków 1-3 po prostu wejdź na http://script.wykopx.pl  
 Pojawi się od razu to samo okno co w punkcie 3.   
    
   
