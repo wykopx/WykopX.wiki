@@ -2,7 +2,7 @@
 2023-02-14
 
 Funkcja `⭐ Wyświetl nazwę użytkownik­a`
-- Pokaż obok avatara   
+- Pokaż obok avatara   (po lewej / po prawej)
 
 ![image](https://user-images.githubusercontent.com/123825950/218624148-f9d5ac2b-86a5-420a-b00d-d8394f7d8882.png)
 
