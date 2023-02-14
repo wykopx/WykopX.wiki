@@ -1,4 +1,4 @@
-# [2.7.3]
+# [2.7.4]
 2023-02-14
 
 Funkcja `⭐ Wyświetl nazwę użytkownik­a`
