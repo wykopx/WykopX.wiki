@@ -1,3 +1,9 @@
+# [2.7.5]
+- naprawienie źle wyświetlanych znalezisk na komórce
+
+![image](https://user-images.githubusercontent.com/123825950/218735831-a8385d21-2bb2-411b-87c2-9cf4df9ec32b.png)
+
+
 # [2.7.4]
 2023-02-14
 
