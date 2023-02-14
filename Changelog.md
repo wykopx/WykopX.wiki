@@ -3,8 +3,11 @@
 
 Funkcja `⭐ Wyświetl nazwę użytkownik­a`
 
-![image](https://user-images.githubusercontent.com/123825950/218622282-16671ef1-425d-42f8-9fc2-dd134db06369.png)
+![image](https://user-images.githubusercontent.com/123825950/218622586-d484a949-fbf7-4731-b75f-ef7d7b5b3351.png)
 
+
+
+***
 
 # [2.7.3]
 
@@ -14,6 +17,8 @@ Pod każdym obrazkiem są dwa przyciski. Jeden otwierający obrazek w nowej karc
 
 ![image](https://user-images.githubusercontent.com/123825950/218592110-ef02123e-0b09-4663-ae92-e045edd26473.png)
 
+
+***
 
 # [2.7.2]  
   
