@@ -3,10 +3,12 @@
 
 Funkcja `⭐ Wyświetl nazwę użytkownik­a`
 - Pokaż obok avatara   
+
 ![image](https://user-images.githubusercontent.com/123825950/218624148-f9d5ac2b-86a5-420a-b00d-d8394f7d8882.png)
 
 - Pokaż zamiast avatara   
-![image](https://user-images.githubusercontent.com/123825950/218623906-8602a958-b98c-4c5c-a01b-b88e13c137c5.png)   
+
+![image](https://user-images.githubusercontent.com/123825950/218624268-c82b2a5a-2073-44fa-9262-c9ba0cacf334.png)
 
 
 ***
