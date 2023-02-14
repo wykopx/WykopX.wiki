@@ -3,8 +3,8 @@
 ![image](https://user-images.githubusercontent.com/123825950/218783254-595eb60b-cc97-44df-8191-4ba165559fe5.png)  
 
 
-Funkcja `⭐ Kolory avatarów`   
-Funkcja `⭐ Ukryj pasek płci`   
+Funkcja `⭐ Kolory avatarów`   [Request #38](https://github.com/wykopx/WykopX/issues/38)
+Funkcja `⭐ Ukryj pasek płci`   [Request #33](https://github.com/wykopx/WykopX/issues/33)
 
 ![image](https://user-images.githubusercontent.com/123825950/218782859-631ec638-b1f0-4448-8bf0-fc054f6b0415.png)   
 
