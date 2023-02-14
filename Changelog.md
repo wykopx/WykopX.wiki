@@ -1,8 +1,23 @@
+# [2.7.6]   
+
+![image](https://user-images.githubusercontent.com/123825950/218783254-595eb60b-cc97-44df-8191-4ba165559fe5.png)  
+
+
+Funkcja `⭐ Kolory avatarów`   
+Funkcja `⭐ Ukryj pasek płci`   
+
+![image](https://user-images.githubusercontent.com/123825950/218782859-631ec638-b1f0-4448-8bf0-fc054f6b0415.png)   
+
+
+***
+
 # [2.7.5]
 - naprawienie źle wyświetlanych znalezisk na komórce
 
 ![image](https://user-images.githubusercontent.com/123825950/218735831-a8385d21-2bb2-411b-87c2-9cf4df9ec32b.png)
 
+
+***
 
 # [2.7.4]
 2023-02-14
