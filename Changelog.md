@@ -3,11 +3,15 @@
 ![image](https://user-images.githubusercontent.com/123825950/218783254-595eb60b-cc97-44df-8191-4ba165559fe5.png)  
 
 
-Funkcja `⭐ Kolory avatarów`   [Request #38](https://github.com/wykopx/WykopX/issues/38)
-Funkcja `⭐ Ukryj pasek płci`   [Request #33](https://github.com/wykopx/WykopX/issues/33)
+Funkcja `⭐ Kolory avatarów`   [Request #38](https://github.com/wykopx/WykopX/issues/38)   
+- avatar domyślny (pomarańczowy) może być szary tak jak w starym Wykopie
+- wszystkie avatary mogą być w odcieniach szarości
+- kolor avatara zmienia się na różowy/niebieski/szary w zależności od koloru paska (płci użytkownika)
+
+Funkcja `⭐ Ukryj pasek płci`   [Request #33](https://github.com/wykopx/WykopX/issues/33)   
+- jeśli płeć jest dla nas nieważna albo nie wierzymy, że coś takiego jak "płeć" istnieje ;)
 
 ![image](https://user-images.githubusercontent.com/123825950/218782859-631ec638-b1f0-4448-8bf0-fc054f6b0415.png)   
-
 
 ***
 
