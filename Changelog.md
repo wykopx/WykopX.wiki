@@ -1,4 +1,12 @@
 # [2.7.3]
+2023-02-14
+
+Funkcja `⭐ Wyświetl nazwę użytkownik­a`
+
+![image](https://user-images.githubusercontent.com/123825950/218622282-16671ef1-425d-42f8-9fc2-dd134db06369.png)
+
+
+# [2.7.3]
 
 Funkcja `⭐ Przycisk do pobierania obrazków` [Request #29](https://github.com/wykopx/WykopX/issues/29) 
 
