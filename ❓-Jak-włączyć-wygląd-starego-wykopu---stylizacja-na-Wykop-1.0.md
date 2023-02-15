@@ -91,7 +91,7 @@ Skórka "**DarkLine - Wykop 2023**":
  
 (twórca tej skórki użytkownik **@[browarek](https://wykop.pl/ludzie/browarek)** (aka [vocus](https://github.com/vocus07/DarkLine)) złamał prawo i zrobił kopiuj-wklej wyglądu plusów/minusów ze skórki **Wykop the best style**, nie uwzględniając zapisów licencji CC BY 4.0 i nie umieszczając informacji o autorze, dlatego **w obu tych skórkach plusy wyglądają identycznie**. Co ciekawe pan _browarek jest złodziejem_, ale też żałosnym kłamcą - tworząc swoją skórkę ukradł również bloki kodu stylowania niektórych elementów z dodatku Wykop X i wkleił je do siebie, na dodatek wypierając się później (oczywiście kłamiąc), że nigdy tego kodu nie widział na oczy. 
 
-Dla ciekawskich [wpis 1](https://wykop.pl/wpis/70153787/tworca-darkline-twierdzi-ze-wcale-nie-ukradl-kodu-) oraz [wpis 2](https://wykop.pl/wpis/70162883/tworca-darkline-browarek-vocus-twierdzi-ze-wcale-n) o szczegółach zachowań tego **niecnego gamonia**.
+Dla ciekawskich [wpis 1](https://wykop.pl/wpis/70153787/tworca-darkline-twierdzi-ze-wcale-nie-ukradl-kodu-) oraz [wpis 2](https://wykop.pl/wpis/70162883/tworca-darkline-browarek-vocus-twierdzi-ze-wcale-n) o szczegółach zachowań i żenujących tłumaczeniach tego **niecnego gamonia**.
 
 
 
