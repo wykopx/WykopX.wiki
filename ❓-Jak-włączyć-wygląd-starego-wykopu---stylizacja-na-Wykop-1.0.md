@@ -81,11 +81,11 @@ Efekt jest **identyczny z Wykopem 1.0**:
 
 Przykładowo wygląd plusów w dwóch popularnych skórkach, różni się nieznacznie od domyślnego stylu Wykopu 2.0
 
-Skórka "Wykop the best style":      
+Skórka "**Wykop the best style**":      
 ![image](https://user-images.githubusercontent.com/123825950/219145969-976d438c-8035-4c90-9146-8c5fe6840c9d.png)      
 ![image](https://user-images.githubusercontent.com/123825950/219145908-330755fe-4427-4878-96c5-bb237df8240d.png)      
 
-Skórka "DarkLine - Wykop 2023":   
+Skórka "**DarkLine - Wykop 2023**":   
 ![image](https://user-images.githubusercontent.com/123825950/219146184-b9bd55ed-ecf2-4df5-945e-ff5d96159127.png)    
 ![image](https://user-images.githubusercontent.com/123825950/219146281-7524d744-aded-4192-b247-a1c86bebd054.png)     
  
