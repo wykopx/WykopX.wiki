@@ -6,7 +6,7 @@ Na Firefoxie może wystąpić błąd podczas otwarcia Wykop X jeszcze przed jego
 Nie na każdym Firefoxie ten błąd występuje.
 
 Jeśli masz wersję Firefoxa, która nie pozwala dodać Wykop X i pokazuje ten błąd, 
-możesz spróbować okrojonej wersji **Wykop X v.2.4.9 sprzed kilkunastu dni**:
+możesz spróbować okrojonej wersji **Wykop X sprzed kilkunastu dni**:
   
 Ale weź pod uwagę:  
 - jest to wersja już dosyć stara i nieaktualna  -  nie ma wielu dodanych później funkcji  
@@ -16,8 +16,8 @@ Zamiast tego tak naprawdę zdecydowanie zalecam
 **UŻYCIE INNEJ, NOWOCZESNEJ PRZEGLĄDARKI**  
 
 Stary Wykop X w wersji okrojonej pod Firefoxa:   
-https://userstyles.world/style/8414/wykop-x-firefox-test  
-
+https://userstyles.world/style/8414/old-version-of-wykop-x-2-4-9-for-firefox
+https://userstyles.world/style/8530/old-version-of-wykop-x-2-6-8-for-firefox
 
 PRZY OKAZJI - **UWAGA - BARDZO WAŻNE**
 
