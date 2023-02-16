@@ -2,10 +2,19 @@ Na Firefoxie może wystąpić błąd podczas otwarcia Wykop X jeszcze przed jego
 
 Nie na każdym Firefoxie ten błąd występuje.
 
-Jeśli masz wersję Firefoxa, która nie pozwala dodać Wykop X, 
-spróbuj okrojonej wersji Wykop X v.2.4.9
+Jeśli masz wersję Firefoxa, która nie pozwala dodać Wykop X, możesz spróbować okrojonej wersji 
+Wykop X v.2.4.9 sprzed kilkunastu dni:  
+  
+Ale uwaga:  
+- jest to wersja już dosyć stara i nieaktualna  -  nie ma wielu dodanych później funkcji  
+- nawet jeśli uda Ci się ją zainstalować - na Firefoxie nie będzie działać około 30% opcji Wykop X (więcej poniżej.  
 
-https://userstyles.world/style/8414/wykop-x-firefox-test
+Zamiast tego tak naprawdę zdecydowanie zalecam   
+**UŻYCIE INNEJ, NOWOCZESNEJ PRZEGLĄDARKI**  
+
+Stary Wykop X w wersji okrojonej pod Firefoxa:   
+https://userstyles.world/style/8414/wykop-x-firefox-test  
+
 
 PRZY OKAZJI - **UWAGA - BARDZO WAŻNE**
 
@@ -28,3 +37,18 @@ Nie będę przedstawiał mojej osobistej opinii na temat takiej decyzji twórcó
 
 
 ![image](https://user-images.githubusercontent.com/123825950/216233568-eff8e2e7-a465-475b-a3ac-1a4071663be9.png)
+
+
+### Dla zaawansowanych
+
+Jest problem w silniku Gecko, który jako jedyny gryzie się z preprocesorem Stylus (żadna inna przeglądarka, nawet Kiwi ma Androidzie nie ma tego problemu), więc na niektórych Firefoxach występuje problem z parsowaniem kodu. Co ciekawe zależy to też od komputera, bo na niektórych Firefoxach działa. 
+
+Błąd naprawiony w tym commicie:
+
+https://github.com/openstyles/stylus/commit/2cceff9c9755e9ae1747118dc68fd7db0df94b19
+
+niedługo powinna pojawić się wersja Stylusa, która prawdopodobnie obejdzie ten błąd.
+
+Ale nawet jak wyjdzie, nie zmieni to faktu, że Firefox i tak nie będzie umiał sobie poradzić z funkcjami wykorzystującymi selektor :has() i zwyczajnie po prostu nie będą one działać.
+
+
