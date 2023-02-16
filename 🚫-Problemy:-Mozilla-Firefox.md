@@ -15,9 +15,9 @@ Ale weź pod uwagę:
 Zamiast tego tak naprawdę zdecydowanie zalecam   
 **UŻYCIE INNEJ, NOWOCZESNEJ PRZEGLĄDARKI**  
 
-Stary Wykop X w wersji okrojonej pod Firefoxa:   
-https://userstyles.world/style/8414/old-version-of-wykop-x-2-4-9-for-firefox
-https://userstyles.world/style/8530/old-version-of-wykop-x-2-6-8-for-firefox
+Stary Wykop X w wersji okrojonej pod Firefoxa:      
+https://userstyles.world/style/8414/old-version-of-wykop-x-2-4-9-for-firefox   
+https://userstyles.world/style/8530/old-version-of-wykop-x-2-6-8-for-firefox   
 
 PRZY OKAZJI - **UWAGA - BARDZO WAŻNE**
 
