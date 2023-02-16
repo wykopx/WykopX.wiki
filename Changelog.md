@@ -1,3 +1,32 @@
+# [2.7.7] 
+Funkcja `⭐ Przycisk do otwierania obrazka w nowej karcie`
+Możliwość włączenia i wyłączenia przycisku do otwierania obrazka w nowej/kar  cie w nowym oknie  
+
+![image](https://user-images.githubusercontent.com/123825950/219334464-f0f9fdfb-ecf4-425b-ae91-fb84acbffb21.png)  
+
+
+***
+Funkcja `⭐Nie deaktywuj przycisku WYŚLIJ w czasie pisania`  
+
+Podczas pisania edytor co chwilę dezaktywuje i aktywuje przycisk Wyślij co powoduje irytujące miganie tego przeycisku.
+
+![image](https://user-images.githubusercontent.com/123825950/219334916-7d91f735-6f0f-41a5-9a87-5cd64515c328.png)
+
+
+
+***
+
+- naprawienie wyświetlania przycisków MIRKO w panelu po lewej stronie:
+1. będąc na mikroblogu kategorie domyślne dostawały przycisk, który kierował na /mikroblog/mikroblog wywołując błąd 404
+2. kategorie domyślne dostawały przycisk /undefined/mikroblog przez bindowanie routingu w VUE (niedostępny dla JS atrybut href, pomimo że jest w DOM)
+
+
+
+
+
+***
+
+
 # [2.7.6]   
 
 ![image](https://user-images.githubusercontent.com/123825950/218783254-595eb60b-cc97-44df-8191-4ba165559fe5.png)  
