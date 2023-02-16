@@ -1,5 +1,8 @@
 Na Firefoxie może wystąpić błąd podczas otwarcia Wykop X jeszcze przed jego instalacją.
 
+![image](https://user-images.githubusercontent.com/123825950/219226239-88f60910-d5fa-4c35-b9dc-85f123f166fd.png)
+
+
 Nie na każdym Firefoxie ten błąd występuje.
 
 Jeśli masz wersję Firefoxa, która nie pozwala dodać Wykop X, możesz spróbować okrojonej wersji 
@@ -7,7 +10,7 @@ Wykop X v.2.4.9 sprzed kilkunastu dni:
   
 Ale uwaga:  
 - jest to wersja już dosyć stara i nieaktualna  -  nie ma wielu dodanych później funkcji  
-- nawet jeśli uda Ci się ją zainstalować - na Firefoxie nie będzie działać około 30% opcji Wykop X (więcej poniżej.  
+- nawet jeśli uda Ci się ją zainstalować - na Firefoxie nie będzie działać około 30% opcji Wykop X (więcej o tym poniżej)  
 
 Zamiast tego tak naprawdę zdecydowanie zalecam   
 **UŻYCIE INNEJ, NOWOCZESNEJ PRZEGLĄDARKI**  
