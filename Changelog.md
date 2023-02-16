@@ -1,5 +1,5 @@
 # [2.7.7] 
-Funkcja `⭐ Przycisk do otwierania obrazka w nowej karcie`
+Funkcja `⭐ Przycisk do otwierania obrazka w nowej karcie`  n 
 Możliwość włączenia i wyłączenia przycisku do otwierania obrazka w nowej/kar  cie w nowym oknie  
 
 ![image](https://user-images.githubusercontent.com/123825950/219334464-f0f9fdfb-ecf4-425b-ae91-fb84acbffb21.png)  
