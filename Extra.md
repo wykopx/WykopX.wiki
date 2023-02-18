@@ -1,5 +1,11 @@
 Wszystkie poniższe funkcje wymagają do działania zainstalowanego skryptu [Wykop XS](https://github.com/wykopx/WykopX/wiki/Wykop-XS)   
-   
+  
+
+# Notatkowator
+Wyświetla notatki, które dodałeś do użytkowników bezpośrednio przy ich nicku.
+
+![image](https://user-images.githubusercontent.com/123825950/219882266-3227e27b-22f7-4a4b-b7e8-d78fb5b366ed.png)
+
 # Mirkoukrywacz   
 Każdy wpis i komentarz możesz ukryć. 
 Nie zobaczysz go więcej wyświetlanego na Mikroblogu czy pod znaleziskiem.
