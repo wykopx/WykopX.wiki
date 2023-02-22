@@ -1,3 +1,21 @@
+# [2.8.1]
+2023-02-22
+Funkcja `💻📱 Ukryj zwinięte komentarze użytkownika z czarnej listy`
+
+Nowa funkcja na Wykopie: komentarze użytkowników na czarnej liście są teraz wyświetlone jako zwinięte. 
+Świetna opcja. Brawo.
+
+![image](https://user-images.githubusercontent.com/123825950/220771997-5fb47c43-ee5b-4ef2-815f-835abda453b5.png)
+
+![image](https://user-images.githubusercontent.com/123825950/220771885-00151ae9-df78-4f4c-9eb8-3665152d922e.png)
+
+Jeśli jednak nie chcesz, żeby spermiarskie wypociny idiotów w ogóle wyświetlały się pośród komentarzy, możesz przywrócić działanie starego Wykop 1.0 i całkowicie ukryć komentarze użytkowników z czarnej listy. Włącz funkcję `💻📱 Ukryj zwinięte komentarze użytkownika z czarnej listy` i już nigdy ich nie zobaczysz. 
+
+
+# [2.8.0]
+Notatkowator
+Wyświetlanie notatek zapisanych przy użytkownikach
+
 # [2.7.7] 
 Funkcja `⭐ Przycisk do otwierania obrazka w nowej karcie`  n 
 Możliwość włączenia i wyłączenia przycisku do otwierania obrazka w nowej/kar  cie w nowym oknie  
