@@ -136,7 +136,8 @@ Funkcja `💻📱 Główna: opis znaleziska wyjustowan­y`
 
 # [2.7.0]  
 
-### 💻📱 Mirkoukrywacz  [Request #5](https://github.com/wykopx/WykopX/issues/5)  
+### 💻📱 Mirkoukrywacz  
+[Request #5](https://github.com/wykopx/WykopX/issues/5)  
 
 Narzędzie do ukrywania postów, komentarzy i znalezisk. Klikasz i znika na zawsze!
 https://github.com/wykopx/WykopX/issues/5#issuecomment-1425302604
