@@ -15,7 +15,7 @@ Włącz funkcję `💻📱 Ukryj zwinięte komentarze użytkownika z czarnej lis
 ***
 
 # [2.8.0]
-Notatkowator
+### Notatkowator
 Wyświetlanie notatek zapisanych przy użytkownikach
 
 ***
