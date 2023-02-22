@@ -2,7 +2,7 @@
 2023-02-22
 Funkcja `💻📱 Ukryj zwinięte komentarze użytkownika z czarnej listy`
 
-Nowa funkcja na Wykopie: komentarze użytkowników na czarnej liście są teraz wyświetlone jako zwinięte. 
+Nowa funkcja na Wykopie: komentarze użytkowników na czarnej liście są teraz wyświetlone jako zwinięte [[wpis](https://wykop.pl/wpis/70500605/)]
 Świetna opcja.
 
 ![image](https://user-images.githubusercontent.com/123825950/220771997-5fb47c43-ee5b-4ef2-815f-835abda453b5.png)
