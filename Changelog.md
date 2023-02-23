@@ -9,7 +9,9 @@ W każdej z tych opcji wybrać można jedną z opcji:
 - Pomarańczowy   
 - Zielony   
 - Kolor paska (różowy/niebieski).  
-   
+
+
+
 Można więc ustawić dowolną kombinację, np.:   
 - wyświetlanie nicków nie według stażu, ale według płci - użytkownicy na niebiesko, użytkowniczki na różowo    
 - wyświetlanie wszystkich jako pomarańczki (jeśli nie chcesz wyróżniać użytkowników zielonych i bordo)  
@@ -26,7 +28,14 @@ etc.
 **Funkcja** `Ukryj przycisk "☆ Ulubione" ze znalezisk`  [[request 41](https://github.com/wykopx/WykopX/issues/41)]  
 **Funkcja** `Ukryj przycisk "☆" (Dodaj do ulubionych­) z komentarzy`   [[request 41](https://github.com/wykopx/WykopX/issues/41)]  
 
+***
 
+**Funkcja** `Uznaj użytkowników bez zaznaczonej płci jako` 
+- bez płci (domyślnie) - kolor szary
+- różowe
+- niebieskich
+
+Dotyczy to kolorowania nicków według koloru paska, koloryzowania avatara względem koloru paska oraz ustawienie samego koloru paska z szarego na wybrany.
 
 
 ***
