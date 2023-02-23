@@ -2,7 +2,7 @@
 **Funkcja** `⭐ Otwórz obrazek w nowej karcie klikając`
 - Nie otwieraj w nowej karcie (domyślnie)
 - Lewym przyciskiem myszy   
-**- Środkowym przyciskiem myszy**
+- **Środkowym przyciskiem myszy**
 - Prawym przyciskiem myszy
 
 Możesz teraz otwierać obrazki w nowym oknie klikając jeden z wybranych przycisków myszy.
