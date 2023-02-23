@@ -22,7 +22,14 @@ etc.
 ![image](https://user-images.githubusercontent.com/123825950/220860028-e547e318-3594-4a55-abe9-d0ea3b846eca.png)
 
 ***
+**Funkcja** `Ukryj przycisk "Dodaj komentarz" ze znalezisk`    
+**Funkcja** `Ukryj przycisk "☆ Ulubione" ze znalezisk`  [[request 41](https://github.com/wykopx/WykopX/issues/41)]  
+**Funkcja** `Ukryj przycisk "☆" (Dodaj do ulubionych­) z komentarzy`   [[request 41](https://github.com/wykopx/WykopX/issues/41)]  
 
+
+
+
+***
 # [2.8.2]
 Zmiany w funkcjonowaniu lewego menu oraz przycisków 𝗠𝗜𝗥𝗞𝗢:
 
