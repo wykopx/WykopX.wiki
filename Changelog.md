@@ -11,18 +11,17 @@ W każdej z tych opcji wybrać można jedną z opcji:
 - Kolor paska (różowy/niebieski).  
    
 Można więc ustawić dowolną kombinację, np.:   
-wyświetlanie nicków nie według stażu, ale według płci:   
-- użytkownicy na niebiesko, użytkowniczki na różowo   
+- wyświetlanie nicków nie według stażu, ale według płci - użytkownicy na niebiesko, użytkowniczki na różowo    
+- wyświetlanie wszystkich jako pomarańczki (jeśli nie chcesz wyróżniać użytkowników zielonych i bordo)  
+- wyświetlanie użytkowników bordo jako bordo, pozostałych jako zielonki   
+etc.   
+
 ![image](https://user-images.githubusercontent.com/123825950/220859412-7b47c55e-b3fe-4909-9b48-b75d1da870ac.png)   
 ![image](https://user-images.githubusercontent.com/123825950/220859652-db3a4ea8-0481-46c4-bb72-3f94378db42a.png)
 ![image](https://user-images.githubusercontent.com/123825950/220859772-bf48db61-dd07-4889-ac67-5c5dc93fccd1.png)
 ![image](https://user-images.githubusercontent.com/123825950/220860028-e547e318-3594-4a55-abe9-d0ea3b846eca.png)
 
-
-wyświetlanie wszystkich jako pomarańczki (jeśli nie chcesz wyróżniać użytkowników zielonych i bordo )
-
-wyświetlanie użytkowników bordo jako bordo, pozostałych jako zielonki
-etc.
+***
 
 # [2.8.2]
 Zmiany w funkcjonowaniu lewego menu oraz przycisków 𝗠𝗜𝗥𝗞𝗢:
