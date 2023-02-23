@@ -15,6 +15,15 @@ Jeśli wybierzesz otwieranie prawym przyciskiem myszy i klikniesz nim na obrazku
 Poprawiono:
 - otwieranie obrazka środkowym przyciskiem myszy nie wywołuje funkcji "scrollowania" strony [[Fix #52](https://github.com/wykopx/WykopX/issues/52)]
 
+
+![image](https://user-images.githubusercontent.com/123825950/220979215-cff85d72-6078-4bb0-b478-cbc051e1664f.png)
+***
+
+Poprawki:
+- naprawienie błędu wyświetlania listy ukrytych wpisów w Mirkoukrywaczu na telefonie:
+
+![image](https://user-images.githubusercontent.com/123825950/220979202-eafad288-866b-4ce0-9bad-89ade27db8e9.png)
+
 ***
 
 # [2.8.4]
