@@ -1,4 +1,14 @@
 # [2.8.4]
+
+Funkcja `⭐ Ukryj sponsorowa­ne znaleziska`
+Do tej pory wszystkie reklamy były ukrywane funkcją `💻📱 Usuń reklamy`.   
+Od teraz sponsorowane znaleziska są ukrywane osobną funkcją.   
+Domyślnie jest ona włączona, więc użytkownik nie zauważy różnicy, zarówno reklamy jak i Wykopy sponsorowane są ukryte. Jeśli użytkownik chce widzieć Wykopy sponsorowane, może wyłączyć funkcję `⭐ Ukryj sponsorowa­ne znaleziska` i widzieć je razem z innymi Znaleziskami na stronie głównej i w Wykopalisku.
+
+![image](https://user-images.githubusercontent.com/123825950/220960939-92c84dcf-774a-482b-8463-2270ca6a288c.png)
+   
+*** 
+  
 **Funkcja** `⭐ Ukryj przycisk "Dodaj komentarz" w znalezisku`   
 Ukrywa przycisk "Dodaj komentarz", wyświetlający się zamiast liczby komentarzy w znalezisku, w którym nie dodano jeszcze żadnego komentarza
  
