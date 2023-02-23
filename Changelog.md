@@ -15,8 +15,18 @@ Domyślnie Wykop przy przejściu na Mikroblog aktywuje ostatnio używany filtr.
 Ustawiając w tej funkcji np. "Gorące 6h" przycisk 𝗠𝗜𝗥𝗞𝗢 przeniesie nas zawsze na mikroblog danej kategorii z ustawionym filtrem Gorących z ostatnich 6 godzin.  
 ![image](https://user-images.githubusercontent.com/123825950/220834272-bb360c1d-20b3-4611-843b-f9d8dc1fa3b7.png)    
 ![image](https://user-images.githubusercontent.com/123825950/220834475-8e26fba6-dfdb-439c-b361-af9f4e873f05.png)  
-![image](https://user-images.githubusercontent.com/123825950/220832793-872bd0ca-5338-4bcf-b510-235365877082.png)    
+![image](https://user-images.githubusercontent.com/123825950/220832793-872bd0ca-5338-4bcf-b510-235365877082.png)   
+ 
 ***
+
+
+**Funkcja** `Aktywna kategoria pierwsza na liście`   
+Po zaznaczeniu kategorii własnej znajduje się ona jako pierwsza na liście kategorii:   
+
+![image](https://user-images.githubusercontent.com/123825950/220838188-ec408017-984c-44c9-af2a-6b1199cdd971.png)
+
+
+***  
 
 **Funkcja** `Kategorie z nowymi wpisami jako pierwsze`    
 
