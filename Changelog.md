@@ -1,7 +1,7 @@
 # [2.8.5]
 **Funkcja** `⭐ Otwórz obrazek w nowej karcie klikając`
 - Nie otwieraj w nowej karcie (domyślnie)
-- Lewym przyciskiem myszy
+- Lewym przyciskiem myszy   
 **- Środkowym przyciskiem myszy**
 - Prawym przyciskiem myszy
 
