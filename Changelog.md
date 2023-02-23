@@ -1,3 +1,18 @@
+# [2.8.4]
+**Funkcja** `⭐ Ukryj przycisk "Dodaj komentarz" w znalezisku` 
+**Funkcja** `⭐ Ukryj liczbę komentarzy w znalezisku`
+
+
+Poprawki wyświetlania elementów w funkcjach:
+- 💻📱 Ukryj datę znaleziska
+- 💻📱 Ukryj nick, źródło i datę
+- 💻📱 Ukryj tagi znaleziska
+- 💻 Liczba komentarzy pod liczbą wykopów [[Fix #51](https://github.com/wykopx/WykopX/issues/51)]
+
+![image](https://user-images.githubusercontent.com/123825950/220955539-725a2db5-ba7e-4756-af2c-ccf23af7a6bd.png)
+
+
+
 # [2.8.3]
 Zmiany kolorów nicków.   
 **Funkcja** `Kolory nicków: bordo`      
@@ -24,7 +39,6 @@ etc.
 ![image](https://user-images.githubusercontent.com/123825950/220860028-e547e318-3594-4a55-abe9-d0ea3b846eca.png)
 
 ***
-**Funkcja** `Ukryj przycisk "Dodaj komentarz" ze znalezisk`    
 **Funkcja** `Ukryj przycisk "☆ Ulubione" ze znalezisk`  [[request 41](https://github.com/wykopx/WykopX/issues/41)]  
 **Funkcja** `Ukryj przycisk "☆" (Dodaj do ulubionych­) z komentarzy`   [[request 41](https://github.com/wykopx/WykopX/issues/41)]  
 
