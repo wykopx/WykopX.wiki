@@ -2,6 +2,10 @@
 **Funkcja** `⭐ Ukryj przycisk "Dodaj komentarz" w znalezisku`   
 Ukrywa przycisk "Dodaj komentarz", wyświetlający się zamiast liczby komentarzy w znalezisku, w którym nie dodano jeszcze żadnego komentarza
  
+![image](https://user-images.githubusercontent.com/123825950/220956829-14021fe7-25ff-4fc7-b164-355ab6737dd5.png)
+
+  
+
 **Funkcja** `⭐ Ukryj liczbę komentarzy w znalezisku`   
 
 Poprawki wyświetlania liczby komentarzy, przycisku "Dodaj komentarz" i innych elementów przy włączonych funkcjach:
@@ -12,6 +16,7 @@ Poprawki wyświetlania liczby komentarzy, przycisku "Dodaj komentarz" i innych e
   
 ![image](https://user-images.githubusercontent.com/123825950/220955539-725a2db5-ba7e-4756-af2c-ccf23af7a6bd.png)  
   
+![image](https://user-images.githubusercontent.com/123825950/220956932-cfc65a01-14c9-44fb-84b6-7cda51a50c9f.png)
 
 
 # [2.8.3]
