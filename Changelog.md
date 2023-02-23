@@ -13,8 +13,7 @@ Jeśli wybierzesz otwieranie prawym przyciskiem myszy i klikniesz nim na obrazku
 ![image](https://user-images.githubusercontent.com/123825950/220972293-88c17511-1a54-454a-bc6b-6ba61b0a90cd.png)
 
 Poprawiono:
-- otwieranie obrazka środkowym przyciskiem myszy nie wywołuje funkcji "scrollowania" strony
-- [[Fix #52](https://github.com/wykopx/WykopX/issues/52)]
+- otwieranie obrazka środkowym przyciskiem myszy nie wywołuje funkcji "scrollowania" strony [[Fix #52](https://github.com/wykopx/WykopX/issues/52)]
 
 ***
 
