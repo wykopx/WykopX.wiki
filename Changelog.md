@@ -1,3 +1,55 @@
+# [2.8.2]
+Zmiany w funkcjonowaniu lewego menu oraz przycisków 𝗠𝗜𝗥𝗞𝗢:
+
+**Funkcja** `🔥 Przycisk 𝗠𝗜𝗥𝗞𝗢 otwiera:`  
+- Ostatnio wybrane (domyślnie)
+- Aktywne
+- Najnowsze
+- Gorące 2h
+- Gorące 6h
+- Gorące 12h
+- Gorące 24h
+
+Możesz wybrać który filtr Mikrobloga ma być ustawiony po kliknięciu w kategorii w lewym menu na przycisk "𝗠𝗜𝗥𝗞𝗢".  
+Domyślnie Wykop przy przejściu na Mikroblog aktywuje ostatnio używany filtr.  
+Ustawiając w tej funkcji np. "Gorące 6h" przycisk 𝗠𝗜𝗥𝗞𝗢 przeniesie nas zawsze na mikroblog danej kategorii z ustawionym filtrem Gorących z ostatnich 6 godzin.  
+![image](https://user-images.githubusercontent.com/123825950/220834272-bb360c1d-20b3-4611-843b-f9d8dc1fa3b7.png)    
+![image](https://user-images.githubusercontent.com/123825950/220834475-8e26fba6-dfdb-439c-b361-af9f4e873f05.png)  
+![image](https://user-images.githubusercontent.com/123825950/220832793-872bd0ca-5338-4bcf-b510-235365877082.png)    
+***
+
+**Funkcja** `Kategorie z nowymi wpisami jako pierwsze`    
+
+Kategorie, w których są jakieś nowe znaleziska lub wpisy wyświetlać się będą jako pierwsze, natomiast kategorie bez nowych znalezisk/wpisów - poniżej.  
+
+![image](https://user-images.githubusercontent.com/123825950/220833808-730717b0-3074-4552-87a0-91f7f9f0b0a9.png)
+
+***
+
+**Funkcja** `⭐ Kategorie bez nowych wpisów`  
+- Wyświetlaj normalnie (domyślnie)
+- Wyszarzone
+- Nie pokazuj kategorii bez nowych wpisów   
+
+Jeśli w danej kategorii własnej nie ma żadnych nowych znalezisk/wpisów może ona być **wyszarzona** lub **w ogóle się nie wyświetlać**.  
+
+![image](https://user-images.githubusercontent.com/123825950/220834009-fce48bd6-8dc8-4de0-932d-5455e8dd95ea.png)
+![image](https://user-images.githubusercontent.com/123825950/220833845-8c34b098-9937-475e-8176-85994682688d.png)
+![image](https://user-images.githubusercontent.com/123825950/220833903-0a0f7433-ff8a-4d60-a8e1-98eaccc9f98b.png)
+
+
+***
+
+Poprawki:
+- Przy przyciskach przeniesionych na dół i Ukryciu przycisku Wykop.pl u góry menu pozostawała linia oddzielająca sekcje.  
+Od teraz linia ta jest ukrywana razem z przyciskiem Wykop.pl:  
+  
+![image](https://user-images.githubusercontent.com/123825950/220832340-4fda98b3-8286-46f2-92f4-2f32e2f32da4.png)
+
+- naprawienie błędów w przyciskach Mirko dla "Technologii" i "Gospodarki"
+
+***
+
 # [2.8.1]
 2023-02-22
 Funkcja `💻📱 Ukryj zwinięte komentarze użytkownika z czarnej listy`
