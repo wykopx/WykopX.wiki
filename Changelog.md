@@ -4,8 +4,15 @@ Naprawienie błędu Wykopu w przypadku użycia tagu z wielką literą np. #Hehes
    
 Szczegóły błędu: https://github.com/wykopx/WykopX/issues/21
    
-Jeśli natkniesz się na wpis/komentarz, w którym ktoś użył wielkiej litery, Wykop przekieruje Cię do strony tagu, na której będą treści z tagu z wielką literą - najczęściej są to puste strony, np.    
-https://wykop.pl/tag/WYKOP/wpisy/   
+Jeśli natkniesz się na wpis/komentarz, w którym ktoś użył wielkiej litery, lub wpiszesz ręcznie tag z wielkiej litery - Wykop przekieruje Cię do strony tagu, na której będą treści z tagu z wielką literą - najczęściej są to puste strony, np.    
+https://wykop.pl/tag/WYKOP/wpisy/     
+
+
+Wykop X domyślnie naprawia ten błąd i nawet jeśli klikniesz w tag #WYKOP zostaniesz przeniesiony na  
+https://wykop.pl/tag/wykop
+  
+Uwaga. ❎ Do działania niezbędny jest skrypt [Wykop XS](https://github.com/wykopx/WykopX/wiki/Wykop-XS)  
+
 
 ![Animation](https://user-images.githubusercontent.com/123825950/221016513-ced30271-634d-437a-9b9c-de155b520f09.gif)
 https://streamable.com/ftm7fj
@@ -13,10 +20,6 @@ https://streamable.com/ftm7fj
 
 ![image](https://user-images.githubusercontent.com/123825950/221005359-3bdd3fa9-2b3a-4b29-99e8-e89fb41cb4a5.png)  
    
-Wykop X domyślnie naprawia ten błąd i nawet jeśli klikniesz w tag #WYKOP zostaniesz przeniesiony na  
-https://wykop.pl/tag/wykop
-  
-Uwaga. ❎ Do działania niezbędny jest skrypt [Wykop XS](https://github.com/wykopx/WykopX/wiki/Wykop-XS)  
 
 
 # [2.8.5]
