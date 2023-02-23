@@ -8,7 +8,6 @@ Jeśli natkniesz się na wpis/komentarz, w którym ktoś użył wielkiej litery,
 https://wykop.pl/tag/WYKOP/wpisy/   
 
 ![Animation](https://user-images.githubusercontent.com/123825950/221016513-ced30271-634d-437a-9b9c-de155b520f09.gif)
-https://user-images.githubusercontent.com/123825950/221016513-ced30271-634d-437a-9b9c-de155b520f09.gif
 https://streamable.com/ftm7fj
 
 
