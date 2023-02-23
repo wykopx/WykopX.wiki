@@ -2,12 +2,12 @@
 **Funkcja** `⭐ Otwórz obrazek w nowej karcie klikając`
 - Nie otwieraj w nowej karcie (domyślnie)
 - Lewym przyciskiem myszy
-- Środkowym przyciskiem myszy
+**- Środkowym przyciskiem myszy**
 - Prawym przyciskiem myszy
 
 Możesz teraz otwierać obrazki w nowym oknie klikając jeden z wybranych przycisków myszy.
 
-UWaga. 
+Uwaga. 
 Jeśli wybierzesz otwieranie prawym przyciskiem myszy i klikniesz nim na obrazku - nie pojawi się menu kontekstowe przeglądarki, tylko obrazek otworzy się w nowej karcie.
 
 ![image](https://user-images.githubusercontent.com/123825950/220972293-88c17511-1a54-454a-bc6b-6ba61b0a90cd.png)
