@@ -1,5 +1,9 @@
 # [2.9.0]
-Edytuj nagłówek tagu, aby przejść na inny - znana ze starego wykopu funkcja pozwalająca na przejście na dowolny tag po wpisaniu go w belkę. Dodatkowo zamiast tagu można wpisać też @NazweUzytkownika, aby przejść na profil danej osoby. Jeśli wpiszesz zarówno #tag @NazwEUzytkownika - Wykop X wyszuka wszystkie wpisy i znaleziska tej konkretnej osoby w danym tagu.
+**Funkcja `Edytuj nagłówek tagu, aby przejść na inny ❎`   
+- znana ze starego wykopu funkcja pozwalająca na **przejście na dowolny #tag po wpisaniu go w belkę**.   
+Dodatkowo zamiast tagu można wpisać też **@NazweUzytkownika**, aby przejść na profil danej osoby. 
+Jeśli wpiszesz zarówno **#tag @NazweUzytkownika** - Wykop X wyszuka wszystkie wpisy i znaleziska tej konkretnej osoby w danym tagu.
+
 
 ![image](https://user-images.githubusercontent.com/123825950/221100217-c70d1ec5-8daa-4a5a-af80-9d5dcce7df22.png)
 
