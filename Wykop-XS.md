@@ -81,8 +81,9 @@ https://greasyfork.org/pl/scripts/458860-wykop-dla-wykop-pl
 2. Kliknij na przycisk  
 
 [![image](https://user-images.githubusercontent.com/123825950/217402986-4ca7a8e4-e07e-4910-9604-31aab4a33f98.png)](https://greasyfork.org/scripts/458860-wykop-xs/code/Wykop%20XS.user.js)
+   
+[![image](https://user-images.githubusercontent.com/123825950/217402891-f5f2b38c-5b86-4e63-9757-fc862e5a1307.png)](https://greasyfork.org/scripts/458860-wykop-xs/code/Wykop%20XS.user.js)
 
-![image](https://user-images.githubusercontent.com/123825950/217402891-f5f2b38c-5b86-4e63-9757-fc862e5a1307.png)
 
 3. Kliknij na `Zainstaluj` w Tampermonkey:
 
