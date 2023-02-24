@@ -13,6 +13,8 @@ Znana ze starego wykopu funkcja pozwalająca na **przejście na dowolny #tag po 
    
 ![image](https://user-images.githubusercontent.com/123825950/221101064-6b9f67fd-0ef5-463b-a6c3-8d4c286097b4.png)
 
+Uwaga. ❎ Do działania tej funkcji niezbędny jest skrypt [Wykop XS](https://github.com/wykopx/WykopX/wiki/Wykop-XS)  
+
 
 ***
 
@@ -29,7 +31,7 @@ https://wykop.pl/tag/WYKOP/wpisy/
 Wykop X domyślnie naprawia ten błąd i nawet jeśli klikniesz w tag #WYKOP zostaniesz przeniesiony na  
 https://wykop.pl/tag/wykop
   
-Uwaga. ❎ Do działania niezbędny jest skrypt [Wykop XS](https://github.com/wykopx/WykopX/wiki/Wykop-XS)  
+Uwaga. ❎ Do działania tej funkcji niezbędny jest skrypt [Wykop XS](https://github.com/wykopx/WykopX/wiki/Wykop-XS)  
 
 
 ![Animation](https://user-images.githubusercontent.com/123825950/221016513-ced30271-634d-437a-9b9c-de155b520f09.gif)
