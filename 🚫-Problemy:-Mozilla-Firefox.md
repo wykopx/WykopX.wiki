@@ -69,8 +69,8 @@ _Jeśli chcesz, możesz też pobrać plik [stylus.zip](https://github.com/wykopx
 11. Zaznacz opcję `To rozszerzenie może działać w oknach prywatnych`  
 ![image](https://user-images.githubusercontent.com/123825950/221290648-3acf4500-247f-4072-b6f5-63a7d89d6e2d.png)
   
-10. Otwórz i zainstaluj rozszerzenie Wykop X: [Wykop X](https://userstyles.world/api/style/8174.user.css)
-__Strona rozszerzenia Wykop X: https://userstyles.world/style/8174/wykop-x__
+10. Otwórz i zainstaluj rozszerzenie Wykop X: [Wykop X](https://userstyles.world/api/style/8174.user.css)   
+_Strona rozszerzenia Wykop X:_ https://userstyles.world/style/8174/wykop-x
 
 
 
