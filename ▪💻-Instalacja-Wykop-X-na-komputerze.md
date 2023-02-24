@@ -50,9 +50,9 @@ Przez to około 30% funkcji Wykop X (wykorzystujące ten selektor) po prostu nie
    
 ### **Krok 4.** Zainstaluj STYL Wykop X: 
 
-[userstyles.world/wykop-x](https://userstyles.world/style/8174/wykop-x)
+Zainstaluj plik [WykopX.user.css](https://userstyles.world/api/style/8174.user.css)
 
-Kliknij na niebieski przycisk `Install`.
+lub wejdź na stronę [userstyles.world/style/8174/wykop-x](https://userstyles.world/style/8174/wykop-x) i kliknij na niebieski przycisk `Install`.
 
 
 ***
