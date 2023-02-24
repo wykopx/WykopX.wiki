@@ -8,8 +8,9 @@ Masz po prostu pecha, sorki :)
 Co możesz zrobić:
 
 A. [Zainstaluj naprawioną wersję rozszerzenia Stylus](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%AB-Problemy:-Mozilla-Firefox#a-zainstaluj-naprawion%C4%85-wersj%C4%99-rozszerzenia-stylus) (polecane)
-
-albo ewentualnie:
+   
+   
+albo ewentualnie:   
 B. Możesz spróbować [zainstalować starą, nieaktualną wersję Wykop X](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%AB-Problemy:-Mozilla-Firefox#b-instalacja-starej-nieaktualnej-wersji-wykop-x)   
 C. [skorzystaj z dowolnej innej przeglądarki](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%AB-Problemy:-Mozilla-Firefox#uwaga---bardzo-wa%C5%BCne) (Chrome, Edge, Opera itd.)
 
@@ -21,7 +22,7 @@ Instalacja rozszerzenia z pliku .zip działa na:
 | ------------- | ------------- | ------------- |
 | Firefox ESR 102 | [[wersja instalacyjna](https://www.mozilla.org/pl/firefox/all/?q=Polish,%20Polski#product-desktop-esr)] PL | [[wersja portable](https://portableapps.com/apps/internet/firefox-portable-esr)] ENG |
 | Firefox Developer | [[wersja instalacyjna](https://www.mozilla.org/pl/firefox/developer/)] PL | [[wersja portable](https://portableapps.com/apps/internet/firefox-developer-portable)] ENG |
-| Firefox Nightly  | [[wersja instalacyjna](https://www.mozilla.org/pl/firefox/channel/desktop/#nightly)] | [[wersja portable](https://portableapps.com/apps/internet/firefox-portable-nightly)] |
+| Firefox Nightly  | [[wersja instalacyjna](https://www.mozilla.org/pl/firefox/channel/desktop/#nightly)] PL | [[wersja portable](https://portableapps.com/apps/internet/firefox-portable-nightly)] |
 
  
 
