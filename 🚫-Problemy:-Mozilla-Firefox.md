@@ -23,12 +23,13 @@ Instalacja rozszerzenia z pliku .zip działa na:
 - Firefox Nightly
 
 Uwaga!   
-Na standardowym "normalnym" Firefoxie oraz na Firefox Beta nie uda Ci się zainstalować zewnętrznego rozszerzenia z pliku .zip   
+Na standardowym "normalnym" Firefoxie oraz na Firefox Beta   
+nie uda Ci się zainstalować zewnętrznego rozszerzenia z pliku .zip   
 ![image](https://user-images.githubusercontent.com/123825950/221278991-1f2a0ab2-c2c0-43bf-ad34-66ab72a940c9.png)
 
 ### Instrukcja instalacji Stylusa w Firefoxie:
 
-1. Zainstaluj Firefoxa
+**1. Zainstaluj Firefoxa**   
 Możesz wybrać wersję normalnie instalowaną w systemie lub wersję przenośną (portable), którą można skopiować np. na pendrive czy do dowolnego folderu
 
 | Wersja Firefoxa  | Strona do pobrania - mozilla.org/ | Strona do pobrania portableapps.com |
