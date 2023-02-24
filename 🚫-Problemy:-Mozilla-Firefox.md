@@ -18,9 +18,9 @@ C. [skorzystaj z dowolnej innej przeglądarki](https://github.com/wykopx/WykopX/
 ## A. Zainstaluj naprawioną wersję rozszerzenia Stylus
 
 Instalacja rozszerzenia z pliku .zip działa na: 
-- Firefox ESR
 - Firefox Developer
 - Firefox Nightly
+- Firefox ESR
 
 Uwaga!   
 Na standardowym "normalnym" Firefoxie oraz na Firefox Beta   
