@@ -23,10 +23,10 @@ Kliknij przycisk `Zainstaluj skrypt` i potwierdź instalację w Tampermonkey
 
 ### **Krok 3.** Zainstaluj w przeglądarce rozszerzenie Stylus:
 
-[[Chrome](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)],   
-[[Edge](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)],      
+[[Chrome](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)]   
+[[Edge](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)]      
 [[Safari - 'Cascadea'](https://apps.apple.com/app/cascadea/id1432182561)]    
-[[Kiwi Browser (Android)](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)],    
+[[Kiwi Browser (Android)](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)]    
      
 [[Opera](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)]   
 __Uwaga, jeśli masz przeglądarkę Opera - nie instaluj Stylusa ze sklepu rozszerzeń Opery! [Więcej informacji](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%AB-Problemy:-Opera-Browser)__
