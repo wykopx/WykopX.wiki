@@ -43,7 +43,7 @@ Uwaga, jeśli masz **przeglądarkę Firefox**:
 [Więcej informacji](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%AB-Problemy:-Mozilla-Firefox#a-zainstaluj-naprawion%C4%85-wersj%C4%99-rozszerzenia-stylus)   
    
 Uwaga 2:   
-Weź też pod uwagę, że **Firefox jest jedyną przeglądarką, która nie wspiera nowoczesnych selektorów CSS** :has().   
+Weź też pod uwagę, że **Firefox jest jedyną przeglądarką, która nie wspiera nowoczesnych selektorów CSS** :has() [[1](https://caniuse.com/?search=%3Ahas())], [[2](https://wpt.fyi/results/css/selectors?label=experimental&label=master&product=chrome&product=firefox&product=safari&aligned&view=interop&q=label%3Ainterop-2023-has)], [[3](https://bugzilla.mozilla.org/show_bug.cgi?id=418039)]   
 Przez to około 30% funkcji Wykop X (wykorzystujące ten selektor) po prostu nie będzie działać.  
 [Więcej informacji](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%AB-Problemy:-Mozilla-Firefox#a-zainstaluj-naprawion%C4%85-wersj%C4%99-rozszerzenia-stylus)  
    
