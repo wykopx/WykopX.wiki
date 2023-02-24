@@ -9,7 +9,10 @@ Znana ze starego wykopu funkcja pozwalająca na **przejście na dowolny #tag po 
 - **francja @NadiaFrance**
 - **@NadiaFrance francja**
 
-![image](https://user-images.githubusercontent.com/123825950/221100217-c70d1ec5-8daa-4a5a-af80-9d5dcce7df22.png)
+![image](https://user-images.githubusercontent.com/123825950/221101199-1eb3b31a-0552-4490-81a3-dc24751d3b05.png)
+   
+![image](https://user-images.githubusercontent.com/123825950/221101064-6b9f67fd-0ef5-463b-a6c3-8d4c286097b4.png)
+
 
 ***
 
