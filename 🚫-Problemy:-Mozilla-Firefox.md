@@ -60,16 +60,15 @@ Możesz wybrać wersję normalnie instalowaną w systemie lub wersję przenośn�
 ![image](https://user-images.githubusercontent.com/123825950/221296672-73b80f58-970b-4023-a8a9-b7dc7e8f56b4.png)
 
 9. Wklej adres do spakowanego pliku z rozszerzeniem Stylus: `http://stylus.wykopx.pl`   
-_Możesz też pobrać [plik stylus.zip](https://github.com/wykopx/WykopX/raw/main/stylus-for-firefox/stylus.zip) na dysk i otworzyć go z dysku twardego_   
+_Jeśli chcesz, możesz też pobrać plik [stylus.zip](https://github.com/wykopx/WykopX/raw/main/stylus-for-firefox/stylus.zip) i otworzyć go z dysku twardego_   
 ![image](https://user-images.githubusercontent.com/123825950/221296741-6e76bc25-cf98-41a8-ab4a-fe32b1e92dc9.png)
 
-10. Potwierdź klikając na `Dodaj`
+10. Potwierdź klikając na `Dodaj`   
 ![image](https://user-images.githubusercontent.com/123825950/221290583-194b03ed-4d4d-4e3a-ae84-644ec9ad6785.png)
-
-11. Zaznacz opcję `To rozszerzenie może działać w oknach prywatnych`
-
+  
+11. Zaznacz opcję `To rozszerzenie może działać w oknach prywatnych`  
 ![image](https://user-images.githubusercontent.com/123825950/221290648-3acf4500-247f-4072-b6f5-63a7d89d6e2d.png)
-
+  
 10. Otwórz i zainstaluj rozszerzenie Wykop X: [Wykop X](https://userstyles.world/api/style/8174.user.css)
 __Strona rozszerzenia Wykop X: https://userstyles.world/style/8174/wykop-x__
 
