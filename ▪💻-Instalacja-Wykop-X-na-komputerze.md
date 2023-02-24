@@ -24,11 +24,14 @@ Kliknij przycisk `Zainstaluj skrypt` i potwierdź instalację w Tampermonkey
 [[Chrome](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)], 
 [[Kiwi Browser (Android)](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)], 
 [[Edge](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)], 
-[[Firefox](https://addons.mozilla.org/en-US/firefox/addon/styl-us/)], 
-[[Opera](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)],
 [[Safari - 'Cascadea'](https://apps.apple.com/app/cascadea/id1432182561)]
   
+[[Opera](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)],
 __Uwaga, jeśli masz przeglądarkę Opera - nie instaluj Stylusa ze sklepu rozszerzeń Opery! [Więcej informacji](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%AB-Problemy:-Opera-Browser)__
+
+[[Firefox](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%AB-Problemy:-Mozilla-Firefox#a-zainstaluj-naprawion%C4%85-wersj%C4%99-rozszerzenia-stylus)], 
+__Uwaga, jeśli masz przeglądarkę Firefox - musisz zainstalować specjalną wersję Stylusa dostępną jako plik .zip na http://stylus.wykopx.pl__
+! [Więcej informacji](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%AB-Problemy:-Mozilla-Firefox#a-zainstaluj-naprawion%C4%85-wersj%C4%99-rozszerzenia-stylus)__
 
 ### **Krok 4.** Zainstaluj STYL Wykop X: 
 
