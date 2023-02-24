@@ -59,9 +59,9 @@ Możesz wybrać wersję normalnie instalowaną w systemie lub wersję przenośn�
 ![image](https://user-images.githubusercontent.com/123825950/221296672-73b80f58-970b-4023-a8a9-b7dc7e8f56b4.png)
 
 9. Wklej adres do spakowanego pliku z rozszerzeniem Stylus: `http://stylus.wykopx.pl`   
-_Jeśli chcesz, możesz też pobrać plik [stylus.zip](https://github.com/wykopx/WykopX/raw/main/stylus-for-firefox/stylus.zip) i otworzyć go z dysku twardego_   
-![image](https://user-images.githubusercontent.com/123825950/221296741-6e76bc25-cf98-41a8-ab4a-fe32b1e92dc9.png)
-
+_Jeśli chcesz, możesz też pobrać plik [stylus.zip](https://github.com/wykopx/WykopX/raw/main/stylus-for-firefox/stylus.zip) i otworzyć go z dysku twardego_     
+![image](https://user-images.githubusercontent.com/123825950/221313970-3625eb61-ba54-4a9e-af3b-c4630685d981.png)   
+   
 10. Potwierdź klikając na `Dodaj`   
 ![image](https://user-images.githubusercontent.com/123825950/221290583-194b03ed-4d4d-4e3a-ae84-644ec9ad6785.png)
   
