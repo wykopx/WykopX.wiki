@@ -1,5 +1,5 @@
 # [2.9.0]
-**Funkcja `Edytuj nagłówek tagu, aby przejść na inny ❎`   
+**Funkcja** `Edytuj nagłówek tagu, aby przejść na inny ❎`   
 Znana ze starego wykopu funkcja pozwalająca na **przejście na dowolny #tag po wpisaniu go w belkę** 
 - wpisz **#heheszki** lub po prostu **heheszki** - aby przejść na stronę mikrobloga z danym tagiem
 - wpisz **@NadiaFrance** - aby przejść na profil wybranego użytkownika
