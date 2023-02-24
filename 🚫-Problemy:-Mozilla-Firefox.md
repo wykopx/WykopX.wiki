@@ -10,7 +10,7 @@ Co możesz zrobić:
 A. [Zainstaluj naprawioną wersję rozszerzenia Stylus](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%AB-Problemy:-Mozilla-Firefox#zainstaluj-naprawion%C4%85-wersj%C4%99-rozszerzenia-stylus) (polecane)
 
 albo ewentualnie:
-B. spróbuj zainstalować starą, nieaktualną wersję Wykop X 
+B. Możesz spróbować [zainstalować starą, nieaktualną wersję Wykop X](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%AB-Problemy:-Mozilla-Firefox#b-instalacja-starej-nieaktualnej-wersji-wykop-x)   
 C. skorzystaj z dowolnej innej przeglądarki (Chrome, Edge, Opera itd.)
 
 
