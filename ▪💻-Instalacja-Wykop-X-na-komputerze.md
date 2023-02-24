@@ -58,7 +58,7 @@ Możesz też wejść na stronę [userstyles.world/style/8174/wykop-x](https://us
 ***
 
 
-### **Krok 5.** Wejdź na [http://wykop.pl](wykop.pl) i kliknij w przeglądarce w ikonkę Stylusa: `{S}`
+### **Krok 5.** Kliknij w przeglądarce w ikonkę rozszerzenia Stylus: `{S}`
   
 ![image](https://user-images.githubusercontent.com/123825950/215942279-8b5c20c0-d450-4e3b-8a2f-c78f97bab9c3.png)
 
