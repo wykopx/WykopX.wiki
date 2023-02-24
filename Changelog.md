@@ -15,6 +15,13 @@ Znana ze starego wykopu funkcja pozwalająca na **przejście na dowolny #tag po 
 
 Uwaga. ❎ Do działania tej funkcji niezbędny jest skrypt [Wykop XS](https://github.com/wykopx/WykopX/wiki/Wykop-XS)  
 
+***
+
+[InfiniteScroll](https://github.com/wykopx/WykopX/wiki/Extra#infinitescroll) znowu działa:
+Funkcja `🔥 Wczytaj wszystkie strony komentarzy pod wpisem ❎`
+
+Jeśli wpis ma ponad 50 komentarzy, Wykop tworzy paginację i rozdziela na poszczególne strony.
+Funkcja ta wczytuje wszystkie komentarze z kolejnych podstron i dodaje je na jednej stronie pod wpisem od razu po wejściu.
 
 ***
 
