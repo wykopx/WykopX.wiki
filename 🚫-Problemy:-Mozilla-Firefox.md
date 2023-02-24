@@ -39,13 +39,35 @@ Możesz wybrać wersję normalnie instalowaną w systemie lub wersję przenośn�
 
 3. Wyszukaj opcję: `xpinstall.signatures.required`
 
-4. Zmień wartośc opcji na `"false"`
+4. Zmień wartośc opcji `xpinstall.signatures.required` na `"false"`
 
 5. Wyszukaj opcję `layout.css.has-selector.enabled`
 
 6. Zmień wartość `layout.css.has-selector.enabled` na `"true"`
 
 7. Otwórz stronę `about:addons`
+
+8. Kliknij na przycisk `⚙` i z menu wybierz `Zainstaluj dodatek z pliku`
+
+9. Wklej adres do spakowanego pliku stylus.zip z rozszerzeniem: `http://stylus.wykopx.pl`
+_Możesz też pobrać ten plik na dysk i otworzyć go z dysku twardego_
+
+10. Potwierdź klikając na `Dodaj`
+![image](https://user-images.githubusercontent.com/123825950/221290583-194b03ed-4d4d-4e3a-ae84-644ec9ad6785.png)
+
+11. Zaznacz opcję `To rozszerzenie może działać w oknach prywatnych`
+
+![image](https://user-images.githubusercontent.com/123825950/221290648-3acf4500-247f-4072-b6f5-63a7d89d6e2d.png)
+
+10. Otwórz i zainstaluj rozszerzenie Wykop X: [Wykop X](https://userstyles.world/api/style/8174.user.css)
+__Strona rozszerzenia Wykop X: https://userstyles.world/style/8174/wykop-x__
+
+
+
+Adres http://stylus.wykopx.pl przekierowuje i otwiera plik: 
+https://github.com/wykopx/WykopX/raw/main/stylus-for-firefox/stylus.zip
+Plik [stylus.zip](http://stylus.wykopx.pl) to spakowana wersja najnowszej wersji Stylusa dostępnej na oficjalnym GitHubie rozszerzenia Stylus [stąd](https://github.com/openstyles/stylus)
+
 
 ***
 
