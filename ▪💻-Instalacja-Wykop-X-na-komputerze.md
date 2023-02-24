@@ -34,7 +34,8 @@ Uwaga, jeśli masz **przeglądarkę Opera** - nie instaluj Stylusa ze sklepu roz
 
 [[Firefox](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%AB-Problemy:-Mozilla-Firefox#a-zainstaluj-naprawion%C4%85-wersj%C4%99-rozszerzenia-stylus)]   
  
-Uwaga, jeśli masz **przeglądarkę Firefox** - musisz zainstalować specjalną wersję Stylusa dostępną jako plik .zip na http://stylus.wykopx.pl__
+Uwaga, jeśli masz **przeglądarkę Firefox** - nie instaluj Stylusa ze sklepu rozszerzeń Mozilla Addons. 
+Musisz zainstalować specjalną, nową wersję Stylusa dostępną jako plik `stylus.zip`   
 ! [Więcej informacji](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%AB-Problemy:-Mozilla-Firefox#a-zainstaluj-naprawion%C4%85-wersj%C4%99-rozszerzenia-stylus)
 
    
