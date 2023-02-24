@@ -69,8 +69,7 @@ Możesz też wejść na stronę [userstyles.world/style/8174/wykop-x](https://us
 
 ### **Krok 7.** W oknie z ustawieniami włącz lub wyłącz interesujące Cię ustawienia zmieniające Wykop.
 
-![image](https://user-images.githubusercontent.com/123825950/216180200-ed040210-2344-4cb3-9680-218609f38150.png)
-
+![image](https://user-images.githubusercontent.com/123825950/221302113-78bcb879-bc3a-4971-8183-727c4ce3a450.png)
 
 
 ***
