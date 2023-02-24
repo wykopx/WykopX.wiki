@@ -2,8 +2,8 @@ Na Firefoxie może wystąpić błąd podczas otwarcia Wykop X jeszcze przed jego
 
 ![image](https://user-images.githubusercontent.com/123825950/219226239-88f60910-d5fa-4c35-b9dc-85f123f166fd.png)
 
-
-Nie na każdym Firefoxie ten błąd występuje. Masz po prostu pecha, sorki :) 
+Nie na każdym komputerze i nie na każdym Firefoxie ten błąd występuje. Na niektórych działa, na niektórych nie.   
+Masz po prostu pecha, sorki :) 
 
 Co możesz zrobić:
 
@@ -12,6 +12,25 @@ A. Zainstaluj naprawioną wersję rozszerzenia Stylus (polecane)
 albo ewentualnie:
 B. spróbuj zainstalować starą, nieaktualną wersję Wykop X 
 C. skorzystaj z dowolnej innej przeglądarki (Chrome, Edge, Opera itd.)
+
+
+## Zainstaluj naprawioną wersję rozszerzenia Stylus
+
+Instalacja rozszerzenia z pliku .zip działa na:
+| Wersja Firefoxa  | Strona do pobrania - mozilla.org/ | Strona do pobrania portableapps.com |
+| ------------- | ------------- | ------------- |
+| Firefox ESR 102 | [[wersja instalacyjna](https://www.mozilla.org/pl/firefox/all/?q=Polish,%20Polski#product-desktop-esr)] PL | [[wersja portable](https://portableapps.com/apps/internet/firefox-portable-esr)] ENG |
+| Firefox Developer | [[wersja instalacyjna](https://www.mozilla.org/pl/firefox/developer/)] PL | [[wersja portable](https://portableapps.com/apps/internet/firefox-developer-portable)] ENG |
+| Firefox Nightly  | [[wersja instalacyjna](https://www.mozilla.org/pl/firefox/channel/desktop/#nightly)] | [[wersja portable](https://portableapps.com/apps/internet/firefox-portable-nightly)] |
+
+ 
+
+Na standardowym "normalnym" Firefoxie oraz na Firefox Beta nie uda Ci się zainstalować zewnętrznego, niezweryfikowanego rozszerzenia:
+![image](https://user-images.githubusercontent.com/123825950/221278991-1f2a0ab2-c2c0-43bf-ad34-66ab72a940c9.png)
+
+
+
+***
 
 ## B. Instalacja starej, nieaktualnej wersji Wykop X
 
@@ -27,8 +46,8 @@ Stary Wykop X w wersji okrojonej pod Firefoxa:
 https://userstyles.world/style/8414/old-version-of-wykop-x-2-4-9-for-firefox   
 https://userstyles.world/style/8530/old-version-of-wykop-x-2-6-8-for-firefox   
 
-
-## PRZY OKAZJI - **UWAGA - BARDZO WAŻNE**
+***
+## UWAGA - BARDZO WAŻNE
 
 Mozilla Firefox pomimo próśb użytkowników już **od 15 lat (!)**
 niestety jest obecnie **JEDYNĄ przeglądarką internetową**, która **nie obsługuje** selektora stylów CSS **:has()**   
