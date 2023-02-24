@@ -72,11 +72,14 @@ _Jeśli chcesz, możesz też pobrać plik [stylus.zip](https://github.com/wykopx
 10. Otwórz i zainstaluj rozszerzenie Wykop X: [Wykop X](https://userstyles.world/api/style/8174.user.css)   
 _Strona rozszerzenia Wykop X:_ https://userstyles.world/style/8174/wykop-x
 
-
-
-Adres http://stylus.wykopx.pl przekierowuje i otwiera plik: 
+   
+***   
+   
+Informacje dotyczące pliku stylus.zip   
+- adres http://stylus.wykopx.pl przekierowuje i otwiera plik:  
 https://github.com/wykopx/WykopX/raw/main/stylus-for-firefox/stylus.zip
-Plik [stylus.zip](http://stylus.wykopx.pl) to spakowana wersja najnowszej wersji Stylusa dostępnej na oficjalnym GitHubie rozszerzenia Stylus [stąd](https://github.com/openstyles/stylus)
+- jest to spakowana wersja najnowszej wersji Stylusa dostępnej na oficjalnym GitHubie rozszerzenia Stylus:  
+https://github.com/openstyles/stylus)
 
 
 ***
