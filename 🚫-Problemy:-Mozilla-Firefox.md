@@ -34,9 +34,9 @@ Możesz wybrać wersję normalnie instalowaną w systemie lub wersję przenośn�
 
 | Wersja Firefoxa  | Strona do pobrania - mozilla.org/ | Strona do pobrania portableapps.com |
 | ------------- | ------------- | ------------- |
-| Firefox ESR 102 | [[wersja instalacyjna](https://www.mozilla.org/pl/firefox/all/?q=Polish,%20Polski#product-desktop-esr)] PL | [[wersja portable](https://portableapps.com/apps/internet/firefox-portable-esr)] ENG |
 | Firefox Developer | [[wersja instalacyjna](https://www.mozilla.org/pl/firefox/developer/)] PL | [[wersja portable](https://portableapps.com/apps/internet/firefox-developer-portable)] ENG |
 | Firefox Nightly  | [[wersja instalacyjna](https://www.mozilla.org/pl/firefox/channel/desktop/#nightly)] PL | [[wersja portable](https://portableapps.com/apps/internet/firefox-portable-nightly)] ENG |
+| Firefox ESR 102 | [[wersja instalacyjna](https://www.mozilla.org/pl/firefox/all/?q=Polish,%20Polski#product-desktop-esr)] PL | [[wersja portable](https://portableapps.com/apps/internet/firefox-portable-esr)] ENG |
 
 2. Otwórz w Firefoxie stronę `about:config`   
 ![image](https://user-images.githubusercontent.com/123825950/221294962-e6a57c74-4238-45eb-8764-6aab9e8e8efb.png)
