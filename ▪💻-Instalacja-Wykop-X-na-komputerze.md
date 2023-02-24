@@ -69,9 +69,6 @@ Możesz też wejść na stronę [userstyles.world/style/8174/wykop-x](https://us
 
 ### **Krok 7.** W oknie z ustawieniami włącz lub wyłącz interesujące Cię ustawienia zmieniające Wykop.
 
-Bardzo ważne: włącz opcję 
-`⭐Tak, mam zainstalow­any skrypt Wykop XS` aby móc korzystać z funkcji oznaczonych znaczkiem ❎
-
 ![image](https://user-images.githubusercontent.com/123825950/216180200-ed040210-2344-4cb3-9680-218609f38150.png)
 
 
