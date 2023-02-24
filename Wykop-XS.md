@@ -68,10 +68,8 @@ Zainstaluj jeden z nich.
 
 Dostępne na wszystkie przeglądarki internetowe na komputerach, a także na Androidzie (w przeglądarce [Kiwi Browser](https://github.com/wykopx/WykopX/wiki/%E2%96%AA%F0%9F%93%B1-Instalacja-Wykop-X-na-Androidzie))
  
-Po zainstalowaniu rozszerzenia Tampermonkey (lub Violentmonkey) [dodaj skrypt Wykop XS](https://github.com/wykopx/WykopX/wiki/Wykop-XS#dodawanie-wykop-xs)
-
-
-UWAGA! Jeśli masz już zainstalowaną wersję "Wykop ❎" w wersji 2.5.5 lub wcześniejszej - zaktualizuj ją ręcznie. Możliwe, że Tampermonkey nie zaktualizuje tego dodatku automatycznie albo dodasz go jako duplikat. Pomimo, że jest to ten sam skrypt, dostepny pod tym samym adresem - Możliwe jest, że trzeba będzie usunąć `Wykop ❎` i wtedy zainstalować raz jeszcze **Wykop XS**.
+Po zainstalowaniu rozszerzenia Tampermonkey (lub Violentmonkey)   
+[dodaj skrypt Wykop XS](https://github.com/wykopx/WykopX/wiki/Wykop-XS#dodawanie-wykop-xs)
 
 
 
