@@ -39,7 +39,7 @@ Uwaga, jeśli masz **przeglądarkę Firefox**:
 - nie instaluj Stylusa ze sklepu rozszerzeń Mozilla Addons    
 - musisz mieć Firefoxa w wersji ESR, Developer lub Nightly
 - musisz wyłączyć opcję `xpinstall.signatures.required` na stronie `about:config`
-- musisz zainstalować specjalną, nową wersję Stylusa dostępną jako plik `[stylus.zip](https://github.com/wykopx/WykopX/raw/main/stylus-for-firefox/stylus.zip)`       
+- musisz zainstalować specjalną, nową wersję Stylusa dostępną jako plik [stylus.zip](https://github.com/wykopx/WykopX/raw/main/stylus-for-firefox/stylus.zip)     
 [Więcej informacji](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%AB-Problemy:-Mozilla-Firefox#a-zainstaluj-naprawion%C4%85-wersj%C4%99-rozszerzenia-stylus)   
    
 Uwaga 2:   
