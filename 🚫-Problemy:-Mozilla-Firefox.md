@@ -17,19 +17,35 @@ C. [skorzystaj z dowolnej innej przeglądarki](https://github.com/wykopx/WykopX/
 
 ## A. Zainstaluj naprawioną wersję rozszerzenia Stylus
 
-Instalacja rozszerzenia z pliku .zip działa na:
+Instalacja rozszerzenia z pliku .zip działa na: 
+- Firefox ESR
+- Firefox Developer
+- Firefox Nightly
+
+Uwaga!
+Na standardowym "normalnym" Firefoxie oraz na Firefox Beta nie uda Ci się zainstalować zewnętrznego rozszerzenia z pliku .zip   
+![image](https://user-images.githubusercontent.com/123825950/221278991-1f2a0ab2-c2c0-43bf-ad34-66ab72a940c9.png)
+
+1. Zainstaluj Firefoxa
+Możesz wybrać wersję normalnie instalowaną w systemie lub wersję przenośną (portable), którą można skopiować np. na pendrive czy do dowolnego folderu
+
 | Wersja Firefoxa  | Strona do pobrania - mozilla.org/ | Strona do pobrania portableapps.com |
 | ------------- | ------------- | ------------- |
 | Firefox ESR 102 | [[wersja instalacyjna](https://www.mozilla.org/pl/firefox/all/?q=Polish,%20Polski#product-desktop-esr)] PL | [[wersja portable](https://portableapps.com/apps/internet/firefox-portable-esr)] ENG |
 | Firefox Developer | [[wersja instalacyjna](https://www.mozilla.org/pl/firefox/developer/)] PL | [[wersja portable](https://portableapps.com/apps/internet/firefox-developer-portable)] ENG |
 | Firefox Nightly  | [[wersja instalacyjna](https://www.mozilla.org/pl/firefox/channel/desktop/#nightly)] PL | [[wersja portable](https://portableapps.com/apps/internet/firefox-portable-nightly)] |
 
- 
+2. Otwórz w Firefoxie stronę `about:config`
 
-Na standardowym "normalnym" Firefoxie oraz na Firefox Beta nie uda Ci się zainstalować zewnętrznego, niezweryfikowanego rozszerzenia:
-![image](https://user-images.githubusercontent.com/123825950/221278991-1f2a0ab2-c2c0-43bf-ad34-66ab72a940c9.png)
+3. Wyszukaj opcję: `xpinstall.signatures.required`
 
+4. Zmień wartośc opcji na `"false"`
 
+5. Wyszukaj opcję `layout.css.has-selector.enabled`
+
+6. Zmień wartość `layout.css.has-selector.enabled` na `"true"`
+
+7. Otwórz stronę `about:addons`
 
 ***
 
