@@ -76,5 +76,11 @@ Możesz też wejść na stronę [userstyles.world/style/8174/wykop-x](https://us
 
 ***
 
+
+Warto też skonfigurować Stylus tak, żeby wyświetlał okienko konfiguracji w pełnej szerokości:   
+[Stylus: jak zmienić szerokość panelu zarządzania](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Stylus:-jak-zmieni%C4%87-szeroko%C5%9B%C4%87-panelu-zarz%C4%85dzania)
+
+***
+
 Ta strona dostępna jest pod skróconym URL:  
 http://pc.wykopx.pl/
