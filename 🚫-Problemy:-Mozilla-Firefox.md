@@ -7,12 +7,12 @@ Masz po prostu pecha, sorki :)
 
 Co możesz zrobić:
 
-A. [Zainstaluj naprawioną wersję rozszerzenia Stylus](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%AB-Problemy:-Mozilla-Firefox#a-zainstaluj-naprawion%C4%85-wersj%C4%99-rozszerzenia-stylus) (polecane)
+A. [Zainstaluj naprawioną wersję rozszerzenia Stylus](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%AB-Problemy:-Mozilla-Firefox#a-zainstaluj-naprawion%C4%85-wersj%C4%99-rozszerzenia-stylus)
    
    
 albo ewentualnie:   
 B. Możesz spróbować [zainstalować starą, nieaktualną wersję Wykop X](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%AB-Problemy:-Mozilla-Firefox#b-instalacja-starej-nieaktualnej-wersji-wykop-x)   
-C. [skorzystaj z dowolnej innej przeglądarki](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%AB-Problemy:-Mozilla-Firefox#uwaga---bardzo-wa%C5%BCne) (Chrome, Edge, Opera itd.)
+C. [skorzystaj z dowolnej innej przeglądarki](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%AB-Problemy:-Mozilla-Firefox#uwaga---bardzo-wa%C5%BCne) (Chrome, Edge, Opera itd.) [**ZALECANE!**]
 
 
 ## A. Zainstaluj naprawioną wersję rozszerzenia Stylus
