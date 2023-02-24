@@ -29,20 +29,22 @@ Kliknij przycisk `Zainstaluj skrypt` i potwierdź instalację w Tampermonkey
 [[Kiwi Browser (Android)](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)]    
      
 [[Opera](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)]   
-Uwaga, jeśli masz **przeglądarkę Opera**:     
+Opera - uwaga:    
+jeśli masz **przeglądarkę Opera**:     
 - nie instaluj Stylusa ze sklepu rozszerzeń Opery!    
 - zainstaluj rozszerzenie ze sklepu Chrome Web Store   
 [Więcej informacji](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%AB-Problemy:-Opera-Browser)   
    
 [[Firefox](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%AB-Problemy:-Mozilla-Firefox#a-zainstaluj-naprawion%C4%85-wersj%C4%99-rozszerzenia-stylus)]     
-Uwaga, jeśli masz **przeglądarkę Firefox**:   
+Firefox - uwaga:   
+jeśli masz **przeglądarkę Firefox**:   
 - nie instaluj Stylusa ze sklepu rozszerzeń Mozilla Addons    
 - musisz mieć Firefoxa w wersji ESR, Developer lub Nightly
 - musisz wyłączyć opcję `xpinstall.signatures.required` na stronie `about:config`
 - musisz zainstalować specjalną, nową wersję Stylusa dostępną jako plik [stylus.zip](https://github.com/wykopx/WykopX/raw/main/stylus-for-firefox/stylus.zip)     
 [Więcej informacji](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%AB-Problemy:-Mozilla-Firefox#a-zainstaluj-naprawion%C4%85-wersj%C4%99-rozszerzenia-stylus)   
    
-Uwaga 2:   
+Firefox - uwaga 2:    
 Weź też pod uwagę, że **Firefox jest jedyną przeglądarką, która nie wspiera nowoczesnych selektorów CSS** :has() [[1](https://caniuse.com/?search=%3Ahas())], [[2](https://wpt.fyi/results/css/selectors?label=experimental&label=master&product=chrome&product=firefox&product=safari&aligned&view=interop&q=label%3Ainterop-2023-has)], [[3](https://bugzilla.mozilla.org/show_bug.cgi?id=418039)]   
 Przez to około 30% funkcji Wykop X (wykorzystujące ten selektor) po prostu nie będzie działać.  
 [Więcej informacji](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%AB-Problemy:-Mozilla-Firefox#a-zainstaluj-naprawion%C4%85-wersj%C4%99-rozszerzenia-stylus)  
