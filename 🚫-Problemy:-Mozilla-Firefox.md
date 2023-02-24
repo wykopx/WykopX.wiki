@@ -103,6 +103,8 @@ https://userstyles.world/style/8530/old-version-of-wykop-x-2-6-8-for-firefox
 ***
 ## UWAGA - BARDZO WAŻNE
 
+**W FIREFOXIE NIE DZIAŁA BARDZO DUŻO FUNKCJI STYLU WYKOP X ORAZ SKRYPTU WYKOP XS**
+
 Mozilla Firefox pomimo próśb użytkowników już **od 15 lat (!)**
 niestety jest obecnie **JEDYNĄ przeglądarką internetową**, która **nie obsługuje** selektora stylów CSS **:has()**   
 Używam tego selektora w mniej więcej 30% funkcji Wykop X.   
