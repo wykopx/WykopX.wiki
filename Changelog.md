@@ -3,11 +3,11 @@
 Znana ze starego wykopu funkcja pozwalająca na **przejście na dowolny #tag po wpisaniu go w belkę** 
 - wpisz **#heheszki** lub po prostu **heheszki** - aby przejść na stronę mikrobloga z danym tagiem
 - wpisz **@NadiaFrance** - aby przejść na profil wybranego użytkownika
-- wpisz **#francja @NadiaFrance** aby wyszukać wszystkie wpisy i znaleziska konkretnej osoby w danym tagu
-(dozwolone są też kombinacje: 
-- **@NadiaFrance #francja**
-- **francja @NadiaFrance**
-- **@NadiaFrance francja**
+- aby wyszukać wszystkie wpisy i znaleziska konkretnej osoby w danym tagu wpisz:
+  - **#francja @NadiaFrance** 
+  - **@NadiaFrance #francja**
+  - **francja @NadiaFrance**
+  - **@NadiaFrance francja**
 
 ![image](https://user-images.githubusercontent.com/123825950/221101199-1eb3b31a-0552-4490-81a3-dc24751d3b05.png)
    
