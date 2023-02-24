@@ -3,23 +3,32 @@ Na Firefoxie może wystąpić błąd podczas otwarcia Wykop X jeszcze przed jego
 ![image](https://user-images.githubusercontent.com/123825950/219226239-88f60910-d5fa-4c35-b9dc-85f123f166fd.png)
 
 
-Nie na każdym Firefoxie ten błąd występuje.
+Nie na każdym Firefoxie ten błąd występuje. Masz po prostu pecha, sorki :) 
 
-Jeśli masz wersję Firefoxa, która nie pozwala dodać Wykop X i pokazuje ten błąd, 
-możesz spróbować okrojonej wersji **Wykop X sprzed kilkunastu dni**:
+Co możesz zrobić:
+
+A. Zainstaluj naprawioną wersję rozszerzenia Stylus (polecane)
+
+albo ewentualnie:
+B. spróbuj zainstalować starą, nieaktualną wersję Wykop X 
+C. skorzystaj z dowolnej innej przeglądarki (Chrome, Edge, Opera itd.)
+
+## B. Instalacja starej, nieaktualnej wersji Wykop X
+
+Jeśli masz wersję Firefoxa, która nie pozwala dodać Wykop X i pokazuje błąd, 
+możesz spróbować okrojonej wersji **Wykop X z końca stycznia**:
   
 Ale weź pod uwagę:  
 - jest to wersja już dosyć stara i nieaktualna  -  nie ma wielu dodanych później funkcji  
 - nawet jeśli uda Ci się ją zainstalować - na Firefoxie i tak nie będzie działać około 30% opcji Wykop X (więcej o tym poniżej)  
 
-Zamiast tego tak naprawdę zdecydowanie zalecam   
-**UŻYCIE INNEJ, NOWOCZESNEJ PRZEGLĄDARKI**  
 
 Stary Wykop X w wersji okrojonej pod Firefoxa:      
 https://userstyles.world/style/8414/old-version-of-wykop-x-2-4-9-for-firefox   
 https://userstyles.world/style/8530/old-version-of-wykop-x-2-6-8-for-firefox   
 
-PRZY OKAZJI - **UWAGA - BARDZO WAŻNE**
+
+## PRZY OKAZJI - **UWAGA - BARDZO WAŻNE**
 
 Mozilla Firefox pomimo próśb użytkowników już **od 15 lat (!)**
 niestety jest obecnie **JEDYNĄ przeglądarką internetową**, która **nie obsługuje** selektora stylów CSS **:has()**   
@@ -43,7 +52,7 @@ Chrome, Opera, Edge, Safari - najpopularniejsze przeglądarki - radzą sobie z t
 ![image](https://user-images.githubusercontent.com/123825950/216233568-eff8e2e7-a465-475b-a3ac-1a4071663be9.png)
 
 
-### Dla zaawansowanych
+## Wyjaśnienie dla zaawansowanych
 
 Jest problem w silniku Gecko, który jako jedyny gryzie się z preprocesorem Stylus (żadna inna przeglądarka, nawet Kiwi ma Androidzie nie ma tego problemu), więc na niektórych Firefoxach występuje problem z parsowaniem kodu. Co ciekawe zależy to też od komputera, bo na niektórych Firefoxach działa. 
 
@@ -51,8 +60,11 @@ Błąd naprawiony w tym commicie:
 
 https://github.com/openstyles/stylus/commit/2cceff9c9755e9ae1747118dc68fd7db0df94b19
 
-niedługo powinna pojawić się wersja Stylusa, która prawdopodobnie obejdzie ten błąd.
+Nie wiadomo kiedy Mozilla zwerifykuje i zatwierdzi nową wersję poprawionego rozszerzenia Stylus w serwisie z dodatkami Mozilla Addons. 
+Robią to niestety z bardzo dużym, kilkumiesięcznym opóźnieniem. Nie mniej jednak wersja Stylusa, która naprawia ten błąd w Firefoxie jest już gotowa i wysłana do weryfikacji.
 
-Ale nawet jak wyjdzie, nie zmieni to faktu, że Firefox i tak nie będzie umiał sobie poradzić z funkcjami wykorzystującymi selektor :has() i zwyczajnie po prostu nie będą one działać.
+PAMIĘTAJ JEDNAK, ŻE 
+nawet jak działające rozszerzenie zostanie zweryfikowane i zatwierdzone, nie zmieni to faktu, że 
+**Firefox i tak nie będzie umiał sobie poradzić z funkcjami wykorzystującymi selektor :has() i zwyczajnie po prostu w FIREFOXIE NIE BĘDĄ ONE DZIAŁAĆ**
 
 
