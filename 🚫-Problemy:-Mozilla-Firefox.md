@@ -36,24 +36,32 @@ Możesz wybrać wersję normalnie instalowaną w systemie lub wersję przenośn�
 | ------------- | ------------- | ------------- |
 | Firefox ESR 102 | [[wersja instalacyjna](https://www.mozilla.org/pl/firefox/all/?q=Polish,%20Polski#product-desktop-esr)] PL | [[wersja portable](https://portableapps.com/apps/internet/firefox-portable-esr)] ENG |
 | Firefox Developer | [[wersja instalacyjna](https://www.mozilla.org/pl/firefox/developer/)] PL | [[wersja portable](https://portableapps.com/apps/internet/firefox-developer-portable)] ENG |
-| Firefox Nightly  | [[wersja instalacyjna](https://www.mozilla.org/pl/firefox/channel/desktop/#nightly)] PL | [[wersja portable](https://portableapps.com/apps/internet/firefox-portable-nightly)] |
+| Firefox Nightly  | [[wersja instalacyjna](https://www.mozilla.org/pl/firefox/channel/desktop/#nightly)] PL | [[wersja portable](https://portableapps.com/apps/internet/firefox-portable-nightly)] ENG |
 
-2. Otwórz w Firefoxie stronę `about:config`
+2. Otwórz w Firefoxie stronę `about:config`   
+![image](https://user-images.githubusercontent.com/123825950/221294962-e6a57c74-4238-45eb-8764-6aab9e8e8efb.png)
 
-3. Wyszukaj opcję: `xpinstall.signatures.required`
+3. Wyszukaj opcję: `xpinstall.signatures.required`   
+![image](https://user-images.githubusercontent.com/123825950/221295065-750137ee-d9f5-4c30-830f-51ce284a5eff.png)
 
-4. Zmień wartośc opcji `xpinstall.signatures.required` na `"false"`
+4. Zmień wartośc opcji `xpinstall.signatures.required` na `"false"`   
+![image](https://user-images.githubusercontent.com/123825950/221295128-58dcb3e7-d916-43e6-883e-17a45c8dc5de.png)
 
-5. Wyszukaj opcję `layout.css.has-selector.enabled`
+5. Wyszukaj opcję `layout.css.has-selector.enabled`   
+![image](https://user-images.githubusercontent.com/123825950/221295170-e7bcd383-a7ee-4492-941d-85f465b45350.png)
 
-6. Zmień wartość `layout.css.has-selector.enabled` na `"true"`
+6. Zmień wartość `layout.css.has-selector.enabled` na `"true"`   
+![image](https://user-images.githubusercontent.com/123825950/221295231-65e6a09e-3c8d-4d9a-a616-3621d3c31eb9.png)
 
-7. Otwórz stronę `about:addons`
+7. Otwórz stronę `about:addons`      
+![image](https://user-images.githubusercontent.com/123825950/221295295-809616d0-6b9f-4ea0-bd85-943bf15bdb05.png)
 
-8. Kliknij na przycisk `⚙` i z menu wybierz `Zainstaluj dodatek z pliku`
+8. Kliknij na przycisk `⚙` i z menu wybierz `Zainstaluj dodatek z pliku`   
+![image](https://user-images.githubusercontent.com/123825950/221296672-73b80f58-970b-4023-a8a9-b7dc7e8f56b4.png)
 
-9. Wklej adres do spakowanego pliku stylus.zip z rozszerzeniem: `http://stylus.wykopx.pl`
-_Możesz też pobrać ten plik na dysk i otworzyć go z dysku twardego_
+9. Wklej adres do spakowanego pliku z rozszerzeniem Stylus: `http://stylus.wykopx.pl`   
+_Możesz też pobrać [plik stylus.zip](https://github.com/wykopx/WykopX/raw/main/stylus-for-firefox/stylus.zip) na dysk i otworzyć go z dysku twardego_   
+![image](https://user-images.githubusercontent.com/123825950/221296741-6e76bc25-cf98-41a8-ab4a-fe32b1e92dc9.png)
 
 10. Potwierdź klikając na `Dodaj`
 ![image](https://user-images.githubusercontent.com/123825950/221290583-194b03ed-4d4d-4e3a-ae84-644ec9ad6785.png)
