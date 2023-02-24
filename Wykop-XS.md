@@ -68,9 +68,7 @@ Zainstaluj jeden z nich.
 
 Dostępne na wszystkie przeglądarki internetowe na komputerach, a także na Androidzie (w przeglądarce [Kiwi Browser](https://github.com/wykopx/WykopX/wiki/%E2%96%AA%F0%9F%93%B1-Instalacja-Wykop-X-na-Androidzie))
  
-Po zainstalowaniu rozszerzenia Tampermonkey (lub Violentmonkey)   
-[dodaj skrypt Wykop XS](https://github.com/wykopx/WykopX/wiki/Wykop-XS#dodawanie-wykop-xs)
-
+Po zainstalowaniu rozszerzenia Tampermonkey (lub Violentmonkey) dodaj skrypt Wykop XS:
 
 
 ***
