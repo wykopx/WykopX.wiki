@@ -109,7 +109,8 @@ https://userstyles.world/style/8530/old-version-of-wykop-x-2-6-8-for-firefox
 **Domyślam się, że pewnie lubisz swojego Firefoxa, ale szczerze i całkowicie obiektywnie sugeruję zainstalowanie równolegle innej przeglądarki takiej jak Chrome, Opera czy Edge**
 
 Mozilla Firefox pomimo próśb użytkowników już **od 15 lat (!)**
-niestety jest obecnie **JEDYNĄ przeglądarką internetową**, która **nie obsługuje** selektora stylów CSS **:has()**   
+niestety jest obecnie **JEDYNĄ przeglądarką internetową**, która **nie obsługuje** selektora stylów CSS **:has()**    
+ 
 Używam tego selektora w mniej więcej 30% funkcji Wykop X.   
 (na 5500 linijek kodu, który napisałem selektor ten został użyty mniej więcej 200 razy).  
 
