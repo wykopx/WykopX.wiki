@@ -49,3 +49,4 @@ Jeśli masz dobry dzień, możesz postawić mi kawkę ☕ [https://buycoffee.to/
 
 
  
+![x 2](https://user-images.githubusercontent.com/123825950/221099681-166f6ec1-dd7d-45bc-945e-a5742b2a4e27.png)
