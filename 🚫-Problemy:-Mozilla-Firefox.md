@@ -72,7 +72,10 @@ _Jeśli chcesz, możesz też pobrać plik [stylus.zip](https://github.com/wykopx
 10. Otwórz i zainstaluj rozszerzenie Wykop X: [Wykop X](https://userstyles.world/api/style/8174.user.css)   
 _Strona rozszerzenia Wykop X:_ https://userstyles.world/style/8174/wykop-x
 
-   
+
+Pamiętaj, żeby zainstalować też skrypt Wykop XS: 
+https://github.com/wykopx/WykopX/wiki/Wykop-XS#jak-zainstalowa%C4%87-wykop-xs
+
 ***   
    
 Informacje dotyczące pliku stylus.zip   
