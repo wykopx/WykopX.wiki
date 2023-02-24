@@ -11,10 +11,10 @@ A. [Zainstaluj naprawioną wersję rozszerzenia Stylus](https://github.com/wykop
 
 albo ewentualnie:
 B. Możesz spróbować [zainstalować starą, nieaktualną wersję Wykop X](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%AB-Problemy:-Mozilla-Firefox#b-instalacja-starej-nieaktualnej-wersji-wykop-x)   
-C. skorzystaj z dowolnej innej przeglądarki (Chrome, Edge, Opera itd.)
+C. [skorzystaj z dowolnej innej przeglądarki](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%AB-Problemy:-Mozilla-Firefox#uwaga---bardzo-wa%C5%BCne) (Chrome, Edge, Opera itd.)
 
 
-## Zainstaluj naprawioną wersję rozszerzenia Stylus
+## A. Zainstaluj naprawioną wersję rozszerzenia Stylus
 
 Instalacja rozszerzenia z pliku .zip działa na:
 | Wersja Firefoxa  | Strona do pobrania - mozilla.org/ | Strona do pobrania portableapps.com |
