@@ -29,14 +29,21 @@ Kliknij przycisk `Zainstaluj skrypt` i potwierdź instalację w Tampermonkey
 [[Kiwi Browser (Android)](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)]    
      
 [[Opera](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)]   
-Uwaga, jeśli masz **przeglądarkę Opera** - nie instaluj Stylusa ze sklepu rozszerzeń Opery! [Więcej informacji](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%AB-Problemy:-Opera-Browser)
-
-[[Firefox](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%AB-Problemy:-Mozilla-Firefox#a-zainstaluj-naprawion%C4%85-wersj%C4%99-rozszerzenia-stylus)]   
-Uwaga, jeśli masz **przeglądarkę Firefox** - nie instaluj Stylusa ze sklepu rozszerzeń Mozilla Addons. 
-Musisz zainstalować specjalną, nową wersję Stylusa dostępną jako plik `stylus.zip`   
-
+Uwaga, jeśli masz **przeglądarkę Opera**:     
+- nie instaluj Stylusa ze sklepu rozszerzeń Opery!    
+- zainstaluj rozszerzenie ze sklepu Chrome Web Store   
+[Więcej informacji](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%AB-Problemy:-Opera-Browser)   
+   
+[[Firefox](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%AB-Problemy:-Mozilla-Firefox#a-zainstaluj-naprawion%C4%85-wersj%C4%99-rozszerzenia-stylus)]     
+Uwaga, jeśli masz **przeglądarkę Firefox**:   
+- nie instaluj Stylusa ze sklepu rozszerzeń Mozilla Addons    
+- musisz mieć Firefoxa w wersji ESR, Developer lub Nightly
+- musisz wyłączyć opcję `xpinstall.signatures.required` na stronie `about:config`
+- musisz zainstalować specjalną, nową wersję Stylusa dostępną jako plik `[stylus.zip](https://github.com/wykopx/WykopX/raw/main/stylus-for-firefox/stylus.zip)`       
 [Więcej informacji](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%AB-Problemy:-Mozilla-Firefox#a-zainstaluj-naprawion%C4%85-wersj%C4%99-rozszerzenia-stylus)   
-Uwaga 2. Weź też pod uwagę, że **Firefox jest jedyną przeglądarką, która nie wspiera nowoczesnych selektorów CSS** :has().
+   
+Uwaga 2:   
+Weź też pod uwagę, że **Firefox jest jedyną przeglądarką, która nie wspiera nowoczesnych selektorów CSS** :has().
 Przez to około 30% funkcji Wykop X (wykorzystujące ten selektor) po prostu nie będzie działać.  
 [Więcej informacji](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%AB-Problemy:-Mozilla-Firefox#a-zainstaluj-naprawion%C4%85-wersj%C4%99-rozszerzenia-stylus)  
    
