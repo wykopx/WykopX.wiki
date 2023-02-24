@@ -1,16 +1,18 @@
 ### **Krok 1.** Zainstaluj w przeglądarce rozszerzenie Tampermonkey:
 
-[[Chrome](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)],
-[[Edge](https://microsoftedge.microsoft.com/addons/detail/tampermonkey/iikmkjmpaadaobahmlepeloendndfphd)],
-[[Firefox](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/)],
-[[Opera](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=en)],
-[[Safari](https://apps.apple.com/us/app/tampermonkey/id1482490089)]
-[[Kiwi Browser (Android)](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)],
+[[Chrome](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)]   
+[[Edge](https://microsoftedge.microsoft.com/addons/detail/tampermonkey/iikmkjmpaadaobahmlepeloendndfphd)]   
+[[Firefox](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/)]   
+[[Opera](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=en)]   
+[[Safari](https://apps.apple.com/us/app/tampermonkey/id1482490089)]   
+[[Kiwi Browser (Android)](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)]   
 
 
 ### **Krok 2.** Zainstaluj skrypt Wykop XS:
 
-[Wykop XS na greasyfork.org](https://greasyfork.org/pl/scripts/458860-wykop-dla-wykop-pl): https://greasyfork.org/pl/scripts/458860-Wykop-XS  
+Najnowsza wersja skryptu (plik `Wykop XS.user.js`) jest dostępna na http://script.wykopx.pl
+
+Wykop XS na greasyfork.org: https://greasyfork.org/pl/scripts/458860-Wykop-XS  
 
 ![image](https://user-images.githubusercontent.com/123825950/217402891-f5f2b38c-5b86-4e63-9757-fc862e5a1307.png)
 
