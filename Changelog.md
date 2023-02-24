@@ -1,3 +1,9 @@
+# [2.9.1]   
+Funkcja `⭐ Ukryj znaleziska "Wykop Poleca"`
+
+
+***
+
 # [2.9.0]
 **Funkcja** `Edytuj nagłówek tagu, aby przejść na inny ❎`   
 Znana ze starego wykopu funkcja pozwalająca na **przejście na dowolny #tag po wpisaniu go w belkę** 
