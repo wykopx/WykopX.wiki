@@ -29,6 +29,7 @@ Domyślna wielkość Wykop 2.0 to 16px:
 ![image](https://user-images.githubusercontent.com/123825950/221410862-48969e10-28bc-4c57-9612-2c1a8a5bf9ad.png)
 
 Przy ustawieniu `19px - duży`:   
+
 ![image](https://user-images.githubusercontent.com/123825950/221410837-23769022-9d69-4584-b8fc-9ef080f25b7e.png)
 
 Przy ustawieniu `12px - mały`:   
