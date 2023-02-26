@@ -1,15 +1,17 @@
 # [2.9.4] 
 2023-02-26   
 
-Funkcja `Szerokośc lewego menu [px]`
-Możesz ustawić szerokość lewego menu z kategoriami w zakresie od 0 px (menu całkowicie ukryte) do 900 px szerokości.
-Wartośc domyślna Wykopu to 250px;
+Funkcja `⭐ Szerokośc lewego menu [px]`   
+   
+Możesz ustawić szerokość lewego menu z kategoriami w zakresie 
+od 0 px (menu całkowicie ukryte) do 900 px szerokości.   
+Wartośc domyślna Wykopu to **250px;**   
+   
+Przydatne szczególnie, jeśli skorzystamy ze zmiany opcji `Zmień rozmiar tekstu` na dużo mniejszy lub dużo większy od standardowego.   
+   
+![image](https://user-images.githubusercontent.com/123825950/221424153-cda2c65e-1740-4c31-8ed9-5c3eab1b7395.png)  
 
-Przydatne szczególnie, jeśli skorzystamy ze zmiany opcji `Zmień rozmiar tekstu` na dużo mniejszy lub dużo większy od standardowego.
-
-![image](https://user-images.githubusercontent.com/123825950/221424153-cda2c65e-1740-4c31-8ed9-5c3eab1b7395.png)
-
-
+  
 ![image](https://user-images.githubusercontent.com/123825950/221424145-be52c7d9-fd6f-4183-ba2b-e56b13757b3a.png)
 
 
