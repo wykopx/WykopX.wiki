@@ -14,13 +14,23 @@ https://userstyles.world/style/8220/x-blokowanie-reklam
 
 # [2.9.3]  
 Funkcja `Mikroblog: treść wpisów i komentarzy wyjustowan­a ☰` [[Req. #62](https://github.com/wykopx/WykopX/issues/62)]  
-
-![image](https://user-images.githubusercontent.com/123825950/221405932-7768620e-bdb8-4a99-9af4-5462d8b9e611.png)
-
-
+   
+![image](https://user-images.githubusercontent.com/123825950/221410075-0ca0ab11-c32e-4ce0-b860-b0dd08958dd1.png)
+   
 ***
 
 # [2.9.2]  
+
+Funkcja `Zmień nazwę Twojego loginu`
+
+Kolejny sposób na anonimizację. Jeśli chcesz całkowicie ukryć Twoją nazwę użytkownika, możesz wpisać dowolne słowo/nick.
+Wszystkie wystąpienia Twojego nicku (np. w Twoich wpisach, komentarzach, a także jeśli ktoś Ciebie zawoła) będą wyświetlać nową nazwę zamiast Twojego prawdziwego loginu
+
+
+Żeby ta funkcja działała poprawnie, musisz wpisać swój prawdziwy login w pole: "Wpisz Twój login"
+
+Przykładowo, w pole `Zmień nazwę Twojego loginu` wpisałem nazwę nicku **m__b**, po czym mój wpis oraz wołania mojego nicku, a także wyświetlany nick w prawym górnym rogu koło avatara zostały zamienione na **m__b**   
+![image](https://user-images.githubusercontent.com/123825950/221410084-b875cffa-44d9-4b17-a45e-112150c80a58.png)
 
 
 ***
@@ -47,12 +57,13 @@ Znana ze starego wykopu funkcja pozwalająca na **przejście na dowolny #tag po 
 ![image](https://user-images.githubusercontent.com/123825950/221101064-6b9f67fd-0ef5-463b-a6c3-8d4c286097b4.png)
 
 Uwaga. ❎ Do działania tej funkcji niezbędny jest skrypt [Wykop XS](https://github.com/wykopx/WykopX/wiki/Wykop-XS)  
+Ze względu na [ułomność Firefoxa](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%AB-Problemy:-Mozilla-Firefox#uwaga---bardzo-wa%C5%BCne) ta funkcja (tak jak wiele innych) nie działa w tej przeglądarce. 
    
 ***   
    
    
 [InfiniteScroll](https://github.com/wykopx/WykopX/wiki/Extra#infinitescroll) znowu działa:   
-Funkcja `🔥 Wczytaj wszystkie strony komentarzy pod wpisem ❎`   
+Funkcja `🔥 Wyłącz paginację komentarzy (wszystkie na jednej stronie) ❎`   
    
 Jeśli wpis ma ponad 50 komentarzy, Wykop tworzy paginację i rozdziela na poszczególne strony.   
 Funkcja ta wczytuje wszystkie komentarze z kolejnych podstron i dodaje je na jednej stronie pod wpisem od razu po wejściu.   
