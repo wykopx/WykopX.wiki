@@ -1,13 +1,14 @@
 # [2.9.4] 
 2023-02-26   
 
-Naprawienie błędów Wykopu:
+Naprawienie błędu wykopu:   
 - Funkcja `⭐ Ukrywaj zduplikowane alerty np. "Wystąpił błąd"` [[Issue #64](https://github.com/wykopx/WykopX/issues/64)] 
 
 ![image](https://user-images.githubusercontent.com/123825950/221420509-865f9a9b-6060-4d4b-a5e2-6233eefb8538.png)
 
+***
 
-  
+Naprawienie błędu wykopu:   
 - **Alert "Pojawiły się nowe treści" blokuje tekst poniżej na całej szerokości wpisu** [[Issue #59](https://github.com/wykopx/WykopX/issues/59)]   
 
 https://github.com/wykopx/WykopX/issues/59
