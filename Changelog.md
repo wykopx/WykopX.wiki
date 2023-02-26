@@ -29,9 +29,11 @@ Wszystkie wystąpienia Twojego nicku (np. w Twoich wpisach, komentarzach, a tak�
 
 Żeby ta funkcja działała poprawnie, musisz wpisać swój prawdziwy login w pole: "Wpisz Twój login"
 
-Przykładowo, w pole `Zmień nazwę Twojego loginu` wpisałem nazwę nicku **m__b**, po czym mój wpis oraz wołania mojego nicku, a także wyświetlany nick w prawym górnym rogu koło avatara zostały zamienione na **m__b**   
-![image](https://user-images.githubusercontent.com/123825950/221410084-b875cffa-44d9-4b17-a45e-112150c80a58.png)
+Przykładowo, w pole `Zmień nazwę Twojego loginu` wpisałem nazwę nicku **SEBA XD**, po czym mój wpis oraz wołania mojego nicku, a także wyświetlany nick w prawym górnym rogu koło avatara zostały zamienione na **SEBA XD**   
 
+Zauważ, że w zmienionym loginie możesz uzyć spacji podczas gdy loginy na Wykopie nie mogą ich mieć w nazwie.
+
+![image](https://user-images.githubusercontent.com/123825950/221410373-f2e7b88a-0ba6-4a47-ac06-f440ac3331d3.png)
 
 ***
 
