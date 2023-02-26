@@ -1,5 +1,6 @@
 # Wykop X - blokowanie reklam   
-Aktualizacja dodatku    
+Aktualizacja dodatku    https://userstyles.world/style/8220/x-blokowanie-reklam    
+   
 **Wykop X - blokowanie reklam (AdBlock / uBlock)**   do wersji 1.1.1
 - `Usuń reklamy`   
 - `Ukryj znaleziska "Wykop Poleca"`   
