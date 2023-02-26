@@ -1,3 +1,13 @@
+# Wykop X - blokowanie reklam   
+Aktualizacja dodatku    
+**Wykop X - blokowanie reklam (AdBlock / uBlock)**   do wersji 1.1.1
+- `Usuń reklamy`   
+- `Ukryj znaleziska "Wykop Poleca"`   
+- `Ukryj znaleziska "Wykop Sponsorowa­ny"`   
+
+![image](https://user-images.githubusercontent.com/123825950/221407655-a1474507-bd34-438f-a4ad-fda2bc88aa3b.png)
+
+
 # [2.9.3]  
 Funkcja `Mikroblog: treść wpisów i komentarzy wyjustowan­a ☰` [[Req. #62](https://github.com/wykopx/WykopX/issues/62)]  
 
