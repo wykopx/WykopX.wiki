@@ -22,7 +22,21 @@ Masz możliwośc wyboru 12 różnych rozmiarów - od najmniejszego do ogromnego.
 
 ![image](https://user-images.githubusercontent.com/123825950/221410711-7ca82247-582d-4263-8c63-0c82d28069a5.png)
 
+Przykłady:
 
+Domyślna wielkość Wykop 2.0 to 16px:
+
+![image](https://user-images.githubusercontent.com/123825950/221410862-48969e10-28bc-4c57-9612-2c1a8a5bf9ad.png)
+
+Przy ustawieniu `19px - duży`:   
+![image](https://user-images.githubusercontent.com/123825950/221410837-23769022-9d69-4584-b8fc-9ef080f25b7e.png)
+
+Przy ustawieniu `12px - mały`:   
+
+![image](https://user-images.githubusercontent.com/123825950/221410926-810d7c99-66a0-404d-a62f-34c090f04b9c.png)
+
+
+***
 
 Funkcja `⭐ Mikroblog: treść wpisów i komentarzy wyjustowan­a ☰` [[Req. #62](https://github.com/wykopx/WykopX/issues/62)]  
    
