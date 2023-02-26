@@ -1,6 +1,8 @@
 # [2.9.3]  
 Funkcja `Mikroblog: treść wpisów i komentarzy wyjustowan­a ☰` [[Req. #62](https://github.com/wykopx/WykopX/issues/62)]  
 
+![image](https://user-images.githubusercontent.com/123825950/221405932-7768620e-bdb8-4a99-9af4-5462d8b9e611.png)
+
 
 ***
 
