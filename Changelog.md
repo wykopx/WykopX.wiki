@@ -1,6 +1,6 @@
 # [2.9.4] 
 Naprawienie błędu Wykopu    
-**Alert "Pojawiły się nowe treści" blokuje tekst poniżej na całej szerokości wpisu** [Issue #59](https://github.com/wykopx/WykopX/issues/59)   
+**Alert "Pojawiły się nowe treści" blokuje tekst poniżej na całej szerokości wpisu** [[Issue #59](https://github.com/wykopx/WykopX/issues/59)]   
 
 https://github.com/wykopx/WykopX/issues/59
 
