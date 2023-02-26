@@ -10,6 +10,7 @@ https://userstyles.world/style/8220/x-blokowanie-reklam
 
 ![image](https://user-images.githubusercontent.com/123825950/221407655-a1474507-bd34-438f-a4ad-fda2bc88aa3b.png)
 
+***
 
 # [2.9.3]  
 Funkcja `Mikroblog: treść wpisów i komentarzy wyjustowan­a ☰` [[Req. #62](https://github.com/wykopx/WykopX/issues/62)]  
