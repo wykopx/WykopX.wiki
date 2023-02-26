@@ -1,4 +1,6 @@
 # [2.9.4] 
+2023-02-26   
+
 Naprawienie błędu Wykopu    
 **Alert "Pojawiły się nowe treści" blokuje tekst poniżej na całej szerokości wpisu** [[Issue #59](https://github.com/wykopx/WykopX/issues/59)]   
 
@@ -24,6 +26,7 @@ https://userstyles.world/style/8220/x-blokowanie-reklam
 ***
 
 # [2.9.3]  
+2023-02-26   
 
 Funkcja `⭐ Zmień rozmiar tekstu` została napisana całkowicie na nowo
 - po ustawieniu własnego rozmiaru czcionek zmieniają się wszystkie treści na wykopie (teksty wpisów, komentarzy, tytuły znalezisk, loginy, przyciski etc.)
@@ -59,7 +62,7 @@ Funkcja `⭐ Mikroblog: treść wpisów i komentarzy wyjustowan­a ☰` [[Req. #
 ***
 
 # [2.9.2]  
-
+2023-02-25      
 Funkcja `⭐ Zmień nazwę Twojego loginu`
 
 Kolejny sposób na anonimizację. Jeśli chcesz całkowicie ukryć Twoją nazwę użytkownika, możesz wpisać dowolne słowo/nick.
@@ -77,12 +80,15 @@ Zauważ, że w zmienionym loginie możesz uzyć spacji podczas gdy loginy na Wyk
 ***
 
 # [2.9.1]   
+2023-02-25   
 Funkcja `⭐ Ukryj znaleziska "Wykop Poleca"`
 
 
 ***
 
 # [2.9.0]
+2023-02-24   
+     
 **Funkcja** `⭐ Edytuj nagłówek tagu, aby przejść na inny ❎`   
 Znana ze starego wykopu funkcja pozwalająca na **przejście na dowolny #tag po wpisaniu go w belkę** 
 - wpisz **#heheszki** lub po prostu **heheszki** - aby przejść na stronę mikrobloga z danym tagiem
