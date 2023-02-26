@@ -1,3 +1,13 @@
+# [2.9.4] 
+Naprawienie błędu Wykopu 
+**Alert "Pojawiły się nowe treści" blokuje tekst poniżej na całej szerokości wpisu** [Issue #59](https://github.com/wykopx/WykopX/issues/59)
+https://github.com/wykopx/WykopX/issues/59
+
+![image](https://user-images.githubusercontent.com/123825950/221416950-bce327d0-b346-4009-9426-971a1a59cfb0.png)
+
+
+***
+
 # Wykop X - blokowanie reklam   
 Aktualizacja dodatku     
     
