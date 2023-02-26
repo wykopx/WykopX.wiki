@@ -13,10 +13,23 @@ https://userstyles.world/style/8220/x-blokowanie-reklam
 ***
 
 # [2.9.3]  
+
+Funkcja `⭐ Zmień rozmiar tekstu` została napisana całkowicie na nowo
+- po ustawieniu własnego rozmiaru czcionek zmieniają się wszystkie treści na wykopie (teksty wpisów, komentarzy, tytuły znalezisk, loginy, przyciski etc.)
+- w tej wersji około tylko 5% elementów (np. liczba plusów) nie zmienia swojej wielkości - zostanie to poprawione w przyszłych aktualizacjach
+
+Masz możliwośc wyboru 12 różnych rozmiarów - od najmniejszego do ogromnego. Przy nazwie wielkości podana jest podstawowa wielkość fontu, która stosowana jest do większości elementów. Elementy z mniejszym/większym fontem zostaną automatycznie przeskalowane bazując na ustawieniu podstawowej wielkości.
+
+![image](https://user-images.githubusercontent.com/123825950/221410711-7ca82247-582d-4263-8c63-0c82d28069a5.png)
+
+
+
 Funkcja `⭐ Mikroblog: treść wpisów i komentarzy wyjustowan­a ☰` [[Req. #62](https://github.com/wykopx/WykopX/issues/62)]  
    
 ![image](https://user-images.githubusercontent.com/123825950/221410075-0ca0ab11-c32e-4ce0-b860-b0dd08958dd1.png)
    
+
+
 ***
 
 # [2.9.2]  
