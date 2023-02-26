@@ -1,3 +1,14 @@
+# [2.9.3]  
+Funkcja `Mikroblog: treść wpisów i komentarzy wyjustowan­a ☰` [[Req. #62](https://github.com/wykopx/WykopX/issues/62)]  
+
+
+***
+
+# [2.9.2]  
+
+
+***
+
 # [2.9.1]   
 Funkcja `⭐ Ukryj znaleziska "Wykop Poleca"`
 
