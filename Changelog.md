@@ -4,16 +4,16 @@ Aktualizacja dodatku
 **Wykop X - blokowanie reklam (AdBlock / uBlock)**   do wersji 1.1.1
 https://userstyles.world/style/8220/x-blokowanie-reklam    
 
-- `Usuń reklamy`   
-- `Ukryj znaleziska "Wykop Poleca"`   
-- `Ukryj znaleziska "Wykop Sponsorowa­ny"`   
+- `⭐ Usuń reklamy`   
+- `⭐ Ukryj znaleziska "Wykop Poleca"`   
+- `⭐ Ukryj znaleziska "Wykop Sponsorowa­ny"`   
 
 ![image](https://user-images.githubusercontent.com/123825950/221407655-a1474507-bd34-438f-a4ad-fda2bc88aa3b.png)
 
 ***
 
 # [2.9.3]  
-Funkcja `Mikroblog: treść wpisów i komentarzy wyjustowan­a ☰` [[Req. #62](https://github.com/wykopx/WykopX/issues/62)]  
+Funkcja `⭐ Mikroblog: treść wpisów i komentarzy wyjustowan­a ☰` [[Req. #62](https://github.com/wykopx/WykopX/issues/62)]  
    
 ![image](https://user-images.githubusercontent.com/123825950/221410075-0ca0ab11-c32e-4ce0-b860-b0dd08958dd1.png)
    
@@ -21,7 +21,7 @@ Funkcja `Mikroblog: treść wpisów i komentarzy wyjustowan­a ☰` [[Req. #62](
 
 # [2.9.2]  
 
-Funkcja `Zmień nazwę Twojego loginu`
+Funkcja `⭐ Zmień nazwę Twojego loginu`
 
 Kolejny sposób na anonimizację. Jeśli chcesz całkowicie ukryć Twoją nazwę użytkownika, możesz wpisać dowolne słowo/nick.
 Wszystkie wystąpienia Twojego nicku (np. w Twoich wpisach, komentarzach, a także jeśli ktoś Ciebie zawoła) będą wyświetlać nową nazwę zamiast Twojego prawdziwego loginu
@@ -42,7 +42,7 @@ Funkcja `⭐ Ukryj znaleziska "Wykop Poleca"`
 ***
 
 # [2.9.0]
-**Funkcja** `Edytuj nagłówek tagu, aby przejść na inny ❎`   
+**Funkcja** `⭐ Edytuj nagłówek tagu, aby przejść na inny ❎`   
 Znana ze starego wykopu funkcja pozwalająca na **przejście na dowolny #tag po wpisaniu go w belkę** 
 - wpisz **#heheszki** lub po prostu **heheszki** - aby przejść na stronę mikrobloga z danym tagiem
 - wpisz **@NadiaFrance** - aby przejść na profil wybranego użytkownika
