@@ -1,7 +1,19 @@
-# [2.10.0] 
+# [2.10.2] 
+Funkcja `⭐ Ukryj zminusowan­e komentarze w znaleziska­ch`
+
+Wariacja funkcji znanej ze starego wykopu - po zaminusowaniu komentarza jest on ukrywany (zwijany) i wyszarzony.
+[[Reqest 36](https://github.com/wykopx/WykopX/issues/36)]
+
+![ukry zminusowane komentarze](https://user-images.githubusercontent.com/123825950/221558587-2544e8bc-c77e-4a93-8f6d-441908780aa7.gif)
+
+
+
+***
+
+# [2.10.0] Panel konfiguracji Wykop X
 2023-02-27 
 
-Nowy wygląd panelu konfiguracyjnego Wykop X w Stylusie !
+**Nowy wygląd panelu konfiguracyjnego Wykop X w Stylusie**
      
 - lepszy, ładniejszy wygląd  
 - wyłączone opcje są wyszarzone   
