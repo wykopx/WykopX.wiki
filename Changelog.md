@@ -36,7 +36,10 @@ CZARNE LISTY - BLOKUJ ZNALEZISKA Z DOMEN
 
 ![image](https://user-images.githubusercontent.com/123825950/221479596-9c5ca1ff-ca8c-46fa-b95b-795297ed6cd3.png)   
 
-   
+
+![2 10 0](https://user-images.githubusercontent.com/123825950/221483815-44d9cd1c-4a09-42bc-aec7-e77053bb5990.png)
+
+
 ***  
    
 
