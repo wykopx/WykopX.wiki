@@ -8,6 +8,8 @@ Nowy wygląd panelu konfiguracyjnego Wykop X w Stylusie
 - okno konfiguracyjne na Androidzie (w Kiwi Browser) jest rozszerzone na pełną szerokość okna telefonu   
 - przycisk "X" do zamykania okienka jest większy i łatwiejszy do dotknięcia na ekranie dotykowym   
 
+![image](https://user-images.githubusercontent.com/123825950/221480635-c9133cc4-a588-4316-9e44-96c83c7d080c.png)
+
 
 Zmienia się tez nieznacznie "legenda" ikonek    
 - 📱 oznacza, że ta funkcja działa tylk ona telefonie (wąski ekran)
@@ -18,6 +20,7 @@ Zmienia się tez nieznacznie "legenda" ikonek
 Dodatkowe segmenty do segregowania opcji w panelu konfiguracyjnym.   
 np ⭐ ANONIMIZAC­JA   
 ![image](https://user-images.githubusercontent.com/123825950/221479596-9c5ca1ff-ca8c-46fa-b95b-795297ed6cd3.png)   
+
 
 ⛔ USUWANIE REKLAM (AdBlock)
 
