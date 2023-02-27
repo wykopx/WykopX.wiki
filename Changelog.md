@@ -16,7 +16,8 @@ Zmienia się tez nieznacznie "legenda" ikonek
 - 📱 oznacza, że ta funkcja **działa tylko na telefonie** (wąski ekran)
 - 💻 oznacza, że ta funkcja **działa tylko na komputerze** (szeroki ekran)
 - jeśli brak przy nazwie funkcji ikonek 💻 albo 📱 - oznacza, że ta funkcja działa z**arówno na komputerze** jak i na **telefonie z Androidem**
-- ❎ oznacza, że ta funkcja wymaga zainstalowanego skryptu [Wykop XS (na greasemonkey)](https://greasyfork.org/pl/scripts/458860-wykop-xs)
+- ❎ oznacza, że ta funkcja wymaga zainstalowanego skryptu [Wykop XS (na greasemonkey)](https://greasyfork.org/pl/scripts/458860-wykop-xs)   
+   
 Pozostałe ikonki nie mają szczególnych znaczeń, są tylko dla urozmaicenia wyglądu nazw funkcji.
 
 Dodatkowe segmenty do segregowania opcji w panelu konfiguracyjnym.   
