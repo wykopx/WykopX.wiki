@@ -1,5 +1,9 @@
-# [2.9.4] 
+# [2.9.5] 
 2023-02-26   
+
+Funkcja `💻 Ukryj cały Sidebar po prawej`
+
+***
 
 Funkcja `⭐ Szerokośc lewego menu [px]`   
    
