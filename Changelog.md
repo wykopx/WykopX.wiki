@@ -12,22 +12,39 @@ Nowy wygląd panelu konfiguracyjnego Wykop X w Stylusie
 
 
 Zmienia się tez nieznacznie "legenda" ikonek    
-- 📱 oznacza, że ta funkcja działa tylk ona telefonie (wąski ekran)
-- 💻 oznacza, że ta funkcja działa tylko na komputerze (szeroki ekran)
-- jeśli brak przy nazwie funkcji ikonek 💻 albo 💻 - oznacza, że ta funkcja działa zarówno na komputerze jak i na telefonie z Androidem
+- 📱 oznacza, że ta funkcja **działa tylko na telefonie** (wąski ekran)
+- 💻 oznacza, że ta funkcja **działa tylko na komputerze** (szeroki ekran)
+- jeśli brak przy nazwie funkcji ikonek 💻 albo 📱 - oznacza, że ta funkcja działa z**arówno na komputerze** jak i na **telefonie z Androidem**
 - ❎ oznacza, że ta funkcja wymaga zainstalowanego skryptu [Wykop XS (na greasemonkey)](https://greasyfork.org/pl/scripts/458860-wykop-xs)
 
 Dodatkowe segmenty do segregowania opcji w panelu konfiguracyjnym.   
 np ⭐ ANONIMIZAC­JA   
-![image](https://user-images.githubusercontent.com/123825950/221479596-9c5ca1ff-ca8c-46fa-b95b-795297ed6cd3.png)   
 
 
 ⛔ USUWANIE REKLAM (AdBlock)
+✔ NAPRAWIANI­E BŁĘDÓW WYKOPU
+MENU BOCZNE PO LEWEJ STRONIE [▍   ]     
+KATEGORIE W MENU BOCZNYM [☰   ]    
+KATEGORIE DOMYŚLNE [☰   ]     
+STRONA ZNALEZISKA    
+[   ▐] SIDEBAR PO PRAWEJ    
+WYRÓŻNIANI­AJ UŻYTKOWNIK­ÓW   
+CZARNE LISTY - BLOKUJ UŻYTKOWNIK­ÓW   
+CZARNE LISTY - BLOKUJ #TAGI   
+CZARNE LISTY - BLOKUJ ZNALEZISKA Z DOMEN   
+
+![image](https://user-images.githubusercontent.com/123825950/221479596-9c5ca1ff-ca8c-46fa-b95b-795297ed6cd3.png)   
+
+   
+***  
+   
+
+
 
 # [2.9.5] 
 2023-02-26   
-
 Funkcja `💻 Ukryj cały Sidebar po prawej`
+
 
 ***
 
