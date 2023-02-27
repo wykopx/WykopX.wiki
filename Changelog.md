@@ -1,3 +1,26 @@
+# [2.10.0] 
+2023-02-27 
+
+Nowy wygląd panelu konfiguracyjnego Wykop X w Stylusie       
+- lepszy, ładniejszy wygląd  
+- wyłączone opcje są wyszarzone   
+- okno konfiguracyjne może być teraz szerokie na 600-800 pikseli, dzięki czemu wszystkie opisy mieszczą się w jednej lini!   
+- okno konfiguracyjne na Androidzie (w Kiwi Browser) jest rozszerzone na pełną szerokość okna telefonu   
+- przycisk "X" do zamykania okienka jest większy i łatwiejszy do dotknięcia na ekranie dotykowym   
+
+
+Zmienia się tez nieznacznie "legenda" ikonek    
+- 📱 oznacza, że ta funkcja działa tylk ona telefonie (wąski ekran)
+- 💻 oznacza, że ta funkcja działa tylko na komputerze (szeroki ekran)
+- jeśli brak przy nazwie funkcji ikonek 💻 albo 💻 - oznacza, że ta funkcja działa zarówno na komputerze jak i na telefonie z Androidem
+- ❎ oznacza, że ta funkcja wymaga zainstalowanego skryptu [Wykop XS (na greasemonkey)](https://greasyfork.org/pl/scripts/458860-wykop-xs)
+
+Dodatkowe segmenty do segregowania opcji w panelu konfiguracyjnym.   
+np ⭐ ANONIMIZAC­JA   
+![image](https://user-images.githubusercontent.com/123825950/221479596-9c5ca1ff-ca8c-46fa-b95b-795297ed6cd3.png)   
+
+⛔ USUWANIE REKLAM (AdBlock)
+
 # [2.9.5] 
 2023-02-26   
 
