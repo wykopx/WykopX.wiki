@@ -1,3 +1,13 @@
+# [2.10.3]    
+
+Naprawienie białego tła pod białym napisem loginu użytkownika, gdy otwarte jest menu.   
+
+![image](https://user-images.githubusercontent.com/123825950/221724878-12004286-8829-4756-8977-f68570d50f58.png)
+![image](https://user-images.githubusercontent.com/123825950/221725235-f50b24ab-c9d8-4b9d-baf1-6e0163c98b01.png)
+![image](https://user-images.githubusercontent.com/123825950/221725124-ebc2278d-d950-4884-9a8c-80bf988d757d.png)
+![image](https://user-images.githubusercontent.com/123825950/221725170-858db62b-bafe-4102-a689-fe334a14499f.png)
+
+
 # [2.10.2] 
 Funkcja `⭐ Ukryj zminusowan­e komentarze w znaleziska­ch`
 
