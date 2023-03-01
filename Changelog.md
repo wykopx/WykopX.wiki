@@ -1,3 +1,14 @@
+# [2.10.3]
+2022-03-01 - aktualizacja Wykop.pl _- wprowadzono liczbę powiadomień i wyświetlanie wszystkich powiadomień w menu pod przyciskami_
+
+
+***
+Naprawienie pokazywania / ukrywania przycisków do pobierania obrazków i otwierania w nowym oknie
+
+![image](https://user-images.githubusercontent.com/123825950/222280323-3a4bf15e-7e0b-4743-bdb5-b3632a61d8df.png)
+
+
+
 # [2.10.3]    
 
 Naprawienie białego tła pod białym napisem loginu użytkownika, gdy otwarte jest menu.   
@@ -6,6 +17,7 @@ Naprawienie białego tła pod białym napisem loginu użytkownika, gdy otwarte j
 ![image](https://user-images.githubusercontent.com/123825950/221725235-f50b24ab-c9d8-4b9d-baf1-6e0163c98b01.png)
 ![image](https://user-images.githubusercontent.com/123825950/221725124-ebc2278d-d950-4884-9a8c-80bf988d757d.png)
 ![image](https://user-images.githubusercontent.com/123825950/221725170-858db62b-bafe-4102-a689-fe334a14499f.png)
+
 
 
 # [2.10.2] 
