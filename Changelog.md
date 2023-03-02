@@ -3,6 +3,19 @@
 _wprowadzono liczbę powiadomień i wyświetlanie wszystkich powiadomień w menu pod przyciskami_   
 ***
 
+   
+Funkcja `🌙 Super AMOLED Black 🔋` [[Pomysł 89](https://github.com/wykopx/WykopX/issues/89)]`     
+
+Zamienia Tryb nocny na tryb Super Black dla ekranów AMOLED (oszczędzanie baterii przez całkowicie czarny kolor)   
+
+
+![image](https://user-images.githubusercontent.com/123825950/222324955-773e7abe-9036-4758-addd-7f28a83b2e81.png)
+
+
+
+***
+
+
 Funkcja `🌙 Wyświetlaj ciemną stronę 404` [[Pomysł #84](https://github.com/wykopx/WykopX/issues/84)]
 
 Trafiłem dzisiaj przypadkiem na komentarz z 29 stycznia, w którym użytkownik [Catharsis](https://wykop.pl/ludzie/Catharsis) prosi twórcę stylu wykopthebeststyle, żeby w swojej skórce zrobił także ciemną stronę 404. No ale nie zrobił do tej pory.    
