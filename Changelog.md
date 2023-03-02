@@ -7,7 +7,7 @@ _wprowadzono liczbę powiadomień i wyświetlanie wszystkich powiadomień w menu
 Funkcja `🌙 Super AMOLED Black 🔋` [[Pomysł 89](https://github.com/wykopx/WykopX/issues/89)]`     
 
 Zamienia Tryb nocny na tryb Super Black dla ekranów AMOLED (oszczędzanie baterii przez całkowicie czarny kolor)   i bardzo ciemnych pomieszczeń.
-Wykop zamiast szaro-brązowy jest teraz całkowicie czarny.
+Wykop zamiast szaro-brązowy jest teraz całkowicie czarny (kolory **rgb(0, 0, 0)**  czyli **#000000**)
 
 ![image](https://user-images.githubusercontent.com/123825950/222324955-773e7abe-9036-4758-addd-7f28a83b2e81.png)
 
