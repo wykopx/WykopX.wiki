@@ -1,10 +1,50 @@
-# [2.10.3]
+# [2.10.4]
 2022-03-01 - aktualizacja Wykop.pl _- wprowadzono liczbę powiadomień i wyświetlanie wszystkich powiadomień w menu pod przyciskami_
 
+Funkcja `🌙 Wyświetlaj ciemną stronę 404` [[Pomysł #84](https://github.com/wykopx/WykopX/issues/84)]
 
+Trafiłem dzisiaj przypadkiem na komentarz z 29 stycznia, w którym użytkownik [Catharsis](https://wykop.pl/ludzie/Catharsis) prosi twórcę stylu wykopthebeststyle, żeby w swojej skórce zrobił także ciemną stronę 404. No ale nie zrobił do tej pory.
+
+A szkoda, bo to bardzo słuszna sugestia, przy przeglądaniu strony w trybie nocnym przejście na błędną stronę 404 daje bardzo duże światło z ekranu.
+
+Dlatego też w kilka chwil dodałem funkcję:
+`🌙 Wyświetlaj ciemną stronę 404`
+
+
+Trudne to nie było, jedna linijka kodu:
+```
+body:not(:has(> section.default-layout)) { background-color: black!important; }
+```
+
+Na razie tryb ciemny strony 404 jest na sztywno 
+(tzn. jesli uzytkownik ma włączony tryb dzienny, to wyświetli się czarna storna 404).   
+   
+Sterowanie jest więc przyciskiem w konfiguracji Wykop X:   
+![image](https://user-images.githubusercontent.com/123825950/222322418-79613775-df20-4f86-a269-53beacefb726.png)
+   
+
+Powinno być możliwe do zrobienia, żeby kolor strony 404 zmieniał się w zalezności od wybranego trybu dzienego/nocnego
+bo wlaczony tryb night mode jest zapisany w localStorage   
+   
+![image](https://user-images.githubusercontent.com/123825950/222272332-f4d303c8-455e-42bb-81e6-eb70b68eaab6.png)
+
+  
+
+![image](https://user-images.githubusercontent.com/123825950/222272119-443b4ab6-a338-442d-84de-3f0f71c06560.png)
+
+![image](https://user-images.githubusercontent.com/123825950/222272186-a85527ed-d5e0-455d-a59b-cf4e5b2183b2.png)
+
+
+
+
+***   
+Naprawienie błędu wyświetlającego oprócz animowanego gifa także wersję statyczną [[Issue #37](https://github.com/wykopx/WykopX/issues/37)]
+    
+![image](https://user-images.githubusercontent.com/123825950/222321304-d02c43d8-4cb7-4e7e-b572-13bf99cd6d49.png)
+   
 ***
-Naprawienie pokazywania / ukrywania przycisków do pobierania obrazków i otwierania w nowym oknie
-
+Naprawienie pokazywania / ukrywania przycisków do pobierania obrazków i otwierania w nowym oknie   
+   
 ![image](https://user-images.githubusercontent.com/123825950/222280323-3a4bf15e-7e0b-4743-bdb5-b3632a61d8df.png)
 
 
