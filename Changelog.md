@@ -3,46 +3,71 @@
 _wprowadzono liczbę powiadomień i wyświetlanie wszystkich powiadomień w menu pod przyciskami_   
 ***
 
-   
-Funkcja `🌙 Super AMOLED Black 🔋` [[Pomysł 89](https://github.com/wykopx/WykopX/issues/89)]`     
 
+
+**Funkcja `🌙 Super AMOLED Black 🔋`** [[Pomysł 89](https://github.com/wykopx/WykopX/issues/89)]`     
+   
+   
 Zamienia Tryb nocny na tryb Super Black dla ekranów AMOLED (oszczędzanie baterii przez całkowicie czarny kolor)   i bardzo ciemnych pomieszczeń.
 Wykop zamiast szaro-brązowy jest teraz całkowicie czarny (kolory **rgb(0, 0, 0)**  czyli **#000000**)
-
+   
 ![image](https://user-images.githubusercontent.com/123825950/222324955-773e7abe-9036-4758-addd-7f28a83b2e81.png)
-
+   
 
 
 ***
-
-
-Funkcja `🌙 Wyświetlaj ciemną stronę 404` [[Pomysł #84](https://github.com/wykopx/WykopX/issues/84)]
-
-Trafiłem dzisiaj przypadkiem na komentarz z 29 stycznia, w którym użytkownik [Catharsis](https://wykop.pl/ludzie/Catharsis) prosi twórcę stylu wykopthebeststyle, żeby w swojej skórce zrobił także ciemną stronę 404. No ale nie zrobił do tej pory.    
-
-![image](https://user-images.githubusercontent.com/123825950/222272119-443b4ab6-a338-442d-84de-3f0f71c06560.png)   
-
+   
+**Funkcja `🌙 Wyświetlaj ciemną stronę 404`** [[Pomysł #84](https://github.com/wykopx/WykopX/issues/84)]
+   
+Trafiłem dzisiaj przypadkiem na komentarz z 29 stycznia, w którym użytkownik [Catharsis](https://wykop.pl/ludzie/Catharsis) prosi twórcę stylu wykopthebeststyle, żeby w swojej skórce zrobił także ciemną stronę 404. No ale nie zrobił do tej pory.       
+   
+![image](https://user-images.githubusercontent.com/123825950/222272119-443b4ab6-a338-442d-84de-3f0f71c06560.png)      
+   
 A szkoda, bo to bardzo słuszna sugestia, przy przeglądaniu strony w trybie nocnym przejście na błędną stronę 404 daje bardzo duże światło z ekranu.
+   
+Dlatego też w kilka chwil dodałem funkcję:   
+`🌙 Wyświetlaj ciemną stronę 404`   
+   
 
-Dlatego też w kilka chwil dodałem funkcję:
-`🌙 Wyświetlaj ciemną stronę 404`
-
-
-Trudne to nie było, jedna linijka kodu:
+Trudne to nie było, jedna linijka kodu:   
 ```
 body:not(:has(> section.default-layout)) { background-color: black!important; }
 ```
-
-Sterowanie przyciskiem w konfiguracji Wykop X:   
-![image](https://user-images.githubusercontent.com/123825950/222322418-79613775-df20-4f86-a269-53beacefb726.png)
    
-  
-
-
+Sterowanie przyciskiem w konfiguracji Wykop X:      
+![image](https://user-images.githubusercontent.com/123825950/222322418-79613775-df20-4f86-a269-53beacefb726.png)
+      
+         
+      
 ![image](https://user-images.githubusercontent.com/123825950/222323426-a4cd0363-19d3-4245-8745-3314c63cbc02.png)   
-
-
+         
+         
 ![image](https://user-images.githubusercontent.com/123825950/222323358-9d239d83-f7d9-48d4-a908-dd4dacc8d28a.png)
+      
+      
+      
+***
+         
+**Znaleziska­: Miniaturki obrazków**  
+**- po lewej stronie (Wykop 1.0)**   
+      
+    
+Wraca jedna z pierwszych funkcji Wykop X, która była dostępna pod koniec stycznia, ale musiała zostać usunięta.   
+Teraz zrobiona już z dużą dokładnością całkowicie zmienia strukturę wszystkich elementów wyświetlanego znaleziska na stronie głównej.   
+Wydawałoby się, że co to za problem, przenieść obrazek z jednej strony na drugą.    
+
+Okazuje się, że żeby zrobić to jak należy, potrzeba było 337 linijek kodu i dwóch dni roboty, żeby poskładać to tak jak powinno to zostać zrobione.
+Co ciekawe elementy HTML znaleziska są usuwane, a wczytywane sę inne, zmieniając położenie jeśli zmienimy szerokośc strony (na węższą tak jak na komórce) - więc na komórce struktura poszczególnych elementów jest znacząco różna co jeszcze utrudniło sprawę.
+
+
+Ale udało się.    
+
+![image](https://user-images.githubusercontent.com/123825950/222330084-44145f5d-2680-4166-bdb7-cf3fb64936b2.png)
+
+![image](https://user-images.githubusercontent.com/123825950/222330471-2d178e9d-5435-4eb3-982c-2a7acf9ec64d.png)
+
+
+![image](https://user-images.githubusercontent.com/123825950/222330007-be44f470-3104-480c-8526-a65eb83ba3e0.png)
 
 
 
