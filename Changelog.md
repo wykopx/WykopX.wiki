@@ -1,10 +1,13 @@
-# [2.10.4]
-2022-03-01 - aktualizacja Wykop.pl _- wprowadzono liczbę powiadomień i wyświetlanie wszystkich powiadomień w menu pod przyciskami_
+# [2.10.4]   
+2022-03-01 - aktualizacja Wykop.pl    
+_wprowadzono liczbę powiadomień i wyświetlanie wszystkich powiadomień w menu pod przyciskami_   
 ***
 
 Funkcja `🌙 Wyświetlaj ciemną stronę 404` [[Pomysł #84](https://github.com/wykopx/WykopX/issues/84)]
 
-Trafiłem dzisiaj przypadkiem na komentarz z 29 stycznia, w którym użytkownik [Catharsis](https://wykop.pl/ludzie/Catharsis) prosi twórcę stylu wykopthebeststyle, żeby w swojej skórce zrobił także ciemną stronę 404. No ale nie zrobił do tej pory.
+Trafiłem dzisiaj przypadkiem na komentarz z 29 stycznia, w którym użytkownik [Catharsis](https://wykop.pl/ludzie/Catharsis) prosi twórcę stylu wykopthebeststyle, żeby w swojej skórce zrobił także ciemną stronę 404. No ale nie zrobił do tej pory.    
+
+![image](https://user-images.githubusercontent.com/123825950/222272119-443b4ab6-a338-442d-84de-3f0f71c06560.png)   
 
 A szkoda, bo to bardzo słuszna sugestia, przy przeglądaniu strony w trybie nocnym przejście na błędną stronę 404 daje bardzo duże światło z ekranu.
 
@@ -22,7 +25,6 @@ Sterowanie przyciskiem w konfiguracji Wykop X:
    
   
 
-![image](https://user-images.githubusercontent.com/123825950/222272119-443b4ab6-a338-442d-84de-3f0f71c06560.png)
 
 ![image](https://user-images.githubusercontent.com/123825950/222323426-a4cd0363-19d3-4245-8745-3314c63cbc02.png)   
 
