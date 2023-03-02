@@ -57,6 +57,8 @@ Teraz zrobiona już z dużą dokładnością całkowicie zmienia strukturę wszy
 Wydawałoby się, że co to za problem, przenieść obrazek z jednej strony na drugą.    
 
 Okazuje się, że żeby zrobić to jak należy, potrzeba było 337 linijek kodu i dwóch dni roboty, żeby poskładać to tak jak powinno to zostać zrobione.
+Dzięki temu będę mógł swobodnie dodawać kolejne modyfikacje wyglądu znalezisk.
+
 Co ciekawe elementy HTML znaleziska są usuwane, a wczytywane sę inne, zmieniając położenie jeśli zmienimy szerokośc strony (na węższą tak jak na komórce) - więc na komórce struktura poszczególnych elementów jest znacząco różna co jeszcze utrudniło sprawę.
 
 
@@ -65,6 +67,9 @@ Ale udało się.
 ![image](https://user-images.githubusercontent.com/123825950/222330084-44145f5d-2680-4166-bdb7-cf3fb64936b2.png)
 
 ![image](https://user-images.githubusercontent.com/123825950/222330471-2d178e9d-5435-4eb3-982c-2a7acf9ec64d.png)
+   
+![image](https://user-images.githubusercontent.com/123825950/222330972-75c2260c-b255-4b4b-8912-b01c83eef4ca.png)
+
 
 
 ![image](https://user-images.githubusercontent.com/123825950/222330007-be44f470-3104-480c-8526-a65eb83ba3e0.png)
