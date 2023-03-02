@@ -1,5 +1,6 @@
 # [2.10.4]
 2022-03-01 - aktualizacja Wykop.pl _- wprowadzono liczbę powiadomień i wyświetlanie wszystkich powiadomień w menu pod przyciskami_
+***
 
 Funkcja `🌙 Wyświetlaj ciemną stronę 404` [[Pomysł #84](https://github.com/wykopx/WykopX/issues/84)]
 
@@ -16,24 +17,17 @@ Trudne to nie było, jedna linijka kodu:
 body:not(:has(> section.default-layout)) { background-color: black!important; }
 ```
 
-Na razie tryb ciemny strony 404 jest na sztywno 
-(tzn. jesli uzytkownik ma włączony tryb dzienny, to wyświetli się czarna storna 404).   
-   
-Sterowanie jest więc przyciskiem w konfiguracji Wykop X:   
+Sterowanie przyciskiem w konfiguracji Wykop X:   
 ![image](https://user-images.githubusercontent.com/123825950/222322418-79613775-df20-4f86-a269-53beacefb726.png)
    
-
-Powinno być możliwe do zrobienia, żeby kolor strony 404 zmieniał się w zalezności od wybranego trybu dzienego/nocnego
-bo wlaczony tryb night mode jest zapisany w localStorage   
-   
-![image](https://user-images.githubusercontent.com/123825950/222272332-f4d303c8-455e-42bb-81e6-eb70b68eaab6.png)
-
   
 
 ![image](https://user-images.githubusercontent.com/123825950/222272119-443b4ab6-a338-442d-84de-3f0f71c06560.png)
 
-![image](https://user-images.githubusercontent.com/123825950/222272186-a85527ed-d5e0-455d-a59b-cf4e5b2183b2.png)
+![image](https://user-images.githubusercontent.com/123825950/222323426-a4cd0363-19d3-4245-8745-3314c63cbc02.png)   
 
+
+![image](https://user-images.githubusercontent.com/123825950/222323358-9d239d83-f7d9-48d4-a908-dd4dacc8d28a.png)
 
 
 
