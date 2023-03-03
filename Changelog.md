@@ -18,7 +18,7 @@ Funkcja `👤 Przezroczyste tło w domyślnych avatarach`
 _wprowadzono liczbę powiadomień i wyświetlanie wszystkich powiadomień w menu pod przyciskami_   
 ***
 
-Funkcja `🌙 Super AMOLED Black 🔋`*   
+Funkcja `🌙 Super AMOLED Black 🔋`     
 Funkcja `🌙 Wyświetlaj ciemną stronę 404`    
 Funkcja `Znaleziska­: Miniaturki obrazków - po lewej stronie (Wykop 1.0)`      
 
