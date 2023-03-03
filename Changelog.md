@@ -1,3 +1,18 @@
+# [2.10.5]   
+2022-03-03
+
+
+Funkcja `💻❎ Pokazuj "𝗧𝘄𝗼𝗷𝗲 𝗼𝗯𝘀𝗲𝗿𝘄𝗼𝘄𝗮𝗻­𝗲 𝘁𝗮𝗴𝗶" w sidebarze po prawej`   
+Funkcja `💻❎ "𝗧𝘄𝗼𝗷𝗲 𝗼𝗯𝘀𝗲𝗿𝘄𝗼𝘄𝗮𝗻­𝗲 𝘁𝗮𝗴𝗶" - odświeżaj listę co [X] h`   
+Funkcja `⭐💻 Szerokość lewego menu na PC`   
+Funkcja `⭐📱 Szerokość lewego menu na telefonie`   
+Funkcja `📱✔ Napraw wysuwanie lewego menu na telefonie`   
+Funkcja `🌞 Skórka (tryb dzienny)`   
+Funkcja `🌘 Tryb nocny: Super Black dla ekranów AMOLED 🔋`   
+Funkcja `⚫ Wyświetlaj ciemną stronę 404`   
+Funkcja `👤 Przezroczyste tło w domyślnych avatarach`   
+
+
 # [2.10.4]   
 2022-03-01 - aktualizacja Wykop.pl    
 _wprowadzono liczbę powiadomień i wyświetlanie wszystkich powiadomień w menu pod przyciskami_   
@@ -170,7 +185,7 @@ Możesz ustawić szerokość lewego menu z kategoriami w zakresie
 od 0 px (menu całkowicie ukryte) do 900 px szerokości.   
 Wartośc domyślna Wykopu to **250px;**   
    
-Przydatne szczególnie, jeśli skorzystamy ze zmiany opcji `Zmień rozmiar tekstu` na dużo mniejszy lub dużo większy od standardowego.   
+Przydatne szczególnie, jeśli skorzystamy ze zmiany opcji `🆎 Zmień rozmiar tekstu` na dużo mniejszy lub dużo większy od standardowego.   
    
 ![image](https://user-images.githubusercontent.com/123825950/221424153-cda2c65e-1740-4c31-8ed9-5c3eab1b7395.png)  
 
@@ -214,7 +229,7 @@ https://userstyles.world/style/8220/x-blokowanie-reklam
 # [2.9.3]  
 2023-02-26   
 
-Funkcja `⭐ Zmień rozmiar tekstu` została napisana całkowicie na nowo
+Funkcja `🆎 Zmień rozmiar tekstu` została napisana całkowicie na nowo
 - po ustawieniu własnego rozmiaru czcionek zmieniają się wszystkie treści na wykopie (teksty wpisów, komentarzy, tytuły znalezisk, loginy, przyciski etc.)
 - w tej wersji około tylko 5% elementów (np. liczba plusów) nie zmienia swojej wielkości - zostanie to poprawione w przyszłych aktualizacjach
 
