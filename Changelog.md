@@ -16,7 +16,15 @@ Funkcja `👤 Przezroczyste tło w domyślnych avatarach`
 ![image](https://user-images.githubusercontent.com/123825950/222729653-65657ad0-7682-41f0-b11c-c361c56e1ff8.png)
 
 ![image](https://user-images.githubusercontent.com/123825950/222729373-ec7bddc4-d927-4922-9cff-64be3003ecec.png)
-
+   
+Obserwowane tagi są pobierane i aktualizowane co jakiś czas.   
+Możesz zmienić częstotliwość pobierania odświezonej listy z serwera Wykopu   
+wybierając interwał czasowy:     
+- maksymalnie co 30 minut  
+- minimalnie co 24 godziny
+   
+![image](https://user-images.githubusercontent.com/123825950/222737213-250fd9e9-355f-4469-bc7c-29ba6ba30042.png)   
+   
 
 
 # [2.10.4]   
