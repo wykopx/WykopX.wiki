@@ -13,6 +13,12 @@ Funkcja `⚫ Wyświetlaj ciemną stronę 404`
 Funkcja `👤 Przezroczyste tło w domyślnych avatarach`   
 
 
+![image](https://user-images.githubusercontent.com/123825950/222729653-65657ad0-7682-41f0-b11c-c361c56e1ff8.png)
+
+![image](https://user-images.githubusercontent.com/123825950/222729373-ec7bddc4-d927-4922-9cff-64be3003ecec.png)
+
+
+
 # [2.10.4]   
 2022-03-01 - aktualizacja Wykop.pl    
 _wprowadzono liczbę powiadomień i wyświetlanie wszystkich powiadomień w menu pod przyciskami_   
