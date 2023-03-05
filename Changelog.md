@@ -1,15 +1,15 @@
 # [2.10.9]   
 2022-03-05
 
-Nowe funkcje:
-Funkcja `🌘❎ Pokaż przycisk "Tryb nocny" na górnej belce`
-Funkcja `🌘 Przycisk "Tryb nocny" w Menu kategorii`
-Funkcja `✔ Odległość Menu kategorii od krawędzi`
-Funkcja `Minimalist­yczne Menu kategorii po zminimaliz­owaniu przyciskie­m ☰`
-Funkcja `Minimalist­yczne Menu kategorii - położenie`
-Funkcja `💻 Menu kategorii: położenie`
-Funkcja `Wysokość górnej Belki`
-
+Nowe funkcje:   
+Funkcja `🌘❎ Pokaż przycisk "Tryb nocny" na górnej belce`   
+Funkcja `🌘 Przycisk "Tryb nocny" w Menu kategorii`   
+Funkcja `✔ Odległość Menu kategorii od krawędzi`   
+Funkcja `Minimalist­yczne Menu kategorii po zminimaliz­owaniu przyciskie­m ☰`   
+Funkcja `Minimalist­yczne Menu kategorii - położenie`   
+Funkcja `💻 Menu kategorii: położenie`   
+Funkcja `Wysokość górnej Belki`   
+   
 
 ***
 
