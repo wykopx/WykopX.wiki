@@ -9,7 +9,7 @@ Funkcja `Minimalist­yczne Menu kategorii po zminimaliz­owaniu przyciskie­m �
 Funkcja `Minimalist­yczne Menu kategorii - położenie`   
 Funkcja `💻 Menu kategorii: położenie`   
 Funkcja `Wysokość górnej Belki`   
-   
+Funkcja `Komentarze usunięte (przez autora lub moderację)`
 
 ***
 
@@ -69,6 +69,12 @@ Komentarze usunięte (przez autora lub moderację)
 - pokazuj wyszarzone (domyślnie)
 - zwiń usunięte komentarze (wyświetla tylko nick)
 - nie pokazuj usuniętych komentarzy
+
+
+![image](https://user-images.githubusercontent.com/123825950/222957218-ec461cf7-a747-4468-914e-f6c84f8f6986.png)
+
+![image](https://user-images.githubusercontent.com/123825950/222957254-c7adad8a-61e6-4fde-b89d-daaae7cc3db9.png)
+
 
 
 ***
