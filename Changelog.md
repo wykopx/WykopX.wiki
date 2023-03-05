@@ -12,8 +12,9 @@ Funkcja `Wysokość górnej Belki`
 Funkcja `Komentarze usunięte (przez autora lub moderację)`
 
 ***
+![image](https://user-images.githubusercontent.com/123825950/222957635-1bb8d7ce-cd83-42a4-8877-a3c7599a6a06.png)
 
-
+***
 
 Funkcja `🌘❎ Pokaż przycisk "Tryb nocny" na górnej belce`
    
