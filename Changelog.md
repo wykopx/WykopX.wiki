@@ -1,9 +1,23 @@
 # [2.10.9]   
 2022-03-05
+
+Nowe funkcje:
+Funkcja `🌘❎ Pokaż przycisk "Tryb nocny" na górnej belce`
+Funkcja `🌘 Przycisk "Tryb nocny" w Menu kategorii`
+Funkcja `✔ Odległość Menu kategorii od krawędzi`
+Funkcja `Minimalist­yczne Menu kategorii po zminimaliz­owaniu przyciskie­m ☰`
+Funkcja `Minimalist­yczne Menu kategorii - położenie`
+Funkcja `💻 Menu kategorii: położenie`
+Funkcja `Wysokość górnej Belki`
+
+
+***
+
+
+
+Funkcja `🌘❎ Pokaż przycisk "Tryb nocny" na górnej belce`
    
-🌘❎ Pokaż przycisk "Tryb nocny" na górnej belce
-   
-🌘 Przycisk "Tryb nocny" w Menu kategorii
+Funkcja `🌘 Przycisk "Tryb nocny" w Menu kategorii`
 - na dole   
 - na górze   
 - nie pokazuj przycisku Tryb nocny   
@@ -12,7 +26,7 @@
    
 ***
 
-✔ Odległość Menu kategorii od krawędzi
+Funkcja `✔ Odległość Menu kategorii od krawędzi`
 
 ![image](https://user-images.githubusercontent.com/123825950/222955815-e852060c-410a-4979-ac54-7daa2c1c445d.png)
 ![image](https://user-images.githubusercontent.com/123825950/222955816-cc154325-9782-4800-bd4d-09f78587a473.png)
@@ -25,9 +39,9 @@
 ***
 MINIMALISTYCZNE MENU KATEGORII:
 
-Minimalist­yczne Menu kategorii po zminimaliz­owaniu przyciskie­m ☰
+Funkcja `Minimalist­yczne Menu kategorii po zminimaliz­owaniu przyciskie­m ☰`
 
-Minimalist­yczne Menu kategorii - położenie
+Funkcja `Minimalist­yczne Menu kategorii - położenie`
 - na górze
 - na środku strony
 - na dole
@@ -36,7 +50,7 @@ Minimalist­yczne Menu kategorii - położenie
 
 
 
-💻 Menu kategorii: położenie
+Funkcja `💻 Menu kategorii: położenie`
 - po lewej (domyślnie)
 - po prawej
 
@@ -44,11 +58,13 @@ Minimalist­yczne Menu kategorii - położenie
 
 
 
-Wysokość górnej Belki
-
+Funkcja `Wysokość górnej Belki`
+![image](https://user-images.githubusercontent.com/123825950/222956450-68298605-926e-4443-ac41-2b66d7ffbef5.png)
+   
 ![image](https://user-images.githubusercontent.com/123825950/222956268-5c4e6a37-b591-48d1-88af-c6f813a3c114.png)
-
-
+   
+***   
+   
 Komentarze usunięte (przez autora lub moderację)
 - pokazuj wyszarzone (domyślnie)
 - zwiń usunięte komentarze (wyświetla tylko nick)
