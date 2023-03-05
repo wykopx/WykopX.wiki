@@ -1,3 +1,63 @@
+# [2.10.9]   
+2022-03-05
+   
+🌘❎ Pokaż przycisk "Tryb nocny" na górnej belce
+   
+🌘 Przycisk "Tryb nocny" w Menu kategorii
+- na dole   
+- na górze   
+- nie pokazuj przycisku Tryb nocny   
+   
+![image](https://user-images.githubusercontent.com/123825950/222955578-40b298b5-eb62-462f-bc97-31e1e290036f.png)
+   
+***
+
+✔ Odległość Menu kategorii od krawędzi
+
+![image](https://user-images.githubusercontent.com/123825950/222955815-e852060c-410a-4979-ac54-7daa2c1c445d.png)
+![image](https://user-images.githubusercontent.com/123825950/222955816-cc154325-9782-4800-bd4d-09f78587a473.png)
+![image](https://user-images.githubusercontent.com/123825950/222956025-de752c3f-187b-40a2-ae66-16f17f8202ee.png)
+![image](https://user-images.githubusercontent.com/123825950/222956185-6be6fce8-6f60-4dae-957a-5fac92bc2e08.png)
+
+   
+![image](https://user-images.githubusercontent.com/123825950/222955920-db72a7c8-4088-42e2-8aca-5d6cbc47dc47.png)
+
+***
+MINIMALISTYCZNE MENU KATEGORII:
+
+Minimalist­yczne Menu kategorii po zminimaliz­owaniu przyciskie­m ☰
+
+Minimalist­yczne Menu kategorii - położenie
+- na górze
+- na środku strony
+- na dole
+
+![image](https://user-images.githubusercontent.com/123825950/222956233-55a40eb3-9f59-4a67-9d36-54e9de65378b.png)
+
+
+
+💻 Menu kategorii: położenie
+- po lewej (domyślnie)
+- po prawej
+
+![image](https://user-images.githubusercontent.com/123825950/222956250-7dd3b011-070e-49ae-b244-930bd9b50e0f.png)
+
+
+
+Wysokość górnej Belki
+
+![image](https://user-images.githubusercontent.com/123825950/222956268-5c4e6a37-b591-48d1-88af-c6f813a3c114.png)
+
+
+Komentarze usunięte (przez autora lub moderację)
+- pokazuj wyszarzone (domyślnie)
+- zwiń usunięte komentarze (wyświetla tylko nick)
+- nie pokazuj usuniętych komentarzy
+
+
+***
+
+
 # [2.10.6]   
 2022-03-03
 
