@@ -1,3 +1,34 @@
+# [2.10.11]   
+2022-03-08
+
+Dodanie do panelu "𝗧𝘄𝗼𝗷𝗲 𝗼𝗯𝘀𝗲𝗿𝘄𝗼𝘄𝗮𝗻­𝗲 𝘁𝗮𝗴𝗶" pola, w którym można wpisać:
+- dowolny tag, aby przejść od razu na stronę mikrobloga tagu  np. :
+
+![image](https://user-images.githubusercontent.com/123825950/223708695-ce4e2d71-dadd-4df3-a922-1c8479b48cdb.png)
+
+- nazwę dowolnego użytkownika, aby przejść na jego profil np.
+@NadiaFrance
+
+![image](https://user-images.githubusercontent.com/123825950/223708769-82859f28-543f-4a1f-8f0a-7994a51b2c54.png)
+
+
+- tag orag nazwę użytkownika, aby wyszukać wpisy konkretnego użytkownika w konkretnym tagu np.:
+@NadiaFrance #francja
+
+![image](https://user-images.githubusercontent.com/123825950/223708846-27d38b79-bab1-44bf-a3a2-53956d5904cd.png)
+
+*** 
+
+Funkcja `💻❎⭐ Sortuj "𝗧𝘄𝗼𝗷𝗲 𝗼𝗯𝘀𝗲𝗿𝘄𝗼𝘄𝗮𝗻­𝗲 𝘁𝗮𝗴𝗶" alfabetycz­nie`
+
+![image](https://user-images.githubusercontent.com/123825950/223707890-2ba192df-2989-4a3e-9b57-39492caf5b23.png)
+
+![image](https://user-images.githubusercontent.com/123825950/223708049-38b08264-75f6-4e8b-b3ab-9107ba8c98e1.png)
+
+
+
+***
+
 # [2.10.9]   
 2022-03-05
 
