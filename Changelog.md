@@ -19,7 +19,7 @@ Dodanie do panelu "𝗧𝘄𝗼𝗷𝗲 𝗼𝗯𝘀𝗲𝗿𝘄𝗼𝘄𝗮𝗻
 
 *** 
 
-Funkcja `💻❎⭐ Sortuj "𝗧𝘄𝗼𝗷𝗲 𝗼𝗯𝘀𝗲𝗿𝘄𝗼𝘄𝗮𝗻­𝗲 𝘁𝗮𝗴𝗶" alfabetycz­nie`
+Funkcja `💻❎⭐ Sortuj "𝗧𝘄𝗼𝗷𝗲 𝗼𝗯𝘀𝗲𝗿𝘄𝗼𝘄𝗮𝗻­𝗲 𝘁𝗮𝗴𝗶" alfabetycz­nie` [[Request #98](https://github.com/wykopx/WykopX/issues/98)]
 
 ![image](https://user-images.githubusercontent.com/123825950/223707890-2ba192df-2989-4a3e-9b57-39492caf5b23.png)
 
