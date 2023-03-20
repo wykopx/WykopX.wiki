@@ -3,7 +3,17 @@
 
 Kolory wybierane przez użytkownika
 
+![image](https://user-images.githubusercontent.com/123825950/226303585-6b312e02-244e-49b6-8664-2e363ff35203.png)
+
 - możliwość zdefiniowania osobno kolorów dla skórki nocnej i dziennej
+- zmiana domyślnego koloru odnośników do stron na wykopie na niebieski
+- zmiana domyślnego koloru odnośników zewnętrznych na czarny (w trybie dziennym) i biały (w trybie nocnym)
+
+Naprawienie błędów 
+- odnośniki do stron na wykopie w trybie dziennym były niewidoczne (miały biały kolor)
+- ustawione ręcznie kolory nie zmieniały kolorów na wykopie (nie działały)
+
+###
 
 # [2.10.11]   
 2022-03-08
