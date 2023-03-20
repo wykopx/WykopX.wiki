@@ -1,3 +1,10 @@
+# [2.10.13]   
+2022-03-20
+
+Kolory wybierane przez użytkownika
+
+- możliwość zdefiniowania osobno kolorów dla skórki nocnej i dziennej
+
 # [2.10.11]   
 2022-03-08
 
