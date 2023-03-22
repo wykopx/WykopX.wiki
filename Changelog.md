@@ -1,5 +1,5 @@
 # [2.10.14]   
-2022-03-22 [info wykop](https://wykop.pl/wpis/70788751/14-nowych-opcji-w-wykop-x-aktualizacja-do-wersji-w)
+2022-03-22 [[info wykop](https://wykop.pl/wpis/70788751/14-nowych-opcji-w-wykop-x-aktualizacja-do-wersji-w)]
 
 14 nowych opcji do zmiany wyglądu górnej belki nawigacyjnej:
 między innymi 
