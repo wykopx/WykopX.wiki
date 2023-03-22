@@ -1,5 +1,23 @@
+# [2.10.14]   
+2022-03-22
+
+14 nowych opcji do zmiany wyglądu górnej belki nawigacyjnej:
+między innymi 
+- możliwość ustawienia przezroczystości belki
+- efekt półprzezroczystości "Acrylic" / "Aero" na belce (rozmyte elementy pod belką) 
+- pełna zmiana kolorystyki belki, napisów oraz przycisków
+- jeśli nie zmieniliśmy koloru logotypu Wykopu, zmieni on kolor na taki sam jak kolory napisów/przycisków
+- osobne ustawienia kolorów dla trybu dziennego i nocnego
+
+- zmiany w domyślnej skórce Wykop X
+
+![image](https://user-images.githubusercontent.com/123825950/226902446-e4ec7b91-cb67-4acf-9039-e98ac3dcf677.png)
+
+
+
 # [2.10.13]   
 2022-03-20
+
 
 Kolory wybierane przez użytkownika
 
