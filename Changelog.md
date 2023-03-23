@@ -1,5 +1,6 @@
 # [2.10.15]   
-2022-03-23
+2022-03-23   
+
 Uporządkowanie kilkudziesięciu nowych funkcji z ostatnich kilku wersji i umieszczenie ich w odpowiednich Sekcjach.
 
 Dodanie nowej sekcji "Komentarze" z opcjami dotyczącymi komentarzy zarówno na Mikroblogu jak i pod Wpisami.
