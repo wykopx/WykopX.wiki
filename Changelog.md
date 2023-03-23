@@ -1,5 +1,25 @@
+# [2.10.15]   
+2022-03-23
+Uporządkowanie kilkudziesięciu nowych funkcji z ostatnich kilku wersji i umieszczenie ich w odpowiednich Sekcjach.
+
+Dodanie nowej sekcji "Komentarze" z opcjami dotyczącymi komentarzy zarówno na Mikroblogu jak i pod Wpisami.
+
+![image](https://user-images.githubusercontent.com/123825950/227188874-f723fcc4-78a2-46f6-9e5f-d30f5a162c3e.png)
+
+Opcje dotyczące komentarzy wyłącznie na Mikroblogu znajdują się nadal w Sekcji "Mikroblog", na przykład
+"Ukryj listę plusującyc­h wpis/komentarz" oraz "Dwa najlepsze komentarze"
+
+![image](https://user-images.githubusercontent.com/123825950/227189327-42023784-2e05-45f7-92be-66a1dee230fd.png)
+
+
+
+
 # [2.10.14]   
 2022-03-22 [[info wykop](https://wykop.pl/wpis/70788751/14-nowych-opcji-w-wykop-x-aktualizacja-do-wersji-w)]
+
+
+![przezroczysta7](https://user-images.githubusercontent.com/123825950/227188600-6282bbc9-a9a7-4391-b635-62058490f4e0.gif)
+
 
 14 nowych opcji do zmiany wyglądu górnej belki nawigacyjnej:
 między innymi 
