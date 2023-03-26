@@ -1,3 +1,16 @@
+# [2.11.0]   
+2022-03-26
+
+Kilkanaście nowych opcji dotyczących zmiany layoutu,
+m.in.:
+- lista powiadomień z tagów i lista powiadomień z wołaniami mogą być teraz widoczne cały czas w formie sidebarów
+- sidebary z powiadomieniami można umieścić po lewej lub po prawej stronie
+- sidebary z powiadomieniami mogą zajmować całą wysokość ekranu lub być "pod belką nawigacyjną"
+
+
+Poprawki:
+- poprawione ukrywanie domyślnych kategorii na podstronach wykopu
+
 # [2.10.15]   
 2022-03-23   
 
