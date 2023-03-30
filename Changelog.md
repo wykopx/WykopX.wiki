@@ -28,6 +28,11 @@ Przede wszystkim:
 jako zawsze widoczne panele z boku strony (po lewej lub po prawej, do wyboru).
 
 
+![image](https://user-images.githubusercontent.com/123825950/228868916-1fc2a40a-0a5d-4c0c-bd29-91a7df3e1d21.png)
+
+![image](https://user-images.githubusercontent.com/123825950/228869283-1b7c8d84-83b1-48d1-963a-84c07beed2a4.png)
+
+![image](https://user-images.githubusercontent.com/123825950/228869818-1d6d919f-1d1a-4f18-b7dd-e95b64ca98dd.png)
 
 
 
