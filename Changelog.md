@@ -17,6 +17,18 @@ Mam nadzieję, że bot mirko_anonim będzie prężnie rósł i zyska popularnoś
 Wpis na mikroblogu:   
 https://wykop.pl/wpis/70870647/wykop-x-wersja-2-11-12-osluga-anonimowych-wpisow   
    
+***
+# [2.11.6] 
+2022-03-29
+
+40 nowych opcji wprowadzających lepsze wyświetlanie powiadomień.
+
+Przede wszystkim: 
+- wyświetlanie powiadomień z #tagów i z @wołań ("Moje powiadomienia")
+jako zawsze widoczne panele z boku strony (po lewej lub po prawej, do wyboru).
+
+
+
 
 
 ***
