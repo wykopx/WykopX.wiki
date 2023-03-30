@@ -1,21 +1,25 @@
 # [2.11.11]
 2022-03-30
 
-Nowe funkcje:
-⭐wyróżnianie wpisów anonimowych z tagu #[mirkoanonim](https://wykop.pl/tag/mirkoanonim)
-⭐całkowite ukrywanie z mikrobloga anonimowych wpisów
-⭐wyróżnianie albo ukrywanie wpisów anonimowych niskiej jakości (#[biedanonim](https://wykop.pl/tag/biedanonim))
-⭐wyróźnianie albo ukrywanie KOMENTARZY napisanych przez @[mirko_anonim](https://wykop.pl/ludzie/mirko_anonim)
+Nowe funkcje:   
+⭐wyróżnianie wpisów anonimowych z tagu #[mirkoanonim](https://wykop.pl/tag/mirkoanonim)   
+⭐całkowite ukrywanie z mikrobloga anonimowych wpisów   
+⭐wyróżnianie albo ukrywanie wpisów anonimowych niskiej jakości (#[biedanonim](https://wykop.pl/tag/biedanonim))   
+⭐wyróźnianie albo ukrywanie KOMENTARZY napisanych przez @[mirko_anonim](https://wykop.pl/ludzie/mirko_anonim)   
 
-Możemy więc np. wyróżnić wpisy z #[mirkoanonim](https://wykop.pl/tag/mirkoanonim), ale ukryć wpisy z #[biedanonim](https://wykop.pl/tag/biedanonim). Jeśli nie interesują nas anonimowe komentarze pod wpisami, również można je wyłączyć.
-
+Możemy więc np. wyróżnić wpisy z #[mirkoanonim](https://wykop.pl/tag/mirkoanonim), ale ukryć wpisy z #[biedanonim](https://wykop.pl/tag/biedanonim). Jeśli nie interesują nas anonimowe komentarze pod wpisami, również można je wyłączyć.   
+   
 Mam nadzieję, że bot mirko_anonim będzie prężnie rósł i zyska popularność taką jak @[AnonimoweMirkoWyznania](https://wykop.pl/ludzie/AnonimoweMirkoWyznania)
+   
+![image](https://user-images.githubusercontent.com/123825950/228867042-f607be91-ec82-44f5-9268-bc776b5bea53.png)   
+   
 
-![image](https://user-images.githubusercontent.com/123825950/228867042-f607be91-ec82-44f5-9268-bc776b5bea53.png)
+Wpis na mikroblogu:   
+https://wykop.pl/wpis/70870647/wykop-x-wersja-2-11-12-osluga-anonimowych-wpisow   
+   
 
 
-Wpis na mikroblogu:
-https://wykop.pl/wpis/70870647/wykop-x-wersja-2-11-12-osluga-anonimowych-wpisow
+***
 
 
 # [2.11.0]   
