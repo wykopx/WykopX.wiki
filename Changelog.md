@@ -43,7 +43,7 @@ jako zawsze widoczne panele z boku strony (po lewej lub po prawej, do wyboru).
 ![image](https://user-images.githubusercontent.com/123825950/228871195-721a8680-ab1e-4b05-ac8f-22359814cea1.png)
 
 ![image](https://user-images.githubusercontent.com/123825950/228871285-bf0b32d8-4f9c-4de7-b4c0-5e97895e79f0.png)
-
+![image](https://user-images.githubusercontent.com/123825950/228871486-9855217b-c36c-48fe-902f-b33c4de3e05d.png)
 
 
 
