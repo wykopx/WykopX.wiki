@@ -17,6 +17,15 @@ Mam nadzieję, że bot mirko_anonim będzie prężnie rósł i zyska popularnoś
 Wpis na mikroblogu:   
 https://wykop.pl/wpis/70870647/wykop-x-wersja-2-11-12-osluga-anonimowych-wpisow   
    
+
+***
+# [2.11.10] 
+2022-03-29
+
+⭐ Ukryj przycisk ⚙ 𝗣𝗿𝗶𝘃𝗮𝗰𝘆 𝘀𝗲𝘁𝘁𝗶𝗻𝗴𝘀
+
+
+
 ***
 # [2.11.6] 
 2022-03-29
@@ -27,12 +36,27 @@ Przede wszystkim:
 - wyświetlanie powiadomień z #tagów i z @wołań ("Moje powiadomienia")
 jako zawsze widoczne panele z boku strony (po lewej lub po prawej, do wyboru).
 
+![image](https://user-images.githubusercontent.com/123825950/228871059-96b1669b-3581-4c60-9521-ea26f159652e.png)
+
+![image](https://user-images.githubusercontent.com/123825950/228871129-25046956-3290-4305-975d-1171cb918859.png)
+
+![image](https://user-images.githubusercontent.com/123825950/228871195-721a8680-ab1e-4b05-ac8f-22359814cea1.png)
+
+![image](https://user-images.githubusercontent.com/123825950/228871285-bf0b32d8-4f9c-4de7-b4c0-5e97895e79f0.png)
+
+
+
+
+
 
 ![image](https://user-images.githubusercontent.com/123825950/228868916-1fc2a40a-0a5d-4c0c-bd29-91a7df3e1d21.png)
 
 ![image](https://user-images.githubusercontent.com/123825950/228869283-1b7c8d84-83b1-48d1-963a-84c07beed2a4.png)
 
 ![image](https://user-images.githubusercontent.com/123825950/228869818-1d6d919f-1d1a-4f18-b7dd-e95b64ca98dd.png)
+
+![image](https://user-images.githubusercontent.com/123825950/228870731-b7b545b4-c4d9-4130-b45b-c1778f9dd9e2.png)
+
 
 
 
