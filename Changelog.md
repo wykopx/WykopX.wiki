@@ -2,10 +2,10 @@
 2022-03-30
 
 Nowe funkcje:   
-⭐wyróżnianie wpisów anonimowych z tagu #[mirkoanonim](https://wykop.pl/tag/mirkoanonim)   
-⭐całkowite ukrywanie z mikrobloga anonimowych wpisów   
-⭐wyróżnianie albo ukrywanie wpisów anonimowych niskiej jakości (#[biedanonim](https://wykop.pl/tag/biedanonim))   
-⭐wyróźnianie albo ukrywanie KOMENTARZY napisanych przez @[mirko_anonim](https://wykop.pl/ludzie/mirko_anonim)   
+⭐ wyróżnianie wpisów anonimowych z tagu #[mirkoanonim](https://wykop.pl/tag/mirkoanonim)   
+⭐ całkowite ukrywanie z mikrobloga anonimowych wpisów   
+⭐ wyróżnianie albo ukrywanie wpisów anonimowych niskiej jakości (#[biedanonim](https://wykop.pl/tag/biedanonim))   
+⭐ wyróźnianie albo ukrywanie KOMENTARZY napisanych przez @[mirko_anonim](https://wykop.pl/ludzie/mirko_anonim)   
 
 Możemy więc np. wyróżnić wpisy z #[mirkoanonim](https://wykop.pl/tag/mirkoanonim), ale ukryć wpisy z #[biedanonim](https://wykop.pl/tag/biedanonim). Jeśli nie interesują nas anonimowe komentarze pod wpisami, również można je wyłączyć.   
    
@@ -25,16 +25,21 @@ https://wykop.pl/wpis/70870647/wykop-x-wersja-2-11-12-osluga-anonimowych-wpisow
 ⭐ Ukryj przycisk ⚙ 𝗣𝗿𝗶𝘃𝗮𝗰𝘆 𝘀𝗲𝘁𝘁𝗶𝗻𝗴𝘀
 
 
-
 ***
-# [2.11.6] 
-2022-03-29
+# [2.11.6]  
+2022-03-26
 
-40 nowych opcji wprowadzających lepsze wyświetlanie powiadomień.
+Poprawki:
+- poprawione ukrywanie domyślnych kategorii na podstronach wykopu
+
+40 nowych opcji dotyczących zmiany layoutu i wprowadzających sprawniejsze korzystanie z powiadomień z obserwowanych tagów i powiadomień o tym, że ktoś woła Cię w komentarzu/wpisie/znalezisku.
 
 Przede wszystkim: 
 - wyświetlanie powiadomień z #tagów i z @wołań ("Moje powiadomienia")
 jako zawsze widoczne panele z boku strony (po lewej lub po prawej, do wyboru).
+- lista powiadomień z tagów i lista powiadomień z wołaniami mogą być teraz widoczne cały czas w formie sidebarów
+- sidebary z powiadomieniami można umieścić po lewej lub po prawej stronie
+- sidebary z powiadomieniami mogą zajmować całą wysokość ekranu lub być "pod belką nawigacyjną"
 
 ![image](https://user-images.githubusercontent.com/123825950/228871059-96b1669b-3581-4c60-9521-ea26f159652e.png)
 
@@ -62,19 +67,6 @@ jako zawsze widoczne panele z boku strony (po lewej lub po prawej, do wyboru).
 
 ***
 
-
-# [2.11.0]   
-2022-03-26
-
-Kilkanaście nowych opcji dotyczących zmiany layoutu,
-m.in.:
-- lista powiadomień z tagów i lista powiadomień z wołaniami mogą być teraz widoczne cały czas w formie sidebarów
-- sidebary z powiadomieniami można umieścić po lewej lub po prawej stronie
-- sidebary z powiadomieniami mogą zajmować całą wysokość ekranu lub być "pod belką nawigacyjną"
-
-
-Poprawki:
-- poprawione ukrywanie domyślnych kategorii na podstronach wykopu
 
 # [2.10.15]   
 2022-03-23   
