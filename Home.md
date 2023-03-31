@@ -1,7 +1,8 @@
 Wykop X to zestaw dwóch dodatków zmieniających stronę `www.wykop.pl` 
 
-Pierwszy to po prostu **Wykop X** - zwykłe, choć bardzo rozbudowane (ponad 3000 linijek kodu) style CSS modyfikujące w znaczący sposób wygląd i działanie strony Wykop. 
-Ten dodatek posiada [ponad 100 różnych opcji](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji-Wykop-X) naprawienia, zmieniania włączania i wyłączania różnych funkcji na wykopie wyłącznie za pomocą styli CSS!
+Pierwszy to po prostu **Wykop X** - zwykłe, choć bardzo rozbudowane (ponad 10 000 linijek kodu) style CSS modyfikujące w znaczący sposób wygląd i działanie strony Wykop. 
+
+Ten dodatek posiada [ponad 200 różnych opcji](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji-Wykop-X) naprawienia, zmieniania włączania i wyłączania różnych funkcji na wykopie wyłącznie za pomocą styli CSS!
 
 Drugi dodatek to **Wykop XS** czyli skrypt napisany w języku JavaScript. Dodaje kilka możliwości, których nie da się osiągnąć za pomocą styli CSS. 
 
