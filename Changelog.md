@@ -13,7 +13,11 @@ Zmiany okienku wybierania Lenny Face. Nowe funkcje:
    
 ⭐ Nie ukrywaj treści w edytorze podczas wybierania LennyFace   
 (Wykop z jakiegos powodu ukrywa cały tekst wpisywanego komentarza gdy otwieramy okno LennyFace. Domyślnie tego nie widać, bo okiekno Lenny Face zakrywa edytor, ale jeśli przeniesiesz go nad edytor, widać, że tekst znika. Po co? Nie mam pojęcia)
-   
+ 
+Fixed gitHub issues:
+https://github.com/wykopx/WykopX/issues/16
+https://github.com/wykopx/WykopX/issues/101
+
 ![image](https://user-images.githubusercontent.com/123825950/229124978-50e961f3-282f-4c32-9c7f-7a7c73442dd9.png)
    
    
