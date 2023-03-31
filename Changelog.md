@@ -1,3 +1,26 @@
+# [2.11.13]   
+2022-03-31   
+   
+Zmiany okienku wybierania Lenny Face. Nowe funkcje:
+  
+⭐ ( ͡° ͜ʖ ͡°) Okienko wyboru LennyFace - kolorystyka: "Białek" / "Czarnek"   
+⭐ ( ͡° ͜ʖ ͡°) Okienko wyboru LennyFace WykopX - odblokowuje możliwość zmian nastepujących opcji:   
+⭐ LennyFace pisany tą samą czcionką co tekst
+⭐ ( ͡° ͜ʖ ͡°) Okienko wyboru LennyFace nad edytorem
+⭐ ( ͡° ͜ʖ ͡°) Rozmiar LennyFace
+⭐ ( ͡° ͜ʖ ͡°) Wysokość okienka wyboru LennyFace
+⭐ ( ͡° ͜ʖ ͡°) Liczba LennyFace w jednym rzędzie
+
+⭐ Nie ukrywaj treści w edytorze podczas wybierania LennyFace
+(Wykop z jakiegos powodu ukrywa cały tekst wpisywanego komentarza gdy otwieramy okno LennyFace. Domyślnie tego nie widać, bo okiekno Lenny Face zakrywa edytor, ale jeśli przeniesiesz go nad edytor, widać, że tekst znika. Po co? Nie mam pojęcia)
+
+![image](https://user-images.githubusercontent.com/123825950/229124978-50e961f3-282f-4c32-9c7f-7a7c73442dd9.png)
+
+
+![image](https://user-images.githubusercontent.com/123825950/229123441-3764360d-6be4-4ec0-b94a-d625b0174336.png)
+
+
+
 # [2.11.11]
 2022-03-30
 
