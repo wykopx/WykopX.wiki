@@ -10,7 +10,7 @@ Oba te dodatki działają na **dowolnej nowoczesnej przeglądarce na komputerze*
 Chcesz od razu przejść do rzeczy? Zapraszam:
 - [💻 Instalacja Wykop X na komputerze](https://github.com/wykopx/WykopX/wiki/%E2%96%AA%F0%9F%92%BB-Instalacja-Wykop-X-na-komputerze)
 - [📱 Instalacja Wykop X na Androidzie](https://github.com/wykopx/WykopX/wiki/%E2%96%AA%F0%9F%93%B1-Instalacja-Wykop-X-na-Androidzie)
-- [🟢 Lista wszystkich funkcji Wykop X](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji-Wykop-X)
+- [🟢 Lista funkcji Wykop X](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji-Wykop-X)
 
 
 ![Wykop X](https://user-images.githubusercontent.com/123825950/221099681-166f6ec1-dd7d-45bc-945e-a5742b2a4e27.png)
