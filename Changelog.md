@@ -1,3 +1,34 @@
+# [2.11.14]   
+2022-04-04  [wpis na mirko](https://wykop.pl/wpis/70927421/tl-dr-bot-autotldr-wyroznianie-streszczen-tl-dr)]
+
+Obsługa komentarzy ze streszczeniami TL;DR bota @[autotldr](https://wykop.pl/ludzie/autotldr)   
+można więc:   
+⭐ wyróżnić streszczenia @[autotldr](https://wykop.pl/ludzie/autotldr) żeby były widoczne wyraźniej niż reszta komentarzy pod wpisem   
+⭐ ustawić, żeby streszczenie @[autotldr](https://wykop.pl/ludzie/autotldr) było wyświetlane zawsze jako pierwszy komentarz pod znaleziskiem   
+(niezależnie od wybranej opcjo sortowania "Najnowsze"/"Najlepsze"/"Najstarsze")   
+
+Alternatywnie, jesli ktoś nie chce korzystać z generowanych TL;DR można:   
+⭐całkowicie wyłączyć wyświetlanie komentarzy @[autotldr](https://wykop.pl/ludzie/autotldr) pod znaleziskami   
+⭐ ustawić, żeby streszczenia były wyświetlane zawsze na końcu jako ostatni komentarz   
+
+
+![image](https://user-images.githubusercontent.com/123825950/229749025-3705bba9-daf4-4082-8bf4-36b3dcb81739.png)
+
+![image](https://user-images.githubusercontent.com/123825950/229749062-af9d2115-6780-449d-8db7-a34f3c72315d.png)
+
+***
+
+Wpisy linkujące do YouTube są teraz łatwiejsze do zauważenia poprzez ikonkę YouTube obok linku:
+![image](https://user-images.githubusercontent.com/123825950/229749462-cff17f56-9969-4fd6-aeec-891bab14fe90.png)
+
+Działa także przy linkach, które opisane są tekstem, a także linkujące nie tylko do filmików ale też np. do kanałów:
+![image](https://user-images.githubusercontent.com/123825950/229749807-8349a070-b76c-4568-a8a3-d2b91e210cb6.png)
+
+
+
+
+
+
 # [2.11.13]   
 2022-03-31   
    
