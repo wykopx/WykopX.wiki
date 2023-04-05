@@ -1,23 +1,32 @@
 # [2.11.16]
 2022-04-05
 
-
-
-Poprawki ukrywania / wyróżniania treści umieszczanych przez boty:   
-
-- poprawione wykrywanie wpisów @mirko_anonim (dla wyrózniania i ukrywania)   
-- możliwość ustawienia:    
+Dopracowana funkcja `Wyłącz animacje i efekty zanikania`:     
+- usunięte **wszystkie** animacje na wykopie   
+- z wyjątkiem funkcji `Dodaj animację plusowania i minusowania`     
+    
+***
+   
+Poprawki ukrywania / wyróżniania treści umieszczanych przez boty:      
+   
+- poprawione wykrywanie wpisów @mirko_anonim (dla wyrózniania i ukrywania)     
+- możliwość ustawienia:      
 "Wpisy anonimowe: Wyróżniaj"    
 oraz jednocześnie:    
 "Wpisy anonimowe niskiej jakości: wyświetlaj normalnie (domyślnie)"   
 (wyróznia tylko wpisy anonimowe z #mirkoanonim, ale nie z #biedanonim)   
+   
+***   
    
 Poprawki czarnolistowania użytkowników   
 - wpisów zablokowanych @użytkowników wyświetlających się w prawym sidebarze w aktywnych i gorących wpisach w sidebarze po prawej   
 - po przejściu na URL (permalink) wpisu użytkownika, który jest zbanowany, wpis teraz będzie się wyświetlał (do tej pory wyświetlała się pusta strona)   
 - po przejściu na profil zablokowanego użytkownika widzimy wszystkie jego wpisy (ale nadal nie komentarze)   
    
+   
+*** 
 
+    
 # [2.11.14]   
 2022-04-04  [[wpis na mirko](https://wykop.pl/wpis/70927421/tl-dr-bot-autotldr-wyroznianie-streszczen-tl-dr)]
 
