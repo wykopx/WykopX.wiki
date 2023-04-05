@@ -4,7 +4,8 @@
 ⭐ Obsługa trzeciego bota, [@ISSTrackerPL](https://wykop.pl/ludzie/ISSTrackerPL) wrzucającego informacje o przelotach ISS na mikrobloga.   
 Poprzednie to @mirko_anonim na mikroblogu oraz @autotldr pod znaleziskami.   
    
-Oprócz ukrycia wpisów każdego z botów z osobna oraz wyróżnieniu ich doszła nowa opcja:   
+Oprócz ukrycia wpisów każdego z botów z osobna oraz wyróżnieniu ich doszła nowa opcja.
+   
 - możliwość zwinięcia wpisów lub komentarzy dodanych przez boty:   
 - aby rozwinąć ukryty wpis bota wystarczy go zaplusować:   
    
