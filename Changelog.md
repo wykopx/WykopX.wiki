@@ -19,7 +19,7 @@ Poprawki czarnolistowania użytkowników
    
 
 # [2.11.14]   
-2022-04-04  [wpis na mirko](https://wykop.pl/wpis/70927421/tl-dr-bot-autotldr-wyroznianie-streszczen-tl-dr)]
+2022-04-04  [[wpis na mirko](https://wykop.pl/wpis/70927421/tl-dr-bot-autotldr-wyroznianie-streszczen-tl-dr)]
 
 Obsługa komentarzy ze streszczeniami TL;DR bota @[autotldr](https://wykop.pl/ludzie/autotldr)   
 można więc:   
