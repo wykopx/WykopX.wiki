@@ -13,6 +13,7 @@ Do tej pory zwinięte komentarze nie informowały w jasny sposób dlaczego są z
 
 ![image](https://user-images.githubusercontent.com/123825950/230199777-77938355-fe36-4f3a-8561-db90997bc195.png)
 
+***
 
 Dopracowana funkcja `Wyłącz animacje i efekty zanikania`:     
 - usunięte są teraz **wszystkie** animacje na wykopie, zarówno domyślne animacje wykopu jak i animacje dodane przez Wykop X   
