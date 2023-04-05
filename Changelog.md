@@ -1,16 +1,42 @@
 # [2.11.16]
 2022-04-05
 
-Zmiany w opcjach:
-- `Zwiń ⛔ Komentarze usunięte (przez autora lub moderację)`
-- `Znalezisko: Zwiń zminusowane przez Ciebie komentarze`
+⭐ Obsługa trzeciego bota, [@ISSTrackerPL](https://wykop.pl/ludzie/ISSTrackerPL) wrzucającego informacje o przelotach ISS na mikrobloga.   
+Poprzednie to @mirko_anonim na mikroblogu oraz @autotldr pod znaleziskami.   
+   
+Oprócz ukrycia wpisów każdego z botów z osobna oraz wyróżnieniu ich doszła nowa opcja:   
+- możliwość zwinięcia wpisów lub komentarzy dodanych przez boty:   
+- aby rozwinąć ukryty wpis bota wystarczy go zaplusować:   
+   
+      
+![image](https://user-images.githubusercontent.com/123825950/230226624-8ebdd169-8122-4df3-9342-76d25a3285a0.png)   
+   
+![image](https://user-images.githubusercontent.com/123825950/230226768-f3354ac1-5fe9-4562-8478-959d78ee159e.png)   
+   
+![image](https://user-images.githubusercontent.com/123825950/230227280-1811f289-af5e-4a0f-8cd6-38a68e7e99ad.png)   
+   
+Po zaplusowaniu:   
+   
+![image](https://user-images.githubusercontent.com/123825950/230227364-39ddddd1-2eef-4e3a-9035-1a044f56a3c2.png)   
+   
 
-Zwinięte komentarze (usunięte lub zaminusowane przez Ciebie):
-- zajmują teraz mniej miejsca
-- obok avatara i nazwy uzytkownika zwiniętego komentarza pojawia się napis **(komentarz zminusowany)** lub **(komentarz usunięty)**
-Do tej pory zwinięte komentarze nie informowały w jasny sposób dlaczego są zwinięte.
 
 
+
+![image](https://user-images.githubusercontent.com/123825950/230226451-09608518-f0d0-4074-838b-2688e221057d.png)   
+   
+
+Zmiany w opcjach:   
+- `Zwiń ⛔ Komentarze usunięte (przez autora lub moderację)`   
+- `Znalezisko: Zwiń zminusowane przez Ciebie komentarze`     
+   
+
+Zwinięte komentarze (usunięte lub zaminusowane przez Ciebie):   
+- zajmują teraz mniej miejsca   
+- obok avatara i nazwy uzytkownika zwiniętego komentarza pojawia się napis **(komentarz zminusowany)** lub **(komentarz usunięty)**   
+Do tej pory zwinięte komentarze nie informowały w jasny sposób dlaczego są zwinięte.   
+
+  
 ![image](https://user-images.githubusercontent.com/123825950/230199777-77938355-fe36-4f3a-8561-db90997bc195.png)
 
 ***
