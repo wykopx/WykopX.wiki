@@ -1,6 +1,19 @@
 # [2.11.16]
 2022-04-05
 
+Zmiany w opcjach:
+- `Zwiń ⛔ Komentarze usunięte (przez autora lub moderację)`
+- `Znalezisko: Zwiń zminusowane przez Ciebie komentarze`
+
+Zwinięte komentarze (usunięte lub zaminusowane przez Ciebie):
+- zajmują teraz mniej miejsca
+- obok avatara i nazwy uzytkownika zwiniętego komentarza pojawia się napis **(komentarz zminusowany)** lub **(komentarz usunięty)**
+Do tej pory zwinięte komentarze nie informowały w jasny sposób dlaczego są zwinięte.
+
+
+![image](https://user-images.githubusercontent.com/123825950/230199777-77938355-fe36-4f3a-8561-db90997bc195.png)
+
+
 Dopracowana funkcja `Wyłącz animacje i efekty zanikania`:     
 - usunięte są teraz **wszystkie** animacje na wykopie, zarówno domyślne animacje wykopu jak i animacje dodane przez Wykop X   
 - z wyjątkiem funkcji `Dodaj animację plusowania i minusowania`     
