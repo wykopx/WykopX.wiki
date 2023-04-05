@@ -2,7 +2,7 @@
 2022-04-05
 
 Dopracowana funkcja `Wyłącz animacje i efekty zanikania`:     
-- usunięte **wszystkie** animacje na wykopie   
+- usunięte są teraz **wszystkie** animacje na wykopie, zarówno domyślne animacje wykopu jak i animacje dodane przez Wykop X   
 - z wyjątkiem funkcji `Dodaj animację plusowania i minusowania`     
     
 ***
