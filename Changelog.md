@@ -68,6 +68,15 @@ Naprawienie błędu związanego z panelami powiadomień, które mają ustawioną
 
 ***
 
+***
+Naprawienie błędu obrazków, które mają białą belkę z podpisem i czasem wyświetlają się z ustawioną wysokością 0px:
+
+![image](https://user-images.githubusercontent.com/123825950/230380802-49b80c57-dbaa-447a-9dd5-e5a97ddd0f25.png)
+
+
+***
+
+
 Wyłączenie podświetlenia pod przyciskami "@wołania" i "#tagi" jeśli włączone są panele powiadomień
 
 ![image](https://user-images.githubusercontent.com/123825950/230352500-db7f66f4-b1ec-488d-b0c6-d64a3b5d7bda.png)
