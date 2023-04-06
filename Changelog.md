@@ -20,10 +20,6 @@ Po zaplusowaniu:
    
 ![image](https://user-images.githubusercontent.com/123825950/230227364-39ddddd1-2eef-4e3a-9035-1a044f56a3c2.png)   
    
-
-
-
-
 ![image](https://user-images.githubusercontent.com/123825950/230226451-09608518-f0d0-4074-838b-2688e221057d.png)   
    
 
@@ -67,6 +63,12 @@ Poprawki czarnolistowania użytkowników
    
 *** 
 
+Naprawienie błędu związanego z panelami powiadomień, które mają ustawioną różną szerokość (wyświetlało się białe tło)
+![image](https://user-images.githubusercontent.com/123825950/230350815-48de3c0a-6236-40ed-b91e-f6add0b18d70.png)
+
+
+
+***
     
 # [2.11.14]   
 2022-04-04  [[wpis na mirko](https://wykop.pl/wpis/70927421/tl-dr-bot-autotldr-wyroznianie-streszczen-tl-dr)]
