@@ -1,8 +1,9 @@
 # [2.11.17]
 2022-04-06
 
-Nieogarnięci uzytkownicy narzekają na to, że "Wykop nie działa, nie można scrollować strony".
-Winny temu jest AdBlocker, który blokuje okienko: "We value your privacy" z opcjami, do zaznaczenia lub odznaczenia akceptowanych zgód dotyczących prywatnośc (RODO/GDPR).
+Od dwóch dni użytkownicy narzekają na to, że "Wykop nie działa, nie można scrollować strony".
+
+Winny temu jest przeglądarkowy bloker reklam (adBlock/uBlock itp), który blokuje okienko: "We value your privacy" z opcjami, do zaznaczenia lub odznaczenia akceptowanych zgód dotyczących prywatnośc (RODO/GDPR).
 
 ![image](https://user-images.githubusercontent.com/123825950/230394652-8fa1ced2-f4b4-4bea-a373-4fd5fb2391cb.png)
 
@@ -12,11 +13,20 @@ Wykop podczas wyświetlenia tego okienka dodaje bowiem do całej strony "overflo
 
 ![image](https://user-images.githubusercontent.com/123825950/230394426-73096da1-287d-4a84-9885-f06fd29da7d5.png)
 
-Nowa funkcja Wykop X ``
+Nowa funkcja Wykop X `⭐ ✔ Napraw błąd zablokowan­ego scrollowan­ia strony`:
 
-- Ukrywa przycisk ⚙ 𝗣𝗿𝗶𝘃𝗮𝗰𝘆 𝘀𝗲𝘁𝘁𝗶𝗻𝗴𝘀 
+- ukrywa przycisk ⚙ 𝗣𝗿𝗶𝘃𝗮𝗰𝘆 𝘀𝗲𝘁𝘁𝗶𝗻𝗴𝘀 
+
+![image](https://user-images.githubusercontent.com/123825950/230395344-a6538e19-5d1d-40aa-b5ac-11e43fd2a1ae.png)
+
 - ukrywa okienko "We value your privacy" oraz backdrop zasłaniający całą stronę
-- przywraca możliwość scrollowania na całej stronie 
+
+- **przywraca możliwość scrollowania** na całej stronie 
+
+Z dodatkiem Wykop X możesz korzystać z Wykopu bez akceptowania zgód na jakiekolwiek polityki prywatności.
+
+
+***
 
 Naprawienie błędu związanego z panelami powiadomień, które mają ustawioną różną szerokość (wyświetlało się białe tło)
 ![image](https://user-images.githubusercontent.com/123825950/230350815-48de3c0a-6236-40ed-b91e-f6add0b18d70.png)
