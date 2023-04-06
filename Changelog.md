@@ -1,5 +1,48 @@
+# [2.11.17]
+2022-04-06
+
+Nieogarnięci uzytkownicy narzekają na to, że "Wykop nie działa, nie można scrollować strony".
+Winny temu jest AdBlocker, który blokuje okienko: "We value your privacy" z opcjami, do zaznaczenia lub odznaczenia akceptowanych zgód dotyczących prywatnośc (RODO/GDPR).
+
+![image](https://user-images.githubusercontent.com/123825950/230394652-8fa1ced2-f4b4-4bea-a373-4fd5fb2391cb.png)
+
+Niestety nie wystarczy okienka ukryć, co robią AdBlockery/uBlocki i inne narzędzia posiadające filtry do ukrywania okienek dotyczących cookies i akceptowania polityki prywatności na stronach.
+
+Wykop podczas wyświetlenia tego okienka dodaje bowiem do całej strony "overflow: hidden", które w istocie blokuje możliwość scrollowania (a chodzi o to, żeby całe okienko wyświetliło się na całej szerokości okna bez pasków przewijania).
+
+![image](https://user-images.githubusercontent.com/123825950/230394426-73096da1-287d-4a84-9885-f06fd29da7d5.png)
+
+Nowa funkcja Wykop X ``
+
+- Ukrywa przycisk ⚙ 𝗣𝗿𝗶𝘃𝗮𝗰𝘆 𝘀𝗲𝘁𝘁𝗶𝗻𝗴𝘀 
+- ukrywa okienko "We value your privacy" oraz backdrop zasłaniający całą stronę
+- przywraca możliwość scrollowania na całej stronie 
+
+Naprawienie błędu związanego z panelami powiadomień, które mają ustawioną różną szerokość (wyświetlało się białe tło)
+![image](https://user-images.githubusercontent.com/123825950/230350815-48de3c0a-6236-40ed-b91e-f6add0b18d70.png)
+
+***
+
+***
+Naprawienie błędu obrazków, które mają białą belkę z podpisem i czasem wyświetlają się z ustawioną wysokością 0px:
+
+![image](https://user-images.githubusercontent.com/123825950/230380802-49b80c57-dbaa-447a-9dd5-e5a97ddd0f25.png)
+
+
+***
+
+
+Wyłączenie podświetlenia pod przyciskami "@wołania" i "#tagi" jeśli włączone są panele powiadomień
+
+![image](https://user-images.githubusercontent.com/123825950/230352500-db7f66f4-b1ec-488d-b0c6-d64a3b5d7bda.png)
+
+
+***
+
 # [2.11.16]
 2022-04-05
+
+
 
 ⭐ Obsługa trzeciego bota, [@ISSTrackerPL](https://wykop.pl/ludzie/ISSTrackerPL) wrzucającego informacje o przelotach ISS na mikrobloga.   
 Poprzednie to @mirko_anonim na mikroblogu oraz @autotldr pod znaleziskami.   
@@ -62,24 +105,6 @@ Poprawki czarnolistowania użytkowników
    
    
 *** 
-
-Naprawienie błędu związanego z panelami powiadomień, które mają ustawioną różną szerokość (wyświetlało się białe tło)
-![image](https://user-images.githubusercontent.com/123825950/230350815-48de3c0a-6236-40ed-b91e-f6add0b18d70.png)
-
-***
-
-***
-Naprawienie błędu obrazków, które mają białą belkę z podpisem i czasem wyświetlają się z ustawioną wysokością 0px:
-
-![image](https://user-images.githubusercontent.com/123825950/230380802-49b80c57-dbaa-447a-9dd5-e5a97ddd0f25.png)
-
-
-***
-
-
-Wyłączenie podświetlenia pod przyciskami "@wołania" i "#tagi" jeśli włączone są panele powiadomień
-
-![image](https://user-images.githubusercontent.com/123825950/230352500-db7f66f4-b1ec-488d-b0c6-d64a3b5d7bda.png)
 
 
 
