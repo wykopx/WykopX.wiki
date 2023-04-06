@@ -66,6 +66,12 @@ Poprawki czarnolistowania użytkowników
 Naprawienie błędu związanego z panelami powiadomień, które mają ustawioną różną szerokość (wyświetlało się białe tło)
 ![image](https://user-images.githubusercontent.com/123825950/230350815-48de3c0a-6236-40ed-b91e-f6add0b18d70.png)
 
+***
+
+Wyłączenie podświetlenia pod przyciskami "@wołania" i "#tagi" jeśli włączone są panele powiadomień
+
+![image](https://user-images.githubusercontent.com/123825950/230352500-db7f66f4-b1ec-488d-b0c6-d64a3b5d7bda.png)
+
 
 
 ***
