@@ -1,5 +1,5 @@
 # [2.11.17]
-2022-04-06
+2022-04-06 [wpis na mikroblogu](https://wykop.pl/wpis/70950081/dodatek-do-przegladarki-wykop-x-aktualizacja-2-11-)
 
 Od dwóch dni użytkownicy narzekają na to, że "Wykop nie działa, nie można scrollować strony".
 
