@@ -1,14 +1,14 @@
 Wykop X to zestaw dwóch dodatków zmieniających stronę `www.wykop.pl` 
 
-Pierwszy to po prostu **Wykop X** - zwykłe, choć bardzo rozbudowane (ponad 10 000 linijek kodu) style CSS modyfikujące w znaczący sposób wygląd i działanie strony Wykop. 
+Pierwszy to po prostu **Wykop X** - bardzo rozbudowane (ponad 10 000 linijek kodu) style CSS modyfikujące w znaczący sposób wygląd i działanie strony Wykop. 
+Ten dodatek posiada [ponad 200 różnych opcji](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji-Wykop-X) naprawienia, zmieniania włączania i wyłączania różnych funkcji na wykopie wyłącznie za pomocą styli CSS! Każdą z tych funkcji można włączyć i wyłączyć w zależności od swoich preferencji.
 
-Ten dodatek posiada [ponad 200 różnych opcji](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji-Wykop-X) naprawienia, zmieniania włączania i wyłączania różnych funkcji na wykopie wyłącznie za pomocą styli CSS!
-
-Drugi dodatek to **Wykop XS** czyli skrypt napisany w języku JavaScript. Dodaje kilka możliwości, których nie da się osiągnąć za pomocą styli CSS. 
+Drugi dodatek to **Wykop XS**
+Jest to skrypt napisany w języku JavaScript.
+Dodaje kilka możliwości, których nie da się osiągnąć za pomocą styli CSS. 
 
 Oba te dodatki działają na **dowolnej nowoczesnej przeglądarce na komputerze** jak i **na smartfonach** (z systemem Android)
 
-Chcesz od razu przejść do rzeczy? Zapraszam:
 - [💻 Instalacja Wykop X na komputerze](https://github.com/wykopx/WykopX/wiki/%E2%96%AA%F0%9F%92%BB-Instalacja-Wykop-X-na-komputerze)
 - [📱 Instalacja Wykop X na Androidzie](https://github.com/wykopx/WykopX/wiki/%E2%96%AA%F0%9F%93%B1-Instalacja-Wykop-X-na-Androidzie)
 - [🟢 Lista funkcji Wykop X](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji-Wykop-X)
