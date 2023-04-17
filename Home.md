@@ -14,14 +14,13 @@ Oba te dodatki działają na **dowolnej nowoczesnej przeglądarce na komputerze*
 - [🟢 Lista funkcji Wykop X](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji-Wykop-X)
 
 
-![Wykop X](https://user-images.githubusercontent.com/123825950/221099681-166f6ec1-dd7d-45bc-945e-a5742b2a4e27.png)
-
+![image](https://user-images.githubusercontent.com/123825950/232498238-02c3856d-d9be-417f-8879-8f6d2aaa8c07.png)
 
 ***  
    
   
 Na tej stronie Wiki znajdziesz wszystko czego potrzebujesz czyli:
-- prosty i szybki opis krok po kroku jak to wszystko zainstalować czyli dodać style, skrypty i rozszerzenia  
+- prosty i szybki opis krok po kroku jak to wszystko zainstalować czyli dodać styl, skrypt i rozszerzenia  
 _(brzmi skomplikowanie, ale to naprawdę bardzo proste!_
 
 - informacje o wszystkich opcjach działania Wykop X i tego jak może on ułatwić Ci korzystanie z wykopu
