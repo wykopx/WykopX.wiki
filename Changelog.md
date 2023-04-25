@@ -1,3 +1,56 @@
+# [2.11.21]
+2022-04-25 [wpis na mikroblogu](https://wykop.pl/wpis/71135977/wykop-x-v-2-11-21-nowe-funkcje-pokaz-przycisk-funk)
+
+Nowe funkcje:
+- ⭐ Pokaż przycisk Ulubione
+Funkcja dodająca przycisk Ulubionych w górnej belce nawigcyjnej.
+
+Usunięte funkcje:
+- Od niedawna Wykop dodał w końcu funkcję wyświetlania liczby w podpowiadanych tagach, zatem po dwóch miesiącach funkcja ta znika z Wykop X.
+
+![image](https://user-images.githubusercontent.com/123825950/234282720-8aacf8f5-1c21-434e-9bd4-5e348f1126fc.png)
+
+
+***
+
+# [2.11.20]
+2022-04-14 [wpis na mikroblogu](https://wykop.pl/wpis/71026839/wykop-x-wersja-2-11-20-od-dwoch-dni-mamy-nowy-ficz)
+
+Od dwóch dni mamy nowy ficzer na wykopie - przycisk pobierz. O ile na kompie jest spoko, to na telefonie jest umiejscowiony w prawym górnym rogu i zawsze widoczny - może to trochę irytować i przeszkadzać. Na tablecie przycisk w ogóle jest niewidoczny, więc nie da się go użyć.
+
+Na screenie - po lewej widok z komputera, pośrodku na komórce, po prawej - z włączonym Wykop X
+(przycisk Pobierz wyświetla się jako półprzezroczysta ikona w lewym dolnym rogu).
+
+![image](https://user-images.githubusercontent.com/123825950/234282680-00cb84f8-6b93-460f-8ea8-a1b75cf1abaf.png)
+
+
+
+Z dodatkiem Wykop X możesz dowolnie dostosować wygląd, położenie i ukrycie przycisku "Pobierz", zarówno na komórce, tablecie jak i komputerze.
+
+⭐ Przycisk Pobierz - ikona i tekst przycisku "Pobierz"
+- wyświetlaj ikonę i tekst
+- wyświetlaj tylko ikonkę
+- wyświetlaj tylko tekst "Pobierz"
+
+⭐ Przycisk Pobierz - widoczność przycisku
+- Wyświetlaj zawsze
+- Wyświetl półprzezroczysty (przezroczystość: 80% / 50% / 20% / 5%)
+- Przycisk ukryty
+
+⭐ Przycisk Pobierz - ukryj lub pokaż przycisk
+- pokaż po najechaniu kursorem na przycisk
+- pokaż po najechaniu kursorem na obrazek
+- pokaż po najechaniu kursorem na wpis
+
+⭐ Przycisk Pobierz - położenie
+- na obrazku (w dowolnym rogu)
+- nad / pod obrazkiem
+- po lewej / po prawej
+- na środku
+
+***
+
+
 # [2.11.17]
 2022-04-06 [wpis na mikroblogu](https://wykop.pl/wpis/70950081/dodatek-do-przegladarki-wykop-x-aktualizacja-2-11-)
 
