@@ -2,12 +2,20 @@
 2023-06-18 
 
 Domyślnie Wykop zmienia proporcje wysokich obrazków, skurczając je w wysokości i ucinając dolną część, którą trzeba kliknać, aby wyświetlić pełnyobrazek.
-Wykop X ma od teraz dodatkowe opcje pozwalające na przywrócenie poprawnej proporcji wysokości do szerokości oraz usunięcie dolnej części zasłaniającej obrazek oraz kolejną opcję, która po włączeniu będzie wyświetlać pełny obrazek w maksymalnej, oryginalnej szerokości i wysokości ograniczonej jedynie wielkością okna przeglądarki.
+Wykop X ma od teraz dodatkowe opcje pozwalające na przywrócenie poprawnej proporcji wysokości do szerokości oraz usunięcie dolnej części zasłaniającej obrazek oraz kolejną opcję, która po włączeniu będzie wyświetlać pełny obrazek w maksymalnej, oryginalnej szerokości i wysokości ograniczonej jedynie wielkością okna przeglądarki.   
+   
+⭐ ✔ Napraw błąd skurczonej wysokości wysokich obrazków we wpisach i komentarza­ch   
+⭐ ✔ Napraw błąd skurczonej wysokości - minimalna szerokość obrazka   
+   
+⭐ Wyświetl obrazek w pełnej wysokości i oryginalny­ch rozmiarach     
+   
 
-⭐ ✔ Napraw błąd skurczonej wysokości wysokich obrazków we wpisach i komentarza­ch
-⭐ ✔ Napraw błąd skurczonej wysokości - minimalna szerokość obrazka
+Przykład działania:
 
-⭐ Wyświetl obrazek w pełnej wysokości i oryginalny­ch rozmiarach
+![ratio gif](https://github.com/wykopx/WykopX/assets/123825950/af8f5317-fa69-471a-8f81-8b280ca5e653)
+
+
+***
 
 # Wykop XS [2.12.4]
 2023-06-17 [wpis na mikroblogu](https://wykop.pl/wpis/71731387/aktualizacja-dodatku-wykop-xs-wykopwnowymstylu-hej)
@@ -20,6 +28,8 @@ UWAGA! Jest to OSTATNIA lub jedna z ostatnich aktualizacji skryptu Wykop XS.
 Nowe funkcjonalności nie będą już dodawane w skrypcie Wykop XS na rzecz powstającego osobnego rozszerzenia Wykop X, który docelowo zastąpi userscript Wykop XS.
 
 Niemniej jednak Wykop XS jest nadal kompatybilny z Wykop X Style (CSS) oraz rozszerzeniem przeglądarki Wykop X.
+
+***
 
 
 # [2.11.21]
