@@ -1,5 +1,16 @@
+# [2.12.4]
+Wykop XS 2.12.4
+
+2023-06-17 [wpis na mikroblogu](https://wykop.pl/wpis/71731387/aktualizacja-dodatku-wykop-xs-wykopwnowymstylu-hej)
+Naprawienie Wykop XS po majowych zmianach kodu HTML Wykopu.
+Wykop XS znowu działa.
+
+UWAGA! Jest to prawdopodobnie OSTATNIA lub jedna z ostatnich aktualizacji skryptu Wykop XS.
+Nowe funkcjonalności nie będą już dodawane w skrypcie Wykop XS, niemniej jednak jest on nadal kompatybilny z Wykop X Style (CSS) oraz rozszerzeniem przeglądarki Wykop X.
+
+
 # [2.11.21]
-2022-04-25 [wpis na mikroblogu](https://wykop.pl/wpis/71135977/wykop-x-v-2-11-21-nowe-funkcje-pokaz-przycisk-funk)
+2023-04-25 [wpis na mikroblogu](https://wykop.pl/wpis/71135977/wykop-x-v-2-11-21-nowe-funkcje-pokaz-przycisk-funk)
 
 Nowe funkcje:
 - ⭐ Pokaż przycisk Ulubione
@@ -14,7 +25,7 @@ Usunięte funkcje:
 ***
 
 # [2.11.20]
-2022-04-14 [wpis na mikroblogu](https://wykop.pl/wpis/71026839/wykop-x-wersja-2-11-20-od-dwoch-dni-mamy-nowy-ficz)
+2023-04-14 [wpis na mikroblogu](https://wykop.pl/wpis/71026839/wykop-x-wersja-2-11-20-od-dwoch-dni-mamy-nowy-ficz)
 
 Od dwóch dni mamy nowy ficzer na wykopie - przycisk pobierz. O ile na kompie jest spoko, to na telefonie jest umiejscowiony w prawym górnym rogu i zawsze widoczny - może to trochę irytować i przeszkadzać. Na tablecie przycisk w ogóle jest niewidoczny, więc nie da się go użyć.
 
@@ -52,7 +63,7 @@ Z dodatkiem Wykop X możesz dowolnie dostosować wygląd, położenie i ukrycie 
 
 
 # [2.11.17]
-2022-04-06 [wpis na mikroblogu](https://wykop.pl/wpis/70950081/dodatek-do-przegladarki-wykop-x-aktualizacja-2-11-)
+2023-04-06 [wpis na mikroblogu](https://wykop.pl/wpis/70950081/dodatek-do-przegladarki-wykop-x-aktualizacja-2-11-)
 
 Od dwóch dni użytkownicy narzekają na to, że "Wykop nie działa, nie można scrollować strony".
 
@@ -174,7 +185,7 @@ Poprawki czarnolistowania użytkowników
 ***
     
 # [2.11.14]   
-2022-04-04  [[wpis na mirko](https://wykop.pl/wpis/70927421/tl-dr-bot-autotldr-wyroznianie-streszczen-tl-dr)]
+2023-04-04  [[wpis na mirko](https://wykop.pl/wpis/70927421/tl-dr-bot-autotldr-wyroznianie-streszczen-tl-dr)]
 
 Obsługa komentarzy ze streszczeniami TL;DR bota @[autotldr](https://wykop.pl/ludzie/autotldr)   
 można więc:   
@@ -205,7 +216,7 @@ Działa także przy linkach, które opisane są tekstem, a także linkujące nie
 
 
 # [2.11.13]   
-2022-03-31   
+2023-03-31   
    
 Zmiany okienku wybierania Lenny Face. Nowe funkcje:
   
@@ -233,7 +244,7 @@ https://github.com/wykopx/WykopX/issues/101
 ***
 
 # [2.11.11]
-2022-03-30
+2023-03-30
 
 Nowe funkcje:   
 ⭐ wyróżnianie wpisów anonimowych z tagu #[mirkoanonim](https://wykop.pl/tag/mirkoanonim)   
@@ -254,14 +265,14 @@ https://wykop.pl/wpis/70870647/wykop-x-wersja-2-11-12-osluga-anonimowych-wpisow
 
 ***
 # [2.11.10] 
-2022-03-29
+2023-03-29
 
 ⭐ Ukryj przycisk ⚙ 𝗣𝗿𝗶𝘃𝗮𝗰𝘆 𝘀𝗲𝘁𝘁𝗶𝗻𝗴𝘀
 
 
 ***
 # [2.11.6]  
-2022-03-26
+2023-03-26
 
 Poprawki:
 - poprawione ukrywanie domyślnych kategorii na podstronach wykopu
@@ -303,7 +314,7 @@ jako zawsze widoczne panele z boku strony (po lewej lub po prawej, do wyboru).
 
 
 # [2.10.15]   
-2022-03-23   
+2023-03-23   
 
 Uporządkowanie kilkudziesięciu nowych funkcji z ostatnich kilku wersji i umieszczenie ich w odpowiednich Sekcjach.
 
@@ -320,7 +331,7 @@ Opcje dotyczące komentarzy wyłącznie na Mikroblogu znajdują się nadal w Sek
 
 
 # [2.10.14]   
-2022-03-22 [[info wykop](https://wykop.pl/wpis/70788751/14-nowych-opcji-w-wykop-x-aktualizacja-do-wersji-w)]
+2023-03-22 [[info wykop](https://wykop.pl/wpis/70788751/14-nowych-opcji-w-wykop-x-aktualizacja-do-wersji-w)]
 
 
 ![przezroczysta7](https://user-images.githubusercontent.com/123825950/227188600-6282bbc9-a9a7-4391-b635-62058490f4e0.gif)
@@ -341,7 +352,7 @@ między innymi
 
 
 # [2.10.13]   
-2022-03-20
+2023-03-20
 
 
 Kolory wybierane przez użytkownika
@@ -359,7 +370,7 @@ Naprawienie błędów
 ###
 
 # [2.10.11]   
-2022-03-08
+2023-03-08
 
 Dodanie do panelu "𝗧𝘄𝗼𝗷𝗲 𝗼𝗯𝘀𝗲𝗿𝘄𝗼𝘄𝗮𝗻­𝗲 𝘁𝗮𝗴𝗶" pola, w którym można wpisać:
 - dowolny tag, aby przejść od razu na stronę mikrobloga tagu  np. :
@@ -390,7 +401,7 @@ Funkcja `💻❎⭐ Sortuj "𝗧𝘄𝗼𝗷𝗲 𝗼𝗯𝘀𝗲𝗿𝘄𝗼�
 ***
 
 # [2.10.9]   
-2022-03-05
+2023-03-05
 
 Nowe funkcje:   
 Funkcja `🌘❎ Pokaż przycisk "Tryb nocny" na górnej belce`   
@@ -473,7 +484,7 @@ Komentarze usunięte (przez autora lub moderację)
 
 
 # [2.10.6]   
-2022-03-03
+2023-03-03
 
 
 Funkcja `💻❎ Pokazuj "𝗧𝘄𝗼𝗷𝗲 𝗼𝗯𝘀𝗲𝗿𝘄𝗼𝘄𝗮𝗻­𝗲 𝘁𝗮𝗴𝗶" w sidebarze po prawej`   
@@ -502,7 +513,7 @@ wybierając interwał czasowy:
 
 
 # [2.10.4]   
-2022-03-01 - aktualizacja Wykop.pl    
+2023-03-01 - aktualizacja Wykop.pl    
 _wprowadzono liczbę powiadomień i wyświetlanie wszystkich powiadomień w menu pod przyciskami_   
 ***
 
