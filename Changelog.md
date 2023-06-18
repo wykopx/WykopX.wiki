@@ -1,6 +1,15 @@
-# [2.12.4]
-Wykop XS 2.12.4
-   
+# Wykop X [2.12.4]
+2023-06-18 
+
+Domyślnie Wykop zmienia proporcje wysokich obrazków, skurczając je w wysokości i ucinając dolną część, którą trzeba kliknać, aby wyświetlić pełnyobrazek.
+Wykop X ma od teraz dodatkowe opcje pozwalające na przywrócenie poprawnej proporcji wysokości do szerokości oraz usunięcie dolnej części zasłaniającej obrazek oraz kolejną opcję, która po włączeniu będzie wyświetlać pełny obrazek w maksymalnej, oryginalnej szerokości i wysokości ograniczonej jedynie wielkością okna przeglądarki.
+
+⭐ ✔ Napraw błąd skurczonej wysokości wysokich obrazków we wpisach i komentarza­ch
+⭐ ✔ Napraw błąd skurczonej wysokości - minimalna szerokość obrazka
+
+⭐ Wyświetl obrazek w pełnej wysokości i oryginalny­ch rozmiarach
+
+# Wykop XS [2.12.4]
 2023-06-17 [wpis na mikroblogu](https://wykop.pl/wpis/71731387/aktualizacja-dodatku-wykop-xs-wykopwnowymstylu-hej)
    
 Naprawienie Wykop XS po majowych zmianach kodu HTML Wykopu.
