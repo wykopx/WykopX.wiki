@@ -6,8 +6,11 @@ Wykop XS 2.12.4
 Naprawienie Wykop XS po majowych zmianach kodu HTML Wykopu.
 Wykop XS znowu działa.
 
-UWAGA! Jest to prawdopodobnie OSTATNIA lub jedna z ostatnich aktualizacji skryptu Wykop XS.
-Nowe funkcjonalności nie będą już dodawane w skrypcie Wykop XS, niemniej jednak jest on nadal kompatybilny z Wykop X Style (CSS) oraz rozszerzeniem przeglądarki Wykop X.
+UWAGA! Jest to OSTATNIA lub jedna z ostatnich aktualizacji skryptu Wykop XS.
+
+Nowe funkcjonalności nie będą już dodawane w skrypcie Wykop XS na rzecz powstającego osobnego rozszerzenia Wykop X, który docelowo zastąpi userscript Wykop XS.
+
+Niemniej jednak Wykop XS jest nadal kompatybilny z Wykop X Style (CSS) oraz rozszerzeniem przeglądarki Wykop X.
 
 
 # [2.11.21]
