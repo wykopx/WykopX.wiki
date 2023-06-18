@@ -1,7 +1,8 @@
 # [2.12.4]
 Wykop XS 2.12.4
-
+   
 2023-06-17 [wpis na mikroblogu](https://wykop.pl/wpis/71731387/aktualizacja-dodatku-wykop-xs-wykopwnowymstylu-hej)
+   
 Naprawienie Wykop XS po majowych zmianach kodu HTML Wykopu.
 Wykop XS znowu działa.
 
