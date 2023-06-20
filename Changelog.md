@@ -1,4 +1,19 @@
 # Wykop X [2.12.4]
+2023-06-21
+
+Naprawienie błędu wyświetlającego statyczny obrazek poniżej animowanego gifa.
+![image](https://github.com/wykopx/WykopX/assets/123825950/2ae5961f-219f-41f4-9a9a-548a1c2eb256)
+
+Po 4 miesiącach Wykop naprawił w końcu błąd związany z GIF-ami, który istniał od połowy lutego:
+https://github.com/wykopx/WykopX/issues/37
+
+Ich naprawa spowodowała, że część kodu w stylu Wykop X Style jest już niepotrzebna i powodowała wyświetlenie zarówno animowanego gifa jak i jego statycznej wersji poniżej, więc w tej wersji została usunięta.
+
+
+
+***
+
+# Wykop X [2.12.4]
 2023-06-18 
 
 Domyślnie Wykop zmienia proporcje wysokich obrazków, skurczając je w wysokości i ucinając dolną część, którą trzeba kliknać, aby wyświetlić pełnyobrazek.
