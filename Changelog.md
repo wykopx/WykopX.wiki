@@ -1,4 +1,4 @@
-# Wykop X [2.12.4]
+# Wykop X [2.12.5]
 2023-06-21
 
 Naprawienie błędu wyświetlającego statyczny obrazek poniżej animowanego gifa.
