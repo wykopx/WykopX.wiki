@@ -14,7 +14,7 @@ Ich naprawa spowodowała, że część kodu w stylu Wykop X Style jest już niep
 ***
 
 # Wykop X [2.12.4]
-2023-06-18 
+2023-06-18  [wpis na mikroblogu](https://wykop.pl/wpis/71736105/wykop-x-naprawienie-proporcji-skurczonych-obrazkow)
 
 Domyślnie Wykop zmienia proporcje wysokich obrazków, skurczając je w wysokości i ucinając dolną część, którą trzeba kliknać, aby wyświetlić pełnyobrazek.
 Wykop X ma od teraz dodatkowe opcje pozwalające na przywrócenie poprawnej proporcji wysokości do szerokości oraz usunięcie dolnej części zasłaniającej obrazek oraz kolejną opcję, która po włączeniu będzie wyświetlać pełny obrazek w maksymalnej, oryginalnej szerokości i wysokości ograniczonej jedynie wielkością okna przeglądarki.   
