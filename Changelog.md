@@ -37,6 +37,21 @@ Jeśli natrafimy na usunięty komentarz użytkownika, którego faktycznie zablok
 - może być wyszarzony jak każdy usunięty komentarz
 - wyróżniony na czerwono
 
+
+
+Działanie powyższych funkcji wygląda przykładowo tak:
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/6f767d66-68a1-4ec8-9982-ff23873afa96)
+
+
+
+***
+
+# Wykop X [2.13.1]
+2023-06-21
+
+Aktualizacja Wykop X Blank (wersja z wszystkimi funkcjami domyślnie wyłączonymi) do wersji 2.13.1
+
 ***
 
 Zmienione zostało wyświetlanie streszczeń generowanych przez bota [auto tl;dr](https://wykop.pl/ludzie/autotldr)
@@ -50,10 +65,6 @@ Zmienione zostało wyświetlanie streszczeń generowanych przez bota [auto tl;dr
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/acffcf9c-1d57-4cc1-a9a0-3908b34d7766)
 
-# Wykop X Blank [2.13.1]
-2023-06-21
-
-Aktualizacja Wykop X Blank (wersja z wszystkimi funkcjami domyślnie wyłączonymi) do wersji 2.13.1
 
 
 ***
