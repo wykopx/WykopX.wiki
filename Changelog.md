@@ -11,6 +11,7 @@ Nowa funkcja `🔥🚯✔ Popraw błędny tekst '𝗞𝗼𝗺𝗲𝗻𝘁𝗮�
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/c9210f9b-cdc3-4a10-8439-68513ca8d861)
 
+***
 
 Funkcja **`⛔ Usunięte komentarze`**
 Komentarze, które zostały usunięte (albo przez moderatora, przez autora wpisu lub przez osobę, która napisała komentarz) mogą być teraz:
@@ -23,6 +24,9 @@ Komentarze, które zostały usunięte (albo przez moderatora, przez autora wpisu
 - wyszarzone (domyślnie)
 - wyróżnione na czerwono
 
+
+***
+
 Jeśli natrafimy na usunięty komentarz użytkownika, którego faktycznie zablokowaliśmy, mamy teraz do wyboru:
 🚯 Usunięte komentarze zablokowan­ych użytkownik­ów
 - wyświetlić normalnie
@@ -32,6 +36,8 @@ Jeśli natrafimy na usunięty komentarz użytkownika, którego faktycznie zablok
 🚯 Usunięte komentarze zablokowan­ych użytkownik­ów - kolor 
 - może być wyszarzony jak każdy usunięty komentarz
 - wyróżniony na czerwono
+
+***
 
 Zmienione zostało wyświetlanie streszczeń generowanych przez bota
 - przed komentarzem dodatkowa informacja, że jest to **Streszczenie artykułu wygenerowane za pomocą AI** 
