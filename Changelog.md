@@ -1,3 +1,17 @@
+# Wykop X [2.13.1]
+2023-06-21
+
+### `🔥🚯✔ Popraw błędny tekst 'komentarz użytkownika z czarnej listy'`
+
+Przy komentarzach, w których ktoś doda czarnolistowany tag, Wykop zwija ten komentarz i błędnie pokazuje informację, jakoby był to komentarz zablokowanego użytkownika, co nie jest prawdą:
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/fd648e54-fa54-4722-8a7b-0b8fdb68c656)
+
+Nowa funkcja `🔥🚯✔ Popraw błędny tekst '𝗞𝗼𝗺𝗲𝗻𝘁𝗮𝗿𝘇 𝘂𝘇̇𝘆𝘁𝗸𝗼𝘄𝗻𝗶­𝗸𝗮 𝘇 𝗰𝘇𝗮𝗿𝗻𝗲𝗷 𝗹𝗶𝘀𝘁𝘆'` poprawia ten nieprawidłowy opis zmieniając go na poprawną informację, że komentarz mógł zostać zwinięty także ze względu na czarnolistowany tag:
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/c9210f9b-cdc3-4a10-8439-68513ca8d861)
+
+
 # Wykop X [2.12.5]
 2023-06-21
 
@@ -9,7 +23,7 @@ https://github.com/wykopx/WykopX/issues/37
 
 Ich naprawa spowodowała, że część kodu w stylu Wykop X Style jest już niepotrzebna i powodowała wyświetlenie zarówno animowanego gifa jak i jego statycznej wersji poniżej, więc w tej wersji została usunięta.
 
-
+[Test wyświetlania GIF-a ](https://wykop.pl/wpis/71777937/test-hiperprzestrzeni-wykop-prosze-nie-plusowac)
 
 ***
 
