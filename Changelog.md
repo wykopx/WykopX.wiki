@@ -1,5 +1,5 @@
-# Wykop X [2.13.1]
-2023-06-21
+# Wykop X [2.13.1] 
+2023-06-21 [wpis na mikroblogu](https://wykop.pl/wpis/71784891/wykop-x-2-13-4-czyli-aktualizacja-wykopwnowymstylu)
 
 **`🔥🚯✔ Popraw błędny tekst 'komentarz użytkownika z czarnej listy'`**
 
