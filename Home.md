@@ -3,9 +3,12 @@ Wykop X to zestaw trzech narzędzi zmieniających stronę `www.wykop.pl` i dodaj
 ### Wykop X
 Rozszerzenie do zainstalowania w przeglądarce (działa na przeglądarkach Chrome, Opera, Edge w komputerze oraz na Kiwi Browser na smartfonie). 
 Dodaje do przeglądarki funkcje takie jak
-- ikonka koło paska adresu z liczbą nieprzeczytanych powiadomień
+- liczba nieprzeczytanych powiadomień na ikonce koło paska adresu
 - menu kontekstowe na stronach wykopu z dziesiątkami funkcji
-- okno popup i panel boczny z dodatkowymi funkcjami takimi jak Analizator wpisów i znalezisk, Mirkowołacz, Mirkolos (do losowania użytkowników plusujących/komentujących wpisy)   
+- okno popup i panel boczny z dodatkowymi funkcjami takimi jak 
+- - **Analizator wpisów i znalezisk** ze statystykami plusujących
+- - **Mirkowołacz** - tworzy gotowe listy do wołania użytkowników
+- - **Mirkolos** (do losowania użytkowników plusujących/komentujących wpisy)   
 - i dużo, dużo więcej...   
 
 Przeczytaj więcej o [rozszerzeniu Wykop X](https://wykopx.pl/x/wykopx)   
