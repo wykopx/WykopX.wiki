@@ -1,0 +1,1 @@
+Wykop X - Rozszerzenie do przeglądarek Chrome, Opera, Edge
