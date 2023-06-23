@@ -25,8 +25,8 @@ Oba te dodatki działają na **dowolnej nowoczesnej przeglądarce na komputerze*
 - [🟢 Lista funkcji Wykop X](https://wykopx.pl/x/funkcje)
 - [Więcej o Wykop XS](https://wykopx.pl/x/wykopxs)
     
-- Wykop X Style znajdziesz w serwisie [Userstyles.world](https://wykopx.pl/x/userstyle)   
-- Wykop XS (skrypt) znajdziesz w serwisie [Greasyfork.org](https://wykopx.pl/x/userscript)   
+- Wykop X Style znajdziesz w serwisie [Userstyles.world](https://wykopx.pl/x/userstyles)   
+- Wykop XS (skrypt) znajdziesz w serwisie [Greasyfork.org](https://wykopx.pl/x/greasyfork)   
    
 ![image](https://user-images.githubusercontent.com/123825950/232498238-02c3856d-d9be-417f-8879-8f6d2aaa8c07.png)
 
