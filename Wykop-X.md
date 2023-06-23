@@ -26,8 +26,7 @@ Jeśli chcesz może podzielić listę na grupy po 20 - 50 lub 100 użytkowników
 Wygodne przyciski przy każdej z grup od razu skopiują wybraną listę do schowka, którą możesz wkleić od razu do swojego komentarza.
 A może nie chcesz nikogo wołać, tylko wkleić plusujących do Excela? Wyłącz opcję wołania i dzielenia na grupy, włącz tworzenie listy z każdym użytkownikiem w nowym wierszu, skopiuj i wklej do Excela, Notatnika czy gdziekolwiek chcesz.
 
-![image](https://github.com/wykopx/WykopX/assets/123825950/f0f383b6-ce32-462e-b130-1a9b0d9e3e95)
-
+![image](https://github.com/wykopx/WykopX/assets/123825950/9ff07696-23ca-4b35-b0c7-569d4805d734)
 
 
 # Mirkolos
