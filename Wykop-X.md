@@ -4,6 +4,9 @@ Wykop X - Rozszerzenie do przeglądarek Chrome, Opera, Edge
 Na mikroblogu generuje statystyki osób, które plusowały lub komentowały dowolny wpis.
 Na stronie głównej i w wykopalisku generuje statystyki osób, które wykopywały, zakopywały lub komentowały znalezisko.
 
+![image](https://github.com/wykopx/WykopX/assets/123825950/0d3cbc43-e06c-4b08-92c4-e2d1416abe18)
+
+
 Co więcej możesz przeanalizować nie tylko wpis, ale także sam komentarz i sprawdzić jak wyglądają statystyki wyłącznie dla tego komentarza.
 
 Chcesz przeanalizować więcej wpisów?
