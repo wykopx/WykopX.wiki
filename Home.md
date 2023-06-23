@@ -5,7 +5,7 @@ Rozszerzenie do zainstalowania w przeglądarce (działa na przeglądarkach Chrom
 Dodaje do przeglądarki funkcje takie jak
 - ikonka koło paska adresu z liczbą nieprzeczytanych powiadomień
 - menu kontekstowe na stronach wykopu z dziesiątkami funkcji
-- okno popup lub panel boczny z dodatkowymi funkcjami takimi jak Analizator wpisów i znalezisk, Mirkowołacz, Mirkolos (do losowania użytkowników plusujących/komentujących wpisy)   
+- okno popup i panel boczny z dodatkowymi funkcjami takimi jak Analizator wpisów i znalezisk, Mirkowołacz, Mirkolos (do losowania użytkowników plusujących/komentujących wpisy)   
 - i dużo, dużo więcej...   
 
 Przeczytaj więcej o [rozszerzeniu Wykop X](https://wykopx.pl/x/wykopx)   
