@@ -10,8 +10,8 @@ Jest to skrypt napisany w języku JavaScript, który dodaje dodatkowe funkcje na
 
 Oba te dodatki działają na **dowolnej nowoczesnej przeglądarce na komputerze** jak i **na smartfonach** (z systemem Android)
 
-- [💻 Instalacja Wykop X na komputerze](https://github.com/wykopx/WykopX/wiki/%E2%96%AA%F0%9F%92%BB-Instalacja-Wykop-X-na-komputerze)
-- [📱 Instalacja Wykop X na Androidzie](https://github.com/wykopx/WykopX/wiki/%E2%96%AA%F0%9F%93%B1-Instalacja-Wykop-X-na-Androidzie)
+- [💻 Instrukcja instalacji Wykop X na komputerze](https://github.com/wykopx/WykopX/wiki/%E2%96%AA%F0%9F%92%BB-Instalacja-Wykop-X-na-komputerze)
+- [📱 Instrukcja instalacji Wykop X na Androidzie](https://github.com/wykopx/WykopX/wiki/%E2%96%AA%F0%9F%93%B1-Instalacja-Wykop-X-na-Androidzie)
 - [🟢 Lista funkcji Wykop X](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style:-Lista-wszystkich-funkcji)
 - [Więcej o Wykop XS](https://github.com/wykopx/WykopX/wiki/Wykop-XS)
     
