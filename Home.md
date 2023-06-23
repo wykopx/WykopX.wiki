@@ -5,15 +5,16 @@ Rozszerzenie do zainstalowania w przeglądarce (działa na przeglądarkach Chrom
 Dodaje do przeglądarki funkcje takie jak
 - ikonka koło paska adresu z liczbą nieprzeczytanych powiadomień
 - menu kontekstowe na stronach wykopu z dziesiątkami funkcji
-- okno popup lub panel boczny z dodatkowymi funkcjami takimi jak Analizator wpisów i znalezisk, Mirkowołacz, Mirkolos (do losowania użytkowników plusujących/komentujących wpisy)
-- i dużo, dużo więcej...
-Przeczytaj więcej o [rozszerzeniu Wykop X](https://wykopx.pl/x/wykopx)
-Pobierz Wykop X z [Chrome Web Store](https://wykopx.pl/x/extension)
+- okno popup lub panel boczny z dodatkowymi funkcjami takimi jak Analizator wpisów i znalezisk, Mirkowołacz, Mirkolos (do losowania użytkowników plusujących/komentujących wpisy)   
+- i dużo, dużo więcej...   
 
+Przeczytaj więcej o [rozszerzeniu Wykop X](https://wykopx.pl/x/wykopx)   
+Pobierz Wykop X z [Chrome Web Store](https://wykopx.pl/x/extension)     
+   
 ### Wykop X Style
 **Wykop X Style** to bardzo rozbudowane (ponad 10 000 linijek kodu) style CSS modyfikujące w znaczący sposób wygląd i działanie strony Wykop. 
 Ten dodatek posiada [ponad 200 różnych opcji](https://wykopx.pl/x/funkcje) naprawienia, zmieniania włączania i wyłączania różnych funkcji na wykopie wyłącznie za pomocą styli CSS! Każdą z tych funkcji można włączyć i wyłączyć w zależności od swoich preferencji.
-
+   
 ### Wykop XS
 **Wykop XS** to skrypt napisany w języku JavaScript, który dodaje dodatkowe funkcje na Wykopie, których nie da się osiągnąć za pomocą styli CSS. 
 
