@@ -6,9 +6,9 @@ Dodaje do przeglądarki funkcje takie jak
 - liczba nieprzeczytanych powiadomień na ikonce koło paska adresu
 - menu kontekstowe na stronach wykopu z dziesiątkami funkcji
 - okno popup i panel boczny z dodatkowymi funkcjami takimi jak 
-- - **Analizator wpisów i znalezisk** ze statystykami plusujących
-- - **Mirkowołacz** - tworzy gotowe listy do wołania użytkowników
-- - **Mirkolos** (do losowania użytkowników plusujących/komentujących wpisy)   
+  - **Analizator wpisów i znalezisk** ze statystykami plusujących
+  - **Mirkowołacz** - tworzy gotowe listy do wołania użytkowników
+  - **Mirkolos** (do losowania użytkowników plusujących/komentujących wpisy)   
 - i dużo, dużo więcej...   
 
 Przeczytaj więcej o [rozszerzeniu Wykop X](https://wykopx.pl/x/wykopx)   
