@@ -89,8 +89,8 @@ Działanie powyższych funkcji wygląda przykładowo tak:
 
 ***
 
-# Wykop X [2.13.1]
-2023-06-21
+# [2.13.1]
+2023-06-21 Wykop X 
 
 Aktualizacja Wykop X Blank (wersja z wszystkimi funkcjami domyślnie wyłączonymi) do wersji 2.13.1
 
@@ -112,8 +112,8 @@ Zmienione zostało wyświetlanie streszczeń generowanych przez bota [auto tl;dr
 ***
 
 
-# Wykop X [2.12.5]
-2023-06-21
+# [2.12.5]
+2023-06-21 Wykop X 
 
 Naprawienie błędu wyświetlającego statyczny obrazek poniżej animowanego gifa.
 ![image](https://github.com/wykopx/WykopX/assets/123825950/2ae5961f-219f-41f4-9a9a-548a1c2eb256)
@@ -127,8 +127,8 @@ Ich naprawa spowodowała, że część kodu w stylu Wykop X Style jest już niep
 
 ***
 
-# Wykop X [2.12.4]
-2023-06-18  [wpis na mikroblogu](https://wykop.pl/wpis/71736105/wykop-x-naprawienie-proporcji-skurczonych-obrazkow)
+# [2.12.4]
+2023-06-18 Wykop X  [wpis na mikroblogu](https://wykop.pl/wpis/71736105/wykop-x-naprawienie-proporcji-skurczonych-obrazkow)
 
 Domyślnie Wykop zmienia proporcje wysokich obrazków, skurczając je w wysokości i ucinając dolną część, którą trzeba kliknać, aby wyświetlić pełnyobrazek.
 Wykop X ma od teraz dodatkowe opcje pozwalające na przywrócenie poprawnej proporcji wysokości do szerokości oraz usunięcie dolnej części zasłaniającej obrazek oraz kolejną opcję, która po włączeniu będzie wyświetlać pełny obrazek w maksymalnej, oryginalnej szerokości i wysokości ograniczonej jedynie wielkością okna przeglądarki.   
@@ -146,8 +146,8 @@ Przykład działania:
 
 ***
 
-# Wykop XS [2.12.4]
-2023-06-17 [wpis na mikroblogu](https://wykop.pl/wpis/71731387/aktualizacja-dodatku-wykop-xs-wykopwnowymstylu-hej)
+# [2.12.4]
+2023-06-17 Wykop XS [wpis na mikroblogu](https://wykop.pl/wpis/71731387/aktualizacja-dodatku-wykop-xs-wykopwnowymstylu-hej)
    
 Naprawienie Wykop XS po majowych zmianach kodu HTML Wykopu.
 Wykop XS znowu działa.
@@ -867,8 +867,9 @@ https://github.com/wykopx/WykopX/issues/59
 
 ***
 
-# Wykop X - blokowanie reklam   
-Aktualizacja dodatku     
+# Wykop X - blokowanie reklam [1.1.1]  
+   
+Aktualizacja dodatku:   
     
 **Wykop X - blokowanie reklam (AdBlock / uBlock)**   do wersji 1.1.1
 https://userstyles.world/style/8220/x-blokowanie-reklam    
