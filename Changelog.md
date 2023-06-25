@@ -1,8 +1,6 @@
 # Wykop X Style + Wykop XS [2.13.4] 
 2023-06-24 
 
-Notatkowator   
-
 `❎ 𝗡𝗼𝘁𝗮𝘁𝗸𝗼𝘄𝗮𝘁𝗼𝗿 - wyswietlaj notatki przy uzytkownikach`
 Notatkowator znowu działa!
 
