@@ -1176,7 +1176,9 @@ Włącz funkcję `💻📱 Ukryj zwinięte komentarze użytkownika z czarnej lis
 ***
 
 # [2.8.0]
-### Notatkowator
+Wykop XS
+
+Funkcja `Notatkowator`
 Wyświetlanie notatek zapisanych przy użytkownikach
 
 ***
