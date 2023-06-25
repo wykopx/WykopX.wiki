@@ -18,7 +18,7 @@ Jeśli dodaliśmy notatkę do użytkownika, zostanie ona zaktualizowana po okre�
 
 Funkcja `❎ Edytuj nagłówek tagu, aby przejść na inny tag lub wyszukać użytkownik­a`
 - znowu działa!
-- przechodzenie na #tagi, na profil @użytkownika dla sprawniejszej obsługi zostało przekierowane na [Wykop Go!](https://github.com/wykopx/WykopX/wiki/WykopGo!/) np. https://go.wykopx.pl/#heheszki albo https://go.wykopx.pl/@NadiaFrance
+- przechodzenie na #tagi oraz na profil @użytkownika dla sprawniejszej obsługi zostało przekierowane na [Wykop Go!](https://github.com/wykopx/WykopX/wiki/WykopGo!/) np. https://go.wykopx.pl/#heheszki albo https://go.wykopx.pl/@NadiaFrance
 
 
 # Wykop Go!
