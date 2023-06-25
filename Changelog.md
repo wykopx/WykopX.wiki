@@ -1,3 +1,47 @@
+# Wykop X Style + Wykop XS [2.13.4] 
+2023-06-24 
+
+Notatkowator   
+
+`❎ 𝗡𝗼𝘁𝗮𝘁𝗸𝗼𝘄𝗮𝘁𝗼𝗿 - wyswietlaj notatki przy uzytkownikach`
+Notatkowator znowu działa!
+
+- poprawienie wydajności i szybkości działania Notatkowatora
+- Funkcja `❎ 𝗡𝗼𝘁𝗮𝘁𝗸𝗼𝘄𝗮𝘁𝗼𝗿 - aktualizuj jeśli notatka starsza niż [X] h`
+Notatkowator od teraz aktualizuje notatkę przy użytkownikach jeśli widzimy wpis/komentarz tego użytkownika po raz pierwszy od x godzin.
+Jeśli dodaliśmy notatkę do użytkownika, zostanie ona zaktualizowana po określonym czasie.
+- Notatkowator zapisuje teraz przy użytkowniku
+   - notatkę (także pusty ciąg znaków "" jeśli żadnej notatki przy danym użytkowniku nie mamy
+   - godzinę pobrania/zaktualizowania notatki
+
+`❎ Pokazuj 𝗧𝘄𝗼𝗷𝗲 𝗼𝗯𝘀𝗲𝗿𝘄𝗼𝘄𝗮𝗻­𝗲 𝘁𝗮𝗴𝗶 w sidebarze po prawej`
+- znowu działa!
+- tagi przekierowano są teraz przez [Wykop Go!](https://github.com/wykopx/WykopX/wiki/WykopGo!/) np. https://go.wykopx.pl/heheszki
+
+Funkcja `❎ Edytuj nagłówek tagu, aby przejść na inny tag lub wyszukać użytkownik­a`
+- znowu działa!
+- przechodzenie na #tagi, na profil @użytkownika dla sprawniejszej obsługi zostało przekierowane na [Wykop Go!](https://github.com/wykopx/WykopX/wiki/WykopGo!/) np. https://go.wykopx.pl/#heheszki albo https://go.wykopx.pl/@NadiaFrance
+
+
+# www.wykopx.pl | Wykop Go! (go.wykopx.pl)
+2023-06-23
+
+- Aktualizacja algorytmu Wykop Go! o obsługę przekierowań #tagów np. 
+https://go.wykopx.pl/#heheszki
+https://go.wykopx.pl/heheszki
+https://www.wykopx.pl/heheszki
+https://www.wykopx.pl/#heheszki
+
+- Aktualizacja algorytmu Wykop Go! o obsługę przekierowań nazw @użytkowników np.:
+https://go.wykopx.pl/@NadiaFrance
+https://go.wykopx.pl/NadiaFrance
+https://www.wykopx.pl/@NadiaFrance
+https://www.wykopx.pl/NadiaFrance
+
+- dodanie obsługi subdomen oraz domain redirect /x/ np. https://wykopx.pl/x/changelog oraz https://changelog.wykopx.pl 
+- aktualizacja certyfikatu SSL 
+
+
 # Wykop X [2.13.4] 
 2023-06-21 [wpis na mikroblogu](https://wykop.pl/wpis/71784891/wykop-x-2-13-4-czyli-aktualizacja-wykopwnowymstylu)
 
