@@ -22,7 +22,7 @@ Funkcja `❎ Edytuj nagłówek tagu, aby przejść na inny tag lub wyszukać uż
 
 
 # Wykop Go!
-2023-06-23 - www.wykopx.pl | Wykop Go! (go.wykopx.pl) 
+2023-06-23 - www.wykopx.pl  oraz Wykop Go! (https://go.wykopx.pl) 
 
 - Aktualizacja algorytmu Wykop Go! o obsługę przekierowań #tagów np. 
 https://go.wykopx.pl/#heheszki
