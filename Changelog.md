@@ -1,5 +1,5 @@
-# Wykop X Style + Wykop XS [2.13.4] 
-2023-06-24 
+# [2.13.4] 
+2023-06-24  Wykop X Style + Wykop XS 
 
 `❎ 𝗡𝗼𝘁𝗮𝘁𝗸𝗼𝘄𝗮𝘁𝗼𝗿 - wyswietlaj notatki przy uzytkownikach`
 Notatkowator znowu działa!
@@ -21,8 +21,8 @@ Funkcja `❎ Edytuj nagłówek tagu, aby przejść na inny tag lub wyszukać uż
 - przechodzenie na #tagi, na profil @użytkownika dla sprawniejszej obsługi zostało przekierowane na [Wykop Go!](https://github.com/wykopx/WykopX/wiki/WykopGo!/) np. https://go.wykopx.pl/#heheszki albo https://go.wykopx.pl/@NadiaFrance
 
 
-# www.wykopx.pl | Wykop Go! (go.wykopx.pl)
-2023-06-23
+# Wykop Go!
+2023-06-23 - www.wykopx.pl | Wykop Go! (go.wykopx.pl) 
 
 - Aktualizacja algorytmu Wykop Go! o obsługę przekierowań #tagów np. 
 https://go.wykopx.pl/#heheszki
@@ -40,8 +40,8 @@ https://www.wykopx.pl/NadiaFrance
 - aktualizacja certyfikatu SSL 
 
 
-# Wykop X [2.13.4] 
-2023-06-21 [wpis na mikroblogu](https://wykop.pl/wpis/71784891/wykop-x-2-13-4-czyli-aktualizacja-wykopwnowymstylu)
+# [2.13.4] 
+2023-06-21 Wykop X  [wpis na mikroblogu](https://wykop.pl/wpis/71784891/wykop-x-2-13-4-czyli-aktualizacja-wykopwnowymstylu)
 
 **`🔥🚯✔ Popraw błędny tekst 'komentarz użytkownika z czarnej listy'`**
 
