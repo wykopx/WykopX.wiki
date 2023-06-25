@@ -781,8 +781,10 @@ Wariacja funkcji znanej ze starego wykopu - po zaminusowaniu komentarza jest on 
 
 ***
 
-# [2.10.0] Panel konfiguracji Wykop X
-2023-02-27 
+# [2.10.0]
+2023-02-27 Wykop X 
+
+Panel konfiguracji Wykop X
 
 **Nowy wygląd panelu konfiguracyjnego Wykop X w Stylusie**
      
