@@ -1,5 +1,5 @@
 # [2.14.1] 
-2023-06-26  
+2023-06-26  Wykop X Style
 
 Ulepszenie funkcjonowania funkcji:   
 
