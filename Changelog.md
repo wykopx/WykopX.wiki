@@ -10,14 +10,14 @@ Ulepszenie funkcjonowania funkcji:
    - Usunięty komentarz miał blokowany #tag lub blokujesz autora
    - Twój usunięty komentarz zawierał #tag, który czarnolistujesz
 
-Funkcje:
+Nowe funkcje:
 - `⭐🚯 Komentarze zablokowan­ych użytkownik­ów` (możliwość całkowitego ukrycia komentarzy blokowanych użytkowników)
 - `⭐🚯 Komentarze zablokowan­ych użytkownik­ów - kolor` (wyróżnianie kolorem komentarzy użytkowników, których czarnolistujemy)
 
-Funkcja `⭐⛔ Moje usunięte komentarze - kolor` - możliwość podświetlenia własnych komentarzy, które są usunięte na:
-- czerwono
-- pomarańczowo
-- niebiesko
+- `⭐⛔ Moje usunięte komentarze - kolor` - możliwość podświetlenia własnych komentarzy, które są usunięte na:
+   - czerwono
+   - pomarańczowo
+   - niebiesko
 
 
 
