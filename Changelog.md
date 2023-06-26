@@ -1,7 +1,8 @@
 # [2.14.1] 
 2023-06-26  
 
-Ulepszenie funkcjonowania funkcji:
+Ulepszenie funkcjonowania funkcji:   
+
 **`🔥🚯✔ Popraw błędny tekst 'komentarz użytkownika z czarnej listy'`**
 - poprawne wykrywanie użytkowników, których **faktycznie blokujemy**
 - usprawnienie algorytmu rozpoznawania komentarzy uznanych za zablokowane przez Wykop:
