@@ -1,4 +1,27 @@
-# [2.13.4] 
+# [2.14.1] 
+2023-06-26  
+
+Ulepszenie funkcjonowania funkcji:
+**`🔥🚯✔ Popraw błędny tekst 'komentarz użytkownika z czarnej listy'`**
+- poprawne wykrywanie użytkowników, których **faktycznie blokujemy**
+- usprawnienie algorytmu rozpoznawania komentarzy uznanych za zablokowane przez Wykop:
+   - Komentarz zawiera czarnolistowany #tag lub blokujesz autora
+   - Twój komentarz zawiera #tag, który czarnolistujesz
+   - Usunięty komentarz miał blokowany #tag lub blokujesz autora
+   - Twój usunięty komentarz zawierał #tag, który czarnolistujesz
+
+Funkcje:
+- `⭐🚯 Komentarze zablokowan­ych użytkownik­ów` (możliwość całkowitego ukrycia komentarzy blokowanych użytkowników)
+- `⭐🚯 Komentarze zablokowan­ych użytkownik­ów - kolor` (wyróżnianie kolorem komentarzy użytkowników, których czarnolistujemy)
+
+Funkcja `⭐⛔ Moje usunięte komentarze - kolor` - możliwość podświetlenia własnych komentarzy, które są usunięte na:
+- czerwono
+- pomarańczowo
+- niebiesko
+
+
+
+# [2.14.0] 
 2023-06-24  Wykop X Style + Wykop XS 
 
 `❎ 𝗡𝗼𝘁𝗮𝘁𝗸𝗼𝘄𝗮𝘁𝗼𝗿 - wyswietlaj notatki przy uzytkownikach`
