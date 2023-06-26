@@ -21,6 +21,21 @@ Nowe funkcje:
    - niebiesko
 
 
+Przykłady:
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/7361f05f-10d6-417f-84d6-23f893bdb498)
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/8b9deac5-185c-472e-bfc7-ee806bf4e63e)
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/6884148d-3355-47a4-9dfa-3e426a688abe)
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/66ecef21-14b9-4021-b687-8199aa298349)
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/e4179da0-134c-4c89-806d-3b968986f38f)
+
+https://wykop.pl/wpis/71777937/test-hiperprzestrzeni-wykop-prosze-nie-plusowac
+
+***
 
 # [2.14.0] 
 2023-06-24  Wykop X Style + Wykop XS 
