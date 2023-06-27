@@ -1,4 +1,4 @@
-# [2.14.4]
+# [2.15.0]
 2023-06-27 Wykop X Style
 
 Nowa funkcja - menu konkstekstowe po najechaniu na #tag lub domenę znaleziska
