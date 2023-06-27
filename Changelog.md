@@ -16,6 +16,12 @@ Dodatkowo menu kontekstowe posiada:
 ![image](https://github.com/wykopx/WykopX/assets/123825950/352b0cf9-5f0a-4f5f-ae3d-5852cd0eee3a)
 
 
+![image](https://github.com/wykopx/WykopX/assets/123825950/445d40f8-dfb4-4491-ae0d-e2f2e41d5ec2)
+
+
+Możliwość wyłączenia menu kontekstowego.
+
+
 Przykład działania na GIF-ie:
 
 ![menu kontekstowe](https://github.com/wykopx/WykopX/assets/123825950/56ef91b7-d727-498e-ae12-ed42bd6cad6f)
