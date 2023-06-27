@@ -74,10 +74,14 @@ Te same komentarze, po kliknięciu (rozwinięciu).
 # [2.14.3] 
 2023-06-26  Wykop X Style
 
-Optymializacja szybkości działania Wykop X Style.
+Optymializacja szybkości działania Wykop X Style podczas wyróżniania i blokowania użytkowników, ukrywania znalezisk i wpisów z #tagami i z określonych domen.
 
-Możliwość WYŁĄCZENIA ukrywania czarnolistowanych tagów/użytkowników i znalezisk z domen.
+
+Możliwość WYŁĄCZENIA wyróżniania oraz ukrywania czarnolistowanych tagów/użytkowników i znalezisk z domen.
 Chodzi o czarnolistowanie za pomocą list Wykop X, które jest zupełnie innym blokowaniem niż blokowanie #tagów i @użytkowników bezpośrednio w wykopie.
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/55c632ca-7b93-47c6-9ad9-1f5317326230)
+
 
 Więcej informacji o czarnych listach Wykop X tutaj: https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Czarne-listy
    
