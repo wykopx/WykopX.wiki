@@ -1,5 +1,5 @@
 # [2.15.0]
-2023-06-27 Wykop X Style
+2023-06-27 Wykop X Style [wpis na mikroblogu](https://wykop.pl/wpis/71864669/wykop-x-style-w-wersji-2-15)
 
 Nowa funkcja - menu konkstekstowe po najechaniu na #tag lub domenę znaleziska
 - wyświetlenie opcji do zablokowania, obserwowania tagu lub stworzenia nowej kategorii
