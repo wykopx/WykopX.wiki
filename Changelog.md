@@ -1,6 +1,9 @@
 # [2.15.0]
 2023-06-27 Wykop X Style [[wpis na mikroblogu](https://wykop.pl/wpis/71864669/wykop-x-style-w-wersji-2-15)]
 
+![image](https://github.com/wykopx/WykopX/assets/123825950/445d40f8-dfb4-4491-ae0d-e2f2e41d5ec2)
+
+
 Nowa funkcja - menu konkstekstowe po najechaniu na #tag lub domenę znaleziska
 - wyświetlenie opcji do zablokowania, obserwowania tagu lub stworzenia nowej kategorii
 - wyświetlenie opcji do zablokowania danej domeny, otworzenia bezpośrednio strony linkującej w znalezisku (zamiast znaleziska z komentarzami) oraz wyszukanie znalezisk z tej samej domeny internetowej
@@ -16,7 +19,6 @@ Dodatkowo menu kontekstowe posiada:
 ![image](https://github.com/wykopx/WykopX/assets/123825950/352b0cf9-5f0a-4f5f-ae3d-5852cd0eee3a)
 
 
-![image](https://github.com/wykopx/WykopX/assets/123825950/445d40f8-dfb4-4491-ae0d-e2f2e41d5ec2)
 
 
 Możliwość wyłączenia menu kontekstowego.
