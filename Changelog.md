@@ -1,5 +1,5 @@
 # [2.14.4]
-2023-06-27 Wykop X Style
+2023-06-27 Wykop X Style [wpis na mikroblogu](https://wykop.pl/wpis/71860149/wykop-x-v-2-14-4-aktualizacje-wykop-x-style-https-)
 
 Aktualizacja [Wykop X Blank](https://userstyles.world/style/8419/wykop-x-blank) (wersja z wszystkimi funkcjami domyślnie wyłączonymi) do wersji 2.14.4
 https://userstyles.world/style/8419/wykop-x-blank
