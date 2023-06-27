@@ -1,15 +1,90 @@
-# [2.14.1] 
-2023-06-26  Wykop X Style
+# [2.14.4]
+2023-06-27 Wykop X Style
 
-Ulepszenie funkcjonowania funkcji:   
+Poprawki i elepszenia funkcjonowania funkcji  
 
 **`🔥🚯✔ Popraw błędny tekst 'komentarz użytkownika z czarnej listy'`**
 - poprawne wykrywanie użytkowników, których **faktycznie blokujemy**
 - usprawnienie algorytmu rozpoznawania komentarzy uznanych za zablokowane przez Wykop:
-   - Komentarz zawiera czarnolistowany #tag lub blokujesz autora
-   - Twój komentarz zawiera #tag, który czarnolistujesz
+
    - Usunięty komentarz miał blokowany #tag lub blokujesz autora
+
+Wykop domyślnie zwija (minimalizuje) komentarze, które
+- są napisane przez użytkownika, którego czarnolistujesz
+- mają w treści czarnolistowany przez Ciebie #tag
+
+Niestety zwinięte komentarze oznaczone są belką, która w obu przypadkach wyświetla komunikat
+'Komentarz użytkownika z czarnej listy' - także, jeśli ten użytkownik nie jest blokowany, tylko blokowany jest użyty w treści #tag.
+Co więcej, tak samo zwinięte są również Twoje komentarze i wyświetlony komunikat, jeśli Ty sam w swoim komentarzu, użyjesz taki #tag.
+
+Niestety** Wykop w ogóle nie wczytuje treści zwiniętego komentarza** - w źródle strony nie jest on w ogóle dostępny, dlatego nie da się przeanalizować dlaczego Wykop zdecydował się ukryć dany komentarz. Treść wczytywana jest dopiero po kliknięciu w belkę zwiniętego komentarza i dopiero wtedy można określić, czy w treści jest jakiś #tag. Jeśli nie ma - oznacza to, że blokujesz autora komentarza.
+
+Niestety sytuacja jest jeszcze trudniejsza, kiedy komentarz jest długi i pojawia się przycisk "Pokaż więcej".
+Wtedy wykop również nie wczytuje do kodu strony całej treści, dopóki nie klikniemy przycisku "Pokaż więcej". Jeśli więc czarnolistowany tag znajduje się na końcu takiego wpisu, to dopóki przycisk "Pokaż więcej" jest widoczny - nie możemy stwierdzić czy blokada jest przez czarnolistowany tag.
+
+Jeszcze inna sytuacja jest w przypadku komentarza usuniętego.
+Usunięte komentarze w ogóle nie mają treści, ale Wykop nadal blokuje je - nawet jeśli w treści komentarza był czarnolistowany tag, a treści już nie ma (komentarz został usunięty) to Wykop i tak zablokuje ten komentarz i wyświetli tylko belkę z informacją, że jest to komentarz czarnolistowanego użytkownika. Nie da się tutaj sprawdzić, czy w treści był czarnolistowany komentarz, bo tej treści już i tak nie ma.
+
+Wyjątkiem jest sytuacja, w której zwinięty jest Twój komentarz.
+Niezależnie, czy Twój komentarz jest usunięty czy nie - wiadome jest, że może być on zablokowany tylko w jednym przypadku - gdy użyjesz blokowanego przez siebie #tag - Nie można mieć samego siebie na czarnej liście.
+
+Dlatego też Wykop X, aby dać jak najwięcej jak najczytelniejszych informacji, 
+w poszczególnych sytuacjach pokazuje komunikat jak najbardziej zbliżony jaki w danej sytuacji jest możliwe.
+Gdy zablokowany komentarz jest Twój, Wykop X informuje, że:
+   - Twój komentarz zawiera #tag, który czarnolistujesz
    - Twój usunięty komentarz zawierał #tag, który czarnolistujesz
+
+Jeśli jest to komentarz innego użytkownika, pokazuje się:
+   - Komentarz zawiera czarnolistowany #tag lub blokujesz autora
+
+Jeśli rozwiniesz komentarz, ale jest on długi i pojawia się przycisk "Pokaż więcej", nadal wyświetlone będzie:
+   - Komentarz zawiera czarnolistowany #tag lub blokujesz autora
+
+Jeśli da się zidentyfikować, że w komentarzu nie ma żadnego #tagu, wtedy Wykop X wyświetli na czerwono komunikat:
+   - 🚯 Blokujesz tego użytkownika
+a przy nazwie użytkownika pojawi się dodatkowa informacja, np.:
+![image](https://github.com/wykopx/WykopX/assets/123825950/483df019-6297-44d9-b781-88578d0d4d90)
+
+
+Ponieważ komunikaty są precyzyjne, są niestety dosyć długie. 
+Na wąskich ekranach, np. smartfonów, są one skrócone dla większej czytelności.
+
+Przykłady znajdują się na zrzutach ekranu poniżej:
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/24e33949-de63-4201-9b31-2176d9b5ebca)
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/c16c852c-1757-4070-8fe6-d517f8c7fc9f)
+
+
+
+Te same komentarze, po kliknięciu (rozwinięciu).
+![image](https://github.com/wykopx/WykopX/assets/123825950/7a0e10eb-1489-4386-8c68-501119c9d2d3)
+
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/094d5cc8-cd81-4122-b625-43f8833efa41)
+
+
+
+
+
+
+   
+***
+   
+
+
+
+
+
+   
+
+***
+   
+
+# [2.14.1] 
+2023-06-26  Wykop X Style
+
+
 
 Nowe funkcje:
 - `⭐🚯 Komentarze zablokowan­ych użytkownik­ów` (możliwość całkowitego ukrycia komentarzy blokowanych użytkowników)
