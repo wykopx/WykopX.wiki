@@ -71,12 +71,25 @@ Te same komentarze, po kliknięciu (rozwinięciu).
    
 ***
    
+# [2.14.3] 
+2023-06-26  Wykop X Style
 
+Optymializacja szybkości działania Wykop X Style.
 
+Możliwość WYŁĄCZENIA ukrywania czarnolistowanych tagów/użytkowników i znalezisk z domen.
+Chodzi o czarnolistowanie za pomocą list Wykop X, które jest zupełnie innym blokowaniem niż blokowanie #tagów i @użytkowników bezpośrednio w wykopie.
 
-
-
+Więcej informacji o czarnych listach Wykop X tutaj: https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Czarne-listy
    
+
+Jeśli WYŁĄCZYMY te opcje, Wykop X nie będzie brał pod uwagę wpisów znajdujących się tutaj:
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/50b38448-6cc0-47aa-a444-f760c57abeb5)
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/9c2ef073-acfd-42f3-9c42-e48b50979a16)
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/a8808682-485b-466a-82a3-28b9d5b0368f)
+
 
 ***
    
