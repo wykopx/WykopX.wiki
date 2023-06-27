@@ -1,6 +1,11 @@
 # [2.14.4]
 2023-06-27 Wykop X Style
 
+Aktualizacja [Wykop X Blank](https://userstyles.world/style/8419/wykop-x-blank) (wersja z wszystkimi funkcjami domyślnie wyłączonymi) do wersji 2.14.4
+https://userstyles.world/style/8419/wykop-x-blank
+
+***
+
 Poprawki i elepszenia funkcjonowania funkcji  
 
 **`🔥🚯✔ Popraw błędny tekst 'komentarz użytkownika z czarnej listy'`**
