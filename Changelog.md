@@ -6,12 +6,11 @@ Poprawki i elepszenia funkcjonowania funkcji
 **`🔥🚯✔ Popraw błędny tekst 'komentarz użytkownika z czarnej listy'`**
 - poprawne wykrywanie użytkowników, których **faktycznie blokujemy**
 - usprawnienie algorytmu rozpoznawania komentarzy uznanych za zablokowane przez Wykop:
-
-   - Usunięty komentarz miał blokowany #tag lub blokujesz autora
-
-Wykop domyślnie zwija (minimalizuje) komentarze, które
-- są napisane przez użytkownika, którego czarnolistujesz
-- mają w treści czarnolistowany przez Ciebie #tag
+ 
+   
+Wykop domyślnie zwija (minimalizuje) komentarze, które   
+- są napisane przez użytkownika, którego czarnolistujesz   
+- mają w treści czarnolistowany przez Ciebie #tag   
 
 Niestety zwinięte komentarze oznaczone są belką, która w obu przypadkach wyświetla komunikat
 'Komentarz użytkownika z czarnej listy' - także, jeśli ten użytkownik nie jest blokowany, tylko blokowany jest użyty w treści #tag.
@@ -31,21 +30,25 @@ Niezależnie, czy Twój komentarz jest usunięty czy nie - wiadome jest, że mo�
 Dlatego też Wykop X, aby dać jak najwięcej jak najczytelniejszych informacji, 
 w poszczególnych sytuacjach pokazuje komunikat jak najbardziej zbliżony jaki w danej sytuacji jest możliwe.
 Gdy zablokowany komentarz jest Twój, Wykop X informuje, że:
-   - Twój komentarz zawiera #tag, który czarnolistujesz
-   - Twój usunięty komentarz zawierał #tag, który czarnolistujesz
+   - **Twój komentarz zawiera #tag, który czarnolistujesz**
+   - **Twój usunięty komentarz zawierał #tag, który czarnolistujesz**
 
-Jeśli jest to komentarz innego użytkownika, pokazuje się:
-   - Komentarz zawiera czarnolistowany #tag lub blokujesz autora
+Jeśli nie da się od razu zidentyfikować przyczyny blokady komentarza, Wykop X poprawia domyślną (mylącą) informację na:
+   - **Komentarz zawiera czarnolistowany #tag lub blokujesz autora**
+
+Jeśli jest to komentarz, który został usunięty, pokazuje się:
+   - **Usunięty komentarz miał blokowany #tag lub blokujesz autora*
 
 Jeśli rozwiniesz komentarz, ale jest on długi i pojawia się przycisk "Pokaż więcej", nadal wyświetlone będzie:
-   - Komentarz zawiera czarnolistowany #tag lub blokujesz autora
+   - **Komentarz zawiera czarnolistowany #tag lub blokujesz autora**
 
 Jeśli da się zidentyfikować, że w komentarzu nie ma żadnego #tagu, wtedy Wykop X wyświetli na czerwono komunikat:
-   - 🚯 Blokujesz tego użytkownika
-a przy nazwie użytkownika pojawi się dodatkowa informacja, np.:
-![image](https://github.com/wykopx/WykopX/assets/123825950/483df019-6297-44d9-b781-88578d0d4d90)
+   - _🚯 Blokujesz tego użytkownika_
+a przy nazwie użytkownika pojawi się dodatkowa informacja, np.:   
 
-
+![image](https://github.com/wykopx/WykopX/assets/123825950/483df019-6297-44d9-b781-88578d0d4d90)   
+   
+   
 Ponieważ komunikaty są precyzyjne, są niestety dosyć długie. 
 Na wąskich ekranach, np. smartfonów, są one skrócone dla większej czytelności.
 
@@ -71,13 +74,18 @@ Te same komentarze, po kliknięciu (rozwinięciu).
    
 ***
    
-# [2.14.3] 
-2023-06-26  Wykop X Style
-
-Optymializacja szybkości działania Wykop X Style podczas wyróżniania i blokowania użytkowników, ukrywania znalezisk i wpisów z #tagami i z określonych domen.
-
-
-Możliwość WYŁĄCZENIA wyróżniania oraz ukrywania czarnolistowanych tagów/użytkowników i znalezisk z domen.
+# [2.14.3]   
+2023-06-26  Wykop X Style  
+   
+Optymializacja i znacząca poprawa szybkości działania Wykop X Style  
+- optymalizacja blokowania użytkowników, ukrywania znalezisk i wpisów z #tagami i z określonych domen.   
+   
+   
+Możliwość WYŁĄCZENIA:  
+- wyróżniania wpisów i znalezisk wybranych użytkowników   
+- ukrywania czarnolistowanych tagów/użytkowników i znalezisk z domen.   
+   
+Uwaga! 
 Chodzi o czarnolistowanie za pomocą list Wykop X, które jest zupełnie innym blokowaniem niż blokowanie #tagów i @użytkowników bezpośrednio w wykopie.
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/55c632ca-7b93-47c6-9ad9-1f5317326230)
