@@ -1,3 +1,27 @@
+# [2.17.3] 
+Bug wykopu: Jeśli użytkownik usunie wpis, który był przypięty na głównej, Wykop nadal go wyświetla
+
+Fixed issues:   
+https://github.com/wykopx/WykopX/issues/135   
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/68e740a5-14b5-4ef8-ad02-a2e2785a3bfd)
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/81b6274c-664a-4ba8-a98c-1a3abd89b16d)
+
+
+***
+
+# [2.17.0]
+Chowanie edytora 
+
+***
+
+# [2.16.0]
+Ukrywanie wpisów i znalezisk zielonek
+
+
+***
+
 # [2.15.0]
 2023-06-27 Wykop X Style [[wpis na mikroblogu](https://wykop.pl/wpis/71864669/wykop-x-style-w-wersji-2-15)]
 
