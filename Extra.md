@@ -25,6 +25,7 @@ Możliwość losowania tylko wśród osób, które np. plusują kilka wpisów al
 
 Możliwość losowania wśród osób, które np. plusują dany wpis, ale nie plusują innych podanych wpisów (logiczna różnica NOT)
 
+Przy losowaniu większej liczby użytkowników, użytkownicy już wylosowani nie są brani pod uwagę podczas dalszego losowania.
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/3af43ccb-c399-48c0-a493-0b0f6858ea1d)
 
