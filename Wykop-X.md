@@ -45,8 +45,32 @@ Ustaw odpowiednią operację logiczną na zbiorze i wszyscy, którzy nie wykonal
 ![image](https://github.com/wykopx/WykopX/assets/123825950/0365d6ca-77d4-4ac7-86ab-4aa65eb0769b)
 
 
+Funkcje Wykop X Mirkolos:
 
+Losowanie jednego lub dowolnej liczby użytkowników spośród:
+- plusujących wpis
+- komentujących wpis
+- plusujących komentarze pod wpisem
+- wykopujących / zakopujących znalezisko
+- komentujących znalezisko
+   
+Możliwość **wykluczenia** z losowania: 
+- zielonek / bordo etc.
+- różowych / niebieskich pasków
+- blokowanych użytkowników
+- siebie
+   
+Można dodać więcej niż jeden wpis/znalezisko i losować wśród użytkowników, którzy mieli w nich interakcje.
+   
+Domyślnie ustawiona jest logiczna suma (OR) - lista losowania wszystkich osób, które plusują minimum jeden wpis lub wykopały minimum jedno podane znalezisko.
 
+Możliwość losowania tylko wśród osób, które np. plusują kilka wpisów albo jednoczeście plusują wybrany wpis i wykopują podane znalezisko (logiczny iloczyn AND)
+
+Możliwość losowania wśród osób, które np. plusują dany wpis, ale nie plusują innych podanych wpisów (logiczna różnica NOT)
+
+Przy losowaniu większej liczby użytkowników, użytkownicy już wylosowani nie są brani pod uwagę podczas dalszego losowania.
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/3af43ccb-c399-48c0-a493-0b0f6858ea1d)
 
 
 
