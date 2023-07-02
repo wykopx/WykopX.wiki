@@ -6,10 +6,11 @@ https://github.com/wykopx/WykopX/issues/135
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/68e740a5-14b5-4ef8-ad02-a2e2785a3bfd)
 
-Po włączeniu nowej funkcji naprawiającej ten błąd:
+Po włączeniu nowej funkcji Wykop X naprawiającej ten błąd:
 
-`⭐⛔✔ Popraw błąd: Wykop wyświetla na głównej usunięte wpisy z mikrobloga [issue #135`
-Wpisy na głównej, które zostały usunięte nie będą wyświetlane.
+`⭐⛔✔ Popraw błąd: Wykop wyświetla na głównej usunięte wpisy z mikrobloga [issue #135]`
+   
+...wpisy na głównej, które zostały usunięte nie będą wyświetlane.
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/81b6274c-664a-4ba8-a98c-1a3abd89b16d)
 
