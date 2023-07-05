@@ -2,6 +2,9 @@ Wykop X - Rozszerzenie do przeglądarek Chrome, Opera, Edge
 
 # Notifier
 
+![image](https://github.com/wykopx/WykopX/assets/123825950/afe30346-a1fa-4c20-99a8-319bb765be3d)
+
+
 
 # Analizator wpisów i znalezisk
 Na mikroblogu generuje statystyki osób, które plusowały lub komentowały dowolny wpis.
