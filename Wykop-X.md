@@ -1,5 +1,8 @@
 Wykop X - Rozszerzenie do przeglądarek Chrome, Opera, Edge
 
+# Wykop X Notifier
+
+
 # Analizator wpisów i znalezisk
 Na mikroblogu generuje statystyki osób, które plusowały lub komentowały dowolny wpis.
 Na stronie głównej i w wykopalisku generuje statystyki osób, które wykopywały, zakopywały lub komentowały znalezisko.
