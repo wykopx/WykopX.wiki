@@ -2,12 +2,14 @@ Wykop X - Rozszerzenie do przeglądarek Chrome, Opera, Edge
 
 # Notifier
 
-![image](https://github.com/wykopx/WykopX/assets/123825950/c2134339-3d0f-4ed5-896f-7fa64086facd)
-   
-***
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/701e6f12-4d28-47cc-b3fd-f22d0c2aa10d)
       
+***
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/c2134339-3d0f-4ed5-896f-7fa64086facd)
+   
+
 *** 
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/afe30346-a1fa-4c20-99a8-319bb765be3d)
