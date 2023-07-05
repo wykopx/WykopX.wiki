@@ -9,7 +9,7 @@ Link na wykopie wyglądać może np. w ten sposób:
 `wykop.pl/link/7148581/telefon-posla-za-8-tysiecy-z-publicznych-srodkow-nie-chcialem-naciagac/komentarz/117487771/jeden-lepszy-telefon-na-kilka-lat-zamiast-slabszego-urzadzenia-wymienianego-co-roku-to-z-perspektywy-czasu-jest-bardziej-ekonomiczny-wydatek-to-rownow#117492013`
    
 Za pomocą skracacza linków Wykop Go! ten sam link skrócisz do:   
-**go.wykopx.pl/!jyAC.Dq9vH.DqBKQ**   
+**`go.wykopx.pl/!jyAC.Dq9vH.DqBKQ`**  
 
 Przenosi on bezpośrednio do linkowanego komentarza pod znaleziskiem.
 
