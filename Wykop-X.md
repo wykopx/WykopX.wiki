@@ -1,6 +1,6 @@
 Wykop X - Rozszerzenie do przeglądarek Chrome, Opera, Edge
 
-# Wykop X Notifier
+# Notifier
 
 
 # Analizator wpisów i znalezisk
