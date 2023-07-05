@@ -1,12 +1,29 @@
 
-
-
-
-
-
 # Skracacz linków Wykop Go!
 
-Skracanie długich linków do wpisów i znalezisk.
+### Skracanie długich linków do wpisów i znalezisk.
+
+Chcesz wysłać komuś link do komentarza w znalezisku? 
+Link na wykopie wyglądać może np. w ten sposób:
+https://wykop.pl/link/7148581/telefon-posla-za-8-tysiecy-z-publicznych-srodkow-nie-chcialem-naciagac/komentarz/117487771/jeden-lepszy-telefon-na-kilka-lat-zamiast-slabszego-urzadzenia-wymienianego-co-roku-to-z-perspektywy-czasu-jest-bardziej-ekonomiczny-wydatek-to-rownow#117492013
+
+Za pomocą skracacza linków Wykop Go! ten sam link skrócisz do:
+https://go.wykopx.pl/!jyAC.Dq9vH.DqBKQ
+
+Przenosi on bezpośrednio do linkowanego komentarza pod znaleziskiem.
+
+
+Wykop Go! to także najszybszy sposób, żeby przejśc na dowolny tag na mikroblogu lub profil dowolnego użytkownika.
+Wpisz adres go.wykopx.pl/ i dodaj 
+- małpę @ i nazwę użytkownika np.: **go.wykopx.pl/@NadiaFrance** 
+- tag (możesz poprzedzić go znakiem hash # ale nie jest to konieczne: 
+Oba adresy: **go.wykopx.pl/heheszki** oraz **go.wykopx.pl/#heheszki**  przenoszą na mikrobloga na stronę wykop.pl/tag/heheszki
+
+Zamiast wpisywać "go.wykopx.pl" możesz także użyć po prostu adresu "wykopx.pl", tak więc adresy poniżej również przekierują Cię na odpowiednie strony wykopu:
+**wykopx.pl/heheszki** albo **wykopx.pl/#heheszki**
+**wykopx.pl/@NadiaFrance**
+
+
 
 Przykłady skróconych linków Wykop Go!:
 
@@ -30,6 +47,7 @@ https://go.wykopx.pl/!jyAC.Dq9vH
 
 Podkomentarz w znalezisku
 https://go.wykopx.pl/!jyAC.Dq9vH.DqBKQ
+
 
 # Kody GXC
 
