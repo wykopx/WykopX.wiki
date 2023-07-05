@@ -32,7 +32,7 @@ Komentarz w znalezisku:
 https://go.wykopx.pl/!jyAC.Dq9vH
 
 Podkomentarz w znalezisku
-https://go.wykopx.pl/!jyAC.Dq9vH
+https://go.wykopx.pl/!jyAC.Dq9vH.DqBKQ
 
 # Kody GXC
 
