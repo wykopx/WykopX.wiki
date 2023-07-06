@@ -1,4 +1,4 @@
-# [2.17.3]
+# [2.18.0]
 2023-07-06 
 
 Funkcja "`Ukryj przycisk "Dodaj do Kategorii" na stronach #tagów`"
