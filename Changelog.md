@@ -1,7 +1,7 @@
 # [2.17.3]
 2023-07-06 
 
-Funkcja `Ukryj przycisk "Dodaj do Kategorii" na stronach #tagów`
+Funkcja "`Ukryj przycisk "Dodaj do Kategorii" na stronach #tagów`"
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/b917aa6a-4f8b-4794-b697-840bbc21c070)
 
