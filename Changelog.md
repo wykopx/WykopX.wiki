@@ -1,3 +1,15 @@
+# [2.17.3]
+2023-07-06 
+
+Funkcja `Ukryj przycisk "Dodaj do Kategorii" na stronach #tagów`
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/b917aa6a-4f8b-4794-b697-840bbc21c070)
+
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/b8f13c90-71b9-44a3-9fcd-205c338da608)
+
+***
+
 # [2.17.3] 
 Bug wykopu: Jeśli użytkownik usunie wpis, który był przypięty przed moderację wykopu na główną, Wykop nadal go wyświetla na głównej wraz z informacją, że ten wpis został usunięty. Nie można go zaplusować, ani go otworzyć, ale wyświetla się nadal xD
 
