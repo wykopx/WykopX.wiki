@@ -31,7 +31,7 @@ _Wykorzystajmy to i zainstalujmy dwa rozszerzenia: **Tampermonkey** oraz **Stylu
 
 ### Zainstaluj **Wykop X** oraz **Wykop XS**
 
-9. W przeglądarce Kiwi Browser otwórz stronę: [wykopx.pl/3](http://wykopx.pl/3)
+9. W przeglądarce Kiwi Browser otwórz stronę: [styl.wykopx.pl](http://style.wykopx.pl)
 > Zostaniesz przeniesiony na GreasyFork ze stroną skryptu **Wykop XS**  
   
 10. Kliknij na zielony przycisk `Install this script`  
@@ -39,7 +39,7 @@ Otworzy się okienko rozszerzenia Tampermonkey, które chce dodać skrypt Wykop 
   
 11. Kliknij na `Zainstaluj`  
 
-12. W przeglądarce Kiwi Browser otwórz stronę: [wykopx.pl/4](http://wykopx.pl/4) 
+12. W przeglądarce Kiwi Browser otwórz stronę: [script.wykopx.pl](http://script.wykopx.pl) 
 > Zostaniesz przeniesiony na UserStyles ze stroną styli **Wykop X**  
 
 13. Kliknij na niebieski przycisk `Install`  
