@@ -7,9 +7,8 @@ Skonfigurujemy stronę Wykopu tak, że będzie działać jak zwyczajna aplikacja
 
 ### Zainstaluj przeglądarkę Kiwi Browser
 1. Wejdź do sklepu Google Play i wyszukaj przeglądarkę `Kiwi Browser`
-> Link do Kiwi Browser w przeglądarce Play: [wykopx.pl/kiwi](http://wykopx.pl/kiwi)
+> Link do Kiwi Browser w przeglądarce Play: https://play.google.com/store/apps/details?id=com.kiwibrowser.browser
 
-https://play.google.com/store/apps/details?id=com.kiwibrowser.browser
 
 
 2. Wybierz `Zainstaluj`, a następnie `Otwórz`.
@@ -18,20 +17,20 @@ https://play.google.com/store/apps/details?id=com.kiwibrowser.browser
 _Zainstalowaliśmy Kiwi Browser, ponieważ jest to jedyna przeglądarka, która bez problemu obsługuje rozszerzenia znane w przeglądarkach na komputerze._  
 _Wykorzystajmy to i zainstalujmy dwa rozszerzenia: **Tampermonkey** oraz **Stylus**_
 
-3. W przeglądarce Kiwi Browser otwórz stronę: [wykopx.pl/1](http://wykopx.pl/1)
+3. W przeglądarce Kiwi Browser otwórz stronę: https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo
 > Zostaniesz przeniesiony do Chrome Web Store ze stroną rozszerzenia Tampermonkey
 
-https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo
+
 
 
 4. Kliknij na stronie przycisk `Dodaj do Chrome`
 
 5. W oknie, które się pojawi kliknij `OK`
 
-6. W przeglądarce Kiwi Browser otwórz stronę: [wykopx.pl/2](http://wykopx.pl/2)
+6. W przeglądarce Kiwi Browser otwórz stronę: https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne
 > Zostaniesz przeniesiony do Chrome Web Store ze stroną rozszerzenia Stylus
 
-https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne
+
 
 
 7. Kliknij na stronie przycisk `Dodaj do Chrome`
@@ -40,20 +39,20 @@ https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmn
 
 ### Zainstaluj **Wykop X** oraz **Wykop XS**
 
-9. W przeglądarce Kiwi Browser otwórz stronę: [styl.wykopx.pl](http://style.wykopx.pl)
+9. W przeglądarce Kiwi Browser otwórz stronę: https://greasyfork.org/en/scripts/458860-wykop-x
 > Zostaniesz przeniesiony na GreasyFork ze stroną skryptu **Wykop XS**  
   
-https://greasyfork.org/en/scripts/458860-wykop-x
+
 
 10. Kliknij na zielony przycisk `Install this script`  
 Otworzy się okienko rozszerzenia Tampermonkey, które chce dodać skrypt Wykop XS  
   
 11. Kliknij na `Zainstaluj`  
 
-12. W przeglądarce Kiwi Browser otwórz stronę: [script.wykopx.pl](http://script.wykopx.pl) 
+12. W przeglądarce Kiwi Browser otwórz stronę: https://userstyles.world/style/8174/wykop-x
 > Zostaniesz przeniesiony na UserStyles ze stroną styli **Wykop X**  
 
-https://userstyles.world/style/8174/wykop-x
+
 
 13. Kliknij na niebieski przycisk `Install`  
 > Pojawi się okienko rozszerzenia Stylus, które chce dodać style Wykop X  
