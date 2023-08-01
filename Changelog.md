@@ -35,7 +35,8 @@ Chowanie edytora
 ***
 
 # [2.16.0]
-Ukrywanie wpisów i znalezisk zielonek
+**Ukrywanie wpisów i znalezisk zielonek**
+2023-07-02 Wykop X Style [[wpis na mikroblogu](https://wykop.pl/wpis/71918965/ukrywanie-wpisow-zielonek)]
 
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/c642788e-0dff-4709-b429-d6725affc661)
