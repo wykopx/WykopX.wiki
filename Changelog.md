@@ -38,6 +38,21 @@ Chowanie edytora
 Ukrywanie wpisów i znalezisk zielonek
 
 
+![image](https://github.com/wykopx/WykopX/assets/123825950/c642788e-0dff-4709-b429-d6725affc661)
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/244f8ef7-cf39-4384-b243-a65a4f8e3bee)
+
+
+Dodatkowo można wyróżniać kolorem wpisów oraz znalezisk użytkowników bordo lub pomarańczowych.
+![image](https://github.com/wykopx/WykopX/assets/123825950/3c89e283-7d54-4cf9-bf7f-0d16569c5f5e)
+![image](https://github.com/wykopx/WykopX/assets/123825950/12a9694a-508b-4c69-8002-c057daac2040)
+
+
+Przykładowo strona główna z wyróżnianiem znalezisk użytkowników bordo:
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/090d9117-e118-493a-9a44-389f29ebd0fa)
+
+
 ***
 
 # [2.15.0]
