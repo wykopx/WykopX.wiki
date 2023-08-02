@@ -481,6 +481,9 @@ Z dodatkiem Wykop X możesz korzystać z Wykopu bez akceptowania zgód na jakiek
 Naprawienie błędu związanego z panelami powiadomień, które mają ustawioną różną szerokość (wyświetlało się białe tło)
 ![image](https://user-images.githubusercontent.com/123825950/230350815-48de3c0a-6236-40ed-b91e-f6add0b18d70.png)
 
+![image](https://github.com/wykopx/WykopX/assets/123825950/2fad02b9-d0bb-4361-a969-f814fdf3f8c6.png)
+
+
 ***
 
 ***
