@@ -1,3 +1,29 @@
+# [2.20.0] PhotoViewer
+[PREMIERA WKRÓTCE]
+
+Tryb "Photo Viewer" pozwala na przeglądanie wyłącznie zdjęć/obrazków dodanych we wpisach na danym tagu.
+Jest to funkcja przywracająca przeglądanie "mediów" w starym wykopie, której niestety nie zaimplementowano w nowym wykopie 2023.
+
+- `Wykop X Photo Viewer`   
+![image](https://github.com/wykopx/WykopX/assets/123825950/b969ea90-f1be-4bc9-add4-252d3bbde7d6)   
+    
+- `Wykop X Photo Viewer - Tryb ultra kompaktowy (same zdjęcia)`   
+- wyświetlane jest samo zdjęcie bez informacji o autorze, dacie i liczbie plusów      
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/a5a6a8b1-4fe9-4590-93c4-aa5b1364bbf6)   
+   
+   
+- Możliwość zmiany liczny wyświetlanych grafik w jednym wierszu (liczba kolumn) **od 1 do 7**
+
+Przykładowo 3 grafiki:
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/0f9034bc-c436-4c2e-ac78-66eadf71de26)
+
+Przykładowo 6 grafik:
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/6cf6f6e5-e8cc-4d24-b67a-f8dc5207886a)
+
+
 # [2.18.0]
 2023-07-06 
 
