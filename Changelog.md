@@ -34,8 +34,6 @@ Przykładowo 6 grafik:
 
 Możliwość ustawienia tła na górnej belce nawigacyjnej na jedną z 20 przygotowanych grafik, przykładowo:
 
-![image](https://github.com/wykopx/WykopX/assets/123825950/96a96314-792b-4bf8-96b6-4c42b5fe4d47)
-
 ![image](https://github.com/wykopx/WykopX/assets/123825950/b36ce18b-9816-452d-8e8b-21121404676e)
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/d115a5cf-8fd5-4351-8f97-be81e993485f)
