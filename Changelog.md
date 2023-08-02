@@ -1,7 +1,8 @@
 # [2.20.0] PhotoViewer
 [PREMIERA WKRÓTCE]
 
-Tryb "Photo Viewer" pozwala na przeglądanie wyłącznie zdjęć/obrazków dodanych we wpisach na danym tagu.
+Funkcja "**Photo Viewer**" pozwala na przeglądanie **wyłącznie zdjęć/obrazków** dodanych we wpisach na danym tagu.
+
 Jest to funkcja przywracająca przeglądanie "mediów" w starym wykopie, której niestety nie zaimplementowano w nowym wykopie 2023.
 
 - `Wykop X Photo Viewer`   
