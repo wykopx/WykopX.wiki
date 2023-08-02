@@ -24,6 +24,35 @@ Przykładowo 6 grafik:
 ![image](https://github.com/wykopx/WykopX/assets/123825950/6cf6f6e5-e8cc-4d24-b67a-f8dc5207886a)
 
 
+
+# [2.19.0] 
+🔥 Tapeta w górnej belce nawigacyjn­ej
+
+Możliwość ustawienia tła na górnej belce nawigacyjnej na jedną z 20 przygotowanych grafik, przykładowo:
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/96a96314-792b-4bf8-96b6-4c42b5fe4d47)
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/b36ce18b-9816-452d-8e8b-21121404676e)
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/d115a5cf-8fd5-4351-8f97-be81e993485f)
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/a3392799-2da3-4b97-9d91-ce979538390c)
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/daebcb74-8b66-437e-938b-b766cb5a3ec5)
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/fa2c30b9-9e7f-4d9a-adb7-750dfd7bd82f)
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/88517bd7-f2ac-4d7f-8b67-7d93cab6fcc4)
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/aa84d937-ae4a-4eea-9774-f0dd4fa2f1fb)
+
+
+
+
+
+
+
+
 # [2.18.0]
 2023-07-06 
 
