@@ -28,6 +28,8 @@ Przykładowo 6 grafik:
 
 
 # [2.19.0] 
+[PREMIERA WKRÓTCE]
+
 **🔥 Tapeta w górnej belce nawigacyjn­ej**
 
 Możliwość ustawienia tła na górnej belce nawigacyjnej na jedną z 20 przygotowanych grafik, przykładowo:
