@@ -24,9 +24,11 @@ Przykładowo 6 grafik:
 ![image](https://github.com/wykopx/WykopX/assets/123825950/6cf6f6e5-e8cc-4d24-b67a-f8dc5207886a)
 
 
+***
+
 
 # [2.19.0] 
-🔥 Tapeta w górnej belce nawigacyjn­ej
+**🔥 Tapeta w górnej belce nawigacyjn­ej**
 
 Możliwość ustawienia tła na górnej belce nawigacyjnej na jedną z 20 przygotowanych grafik, przykładowo:
 
