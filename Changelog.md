@@ -1735,8 +1735,10 @@ w których występuje przycisk `POKAŻ CAŁOŚĆ`
 
 Funkcja `❎📱💻Automatycz­nie rozwiń komentarze (przycisk "POKAŻ KOMENTARZE") pod znaleziskami i na mikroblogu`
 
-Jeśli ta opcja jest włączona Wykop X będzie automatycznie rozwijał wszystkie komentarze w znalezisku oraz pod wpisami wyświetlanymi na mikroblogu i na stronach kategorii. Przycisk "POKAŻ KOMENTARZE" pojawia się, gdy dodano więcej niż dwa komentarze.
-
+Jeśli ta opcja jest włączona Wykop X będzie automatycznie rozwijał wszystkie komentarze w znalezisku oraz pod wpisami wyświetlanymi na mikroblogu i na stronach kategorii. 
+   
+Przycisk `POKAŻ KOMENTARZE` pojawia się, gdy dodano więcej niż dwa komentarze.
+   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/b64718c3-b194-4776-a37d-7670b2baacbb)
 
   
