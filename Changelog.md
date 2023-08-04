@@ -1729,9 +1729,11 @@ Funkcja `❎📱💻Automatycz­nie "pokaż całość" długich treści`
 Jeśli ta opcja jest włączona Wykop X będzie automatycznie rozwijał wszystkie długie komentarze,   
 w których występuje przycisk `POKAŻ CAŁOŚĆ`  
 
+Funkcja `❎📱💻Automatycz­nie rozwiń komentarze (przycisk "POKAŻ KOMENTARZE") pod znaleziskami i na mikroblogu`
 
-![image](https://user-images.githubusercontent.com/123825950/217640236-03e6c357-b0b1-47e1-b7e7-83393383b974.png)  
+Jeśli ta opcja jest włączona Wykop X będzie automatycznie rozwijał wszystkie komentarze w znalezisku oraz pod wpisami wyświetlanymi na mikroblogu i na stronach kategorii. Przycisk "POKAŻ KOMENTARZE" pojawia się, gdy dodano więcej niż dwa komentarze.
 
+![image](https://github.com/wykopx/WykopX/assets/123825950/b64718c3-b194-4776-a37d-7670b2baacbb)
 
   
 ***
