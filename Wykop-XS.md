@@ -7,7 +7,7 @@ Umożliwia włączenie dodatkowych kilkunastu funkcji, który nie da się dodać
 
 ## Najciekawsze funkcje:
 - **Mirkoukrywacz** - przycisk do ukrywania wpisów/komentarzy/znalezisk
-- **Notatkowator** - pokazywanie przy użytkowniku (we wpisie lub komentarzu) notatki, którą zapisaliśmy [[Więcej o funkcji Notatkowator](https://github.com/wykopx/WykopX/wiki/Extra#notatkowator)]
+- **Notatkowator** - pokazywanie we wpisie lub komentarzu notatki, którą zapisaliśmy o użytkowniku [[Więcej o funkcji Notatkowator](https://github.com/wykopx/WykopX/wiki/Extra#notatkowator)]
 - **Infinite Scroll** - usuwa paginację przy wpisach z dużą liczbą komentarzy - wszystkie komentarze są na jednej stronie
 - **Kategorie z Mirko** - do każdej kategorii w bocznym menu dodaje przycisk "M" przenoszący od razu do Mikrobloga danej kategorii zamiast do Wykopaliska
 - **Pokaż całość** - automatycznie klika na wszystkie przyciski we wpisach i komentarzach rozwijając ukrytą treść
