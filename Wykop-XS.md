@@ -96,6 +96,13 @@ Pojawi się od razu to samo okno co w punkcie 3.
   
 Gotowe :)   
   
+Domyślnie Wykop X Style włącza wszystkie funkcje Wykop XS. 
+Możesz je konfigurować za pomocą ustawień w Wykop X Style.
+
+Wszystkie funkcje Wykop XS, które możesz włączyć, wyłączyć lub dostosować oznaczone są ikonką: ❎
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/5a7307be-5993-4387-a627-298b5c1366c0)
+
 
   
 ***  
