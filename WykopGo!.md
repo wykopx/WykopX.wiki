@@ -36,6 +36,12 @@ https://go.wykopx.pl/@NadiaFrance
 Tag:
 https://go.wykopx.pl/#heheszki
 
+Wyszukiwanie wpisów użytkownika na konkretnym tagu lub kilku tagach:
+https://go.wykopx.pl/@NadiaFrance/#francja
+https://go.wykopx.pl/@NadiaFrance/#francja,paryz
+
+
+
 Wpis:
 https://go.wykopx.pl/.8rSMq
 
