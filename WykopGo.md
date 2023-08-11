@@ -30,34 +30,34 @@ Zamiast wpisywać "go.wykopx.pl" możesz także użyć po prostu adresu "wykopx.
 
 Przykłady skróconych linków Wykop Go!:
 
-**Użytkownik:** (profil)
-https://go.wykopx.pl/@NadiaFrance
-
-**Tag:**
-https://go.wykopx.pl/#heheszki
-
-**Wyszukiwanie wpisów użytkownika na konkretnym tagu** lub kilku tagach:   
-https://go.wykopx.pl/@NadiaFrance/#francja   
-https://go.wykopx.pl/@NadiaFrance/#francja,paryz   
-
-
-
-Wpis:
-https://go.wykopx.pl/.8rSMq
-
-Komentarz pod wpisem:
-https://go.wykopx.pl/.8rR9Q.Umiee
-
-Znalezisko:
-https://go.wykopx.pl/!jyAC
-
-Komentarz w znalezisku:
-https://go.wykopx.pl/!jyAC.Dq9vH
-
-Podkomentarz w znalezisku
-https://go.wykopx.pl/!jyAC.Dq9vH.DqBKQ
-
-
+**Użytkownik:** (profil)   
+https://go.wykopx.pl/@NadiaFrance   
+   
+**Tag:**   
+https://go.wykopx.pl/#heheszki   
+   
+**Wyszukiwanie wpisów użytkownika na konkretnym tagu** lub kilku tagach:      
+https://go.wykopx.pl/@NadiaFrance/#francja      
+https://go.wykopx.pl/@NadiaFrance/#francja,paryz      
+   
+   
+   
+Wpis:   
+https://go.wykopx.pl/.8rSMq   
+   
+Komentarz pod wpisem:   
+https://go.wykopx.pl/.8rR9Q.Umiee   
+   
+Znalezisko:   
+https://go.wykopx.pl/!jyAC   
+   
+Komentarz w znalezisku:   
+https://go.wykopx.pl/!jyAC.Dq9vH   
+   
+Podkomentarz w znalezisku   
+https://go.wykopx.pl/!jyAC.Dq9vH.DqBKQ   
+   
+   
 # Kody GXC
 
 
