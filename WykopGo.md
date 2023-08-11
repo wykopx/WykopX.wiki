@@ -22,13 +22,20 @@ Wpisz adres go.wykopx.pl/ i dodaj
 - tag (możesz poprzedzić go znakiem hash # ale nie jest to konieczne: 
 Oba adresy: **go.wykopx.pl/heheszki** oraz **go.wykopx.pl/#heheszki**  przenoszą na mikrobloga na stronę wykop.pl/tag/heheszki
 
-Zamiast wpisywać "go.wykopx.pl" możesz także użyć po prostu adresu "wykopx.pl", tak więc adresy poniżej również przekierują Cię na odpowiednie strony wykopu:
-**wykopx.pl/heheszki** albo **wykopx.pl/#heheszki**
-**wykopx.pl/@NadiaFrance**
+Zamiast wpisywać    
+"go.wykopx.pl"   
+możesz także użyć po prostu adresu    
+"wykopx.pl"      
 
+tak więc adresy poniżej również przekierują Cię na odpowiednie strony wykopu:   
+**wykopx.pl/heheszki** albo    
+**wykopx.pl/#heheszki**   
+**wykopx.pl/@NadiaFrance**   
 
 
 Przykłady skróconych linków Wykop Go!:
+
+### Wyszukiwanie
 
 **Użytkownik:** (profil)   
 https://go.wykopx.pl/@NadiaFrance   
@@ -41,7 +48,7 @@ https://go.wykopx.pl/@NadiaFrance/#francja
 https://go.wykopx.pl/@NadiaFrance/#francja,paryz      
    
    
-   
+###    Przekierowanie 
 Wpis:   
 https://go.wykopx.pl/.8rSMq   
    
