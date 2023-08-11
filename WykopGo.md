@@ -30,15 +30,15 @@ Zamiast wpisywać "go.wykopx.pl" możesz także użyć po prostu adresu "wykopx.
 
 Przykłady skróconych linków Wykop Go!:
 
-Użytkownik:
+**Użytkownik:** (profil)
 https://go.wykopx.pl/@NadiaFrance
 
-Tag:
+**Tag:**
 https://go.wykopx.pl/#heheszki
 
-Wyszukiwanie wpisów użytkownika na konkretnym tagu lub kilku tagach:
-https://go.wykopx.pl/@NadiaFrance/#francja
-https://go.wykopx.pl/@NadiaFrance/#francja,paryz
+**Wyszukiwanie wpisów użytkownika na konkretnym tagu** lub kilku tagach:   
+https://go.wykopx.pl/@NadiaFrance/#francja   
+https://go.wykopx.pl/@NadiaFrance/#francja,paryz   
 
 
 
