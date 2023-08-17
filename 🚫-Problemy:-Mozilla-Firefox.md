@@ -66,5 +66,9 @@ Chrome, Opera, Edge, Safari - najpopularniejsze przeglądarki - radzą sobie z t
 Dopóki twórcy Firefoxa **nie zaimplementują obsługi nowoczesnych rozwiązań**, które są obsługiwane przez pozostałe przeglądarki, niestety nie będzie on umiał sobie poradzić z funkcjami wykorzystującymi selektor :has() i kilkoma innymi - dlatego zwyczajnie w **FIREFOXIE NIE BĘDĄ ONE DZIAŁAĆ**
 
 
+W styczniu 2023 zapowiadane były prace nad osbługą :has w pierwszej połowie 2023 roku:
+![image](https://github.com/wykopx/WykopX/assets/123825950/d6c7a88b-9983-4018-b2f5-a22314babc41)
+
+
 
 
