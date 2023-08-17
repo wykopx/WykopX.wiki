@@ -31,13 +31,17 @@ Używam tego selektora w mniej więcej 30% funkcji **Wykop X Style** oraz w rozs
 
 ![image](https://user-images.githubusercontent.com/123825950/219224014-d6bfd03e-5cce-4f2e-ba56-f85edb608149.png)  
 
-
+Brak obsługi selektora :has to najpoważniejszy, choć nie jedyny problem z kompatybilnością Firefoxa. 
+Przy pisaniu dodatku Wykop X Style, skryptu Wykop XS oraz rozszerzenia Wykop X korzystałem jeszcze z kilkunastu innych elementów CSS oraz języka JavaScript, z którymi Firefox póki co sobie nie radzi.
 
 Niestety nic w tej sprawie nie mogę zrobić.   
 Jeśli przeglądarka nie obsługuje kluczowych elementów CSS - dana opcja, która je wykorzystuje nie będzie działać.  
 
 Nie będę przedstawiał mojej osobistej opinii na temat takiej decyzji twórców przeglądarki (chociaż można się domyślić jakie ono jest), więc jedynie przedstawię obiektywny fakt:   
 Chrome, Opera, Edge, Safari - najpopularniejsze przeglądarki - radzą sobie z tym bez najmniejszego problemu i zapewniają pełne wsparcie wszystkich nowoczesnych selektorów CSS, których używam tworząc Wykop X. 
+
+
+Żeby być sprawiedliwym - istnieją także elementy w CSS i w JavaScript, które czekają na rozpowszechnienie, nie są obsługiwane przez inne przeglądarki, a Firefox od niedawna potrafi je obsługiwać. Były dwie sytuacje, w których chciałem wykorzystać pewne funkcje JavaScript, z którymi Firefox radzi sobie już od jakiegoś czasu, natomiast inne przeglądarki jeszcze ich nie wspierają, przez co musiałem zastosować inne metody poradzenia sobie z tymi zagadnieniami.
 
 ![image](https://user-images.githubusercontent.com/123825950/216233568-eff8e2e7-a465-475b-a3ac-1a4071663be9.png)
 
