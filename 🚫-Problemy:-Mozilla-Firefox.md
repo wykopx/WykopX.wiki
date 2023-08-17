@@ -22,14 +22,30 @@ Mozilla Firefox pomimo próśb użytkowników już **od 15 lat (!)**
 niestety jest obecnie **JEDYNĄ przeglądarką internetową**,    
 która **nie obsługuje** selektora stylów CSS **:has()**
 
-https://caniuse.com/css-has
-
-Używam tego selektora w mniej więcej 30% funkcji **Wykop X Style** oraz w rozszerzeniu **Wykop X**.   
-(na 13 000 linijek kodu Wykop X Style selektor **:has** ten został użyty ponad 666 razy).  
+https://bugzilla.mozilla.org/show_bug.cgi?id=418039
 
 ![image](https://user-images.githubusercontent.com/123825950/219223839-1738e7a2-9707-443d-a3a3-1f6901fe8924.png)  
 
+
+
+https://caniuse.com/css-has
+![image](https://github.com/wykopx/WykopX/assets/123825950/e9a23207-55d8-4b35-b34a-c5765a9c86d1)
+
+Selektor :has to bardzo potężne narzędzie, na które webdeveloperzy, szczególnie frontend developerzy, czekali chyba najbardziej przez ostatnie kilkanaście lat podczas rozwoju Internetu. 
+
+Jako ciekawostkę dodam, że selektor **:has**  został zgłoszony przez W3C do wdrożenia do standardu CSS w 2018 roku i od tamtego czasu - mniej więcej w 2022 roku - wszystkie przeglądarki (prócz Firefoxa) zaimplementowały potrafią go obsługiwać. Dotyczy to także większości przeglądarek na smartfonach.
+
+https://www.w3.org/TR/2018/WD-selectors-4-20180201/#has-pseudo
+
+### Problem w Wykop X
+
+Używam selektora :has() w mniej więcej 30% funkcji **Wykop X Style** oraz w rozszerzeniu **Wykop X**.   
+(na 13 000 linijek kodu Wykop X Style selektor **:has** ten został użyty ponad 666 razy).  
+
+
 ![image](https://user-images.githubusercontent.com/123825950/219224014-d6bfd03e-5cce-4f2e-ba56-f85edb608149.png)  
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/2665d74d-2794-4741-9368-d00ae6098942)
 
 Brak obsługi selektora :has to najpoważniejszy, choć nie jedyny problem z kompatybilnością Firefoxa. 
 Przy pisaniu dodatku Wykop X Style, skryptu Wykop XS oraz rozszerzenia Wykop X korzystałem jeszcze z kilkunastu innych elementów CSS oraz języka JavaScript, z którymi Firefox póki co sobie nie radzi.
