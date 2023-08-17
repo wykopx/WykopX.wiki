@@ -45,7 +45,7 @@ Chrome, Opera, Edge, Safari - najpopularniejsze przeglądarki - radzą sobie z t
 
 ![image](https://user-images.githubusercontent.com/123825950/216233568-eff8e2e7-a465-475b-a3ac-1a4071663be9.png)
 
-Dopóki twórcy Firefoxa nie zaimplementują obsługi nowoczesnych rozwiązań, które są obsługiwane przez pozostałe przeglądarki, niestety nie będzie on umiał sobie poradzić z funkcjami wykorzystującymi selektor :has() i kilkoma innymi - dlatego zwyczajnie w FIREFOXIE NIE BĘDĄ ONE DZIAŁAĆ**
+Dopóki twórcy Firefoxa **nie zaimplementują obsługi nowoczesnych rozwiązań**, które są obsługiwane przez pozostałe przeglądarki, niestety nie będzie on umiał sobie poradzić z funkcjami wykorzystującymi selektor :has() i kilkoma innymi - dlatego zwyczajnie w **FIREFOXIE NIE BĘDĄ ONE DZIAŁAĆ**
 
 
 
