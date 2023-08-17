@@ -16,13 +16,15 @@
 **W FIREFOXIE NIE DZIAŁA BARDZO DUŻO FUNKCJI STYLU WYKOP X ORAZ SKRYPTU WYKOP XS**   
    
 
-**Domyślam się, że pewnie lubisz swojego Firefoxa, ale szczerze i całkowicie obiektywnie sugeruję zainstalowanie równolegle innej przeglądarki takiej jak Chrome, Opera czy Edge**
+Domyślam się, że pewnie lubisz swojego Firefoxa, ale szczerze i całkowicie obiektywnie sugeruję zainstalowanie równolegle innej przeglądarki takiej jak Chrome, Opera czy Edge.
 
 Mozilla Firefox pomimo próśb użytkowników już **od 15 lat (!)**
-niestety jest obecnie **JEDYNĄ przeglądarką internetową**, która **nie obsługuje** selektora stylów CSS **:has()**    
- 
-Używam tego selektora w mniej więcej 30% funkcji Wykop X.   
-(na 5500 linijek kodu, który napisałem selektor ten został użyty mniej więcej 200 razy).  
+niestety jest obecnie **JEDYNĄ przeglądarką internetową**, która **nie obsługuje** selektora stylów CSS **:has()**
+
+https://caniuse.com/css-has
+
+Używam tego selektora w mniej więcej 30% funkcji **Wykop X Style** oraz w rozszerzeniu **Wykop X**.   
+(na 13 000 linijek kodu Wykop X Style selektor **:has** ten został użyty ponad 666 razy).  
 
 ![image](https://user-images.githubusercontent.com/123825950/219223839-1738e7a2-9707-443d-a3a3-1f6901fe8924.png)  
 
