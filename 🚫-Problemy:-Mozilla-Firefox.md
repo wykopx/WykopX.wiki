@@ -18,8 +18,9 @@
 
 Domyślam się, że pewnie lubisz swojego Firefoxa, ale szczerze i całkowicie obiektywnie sugeruję zainstalowanie równolegle innej przeglądarki takiej jak Chrome, Opera czy Edge.
 
-Mozilla Firefox pomimo próśb użytkowników już **od 15 lat (!)**
-niestety jest obecnie **JEDYNĄ przeglądarką internetową**, która **nie obsługuje** selektora stylów CSS **:has()**
+Mozilla Firefox pomimo próśb użytkowników już **od 15 lat (!)**   
+niestety jest obecnie **JEDYNĄ przeglądarką internetową**,    
+która **nie obsługuje** selektora stylów CSS **:has()**
 
 https://caniuse.com/css-has
 
