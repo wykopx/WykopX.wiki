@@ -11,10 +11,9 @@ Przydatne funkcje w dodatku Wykop X Style:
 
 Wykop nie radzi sobie z nowymi kontami (zielonkami). Założenie konta trwa dosłownie chwilę i każdy, od razu po założeniu nowego konta, może spamować na mikroblogu wpisami, które łamią regulamin. Na Wykopie zdarza się to szczególnie często: trolling polegający na wrzucaniu "kontrowersyjnych" zdjęć to niestety norma. Uzytkownicy Wykopu od lat proszą, aby nowozałożone konta miały przynajmniej kilkudniowy okres, w którym użytkownicy takich kont nie mogliby dodawać np. nowych wpisów (spamując adresami www do podejrzanych discordów) i/lub wpisów, które zawierają obrazki, GIF-y lub filmiki.
    
-Wykop X Style udostępnia funkcję "AntyRumun", dzięki której można ukryć lub zwinąć wpisy użytkowników "Zielonek".   
+Wykop X Style udostępnia funkcję "AntyRumun", dzięki której można **ukryć lub zwinąć wpisy użytkowników "Zielonek"**.   
   
-   
-Domyślnie jest ona włączona - wszystkie wpisy Zielonek są zwinięte - aby je otworzyć, trzeba najechać na nie kursorem myszy.
+Domyślnie ta funkcja jest włączona - wszystkie wpisy Zielonek są zwinięte - aby je otworzyć, trzeba najechać na nie kursorem myszy.
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/0c1bff82-88a6-4d88-a90b-ea868f504ec7)
    
