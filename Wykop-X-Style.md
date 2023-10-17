@@ -3,7 +3,7 @@ Przydatne funkcje w dodatku Wykop X Style:
 
 * [Wykop X PhotoViewer - widok mediów na #tagach](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style/#photoviewer)
 
-
+* [Lista sugerowanych tagów](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#lista-sugerowanych-tag%C3%B3w)
 
 
 # Ukrywanie wpisów Zielonek
@@ -55,11 +55,12 @@ Włączenie pojawiania się przycisku tylko po najechaniu kursorem myszy na obra
 - **Przycisk "Otwórz w nowej karcie"**   
 Możliwośc włączenia przycisku, który ułatwia otwieranie obrazków w nowej karcie przeglądarki
    
-   
-   
-***
 
 
+**Przykłady działania PhotoViewer**
+   
+***   
+   
 PhotoViewer, tag #fotografia, 4 kolumny, tryb ultra kompaktowy włączony:   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/2a973fc3-2eb4-4318-b08e-cb6e9a92af7d)
 
@@ -79,20 +80,20 @@ PhotoViewer, tag #fotografia, 4 kolumny, tryb ultra kompaktowy włączony:
 ![257738038-0f9034bc-c436-4c2e-ac78-66eadf71de26](https://github.com/wykopx/WykopX/assets/123825950/b4781557-021c-40bb-92b7-58a7bff5d769)
 
 
-***
+***   
+   
+PhotoViewer, tag #arinkaofood, 5 kolumn, tryb ultra kompaktowy włączony:  
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/d2bca976-521e-441a-b5a4-fb7672252abc)   
+   
+   
 
-PhotoViewer, tag #arinkaofood, 5 kolumn, tryb ultra kompaktowy włączony:
-
-![image](https://github.com/wykopx/WykopX/assets/123825950/d2bca976-521e-441a-b5a4-fb7672252abc)
-
-
-
-***
-
-PhotoViewer, tag #arinkaofood, 2 kolumny, tryb ultra kompaktowy wyłączony:
-
+***   
+   
+PhotoViewer, tag #arinkaofood, 2 kolumny, tryb ultra kompaktowy wyłączony:   
+   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/7bc27a44-82dc-4f41-a005-8a6397cc0391)
-
+   
 
 
 
