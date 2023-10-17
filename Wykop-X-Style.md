@@ -15,10 +15,10 @@ Przyciski "POPRZEDNIA" i "NASTĘPNA" są przypięte na dół strony, aby usprawn
 
 Dodatkowe funkcje:   
 
-- 🔥 **Widok ultra kompaktowy (same zdjęcia)** (domyślnie wyłączony)   
+- 🔥 **Widok ultra kompaktowy (same zdjęcia)** (domyślnie wyłączony)    
 W trybie Ultra kompaktowym wyświetlane jest wyłącznie zdjęcie - avatar, nazwa użytkownika, liczba plusów, komentarzy są ukryte
 
-- **Liczba grafik w jednym wierszu** (od 1 do 7)   
+- **Liczba grafik w jednym wierszu** (od 1 do 7)    
 Możesz ustawić na ile kolumn ma być podzielony widok mozaiki ze zdjęciami
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/361096d9-4fc7-466d-9605-54f2645ac255)
@@ -29,7 +29,7 @@ Zmiana położenia (w dowolnym z rogów lub na środku)
 Włączenie przezroczystości przycisku   
 Włączenie pojawiania się przycisku tylko po najechaniu kursorem myszy na obrazek.   
 
-- **Przycisk "Otwórz w nowej karcie"**
+- **Przycisk "Otwórz w nowej karcie"**   
 Możliwośc włączenia przycisku, który ułatwia otwieranie obrazków w nowej karcie przeglądarki
    
    
