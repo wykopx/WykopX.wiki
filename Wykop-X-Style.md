@@ -22,6 +22,12 @@ Możesz ustawić na ile kolumn ma być podzielony widok mozaiki ze zdjęciami
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/361096d9-4fc7-466d-9605-54f2645ac255)
 
-Przykład wyświetlania tagu #fotografia w trybie widoku ultra kompaktowego z 3 kolumnami:
 
+PhotoViewer, tag #fotografia, 4 kolumny, tryb ultra kompaktowy wyłączony:
+   
+![dasdas](https://github.com/wykopx/WykopX/assets/123825950/fb6454cf-7be0-4fec-ac0a-3a41ee1772d3)
+
+
+PhotoViewer, tag #fotografia, 4 kolumny, tryb ultra kompaktowy włączony:
+   
 ![257738038-0f9034bc-c436-4c2e-ac78-66eadf71de26](https://github.com/wykopx/WykopX/assets/123825950/b4781557-021c-40bb-92b7-58a7bff5d769)
