@@ -31,6 +31,15 @@ PhotoViewer, tag #fotografia, 4 kolumny, tryb ultra kompaktowy wyłączony:
 ![dasdas](https://github.com/wykopx/WykopX/assets/123825950/fb6454cf-7be0-4fec-ac0a-3a41ee1772d3)
 
 
+***
+
 PhotoViewer, tag #fotografia, 4 kolumny, tryb ultra kompaktowy włączony:
    
 ![257738038-0f9034bc-c436-4c2e-ac78-66eadf71de26](https://github.com/wykopx/WykopX/assets/123825950/b4781557-021c-40bb-92b7-58a7bff5d769)
+
+
+***
+
+PhotoViewer, tag #arinkaofood, 5 kolumn, tryb ultra kompaktowy włączony:
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/39e3e500-89a5-462f-8c4f-fb41aa5e6dc7)
