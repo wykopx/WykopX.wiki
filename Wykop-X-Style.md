@@ -1,4 +1,3 @@
-Wykop X Style
 
 
 # PhotoViewer
