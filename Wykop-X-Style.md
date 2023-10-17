@@ -30,6 +30,13 @@ Zmiana położenia (w dowolnym z rogów lub na środku)
 Włączenie przezroczystości przycisku   
 Włączenie pojawiania się przycisku tylko po najechaniu kursorem myszy na obrazek.   
 
+- Przycisk "Otwórz w nowej karcie"
+Możliwośc włączenia przycisku, który ułatwia otwieranie obrazków w nowej karcie przeglądarki
+   
+   
+   
+
+***
 
 PhotoViewer, tag #fotografia, 4 kolumny, tryb ultra kompaktowy wyłączony:
    
