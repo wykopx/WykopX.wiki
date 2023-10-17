@@ -4,6 +4,8 @@
 
 **Wykop X PhotoViewer** - widok przeglądania multimediów na stronach konkretnego tagu.
 
+Wpis na mikroblogu: https://wykop.pl/wpis/73284843/wykop-x-photoviewer-widok-przegladania-multimediow
+
 Jest to funkcja przywracająca przeglądanie "mediów", która była kiedyś dostępna na wykopie.
 
 Po wejściu na dowolny tag (np. #fotografia) i włączeniu widoku **PhotoViewer** wyświetli ci się mozaika zdjęć - wyłącznie wpisów, które mają obrazki.
