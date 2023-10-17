@@ -4,10 +4,12 @@
 
 Wykop X PhotoViewer - widok przeglądania multimediów na stronach konkretnego tagu.
 
-Po wejściu na dowolny tag (np. #fotografia) i włączeniu trybu PhotoViewer wyświetli ci się mozaika wpisów, które zawierają dołączone obrazki.
+Jest to funkcja przywracająca przeglądanie "mediów", która była dostępna w starym wykopie (do 2023.01).
 
-Przyciski "POPRZEDNIA" i "NASTĘPNA" 
-są przypięte na dół strony, aby usprawnić nawigację.
+Po wejściu na dowolny tag (np. #fotografia) i włączeniu trybu PhotoViewer wyświetli ci się mozaika zdjęć - wyłącznie wpisów, które mają obrazki.
+Wpisy, do których autor nie dołączył żadnego obrazka są ukrywane.
+
+Przyciski "POPRZEDNIA" i "NASTĘPNA" są przypięte na dół strony, aby usprawnić nawigację.
 
 ![257738038-0f9034bc-c436-4c2e-ac78-66eadf71de26](https://github.com/wykopx/WykopX/assets/123825950/6aa1372b-245a-4461-acf2-badbf9e6baec)
 
