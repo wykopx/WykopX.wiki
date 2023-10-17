@@ -1,8 +1,8 @@
 # [2.20.0] PhotoViewer
-
-Szczegółowy opis funkcji PhotoViewer tutaj:
+   
+Szczegółowy opis funkcji PhotoViewer tutaj:   
 https://github.com/wykopx/WykopX/wiki/Wykop-X-Style/#photoviewer
-
+   
 Funkcja "**Photo Viewer**" pozwala na przeglądanie **wyłącznie zdjęć/obrazków** dodanych we wpisach na danym tagu.
 
 Jest to funkcja przywracająca przeglądanie "mediów" w starym wykopie, której niestety nie zaimplementowano w nowym wykopie 2023.
