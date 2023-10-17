@@ -34,6 +34,13 @@ Możliwośc włączenia przycisku, który ułatwia otwieranie obrazków w nowej 
    
    
    
+***
+
+
+PhotoViewer, tag #fotografia, 4 kolumny, tryb ultra kompaktowy włączony:
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/da7c1870-9d90-4910-bb2d-f2289b3709ad)
+
 
 ***
 
