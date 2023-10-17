@@ -1,4 +1,5 @@
-# AntyRumun - Ukrywanie wpisów Zielonek
+# Ukrywanie wpisów Zielonek
+**AntyRumun - blokowanie/ukrywanie wpisów Zielonek**
 
 Wykop nie radzi sobie z nowymi kontami (zielonkami). Założenie konta trwa dosłownie chwilę i każdy, od razu po założeniu nowego konta, może spamować na mikroblogu wpisami, które łamią regulamin. Na Wykopie zdarza się to szczególnie często: trolling polegający na wrzucaniu "kontrowersyjnych" zdjęć to niestety norma. Uzytkownicy Wykopu od lat proszą, aby nowozałożone konta miały przynajmniej kilkudniowy okres, w którym użytkownicy takich kont nie mogliby dodawać np. nowych wpisów (spamując adresami www do podejrzanych discordów) i/lub wpisów, które zawierają obrazki, GIF-y lub filmiki.
    
