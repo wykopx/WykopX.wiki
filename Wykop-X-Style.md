@@ -93,3 +93,38 @@ PhotoViewer, tag #arinkaofood, 2 kolumny, tryb ultra kompaktowy wyłączony:
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/7bc27a44-82dc-4f41-a005-8a6397cc0391)
 
+
+
+
+
+
+***
+  
+   
+
+# Lista sugerowanych tagów   
+**Czytelny wskaźnik popularności #tagów**
+
+Podczas wpisywania #tagów w edytorze pojawia się okienko z podpowiadanymi tagami. 
+Wykop X dodaje liczbę osób oraz graficzny wskażnik obserwujących każdy z zaproponowanych tagów.
+
+
+![image](https://user-images.githubusercontent.com/123825950/218249018-a1da696b-1ba5-4766-a621-7ad382b26e4f.png)    
+   
+ 
+- na czerwono - tag obserwowany przez < 100 osob
+- na pomarańczowo - tag obserwowany przez 100 < x < 500 osób
+- na zielono dla najpopularniejszych tagów powyżej > 500 osób  
+
+Zakres wskaźnika to 100% = minimum 1000 osób obserwująych tag
+
+Podziękowania dla [@xXdeepfriedXx](https://wykop.pl/ludzie/xXdeepfriedXx),   
+który wyraził chęć połączenia jego skryptu do Wykop X.   
+Modyfikacje i dostosowanie kodu do Wykop X oraz dodanie graficznego wskażnika z mojej strony.
+
+
+![zabawy z tagami](https://user-images.githubusercontent.com/123825950/218323315-cbee2147-377a-4bfe-89c8-d1d247a5722b.gif)
+
+
+
+
