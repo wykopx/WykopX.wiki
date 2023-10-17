@@ -18,12 +18,17 @@ Funkcje:
    
 W trybie Ultra kompaktowym wyświetlane jest wyłącznie zdjęcie - avatar, nazwa użytkownika, liczba plusów, komentarzy są ukryte
 
-
 - **Liczba grafik w jednym wierszu** (od 1 do 7)   
    
 Możesz ustawić na ile kolumn ma być podzielony widok mozaiki ze zdjęciami
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/361096d9-4fc7-466d-9605-54f2645ac255)
+
+- Wykopowy przycisk "Pobierz"   
+Możliwość całkowitego usunięcia przycisku   
+Zmiana położenia (w dowolnym z rogów lub na środku)  
+Włączenie przezroczystości przycisku   
+Włączenie pojawiania się przycisku tylko po najechaniu kursorem myszy na obrazek.   
 
 
 PhotoViewer, tag #fotografia, 4 kolumny, tryb ultra kompaktowy wyłączony:
@@ -42,4 +47,4 @@ PhotoViewer, tag #fotografia, 4 kolumny, tryb ultra kompaktowy włączony:
 
 PhotoViewer, tag #arinkaofood, 5 kolumn, tryb ultra kompaktowy włączony:
 
-![image](https://github.com/wykopx/WykopX/assets/123825950/39e3e500-89a5-462f-8c4f-fb41aa5e6dc7)
+![image](https://github.com/wykopx/WykopX/assets/123825950/d2bca976-521e-441a-b5a4-fb7672252abc)
