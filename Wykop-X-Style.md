@@ -15,6 +15,10 @@ Wykop X Style udostępnia funkcję "AntyRumun", dzięki której można **ukryć 
   
 Domyślnie ta funkcja jest włączona - wszystkie wpisy Zielonek są zwinięte - aby je otworzyć, trzeba najechać na nie kursorem myszy.
 
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/098d09de-6a73-4587-91f5-605ad0ab6b3d)
+
+
 ![image](https://github.com/wykopx/WykopX/assets/123825950/0c1bff82-88a6-4d88-a90b-ea868f504ec7)
    
    
