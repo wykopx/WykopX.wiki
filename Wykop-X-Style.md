@@ -1,1 +1,25 @@
 Wykop X Style
+
+
+# Wykop X PhotoViewer
+
+Widok przeglądania multimediów na stronach konkretnego tagu.
+
+Po wejściu na dowolny tag (np. #fotografia) i włączeniu trybu PhotoViewer wyświetli ci się mozaika wpisów, które zawierają dołączone obrazki.
+
+Przyciski "POPRZEDNIA" i "NASTĘPNA" 
+są przypięte na dół strony, aby usprawnić nawigację.
+
+![257738038-0f9034bc-c436-4c2e-ac78-66eadf71de26](https://github.com/wykopx/WykopX/assets/123825950/6aa1372b-245a-4461-acf2-badbf9e6baec)
+
+Funkcje:
+- 🔥 **Widok ultra kompaktowy (same zdjęcia)** (domyślnie wyłączony)
+W trybie Ultra kompaktowym wyświetlane jest wyłącznie zdjęcie - avatar, nazwa użytkownika, liczba plusów, komentarzy są ukryte
+
+- Liczba grafik w jednym wierszu (od 1 do 7)
+Możesz ustawić na ile kolumn ma być podzielony widok mozaiki ze zdjęciami
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/361096d9-4fc7-466d-9605-54f2645ac255)
+
+
+![257738038-0f9034bc-c436-4c2e-ac78-66eadf71de26](https://github.com/wykopx/WykopX/assets/123825950/b4781557-021c-40bb-92b7-58a7bff5d769)
