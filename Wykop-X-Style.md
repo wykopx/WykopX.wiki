@@ -1,9 +1,9 @@
 Wykop X Style
 
 
-# Wykop X PhotoViewer
+# PhotoViewer
 
-Widok przeglądania multimediów na stronach konkretnego tagu.
+Wykop X PhotoViewer - widok przeglądania multimediów na stronach konkretnego tagu.
 
 Po wejściu na dowolny tag (np. #fotografia) i włączeniu trybu PhotoViewer wyświetli ci się mozaika wpisów, które zawierają dołączone obrazki.
 
