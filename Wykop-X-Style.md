@@ -1,3 +1,11 @@
+Przydatne funkcje w dodatku Wykop X Style:
+* [AntyRumun - blokowanie/ukrywanie wpisów Zielonek](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style/#ukrywanie-wpis%C3%B3w-zielonek)
+
+* [Wykop X PhotoViewer - widok mediów na #tagach](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style/#photoviewer)
+
+
+
+
 # Ukrywanie wpisów Zielonek
 **AntyRumun - blokowanie/ukrywanie wpisów Zielonek**
 
