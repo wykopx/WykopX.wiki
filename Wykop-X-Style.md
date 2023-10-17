@@ -2,35 +2,34 @@
 
 # PhotoViewer
 
-Wykop X PhotoViewer - widok przeglądania multimediów na stronach konkretnego tagu.
+**Wykop X PhotoViewer** - widok przeglądania multimediów na stronach konkretnego tagu.
 
-Jest to funkcja przywracająca przeglądanie "mediów", która była dostępna w starym wykopie (do 2023.01).
+Jest to funkcja przywracająca przeglądanie "mediów", która była kiedyś dostępna na wykopie.
 
-Po wejściu na dowolny tag (np. #fotografia) i włączeniu trybu PhotoViewer wyświetli ci się mozaika zdjęć - wyłącznie wpisów, które mają obrazki.
+Po wejściu na dowolny tag (np. #fotografia) i włączeniu widoku **PhotoViewer** wyświetli ci się mozaika zdjęć - wyłącznie wpisów, które mają obrazki.
 Wpisy, do których autor nie dołączył żadnego obrazka są ukrywane.
 
 Przyciski "POPRZEDNIA" i "NASTĘPNA" są przypięte na dół strony, aby usprawnić nawigację.
 
 ![257738038-0f9034bc-c436-4c2e-ac78-66eadf71de26](https://github.com/wykopx/WykopX/assets/123825950/6aa1372b-245a-4461-acf2-badbf9e6baec)
 
-Funkcje:
+Dodatkowe funkcje:   
+
 - 🔥 **Widok ultra kompaktowy (same zdjęcia)** (domyślnie wyłączony)   
-   
 W trybie Ultra kompaktowym wyświetlane jest wyłącznie zdjęcie - avatar, nazwa użytkownika, liczba plusów, komentarzy są ukryte
 
 - **Liczba grafik w jednym wierszu** (od 1 do 7)   
-   
 Możesz ustawić na ile kolumn ma być podzielony widok mozaiki ze zdjęciami
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/361096d9-4fc7-466d-9605-54f2645ac255)
 
-- Wykopowy przycisk "Pobierz"   
+- **Wykopowy przycisk "Pobierz"**   
 Możliwość całkowitego usunięcia przycisku   
 Zmiana położenia (w dowolnym z rogów lub na środku)  
 Włączenie przezroczystości przycisku   
 Włączenie pojawiania się przycisku tylko po najechaniu kursorem myszy na obrazek.   
 
-- Przycisk "Otwórz w nowej karcie"
+- **Przycisk "Otwórz w nowej karcie"**
 Możliwośc włączenia przycisku, który ułatwia otwieranie obrazków w nowej karcie przeglądarki
    
    
