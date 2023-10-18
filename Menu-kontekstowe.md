@@ -10,6 +10,11 @@ Po kliknięciu prawym przyciskiem myszy w przycisk **"Mikroblog"** pojawi się m
 - najpopularniejszych wpisów z 3 dni, 7 dni, miesiąca i całego roku
 - przejścia na "Najnowsze" oraz "Aktywne" wpisy na Mikroblogu
 
+Masz też szybki dostęp do:
+- listy Twoich wpisów dodanych na Mikroblogu
+- listy Twoich komentarzy pod wpisami innych
+- listy zaplusowanych przez Ciebie wpisów
+ 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/27595f2e-e14f-468e-aca2-117096c71bd7)
 
 
