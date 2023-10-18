@@ -24,7 +24,7 @@ Masz też szybki dostęp do:
 ***
 ## **Hity**    
    
-Po kliknięciu na przycisk **"Hity"** menu kontekstowe pokazuje szybki dostęp do sekcji Hitów oraz do filtrowania Hitów z poprzednich lat:
+Po kliknięciu na przycisk **"Hity"** (w górnej belce lub w menu bocznym po lewej stronie) menu kontekstowe pokazuje szybki dostęp do sekcji Hitów oraz do filtrowania Hitów z poprzednich lat:
 - Hity dnia
 - Hity tygodnia
 - Hity miesiąca
