@@ -1,10 +1,9 @@
 # [2.22.0] AntyRumun, AntySpam
-2023-10-18
+2023-10-18 [[wpis na Mikroblogu](https://wykop.pl/wpis/73298939/funkcja-antyrumun-https-github-com-wykopx-wykopx-w)]   
 
-[[wpis na Mikroblogu](https://wykop.pl/wpis/73298939/funkcja-antyrumun-https-github-com-wykopx-wykopx-w)]   
-ukrywanie wszystkich wpisów na Mikroblogu, które zostały wysłane przez przypadek i nie zawierają żadnej dodatkowej treści oprócz #tagu
+Nowe funkcje pozwalająca na ukrywanie treści łamiących regulamin dodawanych przez konta zielonek.
    
-Wykop X Style udostępnia funkcję **"AntyRumun"** oraz **"AntySpam"**, dzięki którym można zablokować wyświetlanie wpisów zielonek w zależności od tego co zawierają. 
+**"AntyRumun"** oraz **"AntySpam"**, dzięki którym można zablokować wyświetlanie wpisów zielonek w zależności od tego co zawierają. 
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/cbfaaf97-8e41-4d19-b16c-1e314fde1d07)   
 
