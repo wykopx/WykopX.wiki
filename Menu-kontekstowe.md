@@ -75,12 +75,25 @@ Wybierając np. **Użytkownicy #1-#25** możesz przejść na pierwszą stronę r
 ![image](https://github.com/wykopx/WykopX/assets/123825950/a67c1fc0-471a-4f4d-ac93-1c6638832dc7)
 
 
+
+***
+
+## **Strony internetowe**   
+Menu kontekstowe po kliknięciu w tle dowolnej strony internetowej poza wykopem, pozwala na
+
+- dodanie wpisu na Mikroblogu z linkiem do tej strony 
+- utworzenie nowego Znaleziska z tą stroną
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/12162732-97a8-4218-abb4-124dad82320e)
+
+
+
 ***
 
 ## **Linki URL**   
 Menu kontekstowe dowolnego linka, kierującego na jakąkolwiek stronę internetową pozwala na:
 
-- dodanie wpisu na Mikroblogu z linkiem do tej strony 
+- dodanie wpisu na Mikroblogu z tym linkiem
 - utworzenie nowego Znaleziska do linkowanej strony
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/a81ff836-2cfc-4374-97c0-de3953b2dbbe)
