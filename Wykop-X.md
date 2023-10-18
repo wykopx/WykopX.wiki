@@ -89,5 +89,3 @@ Przy losowaniu większej liczby użytkowników, użytkownicy już wylosowani nie
 ![image](https://github.com/wykopx/WykopX/assets/123825950/3af43ccb-c399-48c0-a493-0b0f6858ea1d)
 
 
-
-
