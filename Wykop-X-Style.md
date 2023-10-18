@@ -71,9 +71,9 @@ Przykład na popularnym tagu #nsfw:
 ![image](https://github.com/wykopx/WykopX/assets/123825950/61d62c3e-f013-402f-980b-a5c5eec342b2)
 
    
-Po włączeniu funkcji
-`🚫 Ukrywaj wpisy z samym #tagiem (bez żadnej treści)` 
-wszystkie wpisy na Mikroblogu, które zostały wysłane przez przypadek i nie zawierają żadnej dodatkowej treści oprócz #tagu, będą ukryte.
+Po włączeniu funkcji   
+`🚫 Ukrywaj wpisy z samym #tagiem (bez żadnej treści)`    
+wszystkie wpisy na Mikroblogu, które zostały wysłane przez przypadek i **nie zawierają żadnej dodatkowej treści oprócz #tagu, będą ukryte**.
    
     
 ###
