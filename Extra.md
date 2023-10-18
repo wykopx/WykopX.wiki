@@ -41,6 +41,11 @@ Klikając na ❌ możesz usunąć dowolny element z listy aby ponownie wyświetl
 Jeśli we wpisie jest ponad 50 komentarzy, wykop tworzy kolejne podstrony z komentarzami (paginacja)   
 Zobacz wideo o [InfiniteScroll na YouTubie](https://youtu.be/HETC95nDzow)
   
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/055bf794-b4dc-46a9-a616-459f5db6d436)
+
+
+
 ![image](https://user-images.githubusercontent.com/123825950/218319139-35db04e2-c2da-4844-a00b-c09a88e02813.png)
   
 
