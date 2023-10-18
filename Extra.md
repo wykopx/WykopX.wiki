@@ -1,8 +1,5 @@
 Wszystkie poniższe funkcje wymagają do działania zainstalowanego skryptu [Wykop XS](https://github.com/wykopx/WykopX/wiki/Wykop-XS)   
 
-# Mirkowołacz
-
-_(info niedługo)_
 
 # Notatkowator
 Wyświetla notatki, które dodałeś do użytkowników bezpośrednio przy ich nicku.
