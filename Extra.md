@@ -15,7 +15,9 @@ Nie zobaczysz go więcej wyświetlanego na Mikroblogu czy pod znaleziskiem.
 
 Możesz ukryć pojedynczy komentarz lub cały wpis razem ze wszystkimi komentarzami pod nim.
 
-![image](https://user-images.githubusercontent.com/123825950/218318767-e39fea56-80b8-4603-ad9d-0123d161b49f.png)     
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/2266b882-63dc-4b16-82ef-b44a21282d54)
+   
 ![image](https://user-images.githubusercontent.com/123825950/218318851-5c3c0a13-fa91-4506-86ad-216e9ec6b57f.png)    
 
 W menu znajdującym się pod przyciskiem obrazka profilowego znajdziesz nową opcję:
