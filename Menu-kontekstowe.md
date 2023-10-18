@@ -22,6 +22,23 @@ Masz też szybki dostęp do:
 
 
 ***
+## **Hity**    
+   
+Po kliknięciu na przycisk **"Hity"** menu kontekstowe pokazuje szybki dostęp do sekcji Hitów oraz do filtrowania Hitów z poprzednich lat:
+- Hity dnia
+- Hity tygodnia
+- Hity miesiąca
+- Hity z ostatnich 365 dni
+- Hity 2023 roku
+- Hity 2022 roku
+- Hity 2021 roku
+
+
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/7451ee0e-1276-4cc1-b9f8-f023b0d8b928)   
+   
+   
+***  
 ## **Mój Wykop**   
 
 Menu kontekstowe przycisku "**Mój Wykop**" udostępnia możliwość szybkiego przejścia na poszczególne sekcje twoich obserwowanych treści:
