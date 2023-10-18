@@ -35,9 +35,9 @@ Mamy też łatwy dostęp do wpisów i komentarzy tego użytkownika na Mikroblogu
 - komentarze pod znaleziskami innych
 - znaleziska, które wykopał
 
-
-- Obserwowane tagi
-- Obserwowane profile
+Możesz sprawdzić też jego
+- obserwowane tagi
+- obserwowane profile
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/766b6976-6a9a-4d5e-a50c-6582c9f6cfc5)
 
