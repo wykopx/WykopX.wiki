@@ -14,14 +14,24 @@ https://github.com/wykopx/WykopX/wiki/Menu-kontekstowe
 
 
 # Notifier
+Ikonka rozszerzenia znajdująca się koło paska adresu może informować Cię o nowych wiadomościach, nowych wpisach z obserwowanych tagów albo o czasie, który pozostał Ci na edycję wpisów i komentarzy
 
-   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/701e6f12-4d28-47cc-b3fd-f22d0c2aa10d)
       
 
+Wyświetlanie liczby nowych wiadomości prywatnych:   
+![image](https://github.com/wykopx/WykopX/assets/123825950/b08792f9-a29f-4de4-a884-78e8ba995070)
 
 
-![image](https://github.com/wykopx/WykopX/assets/123825950/6924a7c0-67d7-4faf-94a2-14ccea7685f4)
+Liczba otwartych kart Wykopu:
+![image](https://github.com/wykopx/WykopX/assets/123825950/fb00f56b-eb82-42fb-a901-bad2e811992e)
+
+
+Twoja pozycja w rankingu wykopu 
+- liczba to Twój numer w rankingu (od 1 do 4000)
+- kolor tła pokazuje czy jesteś uzytkownikiem bordo, pomarańczką czy zielonką
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/e4abe5cd-ad43-4d56-ba1a-e8bb0d716316)
 
 
 ***
