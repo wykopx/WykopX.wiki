@@ -72,7 +72,7 @@ Wykop X tak naprawdę już działa i gdy wejdziesz na Wykop zobaczysz sporo drob
 
 Co dalej? Możesz wybrać jedną z czynności:
 * [📱 Konfiguracja Wykop X na Androidzie](https://github.com/wykopx/WykopX/wiki/%E2%96%AA%F0%9F%93%B1-Konfiguracja-Wykop-X-na-Androidzie)
-* [📱 Zainstaluj stronę Wykop.pl w trybie aplikacji](https://github.com/wykopx/WykopX/wiki/%E2%96%AA%F0%9F%93%B1-Strona-wykop.pl-w-trybie-aplikacji-PWA)
+* [📱 Zainstaluj stronę Wykop.pl w trybie aplikacji](https://github.com/wykopx/WykopX/wiki/%E2%96%AA%F0%9F%93%B1-wykop.pl-jako-aplikacja-PWA)
 
 
 ***
