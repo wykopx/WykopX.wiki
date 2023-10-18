@@ -3,7 +3,9 @@
 
 `🚫 Ukrywaj wpisy z samym #tagiem (bez żadnej treści)`    [[wpis na Mikroblogu](https://wykop.pl/wpis/73299089/ukrywanie-wpisow-na-mikroblogu-z-samym-tagiem-http)]   
 ukrywanie wszystkich wpisów na Mikroblogu, które zostały wysłane przez przypadek i nie zawierają żadnej dodatkowej treści oprócz #tagu
-
+   
+![](https://user-images.githubusercontent.com/123825950/276345741-965a6970-de08-468c-9a36-dd5478b348b0.png)
+   
 Szczegółowy opis funkcji Ukrywanie wpisów z samym #tagiem tutaj:   
 https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#ukrywanie-wpis%C3%B3w-z-samym-tagiem   
 
