@@ -66,7 +66,7 @@ Niektórzy użytkownicy przeglądając dany tag, chcąc przejść na następną 
 
 Ponieważ pole dodawania nowego wpisu domyślnie zawiera już wpisany #tag, kończy się to opublikowaniem pustego wpisu oraz powiadomień do wszystkich obserwujących dany tag.
 
-![image](https://github.com/wykopx/WykopX/assets/123825950/022e98fb-f2a8-4c79-853a-a5fe288d6d91)
+Przykład na popularnym tagu #nsfw:
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/61d62c3e-f013-402f-980b-a5c5eec342b2)
 
