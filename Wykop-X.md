@@ -18,6 +18,12 @@ https://github.com/wykopx/WykopX/wiki/Menu-kontekstowe
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/701e6f12-4d28-47cc-b3fd-f22d0c2aa10d)
       
+
+
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/6924a7c0-67d7-4faf-94a2-14ccea7685f4)
+
+
 ***
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/c2134339-3d0f-4ed5-896f-7fa64086facd)
