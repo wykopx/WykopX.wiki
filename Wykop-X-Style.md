@@ -46,6 +46,9 @@ Domyślnie wszystkie w/w funkcje są włączone, dzięki czemu uzytkownicy Wykop
 
 **Blokowanie wpisów zawierających wyłącznie #tag, bez żadnej treści ani dołączonych multimediów**
 
+![image](https://github.com/wykopx/WykopX/assets/123825950/c43141be-2709-40fb-9fe3-7eb8c2f629df)
+
+
 Niektórzy użytkownicy przeglądając dany tag, chcąc przejść na następną stronę danego tagu, przez źle zaprojektowany design klikają omyłkowo w przycisk "Wyślij" zamiast w "Następna strona". 
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/ef304bb5-7c1a-45de-ae0c-4bd491c88b4d)
