@@ -11,6 +11,26 @@ Po kliknięciu prawym przyciskiem myszy w przycisk `"Mikroblog"` pojawi się men
 ![image](https://github.com/wykopx/WykopX/assets/123825950/27595f2e-e14f-468e-aca2-117096c71bd7)
 
 
+
+
+
+***
+## **Menu kontekstowe - Mój Wykop**   
+
+Menu kontekstowe przycisku "**Mój Wykop**" udostępnia możliwość szybkiego przejścia na poszczególne sekcje twoich obserwowanych treści:
+- Mój Wykop
+- treści z obserwowanymi tagami (znaleziska i wpisy)
+- treści użytkowników, których obserwujesz (znaleziska i wpisy)
+
+Możesz też przejść do list:
+- obserwowanych przez Ciebie tagów
+- obserwowanych przez Ciebie użytkowników
+
+
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/b30bf799-64c8-4daa-b78d-8c0a222803a2)
+
+
 ***
 
 ## **Menu kontekstowe - nazwa użytkownika**   
