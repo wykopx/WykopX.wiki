@@ -3,36 +3,38 @@ Przydatne funkcje w dodatku Wykop X Style:
 
 * [Ukrywanie wpisów z samym #tagiem](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#ukrywanie-wpis%C3%B3w-z-samym-tagiem)
 
-
 * [PhotoViewer - widok mediów na #tagach](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#photoviewer)
 
 * [Lista sugerowanych tagów](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#lista-sugerowanych-tag%C3%B3w)
 
 
+***
+
+
 # Ukrywanie wpisów Zielonek
 **AntyRumun - blokowanie/ukrywanie wpisów Zielonek**
 
-Wykop nie radzi sobie z nowymi kontami (zielonkami). Założenie konta trwa dosłownie chwilę i każdy, od razu po założeniu nowego konta, może spamować na mikroblogu wpisami, które łamią regulamin. 
+Wykop nie radzi sobie z nowymi kontami (zielonkami). Założenie konta trwa dosłownie chwilę i każdy, od razu po założeniu nowego konta, może spamować na mikroblogu wpisami, które łamią regulamin.    
 Na Wykopie zdarzają się najczęsciej:
 
 - wpisy zawierające "kontrowersyjne" zdjęcia, gify i filmiki (trolling)
 
 - wpisy z odnośnikami do discordów - w trakcie trwania wydarzeń typu #famemma czy #patostreamy (spam)
-
-
-Użytkownicy Wykopu od lat proszą, aby nowe konta miały przynajmniej kilkudniowy okres karencji, w którym nie moglłyby dodawać nowych wpisów (spamując odnośnikami) i/lub wpisów, które zawierają obrazki, GIF-y lub filmiki. Wpisy zielonek mogłyby na przykład przez pierwsze kilka dni zawierać wyłącznie tekst. Niestety Wykop przez wiele lat nadal nie zdecydował się na takie rozwiązanie.
    
-Wykop X Style udostępnia funkcję "AntyRumun" oraz "AntySpam", dzięki którym można zablokować wyświetlanie wpisów zielonek w zależności od tego co zawierają. 
+   
+Użytkownicy Wykopu od lat proszą, aby nowe konta miały **przynajmniej kilkudniowy okres karencji**, w którym nie mogłyby dodawać nowych wpisów (spamując odnośnikami) i/lub wpisów, które zawierają obrazki, GIF-y lub filmiki. Wpisy zielonek mogłyby na przykład przez pierwsze kilka dni **zawierać wyłącznie tekst**. Niestety Wykop przez wiele lat nadal nie zdecydował się na takie rozwiązanie.
+   
+Wykop X Style udostępnia funkcję **"AntyRumun"** oraz **"AntySpam"**, dzięki którym można zablokować wyświetlanie wpisów zielonek w zależności od tego co zawierają. 
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/380d6ace-228a-466e-a888-61511862b955)
 
 Można całkowicie zablokować i ukryć wyświetlanie na Mikroblogu:
-- wpisów zielonek zawierające dołączone zdjęcie/GIF-a
-- wpisów zielonek zawierających dołączony film video (np. na YouTube, Streamable itp.)
-- wpisów zielonek zawierających w treści odnośnik (np. spam linkami do discordów)
+- wpisów zielonek zawierające **dołączone zdjęcie/GIF-a**
+- wpisów zielonek zawierających **dołączony filmik** (np. na YouTube, Streamable itp.)
+- wpisów zielonek **zawierających w treści odnośnik** (np. spam linkami do discordów)
 
 
-Domyślnie wszystkie w/w funkcje są włączone, dzięki czemu uzytkownicy Wykop X Style nie są narażeni na oglądanie obrzydliwych i niecenzuralnych treści oraz spamu zielonek podczas popularnych wydarzeń.
+Domyślnie wszystkie w/w funkcje są włączone, dzięki czemu uzytkownicy Wykop X Style nie są narażeni na oglądanie **obrzydliwych i niecenzuralnych treści** oraz **spamu zielonek** podczas popularnych wydarzeń.
 
 
 Dodatkowa funkcja pozwala na zwinięcie **wszystkich wpisów Zielonek**.  
