@@ -103,8 +103,19 @@ Menu kontekstowe dowolnego linka, kierującego na jakąkolwiek stronę interneto
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/a81ff836-2cfc-4374-97c0-de3953b2dbbe)
 
+***
 
+## **Ulubione** 
+**Menu kontekstowe przycisku "Ulubione"** daje szybki dostęp do różnych sekcji treści, które zostały przez Ciebie oznaczone jako "Ulubione" czyli oznaczone gwiazdką:
 
+![image](https://github.com/wykopx/WykopX/assets/123825950/11c69fe8-f044-45ff-bf0a-0421eb532661)
+
+- ulubione znaleziska
+- ulubione komentarze w znaleziskach
+- ulubione wpisy na Mikroblogu
+- ulubione komentarze pod wpisami
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/69629916-34a3-4898-ae72-ac9e0545c7e5)
 
 
 ***
