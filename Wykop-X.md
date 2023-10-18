@@ -33,7 +33,8 @@ Gdy ktoś zawoła Cię we wpisie lub komentarzu, ikonka Wykop X pokaże Ci liczb
 Ikonka Wykop X na bieżąco aktualizuję liczbę nowych wpisów/znalezisk z tagów, które obserwujesz   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/0c18337a-1681-4a8f-ab74-41700aae79ee)
    
-**Suma powiadomień**
+**Suma powiadomień**   
+
 Możesz wybrać dowolną kombinację sumowania powiadomień np.
 - suma nowych wiadomości (✉️) + liczba zawołań (@)
 - suma zawołań (@) + liczba powiadomień z obserwowanych tagów (#)
