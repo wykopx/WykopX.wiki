@@ -9,19 +9,32 @@ Przydatne funkcje w dodatku Wykop X Style:
 # Ukrywanie wpisów Zielonek
 **AntyRumun - blokowanie/ukrywanie wpisów Zielonek**
 
-Wykop nie radzi sobie z nowymi kontami (zielonkami). Założenie konta trwa dosłownie chwilę i każdy, od razu po założeniu nowego konta, może spamować na mikroblogu wpisami, które łamią regulamin. Na Wykopie zdarza się to szczególnie często: trolling polegający na wrzucaniu "kontrowersyjnych" zdjęć to niestety norma. Uzytkownicy Wykopu od lat proszą, aby nowozałożone konta miały przynajmniej kilkudniowy okres, w którym użytkownicy takich kont nie mogliby dodawać np. nowych wpisów (spamując adresami www do podejrzanych discordów) i/lub wpisów, które zawierają obrazki, GIF-y lub filmiki.
+Wykop nie radzi sobie z nowymi kontami (zielonkami). Założenie konta trwa dosłownie chwilę i każdy, od razu po założeniu nowego konta, może spamować na mikroblogu wpisami, które łamią regulamin. Na Wykopie zdarza się to szczególnie często:
+
+- trolling polegający na wrzucaniu "kontrowersyjnych" zdjęć, gifów i filmików
+
+- spam, zazwyczaj odnośnikami do discordów - w trakcie trwania wydarzeń typu #famemma czy #patostreamy
+
+Użytkownicy Wykopu od lat proszą, aby nowe konta miały przynajmniej kilkudniowy okres karencji, w którym nie mogliby dodawać np. nowych wpisów (spamując odnośnikami) i/lub wpisów, które zawierają obrazki, GIF-y lub filmiki. Wpisy zielonek mogłyby zawierać wyłącznie tekst.
    
-Wykop X Style udostępnia funkcję "AntyRumun", dzięki której można **ukryć lub zwinąć wpisy użytkowników "Zielonek"**.   
-  
-Domyślnie ta funkcja jest włączona - wszystkie wpisy Zielonek są zwinięte - aby je otworzyć, trzeba najechać na nie kursorem myszy.
+Wykop X Style udostępnia funkcję "AntyRumun" oraz "AntySpam", dzięki której można zablokować wyświetlanie wpisów zielonek w zależności od tego co zawierają. 
+
+Można całkowicie zablokować i ukryć wyświetlanie na Mikroblogu:
+- wpisów zielonek zawierające dołączone zdjęcie/GIF-a
+- wpisów zielonek zawierających dołączony film video (np. na YouTube, Streamable itp.)
+- wpisów zielonek zawierających w treści odnośnik
+ 
+Dodatkowa funkcja pozwala na zwinięcie (lub ukrycie) wszystkich wpisów Zielonek.
+W ten sposób wpisy zielonek są zminimalizowane i otwierają się po najechaniu na nie kursorem myszy.
 
 
-![image](https://github.com/wykopx/WykopX/assets/123825950/098d09de-6a73-4587-91f5-605ad0ab6b3d)
+Domyślnie wszystkie w/w funkcje są włączone
 
-
-![image](https://github.com/wykopx/WykopX/assets/123825950/0c1bff82-88a6-4d88-a90b-ea868f504ec7)
+![image](https://github.com/wykopx/WykopX/assets/123825950/380d6ace-228a-466e-a888-61511862b955)
    
    
+
+
 ###
    
    
