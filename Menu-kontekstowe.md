@@ -81,6 +81,11 @@ Wybierając np. **Użytkownicy #1-#25** możesz przejść na pierwszą stronę r
 ## **Strony internetowe**   
 Menu kontekstowe po kliknięciu w tle dowolnej strony internetowej poza wykopem, pozwala na
 
+- otworzenie Wykopu
+- otworzenie Mikrobloga
+- otworzenie Mikrobloga z aktywnym polem dodawania nowego wpisu
+- otworzenie Gorących na Mikroblogu
+
 - dodanie wpisu na Mikroblogu z linkiem do tej strony 
 - utworzenie nowego Znaleziska z tą stroną
 
