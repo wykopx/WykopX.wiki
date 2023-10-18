@@ -1,11 +1,11 @@
 # [2.21.0] 
 2023-10-17
 
-`🚫 Ukrywaj wpisy z samym #tagiem (bez żadnej treści)`    [[wpis na Mikroblogu](https://wykop.pl/wpis/73299089/ukrywanie-wpisow-na-mikroblogu-z-samym-tagiem-http)]
+`🚫 Ukrywaj wpisy z samym #tagiem (bez żadnej treści)`    [[wpis na Mikroblogu](https://wykop.pl/wpis/73299089/ukrywanie-wpisow-na-mikroblogu-z-samym-tagiem-http)]   
 wszystkie wpisy na Mikroblogu, które zostały wysłane przez przypadek i **nie zawierają żadnej dodatkowej treści oprócz #tagu, będą ukryte**.
 
-Szczegółowy opis funkcji Ukrywanie wpisów z samym #tagiem tutaj:
-https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#ukrywanie-wpis%C3%B3w-z-samym-tagiem
+Szczegółowy opis funkcji Ukrywanie wpisów z samym #tagiem tutaj:   
+https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#ukrywanie-wpis%C3%B3w-z-samym-tagiem   
 
 
 # [2.20.0] PhotoViewer
