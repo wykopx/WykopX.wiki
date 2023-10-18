@@ -4,7 +4,7 @@ Przydatne funkcje w dodatku Wykop X Style:
 * [Ukrywanie wpisów z samym #tagiem](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#ukrywanie-wpis%C3%B3w-z-samym-tagiem)
 
 
-* [PhotoViewer - widok mediów na #tagach](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#ukrywanie-wpis%C3%B3w-z-samym-tagiem)
+* [PhotoViewer - widok mediów na #tagach](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#photoviewer)
 
 * [Lista sugerowanych tagów](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#lista-sugerowanych-tag%C3%B3w)
 
