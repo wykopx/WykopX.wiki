@@ -1,6 +1,9 @@
 Przydatne funkcje w dodatku Wykop X Style:
 * [AntyRumun - blokowanie/ukrywanie wpisów Zielonek](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style/#ukrywanie-wpis%C3%B3w-zielonek)
 
+* [Ukrywanie wpisów z samym #tagiem](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style/#ukrywanie-wpis%C3%B3w-zielonek)
+
+
 * [PhotoViewer - widok mediów na #tagach](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style/#photoviewer)
 
 * [Lista sugerowanych tagów](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#lista-sugerowanych-tag%C3%B3w)
@@ -15,22 +18,44 @@ Wykop nie radzi sobie z nowymi kontami (zielonkami). Założenie konta trwa dos�
 
 - spam, zazwyczaj odnośnikami do discordów - w trakcie trwania wydarzeń typu #famemma czy #patostreamy
 
+
+
 Użytkownicy Wykopu od lat proszą, aby nowe konta miały przynajmniej kilkudniowy okres karencji, w którym nie mogliby dodawać np. nowych wpisów (spamując odnośnikami) i/lub wpisów, które zawierają obrazki, GIF-y lub filmiki. Wpisy zielonek mogłyby zawierać wyłącznie tekst.
    
 Wykop X Style udostępnia funkcję "AntyRumun" oraz "AntySpam", dzięki której można zablokować wyświetlanie wpisów zielonek w zależności od tego co zawierają. 
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/380d6ace-228a-466e-a888-61511862b955)
+
 
 Można całkowicie zablokować i ukryć wyświetlanie na Mikroblogu:
 - wpisów zielonek zawierające dołączone zdjęcie/GIF-a
 - wpisów zielonek zawierających dołączony film video (np. na YouTube, Streamable itp.)
 - wpisów zielonek zawierających w treści odnośnik
  
-Dodatkowa funkcja pozwala na zwinięcie (lub ukrycie) wszystkich wpisów Zielonek.
-W ten sposób wpisy zielonek są zminimalizowane i otwierają się po najechaniu na nie kursorem myszy.
+Dodatkowa funkcja pozwala na zwinięcie (lub ukrycie) wszystkich wpisów Zielonek.   
+W ten sposób wpisy **wszystkich zielonek są zminimalizowane** i otwierają się po najechaniu na nie kursorem myszy.
+
+Domyślnie wszystkie w/w funkcje są włączone, dzięki czemu uzytkownicy Wykop X Style nie są narażeni na oglądanie obrzydliwych i niecenzuralnych treści oraz spamu zielonek podczas popularnych wydarzeń.
 
 
-Domyślnie wszystkie w/w funkcje są włączone
 
-![image](https://github.com/wykopx/WykopX/assets/123825950/380d6ace-228a-466e-a888-61511862b955)
+
+###
+   
+# Ukrywanie wpisów z samym #tagiem
+
+**Blokowanie wpisów zawierających wyłącznie #tag, bez żadnej treści ani dołączonych multimediów**
+
+Niektórzy użytkownicy przeglądając dany tag, chcąc przejść na następną stronę danego tagu, przez źle zaprojektowany design klikają omyłkowo w przycisk "Wyślij" zamiast w "Następna strona". 
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/ef304bb5-7c1a-45de-ae0c-4bd491c88b4d)
+
+Ponieważ pole dodawania nowego wpisu domyślnie zawiera już wpisany #tag, kończy się to opublikowaniem pustego wpisu oraz powiadomień do wszystkich obserwujących dany tag.
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/022e98fb-f2a8-4c79-853a-a5fe288d6d91)
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/61d62c3e-f013-402f-980b-a5c5eec342b2)
+
    
    
 
@@ -142,6 +167,7 @@ Modyfikacje i dostosowanie kodu do Wykop X oraz dodanie graficznego wskażnika z
 
 
 ![zabawy z tagami](https://user-images.githubusercontent.com/123825950/218323315-cbee2147-377a-4bfe-89c8-d1d247a5722b.gif)
+
 
 
 
