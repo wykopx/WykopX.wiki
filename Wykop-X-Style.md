@@ -14,10 +14,11 @@ Przydatne funkcje w dodatku Wykop X Style:
 # Ukrywanie wpisów Zielonek
 **AntyRumun - blokowanie/ukrywanie wpisów Zielonek**
 
-Wykop nie radzi sobie z nowymi kontami (zielonkami). Założenie konta trwa dosłownie chwilę i każdy, od razu po założeniu nowego konta, może spamować na mikroblogu wpisami, które łamią regulamin.    
+Wykop nie radzi sobie z nowymi kontami (zielonkami). Założenie konta trwa dosłownie chwilę i każdy, od razu po założeniu nowego konta, może spamować na mikroblogu wpisami, które łamią regulamin. 
+   
 Na Wykopie zdarzają się najczęsciej:
 
-- wpisy zawierające "kontrowersyjne" zdjęcia, gify i filmiki (trolling)
+- wpisy zawierające "kontrowersyjne" zdjęcia, gify i filmiki (trolling, tzw. "**Rumun**")
 
 - wpisy z odnośnikami do discordów - w trakcie trwania wydarzeń typu #famemma czy #patostreamy (spam)
    
