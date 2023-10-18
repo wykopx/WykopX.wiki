@@ -18,21 +18,23 @@ Ikonka rozszerzenia znajdująca się koło paska adresu może informować Cię o
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/701e6f12-4d28-47cc-b3fd-f22d0c2aa10d)
       
-
+   
 **Liczba wiadomości prywatnych:**    
 Jeśli ktoś wyśle Ci wiadomość prywatną, ikonka Wykop X pokaże Ci liczbę nowych wiadomości   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/b08792f9-a29f-4de4-a884-78e8ba995070)
-
-**Liczba wołań do wpisów/komentarzy**
+   
+   
+**Liczba wołań do wpisów/komentarzy**   
 Gdy ktoś zawoła Cię we wpisie lub komentarzu, ikonka Wykop X pokaże Ci liczbę nowych wołań   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/e9a3b605-5b97-4d7a-83ff-e5990ed545b7)
-
-**Liczba powiadomień z obserwowanych tagów** 
+   
+   
+**Liczba powiadomień z obserwowanych tagów**    
 Ikonka Wykop X na bieżąco aktualizuję liczbę nowych wpisów/znalezisk z tagów, które obserwujesz   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/0c18337a-1681-4a8f-ab74-41700aae79ee)
-
-
-**Liczba otwartych kart Wykopu:**   
+   
+   
+**Liczba otwartych kart Wykopu:**      
 ![image](https://github.com/wykopx/WykopX/assets/123825950/fb00f56b-eb82-42fb-a901-bad2e811992e)
 
 
