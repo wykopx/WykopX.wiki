@@ -29,10 +29,32 @@ Gdy ktoś zawoła Cię we wpisie lub komentarzu, ikonka Wykop X pokaże Ci liczb
 ![image](https://github.com/wykopx/WykopX/assets/123825950/e9a3b605-5b97-4d7a-83ff-e5990ed545b7)
    
    
-**Liczba powiadomień z obserwowanych tagów**    
+**Liczba powiadomień z obserwowanych tagów**     
 Ikonka Wykop X na bieżąco aktualizuję liczbę nowych wpisów/znalezisk z tagów, które obserwujesz   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/0c18337a-1681-4a8f-ab74-41700aae79ee)
    
+**Suma powiadomień**
+Możesz wybrać dowolną kombinację sumowania powiadomień np.
+- suma nowych wiadomości (✉️) + liczba zawołań (@)
+- suma zawołań (@) + liczba powiadomień z obserwowanych tagów (#)
+- suma nowych wiadomości (✉️) + liczba powiadomień z obserwowanych tagów (#)
+- suma wszystkich powiadomień (✉️ + @ + #)
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/103f9a3a-7aad-4d38-9861-c47fbd8c6845)
+
+
+
+Możesz wybrać priorytet, które powiadomienie ma się pojawiać jako ważniejsze.
+
+Domyślna opcja pokazuje:
+A) liczbę nowych wiadomości, jeśli brak nowych wiadomości:
+B) liczbę wołań do wpisów/komentarzy, jeśli brak wołań:
+C) liczbę powiadomień z obserwowanych tagów
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/4f44481f-ca13-4078-87f0-49090b9e3555)
+
+
+
    
 **Liczba otwartych kart Wykopu:**      
 ![image](https://github.com/wykopx/WykopX/assets/123825950/fb00f56b-eb82-42fb-a901-bad2e811992e)
