@@ -27,8 +27,8 @@ Domyślnie ta funkcja jest włączona - wszystkie wpisy Zielonek są zwinięte -
    
 # PhotoViewer
 
-**Wykop X PhotoViewer** - widok przeglądania multimediów na stronach konkretnego tagu.
-Przywraca przeglądanie "mediów" - popularny widok, który był kiedyś dostępny na wykopie.
+**Wykop X PhotoViewer** - widok przeglądania multimediów na stronach konkretnego tagu.   
+Przywraca przeglądanie "mediów" - popularny widok, który był kiedyś dostępny na Wykopie.
 
 Wpis na mikroblogu: https://wykop.pl/wpis/73284843/wykop-x-photoviewer-widok-przegladania-multimediow
 
