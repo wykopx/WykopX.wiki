@@ -3,7 +3,7 @@
 Opcje w menu kontekstowym dostosowują się do tego w co klikasz.
 
 ## **Mikroblog**   
-Po kliknięciu prawym przyciskiem myszy w przycisk `"Mikroblog"` pojawi się menu kontekstowe pozwalające na wyświetlenie:
+Po kliknięciu prawym przyciskiem myszy w przycisk **"Mikroblog"** pojawi się menu kontekstowe pozwalające na wyświetlenie:
 - gorących wpisów z zakresów 2h, 6h, 12h, 24h
 - najpopularniejszych wpisów z 3 dni, 7 dni, miesiąca i całego roku
 - przejścia na "Najnowsze" oraz "Aktywne" wpisy na Mikroblogu
