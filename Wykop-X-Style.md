@@ -73,11 +73,12 @@ Przykład na popularnym tagu #nsfw:
    
 Po włączeniu funkcji
 `🚫 Ukrywaj wpisy z samym #tagiem (bez żadnej treści)` 
-wszystkie wpisy, na stronie danego tagu oraz na mirko, które nie zawierają żadnej dodatkowej treści, będą ukrywane.
-
+wszystkie wpisy na Mikroblogu, które zostały wysłane przez przypadek i nie zawierają żadnej dodatkowej treści oprócz #tagu, będą ukryte.
+   
+    
 ###
-   
-   
+      
+      
 # PhotoViewer
 
 **Wykop X PhotoViewer** - widok przeglądania multimediów na stronach konkretnego tagu.   
