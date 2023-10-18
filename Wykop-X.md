@@ -44,13 +44,13 @@ Możesz wybrać dowolną kombinację sumowania powiadomień np.
 ![image](https://github.com/wykopx/WykopX/assets/123825950/103f9a3a-7aad-4d38-9861-c47fbd8c6845)
 
 
+**Priorytet liczby powiadomień:**   
+Możesz wybrać priorytet czyli kolejność, które powiadomienie ma się pojawiać jako ważniejsze.
 
-Możesz wybrać priorytet, które powiadomienie ma się pojawiać jako ważniejsze.
-
-Domyślna opcja pokazuje:
-A) liczbę nowych wiadomości, jeśli brak nowych wiadomości:
-B) liczbę wołań do wpisów/komentarzy, jeśli brak wołań:
-C) liczbę powiadomień z obserwowanych tagów
+Domyślna opcja pokazuje najpierw:
+A) (✉️) liczbę nowych wiadomości, jeśli brak nowych wiadomości:
+B) (@) liczbę wołań do wpisów/komentarzy, jeśli brak wołań:
+C) (#) liczbę powiadomień z obserwowanych tagów
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/4f44481f-ca13-4078-87f0-49090b9e3555)
 
