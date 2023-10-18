@@ -73,3 +73,14 @@ Po kliknięciu w dowolnym miejscu na **stronie profilu użytkownika**, w menu ko
 Wybierając np. **Użytkownicy #1-#25** możesz przejść na pierwszą stronę rankingu.
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/a67c1fc0-471a-4f4d-ac93-1c6638832dc7)
+
+
+***
+
+## **Linki URL**   
+Menu kontekstowe dowolnego linka, kierującego na jakąkolwiek stronę internetową pozwala na:
+
+- dodanie wpisu na Mikroblogu z linkiem do tej strony 
+- utworzenie nowego Znaleziska do linkowanej strony
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/a81ff836-2cfc-4374-97c0-de3953b2dbbe)
