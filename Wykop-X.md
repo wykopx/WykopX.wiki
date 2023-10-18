@@ -158,3 +158,18 @@ Przy losowaniu większej liczby użytkowników, użytkownicy już wylosowani nie
 ![image](https://github.com/wykopx/WykopX/assets/123825950/3af43ccb-c399-48c0-a493-0b0f6858ea1d)
 
 
+
+***
+
+
+# Wykop Cloud
+
+Wykopu może służyć jako przechowalnia plików graficznych, podobnie jak imgur.com czy imgbb.com.
+Za pomocą dodatku Wykop X możesz wgrać pliki na serwer Wykopu. 
+
+Uzyskasz adres URL do zdjęcia, które jest dostępne publicznie. 
+Link możesz wysłać dowolnej osobie. Możesz także użyć go przy tworzeniu nowego wpisu.
+
+Formaty plików,obsługiwane przez Wykop Cloud:
+| JPG | JPEG | GIF | PNG
+
