@@ -164,4 +164,13 @@ Dostęp do sekcji dodanych przez Ciebie:
 
 
 
+***
 
+## Kategorie
+   
+Menu kontekstowe po kliknięciu dowolnej Kategorii w bocznym lewym menu daje nam szybki dostęp do:
+- Znalezisk na stronie głównej z tej kategorii
+- Wykopalisk z tej kategorii
+- Wpisów na Mikroblogu zawierające #tagi z tej kategorii
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/f11d524c-e29f-4b52-b5cc-e0e25cdf67f5)
