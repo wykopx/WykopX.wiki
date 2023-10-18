@@ -42,7 +42,7 @@ W ten sposób wpisy **wszystkich zielonek są zminimalizowane** i otwierają si�
 Jeśli chcesz, możesz też **całkowicie ukryć wszystkie wpisy Zielonek** i mieć z nimi spokój ;)
 ![image](https://github.com/wykopx/WykopX/assets/123825950/14b62613-3497-4304-b2af-2ee34041532b)
 
-Pamiętaj, że każde nowe konto na Wykopie ma status "Zielonki" przez 31 dni od założenia konta.
+Pamiętaj, że każde nowe konto na Wykopie ma status "Zielonki" przez 31 dni od daty założenia.
 
 
 
