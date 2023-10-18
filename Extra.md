@@ -2,6 +2,7 @@ Wszystkie poniższe funkcje wymagają do działania zainstalowanego skryptu [Wyk
 
 # Mirkowołacz
 
+_(info niedługo)_
 
 # Notatkowator
 Wyświetla notatki, które dodałeś do użytkowników bezpośrednio przy ich nicku.
