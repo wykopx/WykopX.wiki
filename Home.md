@@ -1,6 +1,8 @@
 Wykop X to zestaw trzech narzędzi zmieniających stronę `www.wykop.pl` i dodającą do niej setki nowych udogodnień.   
 Tak, setki - bo różnych funkcji z których możesz skorzystać jest ponad 400.
 
+Jeśli chcesz to zerknij od razu na mój autorski tag [#wykopwnowymstylu](https://wykop.pl/tag/wykopwnowymstylu) na Wykopie.
+
 ### Wykop X
 Rozszerzenie do zainstalowania w przeglądarce (działa na przeglądarkach Chrome, Opera, Edge w komputerze oraz na Kiwi Browser na smartfonie). 
 Dodaje do przeglądarki funkcje takie jak
@@ -50,10 +52,8 @@ każda z opcji jest opisana i zilustrowana grafiką lub filmikiem demonstrujący
 
 ***
 
-Jeśli chcesz to zerknij od razu na mój autorski tag [#wykopwnowymstylu](https://wykop.pl/tag/wykopwnowymstylu) na Wykopie.
 
 Pozdrawiam,  
-Twórca Wykop X - Sebastian Dosiadłgo  
 Jeśli masz dobry dzień, możesz postawić mi kawkę ☕ [https://buycoffee.to/sebastiandosiadlgo](https://buycoffee.to/sebastiandosiadlgo)
 
 
