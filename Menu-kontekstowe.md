@@ -1,7 +1,8 @@
 # Menu kontekstowe
 **Wykop X dodaje w przeglądarce bardzo rozbudowane menu kontekstowe**, które pojawia się po kliknięciu prawym przyciskiem myszy na róznych elementach strony.    
 
-Opcje w menu kontekstowym dostosowują się do tego w co klikasz: inne opcje menu pojawią się, gdy klikniesz na stronę wykopu, inne gdy będziesz na stronie poza wykopem, jeszcze inne gdy klikniesz na przycisk przenoszący na Mikrobloga czy nazwę użytkownika.
+Opcje w menu kontekstowym dostosowują się do tego w co klikasz:   
+inne opcje menu pojawią się, gdy klikniesz na stronę wykopu, inne gdy będziesz na stronie poza wykopem, jeszcze inne gdy klikniesz na przycisk przenoszący na Mikrobloga czy nazwę użytkownika.
 
 ## **Mikroblog**   
 Po kliknięciu prawym przyciskiem myszy w przycisk **"Mikroblog"** pojawi się menu kontekstowe pozwalające na wyświetlenie:
