@@ -102,3 +102,33 @@ Menu kontekstowe dowolnego linka, kierującego na jakąkolwiek stronę interneto
 - utworzenie nowego Znaleziska do linkowanej strony
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/a81ff836-2cfc-4374-97c0-de3953b2dbbe)
+
+
+
+
+
+***
+
+## **Wykopalisko** 
+**Menu kontekstowe przycisku "Wykopalisko"** pozwala na szybki dostęp do różnych sekcji Wykopaliska oraz do listy Znalezisk, które zostały przez Ciebie dodane:
+
+- przejście na Główną ("Najnowsze" i "Aktywne" znaleziska)
+
+Dostęp do sekcji "Wykopaliska":
+- najnowsze znaleziska
+- aktywne znaleziska
+- wykopywane znaleziska
+- komentowane znaleziska
+
+Dostęp do sekcji dodanych przez Ciebie:
+- Twoje dodane znaleziska
+- Twoje znaleziska, które zostały opublikowane
+- Twoje komentarze pod znaleziskami innych
+- znaleziska wykopane przez Ciebie
+- znaleziska zakopane przez Ciebie
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/967bfc35-8c8d-4014-a8ec-17dd9e423430)
+
+
+
+
