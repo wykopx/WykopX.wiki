@@ -2,7 +2,7 @@
 **Wykop X dodaje w przeglądarce bardzo rozbudowane menu kontekstowe**, które pojawia się po kliknięciu prawym przyciskiem myszy. 
 Opcje w menu kontekstowym dostosowują się do tego w co klikasz.
 
-`**Menu kontekstowe - Mikroblog**`
+## **Menu kontekstowe - Mikroblog**   
 Po kliknięciu prawym przyciskiem myszy w przycisk `"Mikroblog"` pojawi się menu pozwalające na wyświetlenie m.in.:
 - gorących wpisów z zakresów 2h, 6h, 12h, 24h
 - najpopularniejszych wpisów z 3 dni, 7 dni, miesiąca i całego roku
