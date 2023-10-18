@@ -19,17 +19,26 @@ Ikonka rozszerzenia znajdująca się koło paska adresu może informować Cię o
 ![image](https://github.com/wykopx/WykopX/assets/123825950/701e6f12-4d28-47cc-b3fd-f22d0c2aa10d)
       
 
-Wyświetlanie liczby nowych wiadomości prywatnych:   
+**Liczba wiadomości prywatnych:**    
+Jeśli ktoś wyśle Ci wiadomość prywatną, ikonka Wykop X pokaże Ci liczbę nowych wiadomości   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/b08792f9-a29f-4de4-a884-78e8ba995070)
 
+**Liczba wołań do wpisów/komentarzy**
+Gdy ktoś zawoła Cię we wpisie lub komentarzu, ikonka Wykop X pokaże Ci liczbę nowych wołań   
+![image](https://github.com/wykopx/WykopX/assets/123825950/e9a3b605-5b97-4d7a-83ff-e5990ed545b7)
 
-Liczba otwartych kart Wykopu:
+**Liczba powiadomień z obserwowanych tagów** 
+Ikonka Wykop X na bieżąco aktualizuję liczbę nowych wpisów/znalezisk z tagów, które obserwujesz   
+![image](https://github.com/wykopx/WykopX/assets/123825950/0c18337a-1681-4a8f-ab74-41700aae79ee)
+
+
+**Liczba otwartych kart Wykopu:**   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/fb00f56b-eb82-42fb-a901-bad2e811992e)
 
 
-Twoja pozycja w rankingu wykopu 
-- liczba to Twój numer w rankingu (od 1 do 4000)
-- kolor tła pokazuje czy jesteś uzytkownikiem bordo, pomarańczką czy zielonką
+**Twoja pozycja w rankingu**   
+- liczba wskazująca pozycję w rankingu (od 1 do 1000 dla bordo, między 1000 a 4000 dla pomarańczek)
+- kolor tła zależny od Twojej pozycji (bordo, pomarańczka, zielonka)
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/e4abe5cd-ad43-4d56-ba1a-e8bb0d716316)
 
