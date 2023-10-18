@@ -13,6 +13,38 @@ Po kliknięciu prawym przyciskiem myszy w przycisk `"Mikroblog"` pojawi się men
 
 ***
 
+## **Menu kontekstowe - nazwa użytkownika**   
+
+Klikając w nazwę dowolnego użytkownika, uzyskujemy dostęp do bardzo rozbudowanego menu pozwalającego na wykonanie akcji dotyczących tego konkretnego użytkownika.
+
+Prosto z menu kontekstowego możemy
+- zaobserwować użytkownika
+- zablokować użytkownika
+- wysłać do niego wiadomość
+
+Mamy też łatwy dostęp do wpisów i komentarzy tego użytkownika na Mikroblogu
+- popularne wpisy/znaleziska
+- jego najpopularniejsze wpisy na Mirko
+- jego najpopularniejszy wpis z tego miesiąca / z ostatniego roku
+- jego wszystkie wpisy na Mikroblogu
+- jego wszystkie komentarze na Mikroblogu
+- treści, które zaplusował
+
+Łatwy dostęp do znalezisk użytkownika:
+- jego dodane / opublikowane znaleziska
+- komentarze pod znaleziskami innych
+- znaleziska, które wykopał
+
+
+- Obserwowane tagi
+- Obserwowane profile
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/766b6976-6a9a-4d5e-a50c-6582c9f6cfc5)
+
+
+
+***
+
 ## **Menu kontekstowe - Profil użytkownika**   
 
 Po kliknięciu w dowolnym miejscu na stronie profilu użytkownika, w menu kontekstowym pojawiają się linki do stron rankingu użytkowników.
