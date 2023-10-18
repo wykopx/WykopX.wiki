@@ -170,6 +170,11 @@ Za pomocą dodatku Wykop X możesz wgrać pliki na serwer Wykopu.
 Uzyskasz adres URL do zdjęcia, które jest dostępne publicznie. 
 Link możesz wysłać dowolnej osobie. Możesz także użyć go przy tworzeniu nowego wpisu.
 
-Formaty plików,obsługiwane przez Wykop Cloud:
-| JPG | JPEG | GIF | PNG
+**Formaty plików**, obsługiwane przez Wykop Cloud:   
+| JPG | JPEG | GIF | PNG |
+| ------------- | ------------- | ------------- | ------------- |
+
+
+| Maksymalny rozmiar pliku | 10 MB |
+| ------------- | ------------- |
 
