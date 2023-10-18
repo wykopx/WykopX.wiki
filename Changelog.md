@@ -1,3 +1,37 @@
+# [2.22.0] AntyRumun, AntySpam
+2023-10-18
+
+[[wpis na Mikroblogu](https://wykop.pl/wpis/73298939/funkcja-antyrumun-https-github-com-wykopx-wykopx-w)]   
+ukrywanie wszystkich wpisów na Mikroblogu, które zostały wysłane przez przypadek i nie zawierają żadnej dodatkowej treści oprócz #tagu
+   
+Wykop X Style udostępnia funkcję **"AntyRumun"** oraz **"AntySpam"**, dzięki którym można zablokować wyświetlanie wpisów zielonek w zależności od tego co zawierają. 
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/cbfaaf97-8e41-4d19-b16c-1e314fde1d07)   
+
+Można całkowicie zablokować i ukryć wyświetlanie na Mikroblogu:
+- wpisów zielonek zawierające **dołączone zdjęcie/GIF-a**
+- wpisów zielonek zawierających **dołączony filmik** (np. na YouTube, Streamable itp.)
+- wpisów zielonek **zawierających w treści odnośnik** (np. spam linkami do discordów)
+
+
+Domyślnie wszystkie w/w funkcje są włączone, dzięki czemu uzytkownicy Wykop X Style nie są narażeni na oglądanie **obrzydliwych i niecenzuralnych treści** oraz **spamu zielonek** podczas popularnych wydarzeń.
+
+Dodatkowa funkcja pozwala na zwinięcie **wszystkich wpisów Zielonek**.  
+![image](https://github.com/wykopx/WykopX/assets/123825950/9f3f970d-24f1-4793-838b-b84a8881c6b7) 
+W ten sposób wpisy **wszystkich zielonek są zminimalizowane** i otwierają się po najechaniu na nie kursorem myszy.
+
+Jeśli chcesz, możesz też **całkowicie ukryć wszystkie wpisy Zielonek** i mieć z nimi spokój ;)
+![image](https://github.com/wykopx/WykopX/assets/123825950/14b62613-3497-4304-b2af-2ee34041532b)
+
+Możesz także ukryć Znaleziska dodawane na Wykopalisko przez Zielonki:
+![image](https://github.com/wykopx/WykopX/assets/123825950/a6af47b9-dab8-4a05-ade9-5a303c83e134)
+   
+Szczegółowy opis funkcji AntyRumun, AntySpam, Ukrywanie wpisów zielonek tutaj:   
+https://github.com/wykopx/WykopX/wiki/Wykop-X-Style/#ukrywanie-wpis%C3%B3w-zielonek
+
+   
+***   
+   
 # [2.21.0] 
 2023-10-17
 
@@ -9,6 +43,9 @@ ukrywanie wszystkich wpisów na Mikroblogu, które zostały wysłane przez przyp
 Szczegółowy opis funkcji Ukrywanie wpisów z samym #tagiem tutaj:   
 https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#ukrywanie-wpis%C3%B3w-z-samym-tagiem   
 
+   
+***   
+   
 
 # [2.20.0] PhotoViewer
 2023-10-17
