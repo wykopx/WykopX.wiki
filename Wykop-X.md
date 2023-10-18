@@ -76,8 +76,13 @@ C) (#) liczbę powiadomień z obserwowanych tagów.
 
 *** 
    
-![image](https://github.com/wykopx/WykopX/assets/123825950/afe30346-a1fa-4c20-99a8-319bb765be3d)
+Po najechaniu kursorem myszy na ikonkę Wykop X 
+pojawia się dymek ze szczegółowymi informacjami dotyczacymi powiadomień:
    
+![image](https://github.com/wykopx/WykopX/assets/123825950/48e34ed6-457a-4e9d-b708-a49586c49eb7)
+   
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/bd5d443f-dae9-4ac6-84fe-c94008ff87bd)   
 
 
 # Analizator wpisów i znalezisk
