@@ -2,7 +2,7 @@ Wykop X - Rozszerzenie do przeglądarek Chrome, Opera, Edge
 [_rozszerzenie jest jeszcze w fazie tworzenia, nie jest dostępne publicznie_]
 
 - [Menu kontekstowe przeglądarki](https://github.com/wykopx/WykopX/wiki/Wykop-X#menu-kontekstowe)
-- [XNotifier](https://github.com/wykopx/WykopX/wiki/Wykop-X#notifier) - ikona rozszerzenia z powiadomieniami
+- [Wykop X Notifier](https://github.com/wykopx/WykopX/wiki/Wykop-X#notifier) - ikona rozszerzenia z powiadomieniami
 - [Analizator wpisów i znalezisk](https://github.com/wykopx/WykopX/wiki/Wykop-X#analizator-wpis%C3%B3w-i-znalezisk) - statystyki plusujących wpis lub wykopujących znalezisko
 - [Mirkowołacz](https://github.com/wykopx/WykopX/wiki/Wykop-X#mirkowo%C5%82acz) - tworzenie listy do wołania użytkowników
 - [Mirkolos](https://github.com/wykopx/WykopX/wiki/Wykop-X#mirkolos) - losowanie wśród plusujących i komentujących
