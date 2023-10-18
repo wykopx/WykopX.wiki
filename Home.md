@@ -1,4 +1,4 @@
-Wykop X to zestaw trzech narzędzi zmieniających stronę `www.wykop.pl` i dodającą do niej setki nowych udogodnień.
+Wykop X to zestaw trzech narzędzi zmieniających stronę `www.wykop.pl` i dodającą do niej setki nowych udogodnień.   
 Tak, setki - bo różnych funkcji z których możesz skorzystać jest ponad 400.
 
 ### Wykop X
