@@ -32,28 +32,29 @@ Gdy ktoś zawoła Cię we wpisie lub komentarzu, ikonka Wykop X pokaże Ci liczb
 **Liczba powiadomień z obserwowanych tagów**     
 Ikonka Wykop X na bieżąco aktualizuję liczbę nowych wpisów/znalezisk z tagów, które obserwujesz   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/0c18337a-1681-4a8f-ab74-41700aae79ee)
+      
+**Suma powiadomień**      
    
-**Suma powiadomień**   
-
-Możesz wybrać dowolną kombinację sumowania powiadomień np.
-- suma nowych wiadomości (✉️) + liczba zawołań (@)
-- suma zawołań (@) + liczba powiadomień z obserwowanych tagów (#)
-- suma nowych wiadomości (✉️) + liczba powiadomień z obserwowanych tagów (#)
-- suma wszystkich powiadomień (✉️ + @ + #)
-
+Możesz wybrać dowolną kombinację sumowania powiadomień np.   
+- suma nowych wiadomości (✉️) + liczba zawołań (@)   
+- suma zawołań (@) + liczba powiadomień z obserwowanych tagów (#)   
+- suma nowych wiadomości (✉️) + liczba powiadomień z obserwowanych tagów (#)   
+- suma wszystkich powiadomień (✉️ + @ + #)   
+   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/103f9a3a-7aad-4d38-9861-c47fbd8c6845)
 
 
-**Priorytet liczby powiadomień:**   
-Możesz wybrać priorytet czyli kolejność, które powiadomienie ma się pojawiać jako ważniejsze.
+**Priorytet liczby powiadomień:**    
+Możesz wybrać priorytet czyli kolejność, które powiadomienie ma się pojawiać jako ważniejsze.   
+   
+Domyślna opcja pokazuje najpierw:   
+A) (✉️) liczbę nowych wiadomości, jeśli brak nowych wiadomości:   
+B) (@) liczbę wołań do wpisów/komentarzy, jeśli brak wołań:   
+C) (#) liczbę powiadomień z obserwowanych tagów.   
+   
 
-Domyślna opcja pokazuje najpierw:
-A) (✉️) liczbę nowych wiadomości, jeśli brak nowych wiadomości:
-B) (@) liczbę wołań do wpisów/komentarzy, jeśli brak wołań:
-C) (#) liczbę powiadomień z obserwowanych tagów
 
-![image](https://github.com/wykopx/WykopX/assets/123825950/4f44481f-ca13-4078-87f0-49090b9e3555)
-
+![image](https://github.com/wykopx/WykopX/assets/123825950/e66a59cd-d377-4a60-a269-eeb57853dde2)   
 
 
    
