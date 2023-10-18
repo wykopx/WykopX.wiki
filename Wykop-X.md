@@ -1,5 +1,15 @@
 Wykop X - Rozszerzenie do przeglądarek Chrome, Opera, Edge
 
+
+# Menu kontekstowe
+
+Po zainstalowaniu Wykop X dodaje w Twojej przeglądarce dynamiczne Menu kontekstowe.
+Przeczytaj więcej o Menu kontekstowym w osobnym artykule: https://github.com/wykopx/WykopX/wiki/Menu-kontekstowe
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/45c56b4f-56b9-47cc-9091-3bfcee6682ed)
+
+
+
 # Notifier
 
    
