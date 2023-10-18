@@ -61,7 +61,7 @@ Pamiętaj, że każde nowe konto na Wykopie ma status "Zielonki" przez 31 dni od
    
 # Ukrywanie wpisów z samym #tagiem
 
-**Blokowanie wpisów zawierających wyłącznie #tag, bez żadnej treści ani dołączonych multimediów**
+**Blokowanie wpisów zawierających wyłącznie #tag, bez żadnej treści ani dołączonych multimediów** [[wpis na Mikroblogu](https://wykop.pl/wpis/73299089/ukrywanie-wpisow-na-mikroblogu-z-samym-tagiem-http)]
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/965a6970-de08-468c-9a36-dd5478b348b0)
 
