@@ -1,5 +1,5 @@
-Wykop X - Rozszerzenie do przeglądarek Chrome, Opera, Edge 
-[rozszerzenie jest jeszcze w fazie tworzenia, nie jest dostępne publicznie]
+Wykop X - Rozszerzenie do przeglądarek Chrome, Opera, Edge    
+[_rozszerzenie jest jeszcze w fazie tworzenia, nie jest dostępne publicznie_]
 
 
 # Menu kontekstowe
