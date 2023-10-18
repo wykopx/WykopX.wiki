@@ -6,7 +6,7 @@ Wykop X - Rozszerzenie do przeglądarek Chrome, Opera, Edge
 - [Analizator wpisów i znalezisk](https://github.com/wykopx/WykopX/wiki/Wykop-X#analizator-wpis%C3%B3w-i-znalezisk) - statystyki plusujących wpis lub wykopujących znalezisko
 - [Mirkowołacz](https://github.com/wykopx/WykopX/wiki/Wykop-X#mirkowo%C5%82acz) - tworzenie listy do wołania użytkowników
 - [Mirkolos](https://github.com/wykopx/WykopX/wiki/Wykop-X#mirkolos) - losowanie wśród plusujących i komentujących
-
+- [WykopCloud](https://github.com/wykopx/WykopX/wiki/Wykop-X#wykop-cloud) - darmowy hosting grafik
 
 # Menu kontekstowe
 
@@ -170,8 +170,9 @@ Przy losowaniu większej liczby użytkowników, użytkownicy już wylosowani nie
 
 # Wykop Cloud
 
-Wykopu może służyć jako przechowalnia plików graficznych, podobnie jak imgur.com czy imgbb.com.
-Za pomocą dodatku Wykop X możesz wgrać pliki na serwer Wykopu. 
+Wykopu może służyć jako przechowalnia plików graficznych podobnie jak imgur.com czy imgbb.com.   
+
+Za pomocą dodatku Wykop X możesz wgrać pliki na serwer Wykopu i wykorzystać go jako darmowy hosting zdjęć, memów i obrazków
 
 Uzyskasz adres URL do zdjęcia, które jest dostępne publicznie. 
 Link możesz wysłać dowolnej osobie. Możesz także użyć go przy tworzeniu nowego wpisu.
