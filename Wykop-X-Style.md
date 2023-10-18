@@ -1,5 +1,5 @@
 Przydatne funkcje w dodatku Wykop X Style:
-* [AntyRumun - blokowanie/ukrywanie wpisów Zielonek](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style/#ukrywanie-wpis%C3%B3w-zielonek)
+* [Blokowanie/ukrywanie wpisów Zielonek - AntyRumun + AntySpam](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style/#ukrywanie-wpis%C3%B3w-zielonek)
 
 * [Ukrywanie wpisów z samym #tagiem](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#ukrywanie-wpis%C3%B3w-z-samym-tagiem)
 
