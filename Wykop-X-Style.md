@@ -12,7 +12,7 @@ Przydatne funkcje w dodatku Wykop X Style:
 
 
 # Ukrywanie wpisów Zielonek
-**AntyRumun - blokowanie/ukrywanie wpisów Zielonek**
+**AntyRumun - blokowanie/ukrywanie wpisów Zielonek** [[wpis na Mikroblogu](https://wykop.pl/wpis/73298939/funkcja-antyrumun-https-github-com-wykopx-wykopx-w)]
 
 Wykop nie radzi sobie z nowymi kontami (zielonkami). Założenie konta trwa dosłownie chwilę i każdy, od razu po założeniu nowego konta, może spamować na mikroblogu wpisami które łamią regulamin. Mogą również dodawać nowe znaleziska, które zazwyczaj nie lądują na głównej, ale utrudniają korzystanie z Wykopaliska.
    
