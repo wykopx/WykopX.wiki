@@ -119,12 +119,17 @@ Włączenie pojawiania się przycisku tylko po najechaniu kursorem myszy na obra
 Możliwośc włączenia przycisku, który ułatwia otwieranie obrazków w nowej karcie przeglądarki
    
 
-**INSTRUKCJA WŁĄCZENIA FUNKCJI Wykop X PhotoViewer**   
-
+***
+   
+**INSTRUKCJA WŁĄCZENIA FUNKCJI Wykop X PhotoViewer**      
+   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/f574accb-b451-4d73-9145-181f31f767e3)
+      
+     
    
+***
    
-   
+      
    
 **Przykłady działania PhotoViewer**
    
