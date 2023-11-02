@@ -174,7 +174,7 @@ Przy losowaniu większej liczby użytkowników, użytkownicy już wylosowani nie
 # Autor wpisu Cię blokuje
 
 Po wejściu na każdy wpis na Mikroblogu Wykop X dokonuje sprawdzenia, czy możesz odpisać komentarz w tym konkretnym wpisie.
-Jeśli autor wpisu Cię zablokował i nie możesz dodać komentarza, Wykop X informuje Cię o tym komunikatami na czerwono:
+Jeśli **autor wpisu Cię zablokował i nie możesz dodać komentarza**, Wykop X informuje Cię o tym komunikatami na czerwono:
 - nad wpisem, 
 - w okienku edycji komentarza 
 - w ikonce Wykop X w pasku przeglądarki (dwa wykrzykniki)  
