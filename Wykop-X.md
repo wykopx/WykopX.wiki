@@ -6,6 +6,8 @@ Wykop X - Rozszerzenie do przeglądarek Chrome, Opera, Edge
 - [Analizator wpisów i znalezisk](https://github.com/wykopx/WykopX/wiki/Wykop-X#analizator-wpis%C3%B3w-i-znalezisk) - statystyki plusujących wpis lub wykopujących znalezisko
 - [Mirkowołacz](https://github.com/wykopx/WykopX/wiki/Wykop-X#mirkowo%C5%82acz) - tworzenie listy do wołania użytkowników
 - [Mirkolos](https://github.com/wykopx/WykopX/wiki/Wykop-X#mirkolos) - losowanie wśród plusujących i komentujących
+- [Autor wpisu Cię blokuje](https://github.com/wykopx/WykopX/wiki/Wykop-X#autor-wpisu-ci%C4%99-blokuje) i nie możesz wysłać komentarza
+
 - [WykopCloud](https://github.com/wykopx/WykopX/wiki/Wykop-X#wykop-cloud) - darmowy hosting grafik
 
 # Menu kontekstowe
