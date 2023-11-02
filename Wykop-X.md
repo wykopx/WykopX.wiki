@@ -176,19 +176,23 @@ Przy losowaniu większej liczby użytkowników, użytkownicy już wylosowani nie
 Po wejściu na każdy wpis na Mikroblogu Wykop X dokonuje sprawdzenia, czy możesz odpisać komentarz w tym konkretnym wpisie.
 Jeśli nie, informuje Cię tym komunikatami na czerwono nad wpisem, w okienku edycji komentarza oraz w ikonce Wykop X w pasku przeglądarki:
    
-![image](https://github.com/wykopx/WykopX/assets/123825950/656917e6-7119-459d-9ad1-2c72e76bd479)
    
-Jak to działa?
+**Jak to działa?**
 Wykorzystana jest luka w API Wykopu - po wejściu na dowolny wpis Wykop X próbuje wysłać z Twojego konta pusty komentarz pod wpisem.
 Ponieważ komentarz musi mieć minimum 5 znaków komentarz taki nigdy nie będzie dodany, a API Wykopu zwróci wtedy wartość 409.
 Jeśli nie możesz odpowiedzieć pod wpisem, API Wykopu zwraca wartość 400 i oznacza to, że użytkownik ma Cię na czarnej liście.
    
+Ikonka powiadomienia:    
+![image](https://github.com/wykopx/WykopX/assets/123825950/656917e6-7119-459d-9ad1-2c72e76bd479)
+
+Informacja nad wpisem:   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/3ebd5c66-64c0-47ba-9f28-d6cf9c20420d)   
-    
+
+Informacja w edytorze komentarza:   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/0a944db7-610a-4d19-8760-8cfe76d8a1ff)   
    
-   
-  
+Przykład działania:
+
 ![image](https://github.com/wykopx/WykopX/assets/123825950/8d8feb04-e499-41b8-bf94-4887737c24b7)  
 
    
