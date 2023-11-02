@@ -192,6 +192,8 @@ Informacja w edytorze komentarza:
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/0a944db7-610a-4d19-8760-8cfe76d8a1ff)   
    
+Jeśli Wykop X trafi na wpis, pod którym nie możesz odpisać, zapisuje autora wpisu na listę "osób, które Cię blokują".
+Możesz w dowolnym momencie sprawdzić listę osób, które Cię zablokowały.
    
 **Jak to działa?**   
 Wykorzystana jest luka w API Wykopu - po wejściu na dowolny wpis Wykop X próbuje wysłać z Twojego konta pusty komentarz pod wpisem.
