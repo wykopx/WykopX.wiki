@@ -5,6 +5,7 @@ Jeśli chcesz to zerknij od razu na mój autorski tag [#wykopwnowymstylu](https:
 
 ### Wykop X
 Rozszerzenie do zainstalowania w przeglądarce (działa na przeglądarkach Chrome, Opera, Edge w komputerze oraz na Kiwi Browser na smartfonie). 
+   
 Dodaje do przeglądarki funkcje takie jak
 - liczba nieprzeczytanych powiadomień na ikonce koło paska adresu
 - menu kontekstowe na stronach wykopu z dziesiątkami funkcji
@@ -12,6 +13,8 @@ Dodaje do przeglądarki funkcje takie jak
   - **Analizator wpisów i znalezisk** ze statystykami plusujących
   - **Mirkowołacz** - tworzy gotowe listy do wołania użytkowników
   - **Mirkolos** (do losowania użytkowników plusujących/komentujących wpisy)   
+  - importowanie/eksportowanie listy obserwowanych lub blokowanych tagów
+  - sprawdzanie, czy możesz odpowiedzieć we wpisie (czy jesteś zablokowany przez autora)
 - i dużo, dużo więcej...   
 
 Przeczytaj więcej o [rozszerzeniu Wykop X](https://wykopx.pl/x/wykopx)   
@@ -20,11 +23,25 @@ Pobierz Wykop X z [Chrome Web Store](https://wykopx.pl/x/extension)
 ### Wykop X Style
 **Wykop X Style** to bardzo rozbudowane (ponad 10 000 linijek kodu) style CSS modyfikujące w znaczący sposób wygląd i działanie strony Wykop. 
 Ten dodatek posiada [ponad 400 różnych opcji](https://wykopx.pl/x/funkcje) naprawienia, zmieniania włączania i wyłączania różnych funkcji na wykopie wyłącznie za pomocą styli CSS! Każdą z tych funkcji można włączyć i wyłączyć w zależności od swoich preferencji.
+
+Dodatek ten działa w przeglądarkach na komputerze (przeglądarki Chrome, Opera, Edge i częściowo na Firefox)   
+oraz na smartfonach z Androidem (przeglądarki Kiwi Browser oraz Firefox).  
    
 ### Wykop XS
 **Wykop XS** to skrypt napisany w języku JavaScript, który dodaje dodatkowe funkcje na Wykopie, których nie da się osiągnąć za pomocą styli CSS. 
+Dodatkowe funkcje z Wykop XS włączyć mozna są za pomocą Wykop X Style. 
+Funkcje dodawane przez Wykop XS są oznaczone ikonką ❎
+   
+Przykładowe funkcje Wykop XS to:   
+- Notatkowator - wyświetlanie notatek przy nazwie użytkownika
+- Mirkoukrywacz - możliwość ukrywania wpisów i komentarzy
+- InfiniteScroll - wszystkie komentarze pod wpisem na jednej stronie bez paginacji
+- wyświetlanie listy obserwowanych tagów w sidebarze
+- możliwość otwierania obrazków w nowej karcie po kliknięciu lewym/środkowym/prawym przyciskiem myszy
+- przycisk Mój Wykop 
+- automatyczne otwieranie spoilerów
+- automatyczne rozwijanie długich wpisów/komentarzy
 
-Oba te dodatki działają na **dowolnej nowoczesnej przeglądarce na komputerze** jak i **na smartfonach** (z systemem Android)
 
 - [💻 Instrukcja instalacji Wykop X na komputerze](https://wykopx.pl/x/pc)
 - [📱 Instrukcja instalacji Wykop X na Androidzie](https://wykopx.pl/x/android)
