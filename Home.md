@@ -32,15 +32,15 @@ oraz na smartfonach z Androidem (przeglądarki Kiwi Browser oraz Firefox).
 Dodatkowe funkcje z Wykop XS włączyć mozna są za pomocą Wykop X Style. 
 Funkcje dodawane przez Wykop XS są oznaczone ikonką ❎
    
-Przykładowe funkcje Wykop XS to:   
-- Notatkowator - wyświetlanie notatek przy nazwie użytkownika
-- Mirkoukrywacz - możliwość ukrywania wpisów i komentarzy
-- InfiniteScroll - wszystkie komentarze pod wpisem na jednej stronie bez paginacji
-- wyświetlanie listy obserwowanych tagów w sidebarze
-- możliwość otwierania obrazków w nowej karcie po kliknięciu lewym/środkowym/prawym przyciskiem myszy
-- przycisk Mój Wykop 
-- automatyczne otwieranie spoilerów
-- automatyczne rozwijanie długich wpisów/komentarzy
+- Przykładowe funkcje Wykop XS to:   
+  - **Notatkowator** - wyświetlanie notatek przy nazwie użytkownika
+  - **Mirkoukrywacz** - możliwość ukrywania wpisów i komentarzy
+  - **Infinite Scroll** - wszystkie komentarze pod wpisem na jednej stronie bez paginacji
+  - lista **obserwowanych tagów** w sidebarze
+  - otwieranie obrazków w nowej karcie po kliknięciu lewym/środkowym/prawym przyciskiem myszy
+  - przycisk **Mój Wykop** 
+  - automatyczne **otwieranie spoilerów**
+  - automatyczne **rozwijanie długich wpisów**/komentarzy
 
 
 - [💻 Instrukcja instalacji Wykop X na komputerze](https://wykopx.pl/x/pc)
