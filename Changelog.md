@@ -1,9 +1,9 @@
 # [2.23.0] Progress bar
-**Pasek postępu czytania**
-2023-11-07
-
-![image](https://github.com/wykopx/WykopX/assets/123825950/bc0ba496-cd3f-4386-b40f-1315b271d54b)
-
+**Pasek postępu czytania**   
+2023-11-07   
+    
+![image](https://github.com/wykopx/WykopX/assets/123825950/bc0ba496-cd3f-4386-b40f-1315b271d54b)   
+    
 
 
 ***
