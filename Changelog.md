@@ -1,3 +1,14 @@
+# [2.23.0] Progress bar
+**Pasek postępu czytania**
+2023-11-07
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/bc0ba496-cd3f-4386-b40f-1315b271d54b)
+
+
+
+***
+
+
 # [2.22.0] AntyRumun, AntySpam
 2023-10-18 [[wpis na Mikroblogu](https://wykop.pl/wpis/73298939/funkcja-antyrumun-https-github-com-wykopx-wykopx-w)]   
 
