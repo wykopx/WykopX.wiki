@@ -72,6 +72,7 @@ https://css4-selectors.com/selector/css4/attribute-case-sensitivity/
 # [2.24.0] Eksplozje plusów
 > 2023-11-10 **Animacja plusowania**   
    
+Przeczytaj [wpis na mirko](https://wykop.pl/wpis/73611639/zrobilem-dzisiaj-ficzer-do-wykopu-dodajacy-w-css-a)
 
 ![Animation](https://github.com/wykopx/WykopX/assets/123825950/191c6304-fbd4-499a-a533-cdb42a544ce9)
 
