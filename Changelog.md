@@ -1,10 +1,11 @@
 # [2.25.0] Słowa kluczowe
+2023-11-11    
 **Słowa kluczowe wyszukiwane w tytułach znalezisk**   
-2023-11-11     
+ 
    
 **Czarnolistowanie znalezisk, zawierających słowo kluczowe.**     
 Przykład:     
-Po ustaleniu słowa kluczowego np. "korwin" albo "tusk" strony głównej oraz z wykopaliska znikną wszystkie Znaleziska zawierające wybrane słowo.   
+Po ustaleniu słowa kluczowego np. "korwin" albo "tusk" ze Strony głównej oraz z Wykopaliska znikną wszystkie znaleziska zawierające wybrane słowo w tytule.   
       
 
 **Wyróżnienie kolorem znaleziska ze słowem kluczowym + dodatkowo możliwość wyświetlenia go na pierwszym miejscu.   **
