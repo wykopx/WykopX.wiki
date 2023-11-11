@@ -23,7 +23,13 @@ Propozycja [@matisiarz1](https://wykop.pl/wpis/72107437/dzien-dobry-wykop-prosil
    
 
 
-Przykład:   
+Przykłady:  
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/32d90136-1ddc-4c10-b990-f91e3ab84bf6)
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/a68e4f18-0968-42c0-a539-d37cb5c617aa)
+
+    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/99001535-613a-4491-a853-0fcef88e9b7b)
    
    
