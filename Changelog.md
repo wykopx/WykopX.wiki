@@ -1,4 +1,4 @@
-# [2.25.0] Słowa kluczowe w znaleziskach
+# [2.25.0] Słowa kluczowe
 **Słowa kluczowe wyszukiwane w tytułach znalezisk**   
 2023-11-11     
    
