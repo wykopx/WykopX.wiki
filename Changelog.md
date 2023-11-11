@@ -1,11 +1,11 @@
 # [2.25.0] 
-**Słowa kluczowe wyszukiwane w tytułach znalezisk**
-2023-11-11 
-
-**Czarnolistowanie znalezisk, zawierających słowo kluczowe. **  
-Przykład:   
+**Słowa kluczowe wyszukiwane w tytułach znalezisk**   
+2023-11-11     
+   
+**Czarnolistowanie znalezisk, zawierających słowo kluczowe.**     
+Przykład:     
 Po ustaleniu słowa kluczowego np. "korwin" albo "tusk" strony głównej oraz z wykopaliska znikną wszystkie Znaleziska zawierające wybrane słowo.   
-    
+      
 
 **Wyróżnienie kolorem znaleziska ze słowem kluczowym + dodatkowo możliwość wyświetlenia go na pierwszym miejscu.   **
   
