@@ -42,7 +42,7 @@ https://developer.mozilla.org/en-US/docs/Web/CSS/:visited
 ***
    
 # [2.25.0] Słowa kluczowe
-> 2023-11-11     **Słowa kluczowe wyszukiwane w tytułach znalezisk**   
+>  2023-11-11     **Słowa kluczowe wyszukiwane w tytułach znalezisk**   
  
    
 **Czarnolistowanie znalezisk, zawierających słowo kluczowe.**     
