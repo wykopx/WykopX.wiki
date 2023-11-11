@@ -8,7 +8,10 @@ Po włączeniu tej opcji każde ze znalezisk, które zostało już odwiedzone:
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/015f0537-287a-485f-b033-7f9ee7b49eb2)
 
-Kolor napisu można dostosować za pomocą włączenia opcji `Własne kolory tekstu` w sekcji `KOLORYSTYKA` i ustawiając dowolny `Kolor wiodący`.
+Kolor napisu można dostosować za pomocą włączenia opcji    
+`Własne kolory tekstu` w sekcji `KOLORYSTYKA`    
+i ustawiając dowolny `Kolor wiodący`.   
+   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/945fc80e-622d-478d-a5e4-a79a98e028a3)
 
    
