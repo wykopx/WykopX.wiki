@@ -42,8 +42,7 @@ https://developer.mozilla.org/en-US/docs/Web/CSS/:visited
 ***
    
 # [2.25.0] Słowa kluczowe
-2023-11-11    
-**Słowa kluczowe wyszukiwane w tytułach znalezisk**   
+> 2023-11-11     **Słowa kluczowe wyszukiwane w tytułach znalezisk**   
  
    
 **Czarnolistowanie znalezisk, zawierających słowo kluczowe.**     
@@ -71,8 +70,8 @@ https://css4-selectors.com/selector/css4/attribute-case-sensitivity/
 ***
 
 # [2.24.0] Eksplozje plusów
-**Animacja plusowania**   
-2023-11-10   
+> 2023-11-10 **Animacja plusowania**   
+   
 
 ![Animation](https://github.com/wykopx/WykopX/assets/123825950/191c6304-fbd4-499a-a533-cdb42a544ce9)
 
@@ -81,8 +80,8 @@ https://css4-selectors.com/selector/css4/attribute-case-sensitivity/
 ****   
 
 # [2.23.0] Progress bar
-**Pasek postępu czytania**   
-2023-11-07   
+> 2023-11-07  **Pasek postępu czytania**   
+ 
     
 ![image](https://github.com/wykopx/WykopX/assets/123825950/bc0ba496-cd3f-4386-b40f-1315b271d54b)   
     
@@ -92,7 +91,9 @@ https://css4-selectors.com/selector/css4/attribute-case-sensitivity/
 
 
 # [2.22.0] AntyRumun, AntySpam
-2023-10-18 [[wpis na Mikroblogu](https://wykop.pl/wpis/73298939/funkcja-antyrumun-https-github-com-wykopx-wykopx-w)]   
+> 2023-10-18 Blokowanie trollingu, spamu i wpisów zielonek
+
+[[wpis na Mikroblogu](https://wykop.pl/wpis/73298939/funkcja-antyrumun-https-github-com-wykopx-wykopx-w)]   
 
 Nowe funkcje pozwalająca na ukrywanie treści łamiących regulamin dodawanych przez konta zielonek.
    
@@ -125,7 +126,7 @@ https://github.com/wykopx/WykopX/wiki/Wykop-X-Style/#ukrywanie-wpis%C3%B3w-zielo
 ***   
    
 # [2.21.0] 
-2023-10-17
+> 2023-10-17
 
 `🚫 Ukrywaj wpisy z samym #tagiem (bez żadnej treści)`    [[wpis na Mikroblogu](https://wykop.pl/wpis/73299089/ukrywanie-wpisow-na-mikroblogu-z-samym-tagiem-http)]   
 ukrywanie wszystkich wpisów na Mikroblogu, które zostały wysłane przez przypadek i nie zawierają żadnej dodatkowej treści oprócz #tagu
@@ -140,7 +141,7 @@ https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#ukrywanie-wpis%C3%B3w-z-samy
    
 
 # [2.20.0] PhotoViewer
-2023-10-17
+> 2023-10-17
 
 Szczegółowy opis funkcji PhotoViewer tutaj:   
 https://github.com/wykopx/WykopX/wiki/Wykop-X-Style/#photoviewer
@@ -174,7 +175,6 @@ Przykładowo 6 grafik:
 
 
 # [2.19.0] 
-[PREMIERA WKRÓTCE]
 
 **🔥 Tapeta w górnej belce nawigacyjn­ej**
 
@@ -202,7 +202,7 @@ Możliwość ustawienia tła na górnej belce nawigacyjnej na jedną z 20 przygo
 
 
 # [2.18.0]
-2023-07-06 
+> 2023-07-06 
 
 Funkcja "`Ukryj przycisk "Dodaj do Kategorii" na stronach #tagów`"
 
