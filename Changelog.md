@@ -1,5 +1,5 @@
 # [2.26.0] Przeczytane
-2023-11-11 
+> 2023-11-11 
 **Oznaczanie odwiedzonych znalezisk**   
    
 Opcja `⭐ Zaznaczaj [✔ PRZECZYTANE] znaleziska`   
@@ -2251,7 +2251,7 @@ Domyślnie przyciski te wyglądają tak:
 
   
   
-### Funkcja `📱💻Menu: ukryj nazwy przycisków`  
+**Funkcja** `📱💻Menu: ukryj nazwy przycisków`  
   
 
 Możliwość wyświetlenia samych przycisków, bez ich tekstowego opisu.  
