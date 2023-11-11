@@ -1,3 +1,39 @@
+# [2.25.0] 
+**Słowa kluczowe wyszukiwane w tytułach znalezisk**
+2023-11-11 
+
+**Czarnolistowanie znalezisk, zawierających słowo kluczowe. **  
+Przykład:   
+Po ustaleniu słowa kluczowego np. "korwin" albo "tusk" strony głównej oraz z wykopaliska znikną wszystkie Znaleziska zawierające wybrane słowo.   
+    
+
+**Wyróżnienie kolorem znaleziska ze słowem kluczowym + dodatkowo możliwość wyświetlenia go na pierwszym miejscu.   **
+  
+Przykład:   
+Domyślnie podane jest słowo "PILNE". 
+Jeśli w tytule znaleziska będzie słowo "PILNE" będzie ono wyróżnione kolorystycznie oraz przeniesione na pierwsze miejsce listy znalezisk.
+Jeśli interesują Cię informacje dotyczące jednego, popularnego w danym tygodniu tematu, który nie ma swojego tagu, dodaj tutaj takie słowo, żeby łatwiej wyszukiwać znaleziska. Możesz wpisać np.: "afera", "uwaga".
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/24b067dd-9f04-48e8-a5da-78905229a06a)
+
+
+Issue #45: https://github.com/wykopx/WykopX/issues/145
+
+Wpisane słowo kluczowe wyszukiwane jest bez uwzględniania wielkości liter, a więc "pilne", "PILNE" oraz "Pilne" działają identycznie.
+https://css4-selectors.com/selector/css4/attribute-case-sensitivity/
+
+
+***
+
+# [2.24.0] Eksplozje plusów
+**Animacja plusowania**   
+2023-11-10   
+
+
+
+
+****   
+
 # [2.23.0] Progress bar
 **Pasek postępu czytania**   
 2023-11-07   
