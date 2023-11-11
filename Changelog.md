@@ -1739,9 +1739,9 @@ Funkcja `💻📱 Główna: opis znaleziska wyjustowan­y`
 - poprawki kolorów czcionki na stronie profilu
 
 
-# [2.7.0]  
+# [2.7.0]  Mirkoukrywacz 
 
-### 💻📱 Mirkoukrywacz  
+**💻📱 Mirkoukrywacz ** 
 [Request #5](https://github.com/wykopx/WykopX/issues/5)  
 
 Narzędzie do ukrywania postów, komentarzy i znalezisk. Klikasz i znika na zawsze!
