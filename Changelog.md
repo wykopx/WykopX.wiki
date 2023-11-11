@@ -1,30 +1,30 @@
 # [2.26.0] Przeczytane
 2023-11-11 
-**Oznaczanie odwiedzonych znalezisk**
-
-Opcja `⭐ Zaznaczaj [✔ PRZECZYTANE] znaleziska`
-Po włączeniu tej opcji każde ze znalezisk, które zostało już odwiedzone:
-- jest oznaczane napisem **[✔ PRZECZYTANE]**
-
+**Oznaczanie odwiedzonych znalezisk**   
+   
+Opcja `⭐ Zaznaczaj [✔ PRZECZYTANE] znaleziska`   
+Po włączeniu tej opcji każde ze znalezisk, które zostało już odwiedzone:   
+- jest oznaczane napisem **[✔ PRZECZYTANE]**   
+   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/015f0537-287a-485f-b033-7f9ee7b49eb2)
-
-- jego tytuł jest wyszarzony (Issue: #139 https://github.com/wykopx/WykopX/issues/139)
-Propozycja [@matisiarz1](https://wykop.pl/wpis/72107437/dzien-dobry-wykop-prosilismy-was-ostatnio-o-feedba/strona/2#254973979) oraz [@Paputka](https://wykop.pl/wpis/72107437/dzien-dobry-wykop-prosilismy-was-ostatnio-o-feedba/strona/3#254979083)
-
+   
+- jego tytuł jest wyszarzony (Issue: #139 https://github.com/wykopx/WykopX/issues/139)   
+Propozycja [@matisiarz1](https://wykop.pl/wpis/72107437/dzien-dobry-wykop-prosilismy-was-ostatnio-o-feedba/strona/2#254973979) oraz [@Paputka](https://wykop.pl/wpis/72107437/dzien-dobry-wykop-prosilismy-was-ostatnio-o-feedba/strona/3#254979083)   
+   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/3693d687-3794-4ff0-abe9-3842cb189e0e)
-
-
-Przykład:
+   
+   
+Przykład:   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/99001535-613a-4491-a853-0fcef88e9b7b)
-
-
-Ze względu na ograniczenia dotyczące prywatności historii przeglądania stron, z którego wynika bardzo ograniczone działanie pseudo selektora :visited, nie da się zmodyfikować innych niż kolor i ramka przeczytanych znalezisk.
-
-https://hacks.mozilla.org/2010/03/privacy-related-changes-coming-to-css-vistited/
-https://developer.mozilla.org/en-US/docs/Web/CSS/:visited
-
+   
+   
+Ze względu na ograniczenia dotyczące prywatności historii przeglądania stron, z którego wynika bardzo ograniczone działanie pseudo selektora :visited, nie da się zmodyfikować innych niż kolor i ramka przeczytanych znalezisk.   
+   
+https://hacks.mozilla.org/2010/03/privacy-related-changes-coming-to-css-vistited/   
+https://developer.mozilla.org/en-US/docs/Web/CSS/:visited   
+   
 ***
-
+   
 # [2.25.0] Słowa kluczowe
 2023-11-11    
 **Słowa kluczowe wyszukiwane w tytułach znalezisk**   
