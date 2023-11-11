@@ -2202,7 +2202,7 @@ Poprawki
 - poprawienie wyglądu ikon powiadomień po najechaniu kursorem
 
 
-# [2.4.4] Kolory odnośników i #tagów   
+# [2.4.4] Kolory linków i #tagów   
    
 Funkcja `📱💻 Własne kolory odnośników i #tagów`  
   
