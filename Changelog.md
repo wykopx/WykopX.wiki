@@ -17,8 +17,7 @@ Jeśli interesują Cię informacje dotyczące jednego, popularnego w danym tygod
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/24b067dd-9f04-48e8-a5da-78905229a06a)
 
-![image](https://github.com/wykopx/WykopX/assets/123825950/28bb526c-9cd0-4b4b-8100-a9286de56344)
-
+![image](https://github.com/wykopx/WykopX/assets/123825950/00106c0c-f0e7-48fe-a459-467a4ae4bea0)
 
 Feature request #145: https://github.com/wykopx/WykopX/issues/145
 
@@ -32,6 +31,7 @@ https://css4-selectors.com/selector/css4/attribute-case-sensitivity/
 **Animacja plusowania**   
 2023-11-10   
 
+![Animation](https://github.com/wykopx/WykopX/assets/123825950/191c6304-fbd4-499a-a533-cdb42a544ce9)
 
 
 
