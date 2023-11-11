@@ -5,7 +5,8 @@
 Opcja `⭐ Zaznaczaj [✔ PRZECZYTANE] znaleziska`   
 Po włączeniu tej opcji każde ze znalezisk, które zostało już odwiedzone jest oznaczane napisem **[✔ PRZECZYTANE]**   
 
-![image](https://github.com/wykopx/WykopX/assets/123825950/015f0537-287a-485f-b033-7f9ee7b49eb2)
+![image](https://github.com/wykopx/WykopX/assets/123825950/c3e82021-dbcf-4fbf-ad96-ce8a52dbb2dd)
+
 
 Kolor napisu można dostosować za pomocą włączenia opcji    
 `Własne kolory tekstu` w sekcji `KOLORYSTYKA`    
