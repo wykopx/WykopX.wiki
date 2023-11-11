@@ -2202,8 +2202,8 @@ Poprawki
 - poprawienie wyglądu ikon powiadomień po najechaniu kursorem
 
 
-# [2.4.4] Zmiana kolorów trybu nocnego
-
+# [2.4.4] Kolory odnośników i #tagów   
+   
 Funkcja `📱💻 Własne kolory odnośników i #tagów`  
   
 Kolory tagów, kolory @Użytkowników, kolory linków zewnętrznych i kolory linków do wykopu
