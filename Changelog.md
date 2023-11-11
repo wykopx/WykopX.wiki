@@ -17,8 +17,10 @@ Jeśli interesują Cię informacje dotyczące jednego, popularnego w danym tygod
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/24b067dd-9f04-48e8-a5da-78905229a06a)
 
+![image](https://github.com/wykopx/WykopX/assets/123825950/28bb526c-9cd0-4b4b-8100-a9286de56344)
 
-Issue #45: https://github.com/wykopx/WykopX/issues/145
+
+Feature request #145: https://github.com/wykopx/WykopX/issues/145
 
 Wpisane słowo kluczowe wyszukiwane jest bez uwzględniania wielkości liter, a więc "pilne", "PILNE" oraz "Pilne" działają identycznie.
 https://css4-selectors.com/selector/css4/attribute-case-sensitivity/
