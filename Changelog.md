@@ -70,7 +70,7 @@ https://css4-selectors.com/selector/css4/attribute-case-sensitivity/
 ***
 
 # [2.24.0] Eksplozje plusów
-> 2023-11-10 **Animacja plusowania**   
+> 2023-11-10 Wykop XS: **Animacja plusowania i minusowania**   
    
 Przeczytaj [wpis na mirko](https://wykop.pl/wpis/73611639/zrobilem-dzisiaj-ficzer-do-wykopu-dodajacy-w-css-a)
 
