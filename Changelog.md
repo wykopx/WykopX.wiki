@@ -8,7 +8,7 @@ Przykład:
 Po ustaleniu słowa kluczowego np. "korwin" albo "tusk" ze Strony głównej oraz z Wykopaliska znikną wszystkie znaleziska zawierające wybrane słowo w tytule.   
       
 
-**Wyróżnienie kolorem znaleziska ze słowem kluczowym + dodatkowo możliwość wyświetlenia go na pierwszym miejscu.   **
+**Wyróżnienie kolorem znaleziska ze słowem kluczowym + dodatkowo możliwość wyświetlenia go na pierwszym miejscu.**
   
 Przykład:   
 Domyślnie podane jest słowo "PILNE". 
