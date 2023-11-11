@@ -22,7 +22,7 @@ Jeśli interesują Cię informacje dotyczące jednego, popularnego w danym tygod
 
 Feature request #145: https://github.com/wykopx/WykopX/issues/145
 
-Wpisane słowo kluczowe wyszukiwane jest bez uwzględniania wielkości liter, a więc "pilne", "PILNE" oraz "Pilne" działają identycznie.
+Wpisane słowo kluczowe wyszukiwane jest bez uwzględniania wielkości liter, a więc "pilne", "PILNE" oraz "Pilne" działają identycznie.   
 https://css4-selectors.com/selector/css4/attribute-case-sensitivity/
 
 
