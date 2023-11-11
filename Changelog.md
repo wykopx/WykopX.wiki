@@ -1309,7 +1309,7 @@ https://github.com/wykopx/WykopX/issues/59
 
 ***
 
-# Wykop X - blokowanie reklam [1.1.1]  
+# [1.1.1] Blokowanie reklam 
    
 Aktualizacja dodatku:   
     
