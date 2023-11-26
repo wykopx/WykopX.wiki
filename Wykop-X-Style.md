@@ -91,7 +91,7 @@ wszystkie wpisy na Mikroblogu, które zostały wysłane przez przypadek i **nie 
 **Wykop X PhotoViewer** - widok przeglądania multimediów na stronach konkretnego tagu.   
 Przywraca przeglądanie "mediów" - popularny widok, który był kiedyś dostępny na Wykopie.
 
-Wpis na mikroblogu: https://wykop.pl/wpis/73284843/wykop-x-photoviewer-widok-przegladania-multimediow
+[[Wpis na mikroblogu](https://wykop.pl/wpis/73284843/wykop-x-photoviewer-widok-przegladania-multimediow)]
 
 
 Po wejściu na dowolny tag (np. #fotografia) i włączeniu widoku **PhotoViewer** wyświetli ci się mozaika zdjęć - wyłącznie wpisów, które mają obrazki.
@@ -111,7 +111,7 @@ Możesz ustawić na ile kolumn ma być podzielony widok mozaiki ze zdjęciami
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/361096d9-4fc7-466d-9605-54f2645ac255)
 
-- **Wykopowy przycisk "Pobierz"**  więcej info poniżej > [Przycisk "Pobierz"](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#przycisk-pobierz-obrazek) 
+- **Wykopowy przycisk "Pobierz"**  więcej info poniżej > [Przycisk "Pobierz"](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#przycisk-pobierz-obrazek)    
 Możliwość całkowitego usunięcia przycisku   
 Zmiana położenia (w dowolnym z rogów lub na środku)  
 Włączenie przezroczystości przycisku   
@@ -174,9 +174,11 @@ PhotoViewer, tag #arinkaofood, 2 kolumny, tryb ultra kompaktowy wyłączony:
 ***
 
 # Przycisk "Pobierz obrazek"
-[wpis na mikroblogu](https://wykop.pl/wpis/71026839/wykop-x-wersja-2-11-20-od-dwoch-dni-mamy-nowy-ficz)
+[[Wpis na mikroblogu](https://wykop.pl/wpis/71026839/wykop-x-wersja-2-11-20-od-dwoch-dni-mamy-nowy-ficz)]
 
-Od dwóch dni mamy nowy ficzer na wykopie - przycisk pobierz. O ile na kompie jest spoko, to na telefonie jest umiejscowiony w prawym górnym rogu i zawsze widoczny - może to trochę irytować i przeszkadzać. Na tablecie przycisk w ogóle jest niewidoczny, więc nie da się go użyć.
+W kwietniu na Wykopie wprowadzono przycisk do pobierania obrazków, wyświetlający się nad każdym obrazkiem w prawym górnym rogu. Ponieważ obrazek zasłania znaczą powierzchnię samego obrazka, często zasłaniając napisy, jest bardzo irytujący, szczególnie na telefonach. Na tablecie natomiast przycisk w ogóle jest niewidoczny, więc nie da się go użyć.
+
+Wykop X Style naprawia te mankamenty - możesz całkowicie wyłączyć wyświetlanie przycisku "Pobierz" lub zmienić jego umiejscowienie - np. nad lub pod obrazkiem z dowolnej strony. Możesz też włączyć, żeby nie był widoczny, ale pojawiał się tylko po najechaniu myszą na wpis lub na sam obrazek. Możesz też ustawić dowolny stopień przezroczystości (przydatne np. na tabletach).
 
 Na screenie - po lewej widok z komputera, pośrodku na komórce, po prawej - z włączonym Wykop X
 (przycisk Pobierz wyświetla się jako półprzezroczysta ikona w lewym dolnym rogu).
@@ -186,7 +188,7 @@ Na screenie - po lewej widok z komputera, pośrodku na komórce, po prawej - z w
 ![image](https://github.com/wykopx/WykopX/assets/123825950/37722e5a-c43e-4103-9c89-ffa080f4034b)
 
 
-Z dodatkiem Wykop X możesz dowolnie dostosować wygląd, położenie i ukrycie przycisku "Pobierz", zarówno na komórce, tablecie jak i komputerze.
+Z dodatkiem Wykop X możesz dowolnie dostosować wygląd, położenie i ukrycie przycisku "Pobierz", zarówno na komórce, tablecie jak i komputerze:
 
 ⭐ Przycisk Pobierz - ikona i tekst przycisku "Pobierz"
 - wyświetlaj ikonę i tekst
