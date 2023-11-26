@@ -179,6 +179,13 @@ PhotoViewer, tag #arinkaofood, 2 kolumny, tryb ultra kompaktowy wyłączony:
 W kwietniu na Wykopie wprowadzono przycisk do pobierania obrazków, wyświetlający się nad każdym obrazkiem w prawym górnym rogu. Ponieważ obrazek zasłania znaczą powierzchnię samego obrazka, często zasłaniając napisy, jest bardzo irytujący, szczególnie na telefonach. Na tablecie natomiast przycisk w ogóle jest niewidoczny, więc nie da się go użyć.
 
 Wykop X Style naprawia te mankamenty - możesz całkowicie wyłączyć wyświetlanie przycisku "Pobierz" lub zmienić jego umiejscowienie - np. nad lub pod obrazkiem z dowolnej strony. Możesz też włączyć, żeby nie był widoczny, ale pojawiał się tylko po najechaniu myszą na wpis lub na sam obrazek. Możesz też ustawić dowolny stopień przezroczystości (przydatne np. na tabletach).
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/d231ef64-8f66-45cb-93b4-23cd133d275e)
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/1a895403-5b12-4813-865d-062a31b99bb8)   
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/343d9e8c-87e4-4c4f-a8f5-2b7be8176b3d)
+   
 
 Na screenie - po lewej widok z komputera, pośrodku na komórce, po prawej - z włączonym Wykop X
 (przycisk Pobierz wyświetla się jako półprzezroczysta ikona w lewym dolnym rogu).
