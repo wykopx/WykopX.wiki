@@ -1,3 +1,12 @@
+# [2.27.1] 
+> 2023-11-11 
+Dodatkowa opcja wyświetlania żółtego wyróżnika przy znaleziskach ze słowym kluczowym
+- wyświetlanie ikonki "wykrzyknika" 
+- wyświetlenie słowa kluczowego (wybranego przez użytkownika)
+- brak wyróżnika
+
+
+
 # [2.26.0] Przeczytane
 > 2023-11-11 
 **Oznaczanie odwiedzonych znalezisk**   
