@@ -5,6 +5,8 @@ Przydatne funkcje w dodatku Wykop X Style:
 
 * [PhotoViewer - widok mediów na #tagach](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#photoviewer)
 
+* [Przycisk "Pobierz" nad obrazkami](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#przycisk-pobierz-obrazek)
+
 * [Lista sugerowanych tagów](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#lista-sugerowanych-tag%C3%B3w)
 
 
@@ -109,7 +111,7 @@ Możesz ustawić na ile kolumn ma być podzielony widok mozaiki ze zdjęciami
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/361096d9-4fc7-466d-9605-54f2645ac255)
 
-- **Wykopowy przycisk "Pobierz"**   
+- **Wykopowy przycisk "Pobierz"**  więcej info poniżej > [Przycisk "Pobierz"](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#przycisk-pobierz-obrazek) 
 Możliwość całkowitego usunięcia przycisku   
 Zmiana położenia (w dowolnym z rogów lub na środku)  
 Włączenie przezroczystości przycisku   
@@ -126,10 +128,8 @@ Możliwośc włączenia przycisku, który ułatwia otwieranie obrazków w nowej 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/f574accb-b451-4d73-9145-181f31f767e3)
       
      
-   
 ***
-   
-      
+     
    
 **Przykłady działania PhotoViewer**
    
