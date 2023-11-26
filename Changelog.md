@@ -624,6 +624,7 @@ Na screenie - po lewej widok z komputera, pośrodku na komórce, po prawej - z w
 
 ![image](https://user-images.githubusercontent.com/123825950/234282680-00cb84f8-6b93-460f-8ea8-a1b75cf1abaf.png)
 
+![image](https://github.com/wykopx/WykopX/assets/123825950/37722e5a-c43e-4103-9c89-ffa080f4034b)
 
 
 Z dodatkiem Wykop X możesz dowolnie dostosować wygląd, położenie i ukrycie przycisku "Pobierz", zarówno na komórce, tablecie jak i komputerze.
