@@ -180,6 +180,8 @@ W kwietniu na Wykopie wprowadzono przycisk do pobierania obrazków, wyświetlaj�
 
 Wykop X Style naprawia te mankamenty - możesz całkowicie wyłączyć wyświetlanie przycisku "Pobierz" lub zmienić jego umiejscowienie - np. nad lub pod obrazkiem z dowolnej strony. Możesz też włączyć, żeby nie był widoczny, ale pojawiał się tylko po najechaniu myszą na wpis lub na sam obrazek. Możesz też ustawić dowolny stopień przezroczystości (przydatne np. na tabletach).
    
+![image](https://github.com/wykopx/WykopX/assets/123825950/d31cac56-ecfb-4db5-9995-40c1c5affa39)
+
 ![image](https://github.com/wykopx/WykopX/assets/123825950/d231ef64-8f66-45cb-93b4-23cd133d275e)
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/1a895403-5b12-4813-865d-062a31b99bb8)   
