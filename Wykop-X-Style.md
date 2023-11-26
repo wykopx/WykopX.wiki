@@ -171,6 +171,45 @@ PhotoViewer, tag #arinkaofood, 2 kolumny, tryb ultra kompaktowy wyłączony:
 
 
 
+***
+
+# Przycisk "Pobierz obrazek"
+[wpis na mikroblogu](https://wykop.pl/wpis/71026839/wykop-x-wersja-2-11-20-od-dwoch-dni-mamy-nowy-ficz)
+
+Od dwóch dni mamy nowy ficzer na wykopie - przycisk pobierz. O ile na kompie jest spoko, to na telefonie jest umiejscowiony w prawym górnym rogu i zawsze widoczny - może to trochę irytować i przeszkadzać. Na tablecie przycisk w ogóle jest niewidoczny, więc nie da się go użyć.
+
+Na screenie - po lewej widok z komputera, pośrodku na komórce, po prawej - z włączonym Wykop X
+(przycisk Pobierz wyświetla się jako półprzezroczysta ikona w lewym dolnym rogu).
+
+![image](https://user-images.githubusercontent.com/123825950/234282680-00cb84f8-6b93-460f-8ea8-a1b75cf1abaf.png)
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/37722e5a-c43e-4103-9c89-ffa080f4034b)
+
+
+Z dodatkiem Wykop X możesz dowolnie dostosować wygląd, położenie i ukrycie przycisku "Pobierz", zarówno na komórce, tablecie jak i komputerze.
+
+⭐ Przycisk Pobierz - ikona i tekst przycisku "Pobierz"
+- wyświetlaj ikonę i tekst
+- wyświetlaj tylko ikonkę
+- wyświetlaj tylko tekst "Pobierz"
+
+⭐ Przycisk Pobierz - widoczność przycisku
+- Wyświetlaj zawsze
+- Wyświetl półprzezroczysty (przezroczystość: 80% / 50% / 20% / 5%)
+- Przycisk ukryty
+
+⭐ Przycisk Pobierz - ukryj lub pokaż przycisk
+- pokaż po najechaniu kursorem na przycisk
+- pokaż po najechaniu kursorem na obrazek
+- pokaż po najechaniu kursorem na wpis
+
+⭐ Przycisk Pobierz - położenie
+- na obrazku (w dowolnym rogu)
+- nad / pod obrazkiem
+- po lewej / po prawej
+- na środku
+
+***
 
 
 ***
