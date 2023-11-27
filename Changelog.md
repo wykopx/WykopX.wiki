@@ -4,6 +4,9 @@ Włączając tę opcję wybierasz jeden z przycisków myszy, który po kliknięc
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/fce3a8e8-c681-4d41-ac2a-d9f59519f4de)
 
+# [2.27.6] 
+- Ulepszenie działania funkcji `Odstępy pomiędzy wpisami [px]`  
+- Dodanie funkcji `Odstępy pomiędzy znaleziskami [px]`
 
 # [2.27.1] 
 > 2023-11-11 
@@ -853,7 +856,7 @@ https://github.com/wykopx/WykopX/issues/101
    
 ***
 
-# [2.11.11] Bot @[mirko_anonim]
+# [2.11.11] Bot @mirko_anonim
 2023-03-30
 
 Nowe funkcje:   
@@ -1227,7 +1230,7 @@ Naprawienie białego tła pod białym napisem loginu użytkownika, gdy otwarte j
 
 
 
-# [2.10.2] 
+# [2.10.2] Zminusowane komentarze
 Funkcja `⭐ Ukryj zminusowan­e komentarze w znaleziska­ch`
 
 Wariacja funkcji znanej ze starego wykopu - po zaminusowaniu komentarza jest on ukrywany (zwijany) i wyszarzony.
@@ -1287,7 +1290,7 @@ CZARNE LISTY - BLOKUJ ZNALEZISKA Z DOMEN
 
 
 
-# [2.9.5] 
+# [2.9.5] Ukryj Sidebar
 2023-02-26   
 Funkcja `💻 Ukryj cały Sidebar po prawej`
 
@@ -1342,7 +1345,7 @@ https://userstyles.world/style/8220/x-blokowanie-reklam
 
 ***
 
-# [2.9.3]  
+# [2.9.3] Rozmiar tekstu 
 2023-02-26   
 
 Funkcja `🆎 Zmień rozmiar tekstu` została napisana całkowicie na nowo
@@ -1378,7 +1381,7 @@ Funkcja `⭐ Mikroblog: treść wpisów i komentarzy wyjustowan­a ☰` [[Req. #
 
 ***
 
-# [2.9.2]  
+# [2.9.2] Anonimizacja 
 2023-02-25      
 Funkcja `⭐ Zmień nazwę Twojego loginu`
 
@@ -1396,14 +1399,14 @@ Zauważ, że w zmienionym loginie możesz uzyć spacji podczas gdy loginy na Wyk
 
 ***
 
-# [2.9.1]   
+# [2.9.1] Wykop Poleca  
 2023-02-25   
 Funkcja `⭐ Ukryj znaleziska "Wykop Poleca"`
 
 
 ***
 
-# [2.9.0]
+# [2.9.0] Wyszukiwanie #tagów
 2023-02-24   
      
 **Funkcja** `⭐ Edytuj nagłówek tagu, aby przejść na inny ❎`   
@@ -1458,7 +1461,7 @@ https://streamable.com/ftm7fj
    
 
 
-# [2.8.5]
+# [2.8.5] Otwórz w nowej karcie
 **Funkcja** `⭐ Otwórz obrazek w nowej karcie klikając`
 - Nie otwieraj w nowej karcie (domyślnie)
 - Lewym przyciskiem myszy   
@@ -1485,7 +1488,7 @@ Poprawki:
 
 ***
 
-# [2.8.4]
+# [2.8.4] Wykop Sponsorowany
 
 Funkcja `⭐  Ukryj znaleziska "Wykop Sponsorowa­ny"`  
    
@@ -1517,7 +1520,7 @@ Poprawki wyświetlania liczby komentarzy, przycisku "Dodaj komentarz" i innych e
 ![image](https://user-images.githubusercontent.com/123825950/220956932-cfc65a01-14c9-44fb-84b6-7cda51a50c9f.png)
 
 
-# [2.8.3]
+# [2.8.3] Kolory nicków
 Zmiany kolorów nicków.   
 **Funkcja** `Kolory nicków: bordo`      
 **Funkcja** `Kolory nicków: pomarańczo­we`     
@@ -1557,7 +1560,7 @@ Dotyczy to kolorowania nicków według koloru paska, koloryzowania avatara wzgl�
 
 
 ***
-# [2.8.2]
+# [2.8.2] Przyciski MIRKO
 Zmiany w funkcjonowaniu lewego menu oraz przycisków 𝗠𝗜𝗥𝗞𝗢:
 
 **Funkcja** `🔥 Przycisk 𝗠𝗜𝗥𝗞𝗢 otwiera:`  
@@ -1635,7 +1638,7 @@ Włącz funkcję `💻📱 Ukryj zwinięte komentarze użytkownika z czarnej lis
 
 ***
 
-# [2.8.0]
+# [2.8.0] Notatkowator
 Wykop XS
 
 Funkcja `Notatkowator`
@@ -1644,8 +1647,8 @@ Wyświetlanie notatek zapisanych przy użytkownikach
 ***
 
 # [2.7.7] 
-Funkcja `⭐ Przycisk do otwierania obrazka w nowej karcie`  n 
-Możliwość włączenia i wyłączenia przycisku do otwierania obrazka w nowej/kar  cie w nowym oknie  
+Funkcja `⭐ Przycisk do otwierania obrazka w nowej karcie`  
+Możliwość włączenia i wyłączenia przycisku do otwierania obrazka w nowej/karcie w nowym oknie  
 
 ![image](https://user-images.githubusercontent.com/123825950/219334464-f0f9fdfb-ecf4-425b-ae91-fb84acbffb21.png)  
 
@@ -1672,7 +1675,7 @@ Podczas pisania edytor co chwilę dezaktywuje i aktywuje przycisk Wyślij co pow
 ***
 
 
-# [2.7.6]   
+# [2.7.6] Kolory avatarów   
 
 ![image](https://user-images.githubusercontent.com/123825950/218783254-595eb60b-cc97-44df-8191-4ba165559fe5.png)  
 
@@ -1778,7 +1781,8 @@ https://github.com/wykopx/WykopX/issues/5#issuecomment-1425302604
 
 
 ***
-  
+# [2.7.0]  Przekierowania URL
+
 **[Przekierowania adresów URL](https://github.com/wykopx/WykopX/wiki/Extra#przekierowania-url)**   
 
   
@@ -2089,7 +2093,7 @@ Automatyczne ukrywanie znalezisk rumuna na stronie Wykopaliska [update g.7 rano]
 
 Infinite scroll dla wpisów na Mikroblogu (brak paginacji)
 
-# [2.5.0]
+# [2.5.0] @ ✉ #
 Funkcja `📱Powiadomienia: @ ✉ # podsumowanie`     ❎  
 Funkcja `📱Powiadomienia: MW (Mój Wykop) koło avatara`     ❎  
 Funkcja `💻📱 Belka: wyszukiwarka 🔎`  
@@ -2235,7 +2239,7 @@ Wykop X zmienia kolory na bardziej czytelne. Każdy z kolorów możesz ustawić 
 
 ![colors_gif](https://user-images.githubusercontent.com/123825950/216321555-8ea6bc80-df95-4f20-84a2-b919ef71aed0.gif)
 
-# [2.4.3]
+# [2.4.3] Przycisk WYCZYŚĆ
 > 2023-02-02 
 
 Podczas pisania komentarza wyświetlone są wszystkie przyciski do formatowania tekstu.(Pogrubienie, Kursywa, Cytat, Kod oraz Spoiler)  
