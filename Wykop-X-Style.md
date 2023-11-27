@@ -259,11 +259,19 @@ Modyfikacje i dostosowanie kodu do Wykop X oraz dodanie graficznego wskażnika z
 
 
 # Blokowanie reklam
-Funkcje służące do blokowania wszystkich sponsorowanych treści na wykopie
+
+Wykop X Style posiada domyślnie włączone funkcje służące do blokowania wszystkich sponsorowanych treści na wykopie:
 - usunięcie wszystkich reklam, które domyślnie są dosłownie wszędzie
 - ukrywanie znalezisk reklamodawców typu "Wykop sponsorowany"
 - możliwość ukrycia lub wyszarzenia znalezisk typu "Wykop Poleca"
-
+   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/3b6a0cba-91f9-4e34-920d-c14fa4410d8b)
+   
+Jest też osobna wersja styli Wykop X, która służy wyłącznie do blokowania reklam (nie zawiera wszystkich kilkuset funkcji dostosowywania Wykopu)
+Znajdziesz ją tutaj:   
+   
+https://userstyles.world/style/8220/wykop-x-blokowanie-reklam-adblock-ublock
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/27f1b3fd-7785-4046-9b45-6a2ddeb453fa)
 
 
