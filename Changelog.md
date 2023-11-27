@@ -1,3 +1,10 @@
+# [2.27.7] 
+- Naprawiona funkcja `💻❎🖱 Otwórz obrazek w nowej karcie`
+Włączając tę opcję wybierasz jeden z przycisków myszy, który po kliknięciu otwierać będzie obrazki we wpisach i komentarzach w nowym oknie przeglądarki.
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/fce3a8e8-c681-4d41-ac2a-d9f59519f4de)
+
+
 # [2.27.1] 
 > 2023-11-11 
 Dodatkowa opcja wyświetlania żółtego wyróżnika przy znaleziskach ze słowym kluczowym
