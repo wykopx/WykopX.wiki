@@ -1,16 +1,23 @@
 Wszystkie poniższe funkcje wymagają do działania zainstalowanego skryptu [Wykop XS](https://github.com/wykopx/WykopX/wiki/Wykop-XS)   
 
-
+   
+***
+       
 # Eksplozja plusowania
 
+Wyświetla animację plusowania:
+   
 ![Animation](https://github.com/wykopx/WykopX/assets/123825950/44e77bc7-3625-4917-9ea3-92b6a4ab58b8)
-
-
+   
+***
+    
 # Notatkowator
 Wyświetla notatki, które dodałeś do użytkowników bezpośrednio przy ich nicku.
 
 ![image](https://user-images.githubusercontent.com/123825950/219882266-3227e27b-22f7-4a4b-b7e8-d78fb5b366ed.png)
-
+   
+***
+    
 # Mirkoukrywacz   
 Każdy wpis i komentarz możesz ukryć. 
 Nie zobaczysz go więcej wyświetlanego na Mikroblogu czy pod znaleziskiem.
@@ -36,8 +43,9 @@ Klikając na ❌ możesz usunąć dowolny element z listy aby ponownie wyświetl
 ![image](https://user-images.githubusercontent.com/123825950/218318960-f318c30c-050b-46da-b6fd-410cb683ae3f.png)
 
 
+   
 ***
-
+    
 
 # InfiniteScroll   
 Jeśli we wpisie jest ponad 50 komentarzy, wykop tworzy kolejne podstrony z komentarzami (paginacja)   
@@ -56,10 +64,9 @@ Wykop XS po wejściu we wpis automatycznie ładuje wszystkie komentarze z kolejn
 
 
 
+   
 ***
-
-
-***
+    
 
 
 # Przekierowania URL  
