@@ -19,7 +19,9 @@ Dodaje do przeglądarki funkcje takie jak
 
 Przeczytaj więcej o [rozszerzeniu Wykop X](https://wykopx.pl/x/wykopx)   
 
-_Pobierz Wykop X z [Chrome Web Store](https://wykopx.pl/x/extension) (premiera rozszerzenia już wkrótce)    _
+Rozszerzenie "Wykop X" do przeglądarek Chrome/Edge/Opera/Kiwi/Firefox w Chrome Web Store będzie dostępne już wkrótce.
+[Chrome Web Store](https://wykopx.pl/x/extension) (premiera rozszerzenia jeszcze przed nami)
+
    
 ### Wykop X Style
 **Wykop X Style** to bardzo rozbudowane (ponad 10 000 linijek kodu) style CSS modyfikujące w znaczący sposób wygląd i działanie strony Wykop. 
