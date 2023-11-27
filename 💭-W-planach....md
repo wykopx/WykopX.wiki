@@ -27,17 +27,6 @@ www.wykop.pl/tag/wykopwnowymstylu lub zgłoś go jako Issue tytułując go jako
 
 
 
-ZREALIZOWANE Z TEJ LiSTY ([więcej w Changelogu](https://github.com/wykopx/WykopX/wiki/Changelog))
-
-- Ukrycie dolnego menu nawigacyjnego podczas pisania (np.. Komentarza, wpisu na mirko) (pomysł @choosewisely**[🔗](https://wykop.pl/wpis/70208561/sluchajcie-geniusze-od-projektowania-aplikacji-mob)**)
-
-
-- na smartfonie: dodatkowa ikonka pokazująca czy mamy powiadomienie z wiadomości, z wołania czy z tagu  (pomysł @janushek **[🔗](https://wykop.pl/wpis/70230647/fajnie-ze-powiadomienia-z-tagow-wrocily-no-ale-nie)**)
-
-
-
-
-
 
 
 
