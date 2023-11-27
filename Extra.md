@@ -1,6 +1,11 @@
 Wszystkie poniższe funkcje wymagają do działania zainstalowanego skryptu [Wykop XS](https://github.com/wykopx/WykopX/wiki/Wykop-XS)   
 
 
+# Eksplozja plusowania
+
+![Animation](https://github.com/wykopx/WykopX/assets/123825950/44e77bc7-3625-4917-9ea3-92b6a4ab58b8)
+
+
 # Notatkowator
 Wyświetla notatki, które dodałeś do użytkowników bezpośrednio przy ich nicku.
 
