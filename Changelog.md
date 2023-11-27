@@ -1,3 +1,11 @@
+# [2.27.7] Wpisy na Głównej
+Funkcje dotyczące ukrywania/wyróżniania wpisów z mikrobloga przypięte przez moderację Wykopu na stronie głównej
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/eb730664-622c-4e7c-b5e0-eb7db4a943e0)
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/788a786b-8e2e-4306-9795-0cdc294bcb60)
+
+
 # [2.27.7] 
 - Naprawiona funkcja `💻❎🖱 Otwórz obrazek w nowej karcie`   
 Włączając tę opcję wybierasz jeden z przycisków myszy, który po kliknięciu otwierać będzie obrazki we wpisach i komentarzach w nowym oknie przeglądarki.
