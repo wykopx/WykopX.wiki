@@ -276,4 +276,4 @@ https://userstyles.world/style/8220/wykop-x-blokowanie-reklam-adblock-ublock
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/27f1b3fd-7785-4046-9b45-6a2ddeb453fa)
 
-
+Obie wersje działają zarówno w przeglądarkach na komputerach jak i na smartfonach.
