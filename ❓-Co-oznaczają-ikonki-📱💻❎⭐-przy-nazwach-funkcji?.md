@@ -1,4 +1,3 @@
-LEGENDA - co oznaczają różne ikonki przy opcjach Wykop X?
 
 📱 - ta funkcja działa tylko na smartfonie
 
