@@ -230,7 +230,7 @@ Możesz otworzyć kilka kanałów jednocześnie i błyskawicznie przełączać s
 Dokładnie tak samo jak na czatach.
 
    
-![image](https://github.com/wykopx/WykopX/assets/123825950/f320250e-87b4-4486-8fcc-cace38844ab6)
+![image](https://github.com/wykopx/WykopX/assets/123825950/b5e64312-cd23-40f7-b485-272ef3257b95)
 
 
 # Wykop Cloud
