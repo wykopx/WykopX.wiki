@@ -24,7 +24,7 @@ Rozszerzenie "Wykop X" do przeglądarek Chrome/Edge/Opera/Kiwi/Firefox w Chrome 
 
    
 ### Wykop X Style
-**Wykop X Style** to bardzo rozbudowane (ponad 10 000 linijek kodu) style CSS modyfikujące w znaczący sposób wygląd i działanie strony Wykop. 
+**Wykop X Style** to bardzo rozbudowane (ponad 15 000 linijek kodu) style CSS modyfikujące w znaczący sposób wygląd i działanie strony Wykop. 
 Ten dodatek posiada [ponad 400 różnych opcji](https://wykopx.pl/x/funkcje) naprawienia, zmieniania włączania i wyłączania różnych funkcji na wykopie wyłącznie za pomocą styli CSS! Każdą z tych funkcji można włączyć i wyłączyć w zależności od swoich preferencji.
 
 Dodatek ten działa w przeglądarkach na komputerze (przeglądarki Chrome, Opera, Edge i częściowo na Firefox)   
