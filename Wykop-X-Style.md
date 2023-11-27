@@ -61,33 +61,30 @@ Możesz także ukryć Znaleziska dodawane na Wykopalisko przez Zielonki:
 Pamiętaj, że każde nowe konto na Wykopie ma status "Zielonki" przez 31 dni od daty założenia.
 
 
-
-
-
-
 ###
+
+# Blokowanie reklam
+
+Wykop X Style posiada domyślnie włączone funkcje służące do blokowania wszystkich sponsorowanych treści na wykopie:
+- usunięcie wszystkich reklam, które domyślnie są dosłownie wszędzie
+- ukrywanie znalezisk reklamodawców typu "Wykop sponsorowany"
+- możliwość ukrycia lub wyszarzenia znalezisk typu "Wykop Poleca"
    
-# Ukrywanie wpisów z samym #tagiem
-
-**Blokowanie wpisów zawierających wyłącznie #tag, bez żadnej treści ani dołączonych multimediów** [[wpis na Mikroblogu](https://wykop.pl/wpis/73299089/ukrywanie-wpisow-na-mikroblogu-z-samym-tagiem-http)]
-
-![image](https://github.com/wykopx/WykopX/assets/123825950/965a6970-de08-468c-9a36-dd5478b348b0)
-
-Niektórzy użytkownicy przeglądając dany tag, chcąc przejść na następną stronę danego tagu, przez źle zaprojektowany design klikają omyłkowo w przycisk "Wyślij" zamiast w "Następna strona". 
-
-![image](https://github.com/wykopx/WykopX/assets/123825950/ef304bb5-7c1a-45de-ae0c-4bd491c88b4d)
-
-Ponieważ pole dodawania nowego wpisu domyślnie zawiera już wpisany #tag, kończy się to opublikowaniem pustego wpisu oraz powiadomień do wszystkich obserwujących dany tag.
-
-Przykład na popularnym tagu #nsfw:
-
-![image](https://github.com/wykopx/WykopX/assets/123825950/61d62c3e-f013-402f-980b-a5c5eec342b2)
-
+![image](https://github.com/wykopx/WykopX/assets/123825950/3b6a0cba-91f9-4e34-920d-c14fa4410d8b)
    
-Po włączeniu funkcji   
-`🚫 Ukrywaj wpisy z samym #tagiem (bez żadnej treści)`    
-wszystkie wpisy na Mikroblogu, które zostały wysłane przez przypadek i **nie zawierają żadnej dodatkowej treści oprócz #tagu, będą ukryte**.
+Jest też osobna wersja styli Wykop X Style służąca wyłącznie do blokowania reklam 
+(jest ona lekka, gdyż nie zawiera wszystkich kilkuset funkcji dostosowywania Wykopu, więc działa dużo szybciej)
+      
+Znajdziesz ją tutaj:   
    
+https://userstyles.world/style/8220/wykop-x-blokowanie-reklam-adblock-ublock
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/27f1b3fd-7785-4046-9b45-6a2ddeb453fa)
+
+Obie wersje działają zarówno w przeglądarkach na komputerach jak i na smartfonach.
+
+
+
     
 ###
       
@@ -258,22 +255,26 @@ Modyfikacje i dostosowanie kodu do Wykop X oraz dodanie graficznego wskażnika z
 
 
 
-# Blokowanie reklam
-
-Wykop X Style posiada domyślnie włączone funkcje służące do blokowania wszystkich sponsorowanych treści na wykopie:
-- usunięcie wszystkich reklam, które domyślnie są dosłownie wszędzie
-- ukrywanie znalezisk reklamodawców typu "Wykop sponsorowany"
-- możliwość ukrycia lub wyszarzenia znalezisk typu "Wykop Poleca"
+###
    
-![image](https://github.com/wykopx/WykopX/assets/123825950/3b6a0cba-91f9-4e34-920d-c14fa4410d8b)
-   
-Jest też osobna wersja styli Wykop X Style służąca wyłącznie do blokowania reklam 
-(jest ona lekka, gdyż nie zawiera wszystkich kilkuset funkcji dostosowywania Wykopu, więc działa dużo szybciej)
-      
-Znajdziesz ją tutaj:   
-   
-https://userstyles.world/style/8220/wykop-x-blokowanie-reklam-adblock-ublock
+# Ukrywanie wpisów z samym #tagiem
 
-![image](https://github.com/wykopx/WykopX/assets/123825950/27f1b3fd-7785-4046-9b45-6a2ddeb453fa)
+**Blokowanie wpisów zawierających wyłącznie #tag, bez żadnej treści ani dołączonych multimediów** [[wpis na Mikroblogu](https://wykop.pl/wpis/73299089/ukrywanie-wpisow-na-mikroblogu-z-samym-tagiem-http)]
 
-Obie wersje działają zarówno w przeglądarkach na komputerach jak i na smartfonach.
+![image](https://github.com/wykopx/WykopX/assets/123825950/965a6970-de08-468c-9a36-dd5478b348b0)
+
+Niektórzy użytkownicy przeglądając dany tag, chcąc przejść na następną stronę danego tagu, przez źle zaprojektowany design klikają omyłkowo w przycisk "Wyślij" zamiast w "Następna strona". 
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/ef304bb5-7c1a-45de-ae0c-4bd491c88b4d)
+
+Ponieważ pole dodawania nowego wpisu domyślnie zawiera już wpisany #tag, kończy się to opublikowaniem pustego wpisu oraz powiadomień do wszystkich obserwujących dany tag.
+
+Przykład na popularnym tagu #nsfw:
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/61d62c3e-f013-402f-980b-a5c5eec342b2)
+
+   
+Po włączeniu funkcji   
+`🚫 Ukrywaj wpisy z samym #tagiem (bez żadnej treści)`    
+wszystkie wpisy na Mikroblogu, które zostały wysłane przez przypadek i **nie zawierają żadnej dodatkowej treści oprócz #tagu, będą ukryte**.
+   
