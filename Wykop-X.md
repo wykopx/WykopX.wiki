@@ -8,6 +8,8 @@ Wykop X - Rozszerzenie do przeglądarek Chrome, Opera, Edge
 - [Mirkolos](https://github.com/wykopx/WykopX/wiki/Wykop-X#mirkolos) - losowanie wśród plusujących i komentujących
 - [Jesteś na czarnej liście](https://github.com/wykopx/WykopX/wiki/Wykop-X#autor-wpisu-ci%C4%99-blokuje) i nie możesz wysłać komentarza
 
+- [MirkoCzat](https://github.com/wykopx/WykopX/wiki/Wykop-X#mirkoczat) - zamienia Wykop w czat
+
 - [WykopCloud](https://github.com/wykopx/WykopX/wiki/Wykop-X#wykop-cloud) - darmowy hosting grafik
 
 # Menu kontekstowe
@@ -212,6 +214,15 @@ Przykład działania:
    
 ***
 
+# MirkoCzat
+
+Całkowicie zmienia koncepcję korzystania z Mikrobloga zamieniając #tagi na kanały tematyczne i pokoje czatowe.
+Interfejs okna przypomina i działa jak znane serwisy typu Czateria czy Polczat - wszystkie wiadomości są jednak wysyłane przez Wykop.
+
+Wchodząc do pokoju widzisz wszystkie wiadomości wysłane przez użytkowników, odpisując na kanale ogólnym, dodajesz wpis na tym samym #tagu co inni.
+Jeśli odpisujesz konkretnej osobie, Twoja wiadomość wyśle się jako komentarz pod wpisem danej osoby lub jako odpowiedź do czyjegoś komentarza.
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/f320250e-87b4-4486-8fcc-cace38844ab6)
 
 
 # Wykop Cloud
