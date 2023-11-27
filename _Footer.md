@@ -1,8 +1,8 @@
 LEGENDA - co oznaczają ikonki przy każdej z opcji?
 
-📱 - ta funkcja działa na smartfonie
+📱 - ta funkcja działa tylko na smartfonie
 
-💻 - ta funkcja działa na komputerze
+💻 - ta funkcja działa tylko na komputerze (i/lub tylko na tablecie)
    
 ❎ - ta funkcja do działania wymaga zainstalowanego [skryptu Wykop XS](https://github.com/wykopx/WykopX/wiki/Wykop-XS)   
 🆗 - ta funkcja Wykop X Style jest dostępna również w [rozszerzeniu do przeglądarki: Wykop X](https://github.com/wykopx/WykopX/wiki/Wykop-X)     
