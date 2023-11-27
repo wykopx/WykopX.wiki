@@ -1,16 +1,16 @@
 Przydatne funkcje w dodatku Wykop X Style:
 * [Blokowanie/ukrywanie wpisów Zielonek - AntyRumun + AntySpam](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style/#ukrywanie-wpis%C3%B3w-zielonek)
-
-* [Ukrywanie wpisów z samym #tagiem](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#ukrywanie-wpis%C3%B3w-z-samym-tagiem)
-
+   
+* [Blokowanie reklam i wykopów sponsorowanych](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#blokowanie-reklam)
+   
 * [PhotoViewer - widok mediów na #tagach](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#photoviewer)
 
 * [Przycisk "Pobierz" nad obrazkami](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#przycisk-pobierz-obrazek)
 
 * [Lista sugerowanych tagów](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#lista-sugerowanych-tag%C3%B3w)
-
-* [Blokowanie reklam i wykopów sponsorowanych](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#blokowanie-reklam)
-
+   
+* [Ukrywanie wpisów z samym #tagiem](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#ukrywanie-wpis%C3%B3w-z-samym-tagiem)
+   
 
 ***
 
