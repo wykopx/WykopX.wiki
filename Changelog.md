@@ -25,7 +25,7 @@ Dodatkowa opcja wyświetlania żółtego wyróżnika przy znaleziskach ze słowy
 
 
 
-# [2.26.0] Przeczytane
+# [2.26.0] ✔ PRZECZYTANE
 > 2023-11-11 
 **Oznaczanie odwiedzonych znalezisk**   
    
