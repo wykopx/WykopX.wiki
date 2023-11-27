@@ -19,7 +19,7 @@ Dodaje do przeglądarki funkcje takie jak
 
 Przeczytaj więcej o [rozszerzeniu Wykop X](https://wykopx.pl/x/wykopx)   
 
-Rozszerzenie "Wykop X" do przeglądarek Chrome/Edge/Opera/Kiwi/Firefox w Chrome Web Store będzie dostępne już wkrótce.
+Rozszerzenie "Wykop X" do przeglądarek Chrome/Edge/Opera/Kiwi/Firefox w Chrome Web Store będzie dostępne już wkrótce pod tym adresem: 
 [Chrome Web Store](https://wykopx.pl/x/extension) (premiera rozszerzenia jeszcze przed nami)
 
    
