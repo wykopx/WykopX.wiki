@@ -2,18 +2,12 @@
 
 Kilka z pomysłów znajdziesz poniżej:
 
-- przycisk na mikroblogu, który będzie ukrywał wszystkie wpisy, które NIE MAJĄ obrazka (np. wchodząc na tag #fotografia nie interesują Cię pytania o to jaki kupić aparat, tylko chcesz zobaczyć ładne zdjęcia)
-- przycisk na mikroblogu, który będzie ukrywał wszystkie wpisy, które MAJĄ dodany obrazek (chcesz poczytać, zamiast oglądać)
+- ukrywanie wszystkich wpisów, które MAJĄ dodany obrazek (chcesz poczytać, zamiast oglądać)
+- ukrywanie obrazków z wpisów 
 
-- w kategoriach w lewym menu dodac przycisk, który będzie przenosił od razu do sekcji Mikrobloga danej kategorii (nie trzeba bedzie po wejsciu w kategorię klikać przycisku Mikroblog)
 
 - ukrywanie powiadomień dotyczących Znalezisk w okienku powiadomień z obserwowanych tagów (pomysł @bgsCh3gJQD **[🔗](https://wykop.pl/wpis/70250915/wykop-x-changelog-wersja-2-4-wierzcie-lub-nie-ale-/strona/2#249274643)**)
 
-- Zminimalizowanie już przeczytanych powiadomień w okienku powiadomień z tagów
-
-
-
-- usunięcie wszystkich białych podpisów z nazwami użytkowinków pod obrazkami
 
 - po podaniu w Stylusie swojego nicka, będzie on podświetlany i wyróżniany we wpisie/komentarzu w którym jesteś wołany
 ![image](https://user-images.githubusercontent.com/123825950/216235453-0230691a-5586-4824-898c-8c849420f53b.png)
