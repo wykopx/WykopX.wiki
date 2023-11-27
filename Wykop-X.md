@@ -8,7 +8,7 @@ Wykop X - Rozszerzenie do przeglądarek Chrome, Opera, Edge
 - [Mirkolos](https://github.com/wykopx/WykopX/wiki/Wykop-X#mirkolos) - losowanie wśród plusujących i komentujących
 - [Jesteś na czarnej liście](https://github.com/wykopx/WykopX/wiki/Wykop-X#autor-wpisu-ci%C4%99-blokuje) i nie możesz wysłać komentarza
 
-- [MirkoCzat](https://github.com/wykopx/WykopX/wiki/Wykop-X#mirkoczat) - zamienia Wykop w czat
+- [MirkoCzat](https://github.com/wykopx/WykopX/wiki/Wykop-X#mirkoczat) - zamienia Mikroblog w czat a #tagi w pokoje/kanały tematyczne
 
 - [WykopCloud](https://github.com/wykopx/WykopX/wiki/Wykop-X#wykop-cloud) - darmowy hosting grafik
 
