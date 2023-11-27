@@ -226,6 +226,10 @@ Masz możliwość zmiany wyświetlania tekstu na MirkoCzacie:
 - możesz wyłączyć grafiki dodawane do wiadomości pozostawiając sam tekst
 - możesz wyłączyć oryginalne łamanie tekstu, dzięki czemu okno wiadomości bardziej przypomina normalnego czata
 
+Możesz otworzyć kilka kanałów jednocześnie i błyskawicznie przełączać się pomiędzy nimi za pomocą kart.    
+Dokładnie tak samo jak na czatach.
+
+   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/f320250e-87b4-4486-8fcc-cace38844ab6)
 
 
