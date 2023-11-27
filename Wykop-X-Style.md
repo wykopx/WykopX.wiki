@@ -9,6 +9,8 @@ Przydatne funkcje w dodatku Wykop X Style:
 
 * [Lista sugerowanych tagów](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#lista-sugerowanych-tag%C3%B3w)
 
+* [Blokowanie reklam i wykopów sponsorowanych](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#lista-sugerowanych-tag%C3%B3w)
+
 
 ***
 
@@ -256,5 +258,12 @@ Modyfikacje i dostosowanie kodu do Wykop X oraz dodanie graficznego wskażnika z
 
 
 
+# Blokowanie reklam
+Funkcje służące do blokowania wszystkich sponsorowanych treści na wykopie
+- usunięcie wszystkich reklam, które domyślnie są dosłownie wszędzie
+- ukrywanie znalezisk reklamodawców typu "Wykop sponsorowany"
+- możliwość ukrycia lub wyszarzenia znalezisk typu "Wykop Poleca"
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/3b6a0cba-91f9-4e34-920d-c14fa4410d8b)
 
 
