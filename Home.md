@@ -4,7 +4,7 @@ Tak, setki - bo różnych funkcji z których możesz skorzystać jest ponad 400.
 Jeśli chcesz to zerknij i zaobserwuj tag [**#wykopwnowymstylu**](https://wykop.pl/tag/wykopwnowymstylu) na Wykopie.
 
 ### Wykop X
-Rozszerzenie do zainstalowania w przeglądarce (działa na przeglądarkach Chrome, Opera, Edge w komputerze oraz na Kiwi Browser na smartfonie). 
+**Wykop X** to rozszerzenie do zainstalowania w przeglądarce (działa na przeglądarkach Chrome, Opera, Edge w komputerze oraz na Kiwi Browser na smartfonie). 
    
 Dodaje do przeglądarki funkcje takie jak
 - liczba nieprzeczytanych powiadomień na ikonce koło paska adresu
