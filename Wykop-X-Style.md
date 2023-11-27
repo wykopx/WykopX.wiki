@@ -267,7 +267,9 @@ Wykop X Style posiada domyślnie włączone funkcje służące do blokowania wsz
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/3b6a0cba-91f9-4e34-920d-c14fa4410d8b)
    
-Jest też osobna wersja styli Wykop X, która służy wyłącznie do blokowania reklam (nie zawiera wszystkich kilkuset funkcji dostosowywania Wykopu)
+Jest też osobna wersja styli Wykop X Style służąca wyłącznie do blokowania reklam 
+(jest ona lekka, gdyż nie zawiera wszystkich kilkuset funkcji dostosowywania Wykopu, więc działa dużo szybciej)
+      
 Znajdziesz ją tutaj:   
    
 https://userstyles.world/style/8220/wykop-x-blokowanie-reklam-adblock-ublock
