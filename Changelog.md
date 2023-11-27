@@ -8,7 +8,7 @@ Włączając tę opcję wybierasz jeden z przycisków myszy, który po kliknięc
 - Ulepszenie działania funkcji `Odstępy pomiędzy wpisami [px]`  
 - Dodanie funkcji `Odstępy pomiędzy znaleziskami [px]`
 
-# [2.27.1] 
+# [2.27.1] "PILNE" znaleziska
 > 2023-11-11 
 Dodatkowa opcja wyświetlania żółtego wyróżnika przy znaleziskach ze słowym kluczowym
 - wyświetlanie ikonki "wykrzyknika" 
