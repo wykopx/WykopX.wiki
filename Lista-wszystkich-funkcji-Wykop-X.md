@@ -27,8 +27,9 @@ Funkcje dotyczące [🔗 Czarnych list (blokowanie)](https://github.com/wykopx/W
   
   
 ## Okno konfiguracji Wykop w wersji 2.4.0
+(screen pochodzi z wersji 2.4.0 z dnia 2023-02-01)
 
-Ponad `100 opcji` dostosowania Wykopu pod swoje preferencje
+Ponad **400 funkcji** dostosowania Wykopu według swoich preferencji.
 
 
 ![wykop 2 4 tr](https://user-images.githubusercontent.com/123825950/215959189-22a3015b-7f9c-46ea-93a8-900374a14151.png)
