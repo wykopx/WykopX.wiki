@@ -1,4 +1,4 @@
-# [2.27.7] Wpisy na Głównej
+# [2.28] Wpisy na Głównej
 Funkcje dotyczące ukrywania/wyróżniania wpisów z mikrobloga przypięte przez moderację Wykopu na stronie głównej
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/eb730664-622c-4e7c-b5e0-eb7db4a943e0)
