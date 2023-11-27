@@ -222,12 +222,12 @@ Z dodatkiem Wykop X możesz dowolnie dostosować wygląd, położenie i ukrycie 
 - nad / pod obrazkiem
 - po lewej / po prawej
 - na środku
-
+   
+   
+   
 ***
-
-
-***
-  
+   
+   
    
 
 # Lista sugerowanych tagów   
