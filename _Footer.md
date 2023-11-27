@@ -8,10 +8,36 @@ LEGENDA - co oznaczają ikonki przy każdej z opcji?
 
 ⭐ - ta funkcja jest nowa, została dodana niedawno, w jednej z najnowszych aktualizacji
 
-🔶 - funkcje dotyczące strony głównej, wykopaliska i kategorii ze znaleziskami
+🔶 - funkcje dotyczące strony głównej, wykopaliska i kategorii (strony ze znaleziskami)
+🔸 - dotyczą strony otwartego znaleziska
 
-🔸 - dotyczą znalezisk
-
+🔷 - dotyczą stron "Mirko" - mikrobloga z wpisami użytkowników (tagi, kategorie, obserwowane tagi, profile)
 🔹 - dotyczą wpisów z mikrobloga
 
 🐁 - dotyczą tylko działania myszką (np. najechanie myszką na element, kliknięcie jednym z przycisków myszy)
+
+✴️ - dotyczą powiadomień (z #tagów, @wołań oraz wiadomości prywatnych)
+
+🔴 - dotyczą użytkowników bordo
+🟠 - dotyczą użytkowników pomarańczowych
+🟢 - dotyczą użytkowników zielonych (nowe konta ze stażem < 31 dni)
+
+🔵💙 - dotyczą niebieskich pasków
+🟣💜 - dotyczą różowych pasków
+⚫🖤 - dotyczą użytkowników bez ustawionego koloru paska
+
+☰ - dotyczą layoutu, justowania wyrównywania elementów i tekstu
+🌞 - działają tylko dla tryby dziennego 
+🌘 - działają tylko dla trybu nocnego 
+
+Ukrywanie/blokowanie/czarnolistowanie:
+🚫 - ukrywanie wybranych elementów na stronie
+🚯 - ukrywanie znalezisk/wpisów @użytkowników
+📛 - dotyczą usuniętych wpisów/komentarzy
+🚭 - ukrywanie znalezisk/wpisów w kontekście użytych #tagów
+📵 - ukrywanie znalezisk w kontekście domeny/adresu www do którego linkuje znalezisko
+⛔ - ukrywanie reklam (AdBlock)
+
+🆗 - ta funkcja Wykop X Style jest dostępna również w rozszerzeniu do przeglądarki Wykop X 
+
+✔ - ta funkcja naprawia irytujący błąd Wykopu
