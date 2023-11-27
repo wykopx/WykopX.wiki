@@ -794,7 +794,7 @@ Poprawki czarnolistowania użytkowników
 
 ***
     
-# [2.11.14]   
+# [2.11.14] Bot @[autotldr](https://wykop.pl/ludzie/autotldr)
 2023-04-04  [[wpis na mirko](https://wykop.pl/wpis/70927421/tl-dr-bot-autotldr-wyroznianie-streszczen-tl-dr)]
 
 Obsługa komentarzy ze streszczeniami TL;DR bota @[autotldr](https://wykop.pl/ludzie/autotldr)   
@@ -825,7 +825,7 @@ Działa także przy linkach, które opisane są tekstem, a także linkujące nie
 
 
 
-# [2.11.13]   
+# [2.11.13] Lenny Face
 2023-03-31   
    
 Zmiany okienku wybierania Lenny Face. Nowe funkcje:
@@ -853,7 +853,7 @@ https://github.com/wykopx/WykopX/issues/101
    
 ***
 
-# [2.11.11]
+# [2.11.11] Bot @[mirko_anonim]
 2023-03-30
 
 Nowe funkcje:   
@@ -881,7 +881,7 @@ https://wykop.pl/wpis/70870647/wykop-x-wersja-2-11-12-osluga-anonimowych-wpisow
 
 
 ***
-# [2.11.6]  
+# [2.11.6] Panele powiadomień
 2023-03-26
 
 Poprawki:
@@ -926,7 +926,7 @@ jako zawsze widoczne panele z boku strony (po lewej lub po prawej, do wyboru).
 # [2.10.15]   
 2023-03-23   
 
-Uporządkowanie kilkudziesięciu nowych funkcji z ostatnich kilku wersji i umieszczenie ich w odpowiednich Sekcjach.
+Uporządkowanie kilkudziesięciu nowych funkcji z ostatnich kilku wersji i umieszczenie ich w odpowiednich Sekcjach tematycznych
 
 Dodanie nowej sekcji "Komentarze" z opcjami dotyczącymi komentarzy zarówno na Mikroblogu jak i pod Wpisami.
 
@@ -940,7 +940,7 @@ Opcje dotyczące komentarzy wyłącznie na Mikroblogu znajdują się nadal w Sek
 
 
 
-# [2.10.14]   
+# [2.10.14] Belka nawigacyjna
 2023-03-22 [[info wykop](https://wykop.pl/wpis/70788751/14-nowych-opcji-w-wykop-x-aktualizacja-do-wersji-w)]
 
 
@@ -961,7 +961,7 @@ między innymi
 
 
 
-# [2.10.13]   
+# [2.10.13] Własne kolory
 2023-03-20
 
 
@@ -979,7 +979,7 @@ Naprawienie błędów
 
 ###
 
-# [2.10.11]   
+# [2.10.11] Obserwowane tagi  
 2023-03-08
 
 Dodanie do panelu "𝗧𝘄𝗼𝗷𝗲 𝗼𝗯𝘀𝗲𝗿𝘄𝗼𝘄𝗮𝗻­𝗲 𝘁𝗮𝗴𝗶" pola, w którym można wpisać:
@@ -1122,7 +1122,7 @@ wybierając interwał czasowy:
    
 
 
-# [2.10.4]   
+# [2.10.4] Tryb AMOLED Black
 2023-03-01 - aktualizacja Wykop.pl    
 _wprowadzono liczbę powiadomień i wyświetlanie wszystkich powiadomień w menu pod przyciskami_   
 ***
