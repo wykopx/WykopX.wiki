@@ -61,7 +61,8 @@ Możesz także ukryć Znaleziska dodawane na Wykopalisko przez Zielonki:
 Pamiętaj, że każde nowe konto na Wykopie ma status "Zielonki" przez 31 dni od daty założenia.
 
 
-###
+***
+
 
 # Blokowanie reklam
 
@@ -86,8 +87,7 @@ Obie wersje działają zarówno w przeglądarkach na komputerach jak i na smartf
 
 
     
-###
-      
+***      
       
 # PhotoViewer
 
