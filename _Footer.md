@@ -20,9 +20,7 @@ LEGENDA - co oznaczają ikonki przy każdej z opcji?
 ✴️ - dotyczą powiadomień (z #tagów, @wołań oraz wiadomości prywatnych)   
    
 🔴 - dotyczą użytkowników bordo    
-
 🟠 - dotyczą użytkowników pomarańczowych   
-
 🟢 - dotyczą użytkowników zielonych (nowe konta ze stażem < 31 dni)   
    
 🔵💙 - dotyczą niebieskich pasków   
