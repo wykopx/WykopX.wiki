@@ -1,4 +1,4 @@
-# [2.28.0] Wpisy na Głównej
+# [2.28.5] Wpisy na Głównej
 Moderacja Wykopu przypina często na stronie głownej 1, 2 lub 3 wpisy z Mikrobloga.
 Nie są to wpisy wysoko plusowane lub komentowane, tylko takie, które moderacja uważa za "ciekawe".
 Pojawiają się one często nawet, gdy mają zaledwie kilka plusów i wiszą na stronie głównej kilka lub kilkanaście godzin.
