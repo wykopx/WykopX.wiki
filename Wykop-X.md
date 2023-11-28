@@ -232,6 +232,10 @@ Dokładnie tak samo jak na czatach.
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/b5e64312-cd23-40f7-b485-272ef3257b95)
 
+Uzytkownicy Wykopu lubią korzystać z Mikrobloga podczas oglądanych na żywo wydarzeń, na przykład posiedzeń parlamentu (#sejm), seriali, streamów czy freakfightowych walk MMA. 
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/8f21ee02-e674-44f4-82e0-55b42f9e7b1e)
+
 
 # Wykop Cloud
 
