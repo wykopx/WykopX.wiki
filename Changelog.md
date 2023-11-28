@@ -3,6 +3,9 @@ Moderacja Wykopu przypina często na stronie głownej 1, 2 lub 3 wpisy z Mikrobl
 Nie są to wpisy wysoko plusowane lub komentowane, tylko takie, które moderacja uważa za "ciekawe".
 Pojawiają się one często nawet, gdy mają zaledwie kilka plusów i wiszą na stronie głównej kilka lub kilkanaście godzin.
 
+![image](https://github.com/wykopx/WykopX/assets/123825950/eb730664-622c-4e7c-b5e0-eb7db4a943e0)
+
+
 Wykop X Style pozwala na dostosowanie przypiętych przez moderację wpisów na stronie głównej:
 
    
@@ -18,10 +21,6 @@ Wykop X Style pozwala na dostosowanie przypiętych przez moderację wpisów na s
 - ukrycie wybranych wpisów (np. wyświetlenie tylko jednego i ukrycie 2 pozostałych)
 
 Funkcja `🔹 Wyróżnij wpisy przypięte przez moderację`jest domyślnie włączona i wpisy oznaczone są pinezką:
-
-
-
-![image](https://github.com/wykopx/WykopX/assets/123825950/eb730664-622c-4e7c-b5e0-eb7db4a943e0)
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/788a786b-8e2e-4306-9795-0cdc294bcb60)
 
