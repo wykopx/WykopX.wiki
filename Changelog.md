@@ -20,7 +20,11 @@ Wykop X Style pozwala na dostosowanie przypiętych przez moderację wpisów na s
 
 - ukrycie wybranych wpisów (np. wyświetlenie tylko jednego i ukrycie 2 pozostałych)
 
-Funkcja `🔹 Wyróżnij wpisy przypięte przez moderację`jest domyślnie włączona i wpisy oznaczone są pinezką:
+`🔹❎ Ukrywaj przypięte wpisy, które mają mniej niż X plusów`   
+Ukrywa wpisy przypięte dopóki nie zyskają wybranej liczby plusów. Kiedy wpis zdobęcie określoną liczbę plusów, zostanie u Ciebie wyświetlony w normalny sposób.
+
+`🔹 Wyróżnij wpisy przypięte przez moderację`   
+Funkcja jest domyślnie włączona i wpisy oznaczone są pinezką:
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/788a786b-8e2e-4306-9795-0cdc294bcb60)
 
