@@ -36,8 +36,13 @@ Włączając tę opcję wybierasz jeden z przycisków myszy, który po kliknięc
 ![image](https://github.com/wykopx/WykopX/assets/123825950/fce3a8e8-c681-4d41-ac2a-d9f59519f4de)
 
 # [2.27.6] 
-- **Nowa funkcja:** `Odstępy pomiędzy znaleziskami [px]`
 - Ulepszenie działania funkcji `Odstępy pomiędzy wpisami [px]`  
+
+- **Nowa funkcja:** `Odstępy pomiędzy znaleziskami [px]`
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/4b24a25b-c403-4177-a657-f9c5481edfb6)
+
+
 
 # [2.27.1] "PILNE" znaleziska
 > 2023-11-11 
