@@ -216,7 +216,9 @@ Przykład działania:
 
 # MirkoCzat
 
-Całkowicie zmienia koncepcję korzystania z Mikrobloga zamieniając #tagi na kanały tematyczne i pokoje czatowe.   
+Użytkownicy Wykopu lubią korzystać z Mikrobloga podczas oglądanych na żywo wydarzeń, na przykład posiedzeń parlamentu (#sejm), seriali, streamów czy freakfightowych walk MMA. Wykop X specjalnie na takie okazje udostępnia funkcję MirkoCzat.
+
+MirkoCzat całkowicie zmienia koncepcję korzystania z Mikrobloga zamieniając #tagi na kanały tematyczne / pokoje czatowe.   
 Interfejs okna przypomina i działa jak znane serwisy typu Czateria czy Polczat - wszystkie wiadomości są jednak wysyłane przez Wykop.
 
 Wchodząc do pokoju widzisz wszystkie wiadomości wysłane przez użytkowników, odpisując na kanale ogólnym, dodajesz wpis na tym samym #tagu co inni.
@@ -232,10 +234,15 @@ Dokładnie tak samo jak na czatach.
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/b5e64312-cd23-40f7-b485-272ef3257b95)
 
-Uzytkownicy Wykopu lubią korzystać z Mikrobloga podczas oglądanych na żywo wydarzeń, na przykład posiedzeń parlamentu (#sejm), seriali, streamów czy freakfightowych walk MMA. 
 
-![image](https://github.com/wykopx/WykopX/assets/123825950/8f21ee02-e674-44f4-82e0-55b42f9e7b1e)
 
+![mirkoczat - sejm](https://github.com/wykopx/WykopX/assets/123825950/f8a6764c-d3a9-400b-8045-8565a1a151cc)
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/c754e8c0-babf-46c0-806c-9221cc321117)
+   
+   
+***
+   
 
 # Wykop Cloud
 
