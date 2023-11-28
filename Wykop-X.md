@@ -241,11 +241,13 @@ Mirkoczat w pasku bocznym przeglądarki podczas oglądania streamów live na You
 
    
      
-MirkoCzat otwarty w nowym oknie przeglądarki jako aplikacja:   
+MirkoCzat otwarty jako aplikacja:   
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/71e8bff9-f605-487f-809b-88e8bdc560b1)
 
-   
+![image](https://github.com/wykopx/WykopX/assets/123825950/96238746-b5bc-4c95-b422-69f7a82e4971)
+
+
 ***
    
 
