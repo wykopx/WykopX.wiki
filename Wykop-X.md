@@ -235,11 +235,18 @@ Dokładnie tak samo jak na czatach.
 ![image](https://github.com/wykopx/WykopX/assets/123825950/b5e64312-cd23-40f7-b485-272ef3257b95)
 
 
-
+Mirkoczat w pasku bocznym przeglądarki podczas oglądania streamów live na YouTubie:   
+   
 ![mirkoczat - sejm](https://github.com/wykopx/WykopX/assets/123825950/f8a6764c-d3a9-400b-8045-8565a1a151cc)
 
+   
+   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/c754e8c0-babf-46c0-806c-9221cc321117)
    
+MirkoCzat otwarty w nowym oknie przeglądarki jako aplikacja:   
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/71e8bff9-f605-487f-809b-88e8bdc560b1)
+
    
 ***
    
