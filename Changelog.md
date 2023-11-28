@@ -46,6 +46,10 @@ Dodatkowa opcja wyświetlania żółtego wyróżnika przy znaleziskach ze słowy
 - wyświetlenie słowa kluczowego (wybranego przez użytkownika)
 - brak wyróżnika
 
+![image](https://github.com/wykopx/WykopX/assets/123825950/81fe111c-130b-4de8-a498-48ac5962b865)
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/1da58d97-64c2-4490-8380-6ee4920d60d7)
+   
 
 
 # [2.26.0] ✔ PRZECZYTANE
