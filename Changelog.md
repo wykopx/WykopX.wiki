@@ -1,12 +1,17 @@
 # [2.29.0] Statsy zakopów
 > 2023-11-29
-
+   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/aeaff554-2388-45c7-97b5-d665f9759fa5)
-
-
+    
+   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/bcbd8b5e-d6ca-474e-ac2d-97ef9a3a733d)
-
-
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/bd35f2ec-a415-4500-ba7b-2eb20f34f97d)
+   
+   
+***
+   
+   
 # [2.28.5] Wpisy na Głównej
 > 2023-11-28
 Moderacja Wykopu przypina często na stronie głownej 1, 2 lub 3 wpisy z Mikrobloga.
