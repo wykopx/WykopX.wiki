@@ -31,15 +31,15 @@ Inne funkcje:
 
 ## Konfiguracja
 
-**Wykop XS** nie potrzebuje żadnej konfiguracji. Wystarczy go dodać (instrukcja niżej).  
+**Wykop XS** nie potrzebuje żadnej konfiguracji.
+Wystarczy go dodać (instrukcja niżej).  
 Nie trzeba nic ustawiać! 
+
 Upewnij się tylko, że Tampermonkey [automatycznie aktualizuje go do nowych wersji](https://github.com/wykopx/WykopX/wiki/Wykop-XS#w%C5%82%C4%85cz-utomatyczne-aktualizacje-skryptu-w-tampermonkey).
 
-_Uwaga. Do 6 lutego używana była nazwa `Wykop ❎` i możliwe, że masz ten skrypt zainstalowany już u siebie._
+Włączanie, wyłączanie i zmiana opcji Wykop XS dokonywana jest za pomocą panelu ustawień Wykop X Style - tak samo jak pozostałe kilkaset funkcji.
 
 Ikonka emoji ❎ wyświetlana jest przy opcjach, które **wymagają do poprawnego działania** skryptu _Wykop XS_.
-Opcje bez tej ikonki (80% opcji jej nie ma) nie wymagają tego skryptu, jednak jest on nadal zalecany do zainstalowania.
-
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/738e2b99-80cc-4663-8029-31c9935f6f82)  
 
