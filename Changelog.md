@@ -3,7 +3,9 @@
 
 Informacja o nowej wersji Wykop X Style
 
-Zaproponowane już dawno przez @SPSPSP10000 tutaj: [Request #46](https://github.com/wykopx/WykopX/issues/46)
+Sprawdzana będzie dostępność aktualizacji stylu Wykop X Style. Jeśli dostępna będzie nowa wersja, pojawi się komunikat na stronie wykopu:
+
+Ta funkcja zaproponowana była już dawno przez @SPSPSP10000 tutaj: [Request #46](https://github.com/wykopx/WykopX/issues/46)
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/922e3dfd-2e2d-4a98-a864-d38bacbe3b28)
 
