@@ -115,10 +115,12 @@ Przykład działania aliasów URL w praktyce:
 ![przekierowaniauzytkownikow2](https://user-images.githubusercontent.com/123825950/218269741-f6b13582-8f30-440f-8061-ec0fce1fae9b.gif)
 
  
+***
 
+# Aktywacja edytora
 
 Przy przejściu na adres http://wykop.pl/mikroblog/#dodaj   
-od razu aktywny jest Edytor do pisania wpisu -   
+od razu aktywny jest **Edytor do pisania wpisu** -   
 kursor znajduje się w polu i można od razu wpisywać treść nowego wpisu na Mikroblogu   
 
 ![edytor](https://user-images.githubusercontent.com/123825950/216472130-650d3dd0-aa0d-42d5-873a-58a0d349f0bc.png)
