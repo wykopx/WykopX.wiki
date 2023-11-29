@@ -1,4 +1,4 @@
-# [2.29.0]
+# [2.30.0]
 > 2023-11-29
 
 Informacja o nowej wersji Wykop X Style
