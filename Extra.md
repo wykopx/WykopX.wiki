@@ -126,7 +126,7 @@ kursor znajduje się w polu i można od razu wpisywać treść nowego wpisu na M
 
 ![edytor](https://user-images.githubusercontent.com/123825950/216472130-650d3dd0-aa0d-42d5-873a-58a0d349f0bc.png)
 
-Z rozszerzeniem Wykop X dodanym do przeglądarki możesz także użyć szybkiego skrótu
+Z rozszerzeniem Wykop X dodanym do przeglądarki możesz także użyć szybkiego skrótu w pasku adresu:
 
 **wx +m**
 
