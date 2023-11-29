@@ -13,7 +13,6 @@ Wszystkie poniższe funkcje wymagają do działania zainstalowanego skryptu [Wyk
 - wciągające efekty wizualne 
 - do wybrania kilka różnych animacji
 
-![Animacja plusowania](https://user-images.githubusercontent.com/123825950/286020824-44e77bc7-3625-4917-9ea3-92b6a4ab58b8.gif)
 
 ![Animation](https://github.com/wykopx/WykopX/assets/123825950/44e77bc7-3625-4917-9ea3-92b6a4ab58b8)
 
@@ -71,8 +70,27 @@ Zobacz wideo o [InfiniteScroll na YouTubie](https://youtu.be/HETC95nDzow)
 Wykop XS po wejściu we wpis automatycznie ładuje wszystkie komentarze z kolejnych podstron i umieszcza je bezpośrednio pod wpisem na jednej stronie.
 
 
+***
 
+
+
+
+**Edytuj nagłówek tagu, aby przejść na inny** 
+- znana ze starego wykopu funkcja pozwalająca na przejście na dowolny tag po wpisaniu go w belkę wyświetloną na stronach #tagów
    
+![image](https://github.com/wykopx/WykopX/assets/123825950/b61ac825-cdcc-4cc2-83e1-a1c421c06a68)
+
+    
+Dodatkowo zamiast tagu można wpisać też @NazweUzytkownika, aby przejść na profil danej osoby.   
+
+Jeśli wpiszesz zarówno #tag @NazweUzytkownika 
+- Wykop X wyszuka wszystkie wpisy i znaleziska konkretnego użytkownika na danym tagu.
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/477af896-a29e-4809-8872-b5e626ccfb7e)
+
+
+
+
 ***
     
 
