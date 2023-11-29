@@ -5,10 +5,17 @@ Wszystkie poniższe funkcje wymagają do działania zainstalowanego skryptu [Wyk
        
 # Animacja plusowania
 
-Wyświetla animację plusowania w postaci eksplozji plusów
-   
-![Animation](https://github.com/wykopx/WykopX/assets/123825950/44e77bc7-3625-4917-9ea3-92b6a4ab58b8)
-   
+**Animowana eksplozja plusowania**
+
+- podczas plusowania oraz minusowania pokazywana jest animacja
+- im więcej plusów/minusów ma wpis tym większą eksplozję wywołasz
+- animacja jest generowana dynamicznie - każda jest unikalna
+- wciągające efekty wizualne 
+- do wybrania kilka różnych animacji
+
+![Animacja plusowania](https://user-images.githubusercontent.com/123825950/286020824-44e77bc7-3625-4917-9ea3-92b6a4ab58b8.gif)
+
+
 ***
     
 # Notatkowator
