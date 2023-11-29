@@ -1,3 +1,21 @@
+# [2.29.0]
+> 2023-11-29
+
+Informacja o nowej wersji Wykop X Style
+
+Zaproponowane już dawno przez @SPSPSP10000 [SPSPSP10000](https://github.com/SPSPSP10000) tutaj: https://github.com/wykopx/WykopX/issues/46
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/922e3dfd-2e2d-4a98-a864-d38bacbe3b28)
+
+
+Do tej pory pokazywana była tylko informacja o nowej wersji Wykop XS:
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/3d87853a-9f9e-41cb-a551-707bd58921ac)
+
+
+***
+
+
 # [2.29.0] Statsy zakopów
 > 2023-11-29
    
