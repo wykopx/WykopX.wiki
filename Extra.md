@@ -3,9 +3,9 @@ Wszystkie poniższe funkcje wymagają do działania zainstalowanego skryptu [Wyk
    
 ***
        
-# Eksplozja plusowania
+# Animacja plusowania
 
-Wyświetla animację plusowania:
+Wyświetla animację plusowania w postaci eksplozji plusów
    
 ![Animation](https://github.com/wykopx/WykopX/assets/123825950/44e77bc7-3625-4917-9ea3-92b6a4ab58b8)
    
