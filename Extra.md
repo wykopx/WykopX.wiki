@@ -15,6 +15,7 @@ Wszystkie poniższe funkcje wymagają do działania zainstalowanego skryptu [Wyk
 
 ![Animacja plusowania](https://user-images.githubusercontent.com/123825950/286020824-44e77bc7-3625-4917-9ea3-92b6a4ab58b8.gif)
 
+![Animation](https://github.com/wykopx/WykopX/assets/123825950/44e77bc7-3625-4917-9ea3-92b6a4ab58b8)
 
 ***
     
