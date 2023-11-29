@@ -154,6 +154,11 @@ W menu rozszerzeń wybierz Tampermonkey:
 Gotowe. Gdy pojawi się nowa wersja, skrypt Wykop XS będzie aktualizował się sam :)
 
 
+Przed aktualizacją pojawi się też informacja o tym, że jest dostępna nowa wersja Wykop XS:
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/5fd609e7-ecd8-4945-9f39-0f274aa57bc8)
+
+
 ***
 
 Ta strona dostępna jest pod skróconym URL:   
