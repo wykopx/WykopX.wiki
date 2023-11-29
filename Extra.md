@@ -73,7 +73,7 @@ Wykop XS po wejściu we wpis automatycznie ładuje wszystkie komentarze z kolejn
 ***
 
 
-
+# Przejdź na #tag
 
 **Edytuj nagłówek tagu, aby przejść na inny** 
 - znana ze starego wykopu funkcja pozwalająca na przejście na dowolny tag po wpisaniu go w belkę wyświetloną na stronach #tagów
