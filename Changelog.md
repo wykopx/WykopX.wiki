@@ -1,4 +1,14 @@
+# [2.29.0] Statsy zakopów
+> 2023-11-29
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/aeaff554-2388-45c7-97b5-d665f9759fa5)
+
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/bcbd8b5e-d6ca-474e-ac2d-97ef9a3a733d)
+
+
 # [2.28.5] Wpisy na Głównej
+> 2023-11-28
 Moderacja Wykopu przypina często na stronie głownej 1, 2 lub 3 wpisy z Mikrobloga.
 Nie są to wpisy wysoko plusowane lub komentowane, tylko takie, które moderacja uważa za "ciekawe".
 Pojawiają się one często nawet, gdy mają zaledwie kilka plusów i wiszą na stronie głównej kilka lub kilkanaście godzin.
@@ -30,12 +40,14 @@ Funkcja jest domyślnie włączona i wpisy oznaczone są pinezką:
 
 
 # [2.27.7] 
+> 2023-11-26
 - Naprawiona funkcja `💻❎🖱 Otwórz obrazek w nowej karcie`   
 Włączając tę opcję wybierasz jeden z przycisków myszy, który po kliknięciu otwierać będzie obrazki we wpisach i komentarzach w nowym oknie przeglądarki.
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/fce3a8e8-c681-4d41-ac2a-d9f59519f4de)
 
 # [2.27.6] 
+> 2023-11-26
 - Ulepszenie działania funkcji `Odstępy pomiędzy wpisami [px]`  
 
 - **Nowa funkcja:** `Odstępy pomiędzy znaleziskami [px]`
