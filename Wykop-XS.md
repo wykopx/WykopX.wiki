@@ -15,7 +15,7 @@ Umożliwia włączenie dodatkowych kilkunastu funkcji, który nie da się dodać
 - **Liczba obserwowanych** - przy wpisywaniu taga dodaje do wyświetlonych podpowiedzi informację o liczbie obserwujących dany tag osób
 - **Liczba powiadomień** - pokazuje przy ikonkach powiadomień liczbę nieprzeczytanych powiadomień
 - **Przycisk "+ dodaj znalezisko"** - dodaje "+" do przycisku "Znaleziska", który przenosi na dodawanie nowego znaleziska lub artykułu
-- **Przycisk "+ dodaj wpis"** - dodaje "+" do przycisku "Mikroblog" - który przenosi od razu na dodawanie nowego wpisu na Mirko
+- **[Przycisk "+ dodaj wpis"](https://github.com/wykopx/WykopX/wiki/Extra#aktywacja-edytora)** - dodaje "+" do przycisku "Mikroblog" - który przenosi od razu na dodawanie nowego wpisu na Mirko
 
 
 Inne funkcje:
