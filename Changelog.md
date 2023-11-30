@@ -4,21 +4,21 @@ Wpis na mirko z requestem użytkownika [@6i0_oi9](https://wykop.pl/ludzie/6i0_oi
 https://wykop.pl/wpis/73696407/da-sie-jakos-zablokowac-wpisy-z-tagu-a-zostawic-sa  
    
        
-Gdy przechodzimy na #tag i jego "stronę główną" domyślnie włączony jest filtr "Wszystkie"
-Wyświetlają się wtedy zarówno Znaleziska jak i Wpisy z mikrobloga.
-
-Dopiero po kliknięciu na jeden z filtrów `Znaleziska` lub `Wpisy` wczytują się tylko wybrane elementy po przejściu na stronę np.:
-https://wykop.pl/tag/wykop/znaleziska lub https://wykop.pl/tag/wykop/wpisy
-![image](https://github.com/wykopx/WykopX/assets/123825950/022b1d3a-71e6-40a1-bfb3-a0c25ce04c43)
-
-Funkcja `Na stronie głównej #tagu wyświetlaj: Tylko wpisy / Tylko Znaleziska`
-pozwala nam na ukrycie Znalezisk lub Wpisów na stronie głównej (filtr "Wszystkie").
-
-Po włączeniu tej opcji (np. wybranie "Tylko wpisy" nadal mamy możliwość przejścia na filtr ze znaleziskami z danego tagu klikając na przycisk "Znaleziska".
-
+Gdy przechodzimy na #tag i jego "stronę główną" domyślnie włączony jest filtr "Wszystkie"   
+Wyświetlają się wtedy zarówno Znaleziska jak i Wpisy z mikrobloga.   
+   
+Dopiero po kliknięciu na jeden z filtrów `Znaleziska` lub `Wpisy` wczytują się tylko wybrane elementy po przejściu na stronę np.:   
+https://wykop.pl/tag/wykop/znaleziska lub https://wykop.pl/tag/wykop/wpisy   
+![image](https://github.com/wykopx/WykopX/assets/123825950/022b1d3a-71e6-40a1-bfb3-a0c25ce04c43)     
+   
+**Funkcja** `Na stronie głównej #tagu wyświetlaj: Tylko wpisy / Tylko Znaleziska`   
+pozwala nam na ukrycie Znalezisk lub Wpisów na stronie głównej (filtr "Wszystkie").   
+   
+Po włączeniu tej opcji (np. wybranie "Tylko wpisy" nadal mamy możliwość przejścia na filtr ze znaleziskami z danego tagu klikając na przycisk "Znaleziska".   
+   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/1c3c9b5c-f520-4aed-92eb-b85be707c3c0)
 
-
+   
 # [2.30.0]
 > 2023-11-29
 
