@@ -1,10 +1,10 @@
 # [2.31.0]
-**Wyświetlanie tylko wpisów/tylko znalezisk na stronie głównej tagu [#157](https://github.com/wykopx/WykopX/issues/157)**
-Wpis na mirko z requestem użytkownika [@6i0_oi9](https://wykop.pl/ludzie/6i0_oi9): 
-https://wykop.pl/wpis/73696407/da-sie-jakos-zablokowac-wpisy-z-tagu-a-zostawic-sa
-
-
-Gdy klikamy na #tag i przechodzimy na jego stronę główną domyślnie włączony jest filtr "Wszystkie"
+**Wyświetlanie tylko wpisów/tylko znalezisk na stronie głównej tagu [#157](https://github.com/wykopx/WykopX/issues/157)**   
+Wpis na mirko z requestem użytkownika [@6i0_oi9](https://wykop.pl/ludzie/6i0_oi9):   
+https://wykop.pl/wpis/73696407/da-sie-jakos-zablokowac-wpisy-z-tagu-a-zostawic-sa  
+   
+       
+Gdy przechodzimy na #tag i jego "stronę główną" domyślnie włączony jest filtr "Wszystkie"
 Wyświetlają się wtedy zarówno Znaleziska jak i Wpisy z mikrobloga.
 
 Dopiero po kliknięciu na jeden z filtrów `Znaleziska` lub `Wpisy` wczytują się tylko wybrane elementy po przejściu na stronę np.:
