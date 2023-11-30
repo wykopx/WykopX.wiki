@@ -9,6 +9,7 @@ Wyświetlają się wtedy zarówno Znaleziska jak i Wpisy z mikrobloga.
    
 Dopiero po kliknięciu na jeden z filtrów `Znaleziska` lub `Wpisy` wczytują się tylko wybrane elementy po przejściu na stronę np.:   
 https://wykop.pl/tag/wykop/znaleziska lub https://wykop.pl/tag/wykop/wpisy   
+   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/022b1d3a-71e6-40a1-bfb3-a0c25ce04c43)     
    
 **Funkcja** `Na stronie głównej #tagu wyświetlaj: Tylko wpisy / Tylko Znaleziska`   
