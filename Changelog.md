@@ -5,7 +5,8 @@ Przełączenie trybu nocnego/dziennego nie wymaga już przeładowania całej str
 ![image](https://github.com/wykopx/WykopX/assets/123825950/fe7fb5be-efa1-4341-b4a0-d348fa8cbf21)
 ![image](https://github.com/wykopx/WykopX/assets/123825950/ff3caa50-904f-4cef-9969-95473adeb683)
 
-- naprawienie błędu #152 [przycisk "Przełącz na tryb dzienny/nocny" jest wciąż aktywny pomimo włączenia opcji schowania go](https://github.com/wykopx/WykopX/issues/152)
+- naprawienie błędu #152 
+[przycisk "Przełącz na tryb dzienny/nocny" jest wciąż aktywny pomimo włączenia opcji schowania go](https://github.com/wykopx/WykopX/issues/152)
 
 
 
