@@ -8,6 +8,13 @@ Przełączenie trybu nocnego/dziennego nie wymaga już przeładowania całej str
 - naprawienie błędu #152    
 [przycisk "Przełącz na tryb dzienny/nocny" jest wciąż aktywny pomimo włączenia opcji schowania go](https://github.com/wykopx/WykopX/issues/152)
 
+- naprawienie błędu najeżdzających się na siebie przycisków "Zaloguj" i "Zarejestruj" niezalogowanego uzytkownika   
+Było:
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/f89c3816-fb24-4f67-9dae-5b79d1313fa9)
+
+Naprawione:   
+![image](https://github.com/wykopx/WykopX/assets/123825950/2b153059-2f0a-42d7-a3dc-a28ed8591a1a)
 
 
 
