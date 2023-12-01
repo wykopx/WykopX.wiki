@@ -1,5 +1,7 @@
 # [2.32.1] Dla niezalogowanych
 
+Elementy specjalnie przydatne osobom niezalogowanym oznaczone są emoji 👤
+
 Możliwość ukrycia elementów, które nie działają dla niezalogowanego użytkownika:
 - przycisk "Utwórz kategorię" w menu bocznym kategorii
 - przycisk "Wykop" pod każdym znaleziskiem
@@ -20,6 +22,7 @@ Możliwość ukrycia bloku "Znalazłeś ciekawe treści? Podziel się nimi! ZAŁ
 ![image](https://github.com/wykopx/WykopX/assets/123825950/e6479a18-2961-4e8d-9e0b-748e9f2b6160)
    
 
+![image](https://github.com/wykopx/WykopX/assets/123825950/0ea4010b-5e65-4496-879a-69368b2c9e84)
 
 
 *** 
