@@ -1,3 +1,34 @@
+# [2.32.2] 
+
+Poprawki:
+
+- [naprawione] W opcji "Wyświetl nazwę użytkownika" po wybraniu "nie pokazuj" ikonka avatara wyglądała na skurczoną 
+Komentarz ze zgłoszeniem błędu od [Jednorenki_Bandyta](https://wykop.pl/ludzie/Jednorenki_Bandyta):
+
+https://wykop.pl/wpis/73883995/X#260680587
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/4ea3b529-3890-4aa4-845f-c07ce97fc36b)
+
+- [naprawione] przy włączonej opcji Panelu bocznego z powiadomieniami kliknięcie na ikonkę powiadomień z wpisów lub tagów nic nie robi (brak powiadomień) i jest tylko białe tło, które sprawia wrażenie błędu.
+
+Komentarz ze zgłoszeniem błędu od [cutecatboy](https://wykop.pl/ludzie/cutecatboy)
+[cutecatboy](https://wykop.pl/ludzie/cutecatboy):
+
+https://wykop.pl/wpis/73883995/X#260665887
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/ed80fb56-80c1-4062-8e08-31ef2decee01)
+
+Po naprawie ikonki powiadomień, w których nie ma nieprzeczytanych powiadomień są półprzezroczyste, a po kliknięciu mają półprzezroczyste tło:
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/3f0cf6f8-0c14-4d9b-aa0b-e7f7b01c4958)
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/95f08998-a470-4cab-98ec-34368728679b)
+
+
+
+
+
+
 # [2.32.1] Dla niezalogowanych
 
 Elementy specjalnie przydatne osobom niezalogowanym oznaczone są emoji 👤
