@@ -1,3 +1,18 @@
+# [2.32.0]
+
+- poprawienie działania przycisku "Tryb nocny/Tryb dzienny" w górnej belce nawigacyjnej
+Przełączenie trybu nocnego/dziennego nie wymaga już przeładowania całej strony. Tryb zmieniony jest natychmiastowo po kliknięciu 
+![image](https://github.com/wykopx/WykopX/assets/123825950/fe7fb5be-efa1-4341-b4a0-d348fa8cbf21)
+![image](https://github.com/wykopx/WykopX/assets/123825950/ff3caa50-904f-4cef-9969-95473adeb683)
+
+- naprawienie błędu #152 [przycisk "Przełącz na tryb dzienny/nocny" jest wciąż aktywny pomimo włączenia opcji schowania go](https://github.com/wykopx/WykopX/issues/152)
+
+
+
+
+***
+
+
 # [2.31.0]
 **Wyświetlanie tylko wpisów/tylko znalezisk na stronie głównej tagu [#157](https://github.com/wykopx/WykopX/issues/157)**   
 Wpis na mirko z requestem użytkownika [@6i0_oi9](https://wykop.pl/ludzie/6i0_oi9):   
