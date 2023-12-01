@@ -1,3 +1,21 @@
+# [2.32.1] Dla niezalogowanych
+
+Możliwość ukrycia elementów, które nie działają dla niezalogowanego użytkownika:
+- przycisk "Utwórz kategorię" w menu bocznym kategorii
+- przycisk "Wykop" pod każdym znaleziskiem
+- przycisk "Obserwuj tag" na stronach #tagów
+- przycisk "Dodaj do kategorii" na stronach #tagów
+
+<img width="1333" alt="image" src="https://github.com/wykopx/WykopX/assets/123825950/c64529d1-390b-4c44-b3f0-98c4d1d1dcf8">
+
+Możliwość ukrycia bloku "Znalazłeś ciekawe treści? Podziel się nimi! ZAŁÓŻ KONTO"
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/e6479a18-2961-4e8d-9e0b-748e9f2b6160)
+
+
+
+
+*** 
 # [2.32.0]
 
 - poprawienie działania przycisku "Tryb nocny/Tryb dzienny" w górnej belce nawigacyjnej
