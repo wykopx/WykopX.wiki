@@ -6,12 +6,19 @@ Możliwość ukrycia elementów, które nie działają dla niezalogowanego użyt
 - przycisk "Obserwuj tag" na stronach #tagów
 - przycisk "Dodaj do kategorii" na stronach #tagów
 
+Powyższe przyciski kierują i tak do strony logowania, więc dla osób, które nie chcą mieć konta na wykopie / nie chcą być zalogowane są całkowicie niepotrzebne.
+
+Możliwość ukrycia przycisków na górnej belce nawigacyjnej:
+- przycisk Zaloguj się
+- przycisk Załóż konto
+
+
 <img width="1333" alt="image" src="https://github.com/wykopx/WykopX/assets/123825950/c64529d1-390b-4c44-b3f0-98c4d1d1dcf8">
-
-Możliwość ukrycia bloku "Znalazłeś ciekawe treści? Podziel się nimi! ZAŁÓŻ KONTO"
-
+    
+Możliwość ukrycia bloku "Znalazłeś ciekawe treści? Podziel się nimi! ZAŁÓŻ KONTO"   
+   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/e6479a18-2961-4e8d-9e0b-748e9f2b6160)
-
+   
 
 
 
