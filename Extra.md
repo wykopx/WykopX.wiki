@@ -70,6 +70,9 @@ Zobacz wideo o [InfiniteScroll na YouTubie](https://youtu.be/HETC95nDzow)
 Wykop XS po wejściu we wpis automatycznie ładuje wszystkie komentarze z kolejnych podstron i umieszcza je bezpośrednio pod wpisem na jednej stronie.
 
 
+
+
+
 ***
 
 
