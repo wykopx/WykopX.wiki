@@ -1,5 +1,5 @@
 # [2.33.0] Statsy zakopów
-> 2023-11-02
+> 2023-11-02   
 Wpis na mirko: [/73909059](https://wykop.pl/wpis/73909059/wykop-x)
 
 Wprowadzone w wersji [2.29.0](https://github.com/wykopx/WykopX/wiki/Changelog#2290-statsy-zakop%C3%B3w) Statystyki znalezisk można teraz konfigurować, włączać / wyłączać za pomocą panelu ustawień Wykop X Style:
