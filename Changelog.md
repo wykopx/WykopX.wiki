@@ -7,8 +7,6 @@ Wprowadzone w wersji [2.29.0](https://github.com/wykopx/WykopX/wiki/Changelog#22
 Włącza lub wyłącza działanie analizatora. Jeśli wyłączysz tę opcję, pozostałe opcje nie będą działać
 
 
-- 📊❎ Włącz analizowan­ie znalezisk (opcje poniżej)
-
 - 📊❎ Wyświetl liczbę ZAKOPÓW
 
 - 📊❎ Wyświetl procent liczby zakopów
