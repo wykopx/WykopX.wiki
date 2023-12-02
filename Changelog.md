@@ -3,7 +3,8 @@
 
 Wprowadzone w wersji [2.29.0](https://github.com/wykopx/WykopX/wiki/Changelog/_edit#2290-statsy-zakop%C3%B3w) Statystyki znalezisk można teraz konfigurować, włączać / wyłączać za pomocą panelu ustawień Wykop X Style:
 
-- 📊❎ Włącz analizowan­ie znalezisk - włącza lub wyłącza działanie analizatora. Jeśli wyłączysz tę opcję, pozostałe opcje nie będą działać
+- 📊❎ Włącz analizowan­ie znalezisk   
+Włącza lub wyłącza działanie analizatora. Jeśli wyłączysz tę opcję, pozostałe opcje nie będą działać
 
 
 - 📊❎ Włącz analizowan­ie znalezisk (opcje poniżej)
