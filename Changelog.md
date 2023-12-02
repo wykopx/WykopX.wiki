@@ -1,5 +1,21 @@
-# [2.32.2] 
+# [2.32.3] 
+> 2023-11-02
 
+Nowe funkcje dotyczące ikonek powiadomień. Dotychczas można było ukryć ikonki powiadomień na stałe.
+Teraz dodana została funkcja, która ukrywa te ikonki tylko, kiedy nie ma nowych, nieprzeczytanych powiadomień.
+Gdy dostajesz nowe powiadomienie - ikonka wraca na belkę nawigacyjną dopóki nie przeczytasz powiadomienia.
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/c48e46e3-5a49-4c0a-88fe-bb35f8c7df94)
+
+- ukrycie ikonek powiadomień /z tagów /z wołań /nowych wiadomości prywatnych jeśli brak nowych powiadomień
+
+- poprawki dotyczące wyświetlania i chowania bocznych panelipowiadomień z #tagów i @wołań
+
+- [naprawione] błąd wyświetlania ikonek przy włączonym panelu bocznym z powiadomieniami, gdy brak nowych powiadomień
+Issue #154: https://github.com/wykopx/WykopX/issues/154
+
+# [2.32.2] 
+> 2023-11-02
 Poprawki:
 
 - [naprawione] W opcji "Wyświetl nazwę użytkownika" po wybraniu "nie pokazuj" ikonka avatara wyglądała na skurczoną 
@@ -30,7 +46,7 @@ Po naprawie ikonki powiadomień, w których nie ma nieprzeczytanych powiadomień
 
 
 # [2.32.1] Dla niezalogowanych
-
+> 2023-11-01
 Elementy specjalnie przydatne osobom niezalogowanym oznaczone są emoji 👤
 
 Możliwość ukrycia elementów, które nie działają dla niezalogowanego użytkownika:
@@ -53,12 +69,12 @@ Możliwość ukrycia bloku "Znalazłeś ciekawe treści? Podziel się nimi! ZAŁ
 ![image](https://github.com/wykopx/WykopX/assets/123825950/e6479a18-2961-4e8d-9e0b-748e9f2b6160)
    
 
-![image](https://github.com/wykopx/WykopX/assets/123825950/0ea4010b-5e65-4496-879a-69368b2c9e84)
+![image](https://github.com/wykopx/WykopX/assets/123825950/9bee7598-8276-47fa-b74c-12cc0027ff8b)
 
 
 *** 
 # [2.32.0]
-
+> 2023-11-01
 - poprawienie działania przycisku "Tryb nocny/Tryb dzienny" w górnej belce nawigacyjnej
 Przełączenie trybu nocnego/dziennego nie wymaga już przeładowania całej strony. Tryb zmieniony jest natychmiastowo po kliknięciu 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/fe7fb5be-efa1-4341-b4a0-d348fa8cbf21)
@@ -82,6 +98,7 @@ Naprawione:
 
 
 # [2.31.0]
+> 2023-11-30
 **Wyświetlanie tylko wpisów/tylko znalezisk na stronie głównej tagu [#157](https://github.com/wykopx/WykopX/issues/157)**   
 Wpis na mirko z requestem użytkownika [@6i0_oi9](https://wykop.pl/ludzie/6i0_oi9):   
 https://wykop.pl/wpis/73696407/da-sie-jakos-zablokowac-wpisy-z-tagu-a-zostawic-sa  
