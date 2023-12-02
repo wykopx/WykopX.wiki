@@ -1,3 +1,32 @@
+# [2.32.0] Statsy zakopów
+> 2023-11-02
+
+Wprowadzone w wersji [2.29.0](https://github.com/wykopx/WykopX/wiki/Changelog/_edit#2290-statsy-zakop%C3%B3w) Statystyki znalezisk można teraz konfigurować, włączać / wyłączać za pomocą panelu ustawień Wykop X Style:
+
+- 📊❎ Włącz analizowan­ie znalezisk - włącza lub wyłącza działanie analizatora. Jeśli wyłączysz tę opcję, pozostałe opcje nie będą działać
+
+
+- 📊❎ Włącz analizowan­ie znalezisk (opcje poniżej)
+
+- 📊❎ Wyświetl liczbę ZAKOPÓW
+
+- 📊❎ Wyświetl procent liczby zakopów
+
+- 📊❎ Wykres słupkowy proporcji wykopów do zakopów
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/75112eeb-416e-4a66-8b1c-3aa5e9fa41bb)
+
+
+Nowa funkcja pozwalająca na posortowanie wyświetlonych znalezisk od najpopularniejszego (według liczby zakopów)
+
+📊❎ Znaleziska na głównej sortowane wg liczby wykopów
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/c69e3183-719b-4acf-8a53-500882b610cc)
+
+
+
+***
+
 # [2.32.3] 
 > 2023-11-02
 
