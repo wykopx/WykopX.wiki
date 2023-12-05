@@ -210,8 +210,73 @@ Przykład działania:
 
    
 
+***
+
+
+
+# Tymczasowe blokowanie #tagu
+
+Na Wykopie często bardzo nagle staje się popularny jakiś tag i w ciągu kilku godzin pojawiają się na nim setki powiadomień o nowych wpisach lub dziesiątki znalezisk z danym tagiem na głównej. Jeśli interesuje Cię jakiś temat, lecz nie chcesz widzieć 99+ powiadomień - zablokuj tag na kilka dni, aż emocje na Wykopie opadną.
+
+1. Wejdź na dowolny #tag
+2. Wybierz w Wykop X opcję "tymczasowego zablokowania"
+3. Wybierz na jak długo chcesz zablokować ten tag np. na 12h, na 1 dzień, na 3 dni
+4. Po wybranym czasie Wykop X automatycznie usunie zablokowany tag z Twojej czarnej listy
+
+Możesz tymczasowo zablokować dowolny #tag na Wykopie.
+
+Jeśli wybierzesz #tag, którego nie obserwujesz:
+- nie będziesz widzieć na mikroblogu wpisów z tym #tagiem
+- nie będziesz widzieć Znalezisk z tym #tagiem
+- nadal możesz dodawać wpisy używając tego #tagu
+
+Jeśli wybierzesz #tag, który obserwujesz:
+- przestaniesz otrzymywać powiadomienia z #tagu
+- nie będziesz widzieć na mikroblogu wpisów, które mają w treści wybrany #tag
+- zablokowanie tagu nie usuwa go z listy obserwowanych tagów
+- po automatycznym usunięciu go z czarnej listy #tag nadal będzie w Twoich obserwowanych i znów zaczniesz otrzymywać z niego powiadomienia
+- pamiętaj, że czarne listy mają wyższy priorytet niż listy #tagów obserwowanych
+
+https://github.com/wykopx/WykopX/issues/137
+
+# Tymczasowe obserwowanie #tagu
+
+Podobnie jak funkcja "Tymczasowe blokowanie #tagu" możesz także zaobserwować dowolny #tag na określony czas np. na kilka dni.
+
+Wybierz dowolny #tag i ustaw na jak długo chcesz go zaobserwować np. na tydzień.
+
+Przez tydzień będziesz otrzymywać powiadomienia o nowych wpisach/znaleziskach z tego tagu.
+
+Po określonym czasie Wykop X automatycznie usunie ten #tag z Twoich obserwowanych.
+
    
-   
+
+# Tymczasowe blokowanie @użytkownika
+Podobnie jak funkcja "Tymczasowe blokowanie #tagu" możesz także zablokować dowolnego @użytkownika na określony czas np. na kilka dni.
+
+W trakcie trwania tymczasowej blokady:
+- nie będziesz na mikroblogu widział wpisów tego @użytkownika
+- nie będziesz widział Znalezisk tego @użytkownika
+- zablokowany @użytkownik nie będzie mógł pisać komentarzy pod Twoimi wpisami
+- zablokowany @użytkownik będzie mógł nadal pisać komentarze pod Twoimi komentarzami w Znaleziskach
+- zablokowany @uzytkownik nie będzie mógł pisać do Ciebie wiadomości prywatnych, Ty do niego także
+
+Wykop X automatycznie odblokuje wybranego @użytkownika po określonym przez Ciebie czasie.
+
+
+# Tymczasowe blokowanie @użytkownika
+Podobnie jak funkcja "Tymczasowe obserwowanie #tagu" możesz także zaobserwować dowolnego @użytkownika na określony czas np. na kilka dni.
+
+Użytkownik, którego obserwujesz:
+- jego wpisy wyświetlają się na stronie "Mój Wykop"
+- dostaje powiadomienie o tym, gdy go obserwujesz
+
+Wykop X automatycznie przestanie obserwować wybranego @użytkownika po określonym przez Ciebie czasie.
+
+
+
+
+
 ***
 
 # MirkoCzat
