@@ -131,8 +131,11 @@ Wygodne przyciski przy każdej z grup od razu skopiują wybraną listę do schow
 A może nie chcesz nikogo wołać, tylko wkleić plusujących do Excela? Wyłącz opcję wołania i dzielenia na grupy, włącz tworzenie listy z każdym użytkownikiem w nowym wierszu, skopiuj i wklej do Excela, Notatnika czy gdziekolwiek chcesz.
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/9ff07696-23ca-4b35-b0c7-569d4805d734)
+   
+   
+*** 
 
-
+   
 # Mirkolos
 
 No więc masz wpis #rozdajo z 500+ użytkowników i chcesz sprawiedliwie wylosować trzy osoby, które wygrają nagrodę?
