@@ -147,37 +147,13 @@ https://github.com/wykopx/WykopX/wiki/Mirkolos-i-Wykop-Analyzer
 
 # MirkoCzat
 
-Użytkownicy Wykopu lubią korzystać z Mikrobloga podczas oglądanych na żywo wydarzeń, na przykład posiedzeń parlamentu (#sejm), seriali, streamów czy freakfightowych walk MMA. Wykop X specjalnie na takie okazje udostępnia funkcję MirkoCzat.
+MirkoCzat zamienia Wykop w wygodny do prowadzenia rozmów czat znany z takich stron jak Czateria czy Polczat, ale na Wykopie.
 
-MirkoCzat całkowicie zmienia koncepcję korzystania z Mikrobloga zamieniając #tagi na kanały tematyczne / pokoje czatowe.   
-Interfejs okna przypomina i działa jak znane serwisy typu Czateria czy Polczat - wszystkie wiadomości są jednak wysyłane przez Wykop.
+Zobacz osobny artykuł dotyczacy MirkoCzata:
 
-Wchodząc do pokoju widzisz wszystkie wiadomości wysłane przez użytkowników, odpisując na kanale ogólnym, dodajesz wpis na tym samym #tagu co inni.
-Jeśli odpisujesz konkretnej osobie, Twoja wiadomość wyśle się jako komentarz pod wpisem danej osoby lub jako odpowiedź do czyjegoś komentarza.
-
-Masz możliwość zmiany wyświetlania tekstu na MirkoCzacie:
-- możesz wyłączyć grafiki dodawane do wiadomości pozostawiając sam tekst
-- możesz wyłączyć oryginalne łamanie tekstu, dzięki czemu okno wiadomości bardziej przypomina normalnego czata
-
-Możesz otworzyć kilka kanałów jednocześnie i błyskawicznie przełączać się pomiędzy nimi za pomocą kart.    
-Dokładnie tak samo jak na czatach.
+https://github.com/wykopx/WykopX/wiki/MirkoCzat
 
    
-![image](https://github.com/wykopx/WykopX/assets/123825950/b5e64312-cd23-40f7-b485-272ef3257b95)
-
-
-Mirkoczat w pasku bocznym przeglądarki podczas oglądania streamów live na YouTubie:   
-   
-![mirkoczat - sejm](https://github.com/wykopx/WykopX/assets/123825950/f8a6764c-d3a9-400b-8045-8565a1a151cc)
-
-   
-     
-MirkoCzat otwarty jako aplikacja:   
-
-![image](https://github.com/wykopx/WykopX/assets/123825950/71e8bff9-f605-487f-809b-88e8bdc560b1)
-
-![image](https://github.com/wykopx/WykopX/assets/123825950/96238746-b5bc-4c95-b422-69f7a82e4971)
-
 
 ***
 
