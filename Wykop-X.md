@@ -264,7 +264,7 @@ W trakcie trwania tymczasowej blokady:
 Wykop X automatycznie odblokuje wybranego @użytkownika po określonym przez Ciebie czasie.
 
 
-# Tymczasowe blokowanie @użytkownika
+# Tymczasowe obserwowanie @użytkownika
 Podobnie jak funkcja "Tymczasowe obserwowanie #tagu" możesz także zaobserwować dowolnego @użytkownika na określony czas np. na kilka dni.
 
 Użytkownik, którego obserwujesz:
