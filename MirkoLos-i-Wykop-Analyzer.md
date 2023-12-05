@@ -38,7 +38,7 @@ Przy losowaniu większej liczby użytkowników, użytkownicy już wylosowani nie
 
 
 
-### Porównanie
+### MirkoWołacz WykopX
 
 
 |                                                                                           |      | Wykop X                        | Mirkowołacz                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      | O, Wołacz!                                                                                                                                                                                                        |
