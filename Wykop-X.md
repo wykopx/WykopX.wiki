@@ -258,6 +258,8 @@ Przykład działania:
 
 # Tymczasowe blokowanie #tagu
 
+**Możesz tymczasowo zablokować dowolny #tag na Wykopie. Wykop X odblokuje #tag po wybranym przez Ciebie czasie.**
+
 Na Wykopie często bardzo nagle staje się popularny jakiś tag i w ciągu kilku godzin pojawiają się na nim setki powiadomień o nowych wpisach lub dziesiątki znalezisk z danym tagiem na głównej. Jeśli interesuje Cię jakiś temat, lecz nie chcesz widzieć 99+ powiadomień - zablokuj tag na kilka dni, aż emocje na Wykopie opadną.
 
 1. Wejdź na dowolny #tag
@@ -265,7 +267,6 @@ Na Wykopie często bardzo nagle staje się popularny jakiś tag i w ciągu kilku
 3. Wybierz na jak długo chcesz zablokować ten tag np. na 12h, na 1 dzień, na 3 dni
 4. Po wybranym czasie Wykop X automatycznie usunie zablokowany tag z Twojej czarnej listy
 
-Możesz tymczasowo zablokować dowolny #tag na Wykopie.
 
 Jeśli wybierzesz #tag, którego nie obserwujesz:
 - nie będziesz widzieć na mikroblogu wpisów z tym #tagiem
