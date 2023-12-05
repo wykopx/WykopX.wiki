@@ -1,5 +1,3 @@
-# Mirkolos
-
 No więc masz wpis #rozdajo z 500+ użytkowników i chcesz sprawiedliwie wylosować trzy osoby, które wygrają nagrodę?
 Nic prostrzego, od tego jest Mirkolos Wykop X.
 
