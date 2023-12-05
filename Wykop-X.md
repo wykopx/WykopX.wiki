@@ -1,16 +1,22 @@
 Wykop X - Rozszerzenie do przeglądarek Chrome, Opera, Edge    
 [_rozszerzenie jest jeszcze w fazie tworzenia, nie jest dostępne publicznie_]
 
+
 - [Menu kontekstowe przeglądarki](https://github.com/wykopx/WykopX/wiki/Wykop-X#menu-kontekstowe)
 - [Wykop X Notifier](https://github.com/wykopx/WykopX/wiki/Wykop-X#notifier) - ikona rozszerzenia z powiadomieniami
 - [Analizator wpisów i znalezisk](https://github.com/wykopx/WykopX/wiki/Wykop-X#analizator-wpis%C3%B3w-i-znalezisk) - statystyki plusujących wpis lub wykopujących znalezisko
 - [Mirkowołacz](https://github.com/wykopx/WykopX/wiki/Wykop-X#mirkowo%C5%82acz) - tworzenie listy do wołania użytkowników
 - [Mirkolos](https://github.com/wykopx/WykopX/wiki/Wykop-X#mirkolos) - losowanie wśród plusujących i komentujących
-- [Jesteś na czarnej liście](https://github.com/wykopx/WykopX/wiki/Wykop-X#autor-wpisu-ci%C4%99-blokuje) i nie możesz wysłać komentarza
-
 - [MirkoCzat](https://github.com/wykopx/WykopX/wiki/Wykop-X#mirkoczat) - zamienia Mikroblog w czat a #tagi w pokoje/kanały tematyczne
 
 - [WykopCloud](https://github.com/wykopx/WykopX/wiki/Wykop-X#wykop-cloud) - darmowy hosting grafik
+
+- [Jesteś na czarnej liście](https://github.com/wykopx/WykopX/wiki/Wykop-X#autor-wpisu-ci%C4%99-blokuje) i nie możesz wysłać komentarza
+   
+- [Tymczasowe blokowanie #tagu](https://github.com/wykopx/WykopX/wiki/Wykop-X#tymczasowe-blokowanie-tagu) - zablokuj dowolny #tag na X dni
+- [Tymczasowe obserwowanie #tagu](https://github.com/wykopx/WykopX/wiki/Wykop-X#tymczasowe-obserwowanie-tagu) - obserwuj dowolny #tag przez X dni
+- [Tymczasowe blokowanie @użytkownika](https://github.com/wykopx/WykopX/wiki/Wykop-X#tymczasowe-blokowanie-użytkownika) - zablokuj dowolnego @użytkownika na X dni
+- [Tymczasowe obserwowanie @użytkownika](https://github.com/wykopx/WykopX/wiki/Wykop-X#tymczasowe-obserwowanie-użytkownika) - obserwuj dowolnego @użytkownika na X dni   
 
 # Menu kontekstowe
 
@@ -171,6 +177,42 @@ Przy losowaniu większej liczby użytkowników, użytkownicy już wylosowani nie
 
 ***
 
+# MirkoCzat
+
+Użytkownicy Wykopu lubią korzystać z Mikrobloga podczas oglądanych na żywo wydarzeń, na przykład posiedzeń parlamentu (#sejm), seriali, streamów czy freakfightowych walk MMA. Wykop X specjalnie na takie okazje udostępnia funkcję MirkoCzat.
+
+MirkoCzat całkowicie zmienia koncepcję korzystania z Mikrobloga zamieniając #tagi na kanały tematyczne / pokoje czatowe.   
+Interfejs okna przypomina i działa jak znane serwisy typu Czateria czy Polczat - wszystkie wiadomości są jednak wysyłane przez Wykop.
+
+Wchodząc do pokoju widzisz wszystkie wiadomości wysłane przez użytkowników, odpisując na kanale ogólnym, dodajesz wpis na tym samym #tagu co inni.
+Jeśli odpisujesz konkretnej osobie, Twoja wiadomość wyśle się jako komentarz pod wpisem danej osoby lub jako odpowiedź do czyjegoś komentarza.
+
+Masz możliwość zmiany wyświetlania tekstu na MirkoCzacie:
+- możesz wyłączyć grafiki dodawane do wiadomości pozostawiając sam tekst
+- możesz wyłączyć oryginalne łamanie tekstu, dzięki czemu okno wiadomości bardziej przypomina normalnego czata
+
+Możesz otworzyć kilka kanałów jednocześnie i błyskawicznie przełączać się pomiędzy nimi za pomocą kart.    
+Dokładnie tak samo jak na czatach.
+
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/b5e64312-cd23-40f7-b485-272ef3257b95)
+
+
+Mirkoczat w pasku bocznym przeglądarki podczas oglądania streamów live na YouTubie:   
+   
+![mirkoczat - sejm](https://github.com/wykopx/WykopX/assets/123825950/f8a6764c-d3a9-400b-8045-8565a1a151cc)
+
+   
+     
+MirkoCzat otwarty jako aplikacja:   
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/71e8bff9-f605-487f-809b-88e8bdc560b1)
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/96238746-b5bc-4c95-b422-69f7a82e4971)
+
+
+***
+
 
 
 # Autor wpisu Cię blokuje
@@ -275,42 +317,6 @@ Wykop X automatycznie przestanie obserwować wybranego @użytkownika po określo
 
 
 
-
-
-***
-
-# MirkoCzat
-
-Użytkownicy Wykopu lubią korzystać z Mikrobloga podczas oglądanych na żywo wydarzeń, na przykład posiedzeń parlamentu (#sejm), seriali, streamów czy freakfightowych walk MMA. Wykop X specjalnie na takie okazje udostępnia funkcję MirkoCzat.
-
-MirkoCzat całkowicie zmienia koncepcję korzystania z Mikrobloga zamieniając #tagi na kanały tematyczne / pokoje czatowe.   
-Interfejs okna przypomina i działa jak znane serwisy typu Czateria czy Polczat - wszystkie wiadomości są jednak wysyłane przez Wykop.
-
-Wchodząc do pokoju widzisz wszystkie wiadomości wysłane przez użytkowników, odpisując na kanale ogólnym, dodajesz wpis na tym samym #tagu co inni.
-Jeśli odpisujesz konkretnej osobie, Twoja wiadomość wyśle się jako komentarz pod wpisem danej osoby lub jako odpowiedź do czyjegoś komentarza.
-
-Masz możliwość zmiany wyświetlania tekstu na MirkoCzacie:
-- możesz wyłączyć grafiki dodawane do wiadomości pozostawiając sam tekst
-- możesz wyłączyć oryginalne łamanie tekstu, dzięki czemu okno wiadomości bardziej przypomina normalnego czata
-
-Możesz otworzyć kilka kanałów jednocześnie i błyskawicznie przełączać się pomiędzy nimi za pomocą kart.    
-Dokładnie tak samo jak na czatach.
-
-   
-![image](https://github.com/wykopx/WykopX/assets/123825950/b5e64312-cd23-40f7-b485-272ef3257b95)
-
-
-Mirkoczat w pasku bocznym przeglądarki podczas oglądania streamów live na YouTubie:   
-   
-![mirkoczat - sejm](https://github.com/wykopx/WykopX/assets/123825950/f8a6764c-d3a9-400b-8045-8565a1a151cc)
-
-   
-     
-MirkoCzat otwarty jako aplikacja:   
-
-![image](https://github.com/wykopx/WykopX/assets/123825950/71e8bff9-f605-487f-809b-88e8bdc560b1)
-
-![image](https://github.com/wykopx/WykopX/assets/123825950/96238746-b5bc-4c95-b422-69f7a82e4971)
 
 
 ***
