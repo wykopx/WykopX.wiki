@@ -294,7 +294,7 @@ Po określonym czasie Wykop X automatycznie usunie ten #tag z Twoich obserwowany
 
    
 
-# Tymczasowe blokowanie @użytkownika
+# Tymczasowe blokowanie użytkownika
 Podobnie jak funkcja "Tymczasowe blokowanie #tagu" możesz także zablokować dowolnego @użytkownika na określony czas np. na kilka dni.
 
 W trakcie trwania tymczasowej blokady:
@@ -307,7 +307,7 @@ W trakcie trwania tymczasowej blokady:
 Wykop X automatycznie odblokuje wybranego @użytkownika po określonym przez Ciebie czasie.
 
 
-# Tymczasowe obserwowanie @użytkownika
+# Tymczasowe obserwowanie użytkownika
 Podobnie jak funkcja "Tymczasowe obserwowanie #tagu" możesz także zaobserwować dowolnego @użytkownika na określony czas np. na kilka dni.
 
 Użytkownik, którego obserwujesz:
