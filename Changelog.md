@@ -1,3 +1,11 @@
+# [2.34.1] Statsy zakopów
+> 2023-11-06
+
+**Ukrywanie nazistowskiego Mikołaja na belce nawigacyjnej**
+![image](https://github.com/wykopx/WykopX/assets/123825950/dadf7905-797c-4a1a-8c32-c75585777f26)
+
+
+
 # [2.33.0] Statsy zakopów
 > 2023-11-02   
 Wpis na mirko: [/73909059](https://wykop.pl/wpis/73909059/wykop-x)
