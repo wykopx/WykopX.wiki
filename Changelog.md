@@ -2,13 +2,15 @@
 > 2023-11-06
 
 **Ukrywanie nazistowskiego Mikołaja na belce nawigacyjnej**
+   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/57210357-62ef-49bb-bc8f-eaaf04e48e88)
-
-
-Świąteczna ekipa:
+   
+   
+Świąteczna ekipa:   
+   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/0b5151ec-01b8-4083-a5d7-6c04159326ea)
-
-
+   
+   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/d6576374-5019-4f22-ab14-799b16dbd433)
 
 
