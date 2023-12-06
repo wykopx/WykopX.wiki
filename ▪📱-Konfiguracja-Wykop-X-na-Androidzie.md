@@ -19,9 +19,12 @@
 Jest to **centrum sterowania działaniem Wykop X** 
 
 W tym miejscu włączysz i wyłączysz wszystkie funkcje Wykop X.   
-Jest ich bardzo dużo, a wszystkie opisane są tutaj:  
 
-[✅ Lista wszystkich funkcji Wykop X](https://github.com/wykopx/WykopX/wiki/Lista-wszystkich-funkcji-Wykop-X)
+
+Przejdź na sam dół okna ustawień i przy opcji "💻 📱 Urządzenie" wybierz: "Smartfon"
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/6523d1b7-5167-4b36-9ef5-b2261ac73280)
+
 
 
 ***
