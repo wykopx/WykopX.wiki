@@ -3,7 +3,7 @@
 
 **Ukrywanie nazistowskiego Mikołaja na belce nawigacyjnej**
    
-![image](https://github.com/wykopx/WykopX/assets/123825950/57210357-62ef-49bb-bc8f-eaaf04e48e88)
+![image](https://github.com/wykopx/WykopX/assets/123825950/89864438-dec6-4ab4-a5f6-859409a57fb9)
    
    
 Świąteczna ekipa:   
