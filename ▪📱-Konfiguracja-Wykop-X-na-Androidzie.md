@@ -47,7 +47,7 @@ W skrócie: `ignorujmy funkcje oznaczone wyłącznie ikonką komputera 💻`
 ***
 
 
-### Włączanie funkcji Wykop X
+### Włączanie funkcji Wykop X Style
 
 Sprawdźmy więc jak to działa.
 
