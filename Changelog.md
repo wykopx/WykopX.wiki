@@ -8,7 +8,8 @@
    
 Świąteczna ekipa:   
    
-![nazi santa3](https://github.com/wykopx/WykopX/assets/123825950/f226715f-c42a-4002-bec3-c224d3ac0f02)
+![santa4](https://github.com/wykopx/WykopX/assets/123825950/198c52e6-451a-4935-8be1-9ecde749eddb)
+
    
    
 ![nazi santa2](https://github.com/wykopx/WykopX/assets/123825950/c8151eb1-1f28-4330-9ac7-c7d9af5a4700)
