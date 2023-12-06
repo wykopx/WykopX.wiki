@@ -1,4 +1,4 @@
-### Włączanie panelu sterowania Wykop X
+### Ustawienia Wykop X Style 
 
 1. Otwórz przeglądarkę `Kiwi Browser`
 
