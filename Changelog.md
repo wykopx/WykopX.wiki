@@ -1,5 +1,5 @@
 # [2.35.0] 
-> 2023-11-06
+> 2023-11-06 [[wpis na mirko](https://wykop.pl/wpis/73971451/wykopx)]
    
 Naprawienie błędu wyświetlania liczby nieprzeczytanych powiadomień, gdy wszystkie są przeczytane:
    
