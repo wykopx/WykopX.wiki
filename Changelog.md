@@ -1,3 +1,17 @@
+# [2.35.0] 
+> 2023-11-06
+   
+Naprawienie błędu wyświetlania liczby nieprzeczytanych powiadomień, gdy wszystkie są przeczytane:
+   
+   
+![fixed notif badge](https://github.com/wykopx/WykopX/assets/123825950/607de959-3bf5-4461-b2fb-25f9966783bb)
+
+
+
+
+***
+
+
 # [2.34.1] Mikolajki
 > 2023-11-06
 
