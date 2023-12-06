@@ -1,4 +1,4 @@
-# [2.34.1] Statsy zakopów
+# [2.34.1] Mikołajki
 > 2023-11-06
 
 **Ukrywanie nazistowskiego Mikołaja na belce nawigacyjnej**
