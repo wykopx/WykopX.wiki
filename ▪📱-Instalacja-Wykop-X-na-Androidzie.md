@@ -67,12 +67,12 @@ Wykop X tak naprawdę już działa i gdy wejdziesz na Wykop zobaczysz sporo drob
 - wygląd plusów i minusów w stylu starego Wykopu 1.0 
 - włączone blokowanie reklam
  
+
 ***
 
 
-Co dalej? Możesz wybrać jedną z czynności:
-* [📱 Konfiguracja Wykop X na Androidzie](https://github.com/wykopx/WykopX/wiki/%E2%96%AA%F0%9F%93%B1-Konfiguracja-Wykop-X-na-Androidzie)
-* [📱 Zainstaluj stronę Wykop.pl w trybie aplikacji](https://github.com/wykopx/WykopX/wiki/%E2%96%AA%F0%9F%93%B1-wykop.pl-jako-aplikacja-PWA)
+Co dalej? 
+* [📱 Konfiguracja Wykop X Style na Androidzie](https://github.com/wykopx/WykopX/wiki/%E2%96%AA%F0%9F%93%B1-Konfiguracja-Wykop-X-na-Androidzie)
 
 
 ***
