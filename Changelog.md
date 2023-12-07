@@ -5,9 +5,10 @@ Nowa funkcja: `💻⭐ Zwiększ czytelność ikonek powiadomie­ń na tapecie`
 
 Jeśli używasz jasnej tapety na belce nawigacyjnej warto włączyć opcje zwiększania czytelności przycisków i ikonek powiadomień.
 
-![image](https://github.com/wykopx/WykopX/assets/123825950/28374d21-fe26-48e4-918a-7411481877cb)
+![image](https://github.com/wykopx/WykopX/assets/123825950/ef20c87d-1abc-4252-963f-4e75632e5f3f)
 
 
+***
 
 # [2.35.0] 
 > 2023-11-06 [[wpis na mirko](https://wykop.pl/wpis/73971451/wykopx)]
