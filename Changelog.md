@@ -1,5 +1,5 @@
 # [2.35.1] 
-> 2023-11-06 [[wpis na mirko](https://wykop.pl/wpis/73971451/wykopx)]
+> 2023-11-07 [[wpis na mirko](https://wykop.pl/wpis/73971451/wykopx)]
    
 Nowa funkcja: `💻⭐ Zwiększ czytelność ikonek powiadomie­ń na tapecie`
 
