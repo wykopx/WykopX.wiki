@@ -15,6 +15,7 @@ Dotyczy sekcji **"Gorące wpisy"**, **"Aktywne wpisy"** oraz **"Popularne wpisy 
 - możliwość ukrycia tekstu/obrazków/#tagów we wpisach
 - możliwość ukrycia wpisów, które mają lub nie mają obrazków/treści      
 - kilka opcji justowania tekstu wpisów, m.in. `text-wrap: pretty` oraz `text-wrap: balance`
+   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/4f2a8ec3-52bf-4dc6-8fb1-62db5556723a)
 
 
