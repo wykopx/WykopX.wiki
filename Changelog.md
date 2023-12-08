@@ -18,6 +18,10 @@ Dotyczy sekcji **"Gorące wpisy"**, **"Aktywne wpisy"** oraz **"Popularne wpisy 
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/4f2a8ec3-52bf-4dc6-8fb1-62db5556723a)
 
+- wyświetlanie obrazka nad treścią wpisu    
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/f201377b-660f-4d5b-b27f-883d8a6a18b4)
+
 
 - poprawki wyglądu wyszukiwania "Przejdź na #TAG lub @PROFIL"
 - poprawki wyglądu "TWOJE OBSERWOWANE TAGI"
