@@ -27,7 +27,7 @@ Dotyczy sekcji **"Gorące wpisy"**, **"Aktywne wpisy"** oraz **"Popularne wpisy 
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/8457d4c4-b66a-49b7-a85c-49c9cb296d99)
 
-
+- poprawki w wyświetlaniu głównego bloku strony przy ukrytych sekcjach sidebara po prawej
 
 
 ***
