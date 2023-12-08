@@ -1,3 +1,37 @@
+# [2.36.0] Sidebar
+> 2023-11-08 
+   
+**Dodano 28 nowych funkcji umożliwiających dostosowanie prawego sidebara**, m.in:
+- możliwość zmiany kolejności wyświetlania sekcji sidebara
+- możliwość ukrycia dowolnych sekcji np. "Aktywne znaleziska"
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/1bc46961-b80f-4b5d-b170-a4ab9fbeaa5d)
+![image](https://github.com/wykopx/WykopX/assets/123825950/389e9457-6d11-484b-b1b8-e567a69efa8b)
+
+
+Możliwość dostosowania wyglądu dwóch wpisów wyświetlanych w prawym sidebarze.   
+Dotyczy sekcji **"Gorące wpisy"**, **"Aktywne wpisy"** oraz **"Popularne wpisy w kategorii"**:
+- możliwość zmiany rozmiarów obrazków we wpisach tak, żeby obrazek zajmował 100% szerokości sidebara
+- możliwość ukrycia tekstu/obrazków/#tagów we wpisach
+- możliwość ukrycia wpisów, które mają lub nie mają obrazków/treści      
+- kilka opcji justowania tekstu wpisów, m.in. `text-wrap: pretty` oraz `text-wrap: balance`
+![image](https://github.com/wykopx/WykopX/assets/123825950/4f2a8ec3-52bf-4dc6-8fb1-62db5556723a)
+
+
+- poprawki wyglądu wyszukiwania "Przejdź na #TAG lub @PROFIL"
+- poprawki wyglądu "TWOJE OBSERWOWANE TAGI"
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/edb9ef8d-7d03-43fc-96d3-d91e2a0c1b3e)
+
+- poprawki w wyświetlaniu ikon powiadomień przy włączonych panelach bocznych powiadomień
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/8457d4c4-b66a-49b7-a85c-49c9cb296d99)
+
+
+
+
+***
+
 # [2.35.1] 
 > 2023-11-07 [[wpis na mirko](https://wykop.pl/wpis/73971451/wykopx)]
    
