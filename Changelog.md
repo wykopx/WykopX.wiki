@@ -7,6 +7,7 @@ Nowe funkcje AntySpam do blokowania spamów zielonek:
 
 - 📵🔷 **Blokuj wpisy spamujące linkami na Discordy** (AntySpam)   
 - 📵🔶 **Blokuj znaleziska spamujące linkami na Discordy** (AntySpam)   
+- 🟢🚯🔶 Ukrywaj znaleziska zielonek > Ukrywaj znaleziska zielonek w Wykopalisku
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/85b2d75a-044d-4f5a-bb95-1e4628ce5f89)   
    
@@ -21,6 +22,17 @@ Przykładowe wpisy z linkami do discorda, których nie da zablokować się np. c
 ![image](https://github.com/wykopx/WykopX/assets/123825950/9718a6d4-07f7-4940-9908-f493ce02a19a)   
   
     
+
+
+Do opcji ukrywania znalezisk zielonek została dodana nowa opcja: 
+- Ukrywaj znaleziska zielonek tylko w Wykopalisku
+   
+    
+![image](https://github.com/wykopx/WykopX/assets/123825950/61280324-c736-4103-9ceb-c68140ea3363)
+
+   
+Włącz tę opcję, aby ukrywać wszystkie znaleziska zielonek w Wykopalisku. 
+Jeśli znalezisko będzie wartościowe i dostanie się na główną - będzie wyświetlone.
 
 
 
