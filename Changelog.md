@@ -25,9 +25,9 @@ Przykładowe wpisy z linkami do discorda, których nie da zablokować się np. c
 Wybiersz swój ulubiony #tag
 - powiadomienia z ulubionym tagiem są dodatkowo wyróżnione
    
-![image](https://github.com/wykopx/WykopX/assets/123825950/0648839f-4f20-43b9-8245-5266d05827c7)
-   
-  
+![image](https://github.com/wykopx/WykopX/assets/123825950/60deb68e-0ae9-4974-84bf-e6e4258e31b4)   
+    
+
 ***
 
 # [2.36.0] Sidebar
