@@ -3,13 +3,20 @@
 > 2023-11-10
 
 
-Kolejna opcja w sekcji AntySpam:
-**Blokowanie wpisów na mikroblogu, ze spamem zaproszeń na discordy**:
+Nowe funkcje AntySpam do blokowania spamów zielonek:
 
-![image](https://github.com/wykopx/WykopX/assets/123825950/c53edd8e-272f-4c53-a938-cdebe76d1fc4)
+📵🔷 **Blokuj wpisy spamujące linkami na Discordy** (AntySpam) ⭐
+📵🔶 **Blokuj znaleziska spamujące linkami na Discordy** (AntySpam) ⭐
 
-
-Przykładowe wpisy z linkami do discorda, których nie da zablokować się np. czarnolistując tagi:
+![image](https://github.com/wykopx/WykopX/assets/123825950/85b2d75a-044d-4f5a-bb95-1e4628ce5f89)
+   
+   
+Przykładowe znalezisko spamujące linkami do Discorda blokowane przez tę funkcję:   
+       
+![image](https://github.com/wykopx/WykopX/assets/123825950/0058b446-c609-4101-bf09-f713d8ad8a07)
+   
+   
+Przykładowe wpisy z linkami do discorda, których nie da zablokować się np. czarnolistując tagi, a które skutecznie blokuje funkcja 
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/9718a6d4-07f7-4940-9908-f493ce02a19a)
 
