@@ -33,7 +33,10 @@ Użytkownicy Wykopu od lat proszą, aby nowe konta miały **przynajmniej kilkudn
 Wykop X Style udostępnia funkcję **"AntyRumun"** oraz **"AntySpam"**, dzięki którym można zablokować wyświetlanie wpisów zielonek w zależności od tego co zawierają. 
    
 
-![image](https://github.com/wykopx/WykopX/assets/123825950/109c9a3a-237c-4e1a-8636-25e9b4869b8e)
+![image](https://github.com/wykopx/WykopX/assets/123825950/466037b5-7d8e-415e-9f1d-524517ddd1c5)
+![image](https://github.com/wykopx/WykopX/assets/123825950/79d1b0a0-a5fc-4269-b1c6-e3195e408cf7)
+
+
 
 
 Można całkowicie zablokować i ukryć wyświetlanie na Mikroblogu:
