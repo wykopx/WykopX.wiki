@@ -40,6 +40,7 @@ Wykop X Style udostępnia funkcję **"AntyRumun"** oraz **"AntySpam"**, dzięki 
 
 
 Można całkowicie zablokować i ukryć wyświetlanie na Mikroblogu:
+- wpisy zawierające **linki do Discordów**
 - wpisów zielonek zawierające **dołączone zdjęcie/GIF-a**
 - wpisów zielonek zawierających **dołączony filmik** (np. na YouTube, Streamable itp.)
 - wpisów zielonek **zawierających w treści odnośnik** (np. spam linkami do discordów)
