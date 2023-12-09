@@ -41,7 +41,7 @@ Jeśli znalezisko będzie wartościowe i dostanie się na główną - będzie wy
 # [2.37.0] Ulubiony #tag
 > 2023-11-09
    
-Wybiersz swój ulubiony #tag
+Wybierz swój ulubiony #tag
 - powiadomienia z ulubionym tagiem są dodatkowo wyróżnione
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/60deb68e-0ae9-4974-84bf-e6e4258e31b4)   
