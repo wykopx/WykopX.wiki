@@ -61,6 +61,14 @@ Możesz także ukryć Znaleziska dodawane na Wykopalisko przez Zielonki:
 Pamiętaj, że każde nowe konto na Wykopie ma status "Zielonki" przez 31 dni od daty założenia.
 
 
+Jest to jedyna techniczna możliwość, na zablokowanie wpisów ze spamem zielonek, które promują discordy, a nie używają żadnego tagu w treści.
+Przykładowe wpisy, które domyślnie blokuje Wykop X Style:
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/2a0bc3e1-0652-4300-968b-c4d5cf416712)
+
+
+
+
 ***
 
 
