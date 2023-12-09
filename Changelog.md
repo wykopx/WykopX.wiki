@@ -13,7 +13,11 @@ Nowe funkcje AntySpam do blokowania spamów zielonek:
    
       
 Przykładowe znalezisko spamujące linkami do Discorda blokowane przez tę funkcję:     
-       
+   
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/2983b917-e7e3-45ee-8f92-f9d4866517ec)
+
+    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/0058b446-c609-4101-bf09-f713d8ad8a07)   
       
      
