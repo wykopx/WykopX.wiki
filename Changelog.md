@@ -5,22 +5,22 @@
 
 Nowe funkcje AntySpam do blokowania spamów zielonek:
 
-📵🔷 **Blokuj wpisy spamujące linkami na Discordy** (AntySpam) ⭐
-📵🔶 **Blokuj znaleziska spamujące linkami na Discordy** (AntySpam) ⭐
+- 📵🔷 **Blokuj wpisy spamujące linkami na Discordy** (AntySpam)   
+- 📵🔶 **Blokuj znaleziska spamujące linkami na Discordy** (AntySpam)   
 
-![image](https://github.com/wykopx/WykopX/assets/123825950/85b2d75a-044d-4f5a-bb95-1e4628ce5f89)
+![image](https://github.com/wykopx/WykopX/assets/123825950/85b2d75a-044d-4f5a-bb95-1e4628ce5f89)   
    
-   
-Przykładowe znalezisko spamujące linkami do Discorda blokowane przez tę funkcję:   
+      
+Przykładowe znalezisko spamujące linkami do Discorda blokowane przez tę funkcję:     
        
-![image](https://github.com/wykopx/WykopX/assets/123825950/0058b446-c609-4101-bf09-f713d8ad8a07)
-   
-   
-Przykładowe wpisy z linkami do discorda, których nie da zablokować się np. czarnolistując tagi, a które skutecznie blokuje funkcja 
-   
-![image](https://github.com/wykopx/WykopX/assets/123825950/9718a6d4-07f7-4940-9908-f493ce02a19a)
-
-
+![image](https://github.com/wykopx/WykopX/assets/123825950/0058b446-c609-4101-bf09-f713d8ad8a07)   
+      
+     
+Przykładowe wpisy z linkami do discorda, których nie da zablokować się np. czarnolistując tagi, a które skutecznie blokuje funkcja 📵🔷 **Blokuj wpisy spamujące linkami na Discordy** (AntySpam)   
+      
+![image](https://github.com/wykopx/WykopX/assets/123825950/9718a6d4-07f7-4940-9908-f493ce02a19a)   
+  
+    
 
 
 
