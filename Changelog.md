@@ -1,3 +1,24 @@
+
+# [2.37.1] Spam discordami
+> 2023-11-10
+
+
+Kolejna opcja w sekcji AntySpam:
+**Blokowanie wpisów na mikroblogu, ze spamem zaproszeń na discordy**:
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/c53edd8e-272f-4c53-a938-cdebe76d1fc4)
+
+
+Przykładowe wpisy z linkami do discorda, których nie da zablokować się np. czarnolistując tagi:
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/9718a6d4-07f7-4940-9908-f493ce02a19a)
+
+
+
+
+
+***
+
 # [2.37.0] Ulubiony #tag
 > 2023-11-09
    
