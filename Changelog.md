@@ -1,4 +1,4 @@
-# [2.36.0] Ulubiony #tag
+# [2.37.0] Ulubiony #tag
 > 2023-11-09
    
 Wybiersz swój ulubiony #tag
