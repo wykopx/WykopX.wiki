@@ -458,6 +458,12 @@ Możesz także ukryć Znaleziska dodawane na Wykopalisko przez Zielonki:
 Szczegółowy opis funkcji AntyRumun, AntySpam, Ukrywanie wpisów zielonek tutaj:   
 https://github.com/wykopx/WykopX/wiki/Wykop-X-Style/#ukrywanie-wpis%C3%B3w-zielonek
 
+Jest to jedyna techniczna możliwość, na zablokowanie np. tego typu wpisów ze spamem:
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/2a0bc3e1-0652-4300-968b-c4d5cf416712)
+
+
+
    
 ***   
    
