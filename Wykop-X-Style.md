@@ -24,7 +24,7 @@ Na Wykopie zdarzają się najczęsciej:
 
 - wpisy zawierające "kontrowersyjne" zdjęcia, gify i filmiki (trolling, tzw. "**Rumun**")
 
-- wpisy z odnośnikami do discordów - w trakcie trwania wydarzeń typu #famemma czy #patostreamy (spam)
+- wpisy i znaleziska z odnośnikami do discordów - w trakcie trwania wydarzeń typu #famemma czy #patostreamy (spam)
    
 - znaleziska do podejrzanych stron
    
@@ -33,7 +33,7 @@ Użytkownicy Wykopu od lat proszą, aby nowe konta miały **przynajmniej kilkudn
 Wykop X Style udostępnia funkcję **"AntyRumun"** oraz **"AntySpam"**, dzięki którym można zablokować wyświetlanie wpisów zielonek w zależności od tego co zawierają. 
    
 
-![image](https://github.com/wykopx/WykopX/assets/123825950/466037b5-7d8e-415e-9f1d-524517ddd1c5)
+![image](https://github.com/wykopx/WykopX/assets/123825950/58467f17-4434-4e60-8857-c99eaf682841)
 ![image](https://github.com/wykopx/WykopX/assets/123825950/79d1b0a0-a5fc-4269-b1c6-e3195e408cf7)
 
 
