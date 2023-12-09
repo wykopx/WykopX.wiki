@@ -1,3 +1,14 @@
+# [2.36.0] Ulubiony #tag
+> 2023-11-09
+   
+Wybiersz swój ulubiony #tag
+- powiadomienia z ulubionym tagiem są dodatkowo wyróżnione
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/0648839f-4f20-43b9-8245-5266d05827c7)
+   
+  
+***
+
 # [2.36.0] Sidebar
 > 2023-11-08 
    
