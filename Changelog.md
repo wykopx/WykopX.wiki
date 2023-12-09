@@ -438,9 +438,9 @@ Nowe funkcje pozwalająca na ukrywanie treści łamiących regulamin dodawanych 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/cbfaaf97-8e41-4d19-b16c-1e314fde1d07)   
 
 Można całkowicie zablokować i ukryć wyświetlanie na Mikroblogu:
+- wpisów zielonek **zawierających w treści odnośnik** (np. spam linkami do discordów)
 - wpisów zielonek zawierające **dołączone zdjęcie/GIF-a**
 - wpisów zielonek zawierających **dołączony filmik** (np. na YouTube, Streamable itp.)
-- wpisów zielonek **zawierających w treści odnośnik** (np. spam linkami do discordów)
 
 
 Domyślnie wszystkie w/w funkcje są włączone, dzięki czemu uzytkownicy Wykop X Style nie są narażeni na oglądanie **obrzydliwych i niecenzuralnych treści** oraz **spamu zielonek** podczas popularnych wydarzeń.
