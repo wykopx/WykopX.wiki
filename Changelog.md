@@ -10,9 +10,9 @@ Demonstracja działania:
 ![limity znakow](https://github.com/wykopx/WykopX/assets/123825950/caffda2e-ac10-4517-8596-9a1be2369ff9)
    
    
-Prośba od [POPCORN-KERNAL](https://wykop.pl/ludzie/POPCORN-KERNAL) we wpisie:
-https://wykop.pl/wpis/73985357/limit-znakow-przy-wklejaniu-opisu-znaleziska#260952743
-
+Prośba od [POPCORN-KERNAL](https://wykop.pl/ludzie/POPCORN-KERNAL) we wpisie:   
+https://wykop.pl/wpis/73985357/limit-znakow-przy-wklejaniu-opisu-znaleziska#260952743   
+   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/72fd07da-e9c7-43c0-8753-caa7337c1fcf)
    
    
