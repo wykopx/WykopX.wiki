@@ -1,4 +1,6 @@
-Wybrane funkcje w dodatku Wykop X Style:
+Ciekawe funkcje dodatku Wykop X Style:
+
+
 * [Blokowanie spamu zielonek](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style/#blokowanie-spamu-zielonek) (spam discordami, Fame MMA i.t.p)
    
 * [Blokowanie reklam i wykopów sponsorowanych](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#blokowanie-reklam)
@@ -11,6 +13,9 @@ Wybrane funkcje w dodatku Wykop X Style:
    
 * [Ukrywanie wpisów z samym #tagiem](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#ukrywanie-wpis%C3%B3w-z-samym-tagiem)
    
+
+Na tej stronie opisanych jest tylko kilka kilka z ponad 500 funkcji dostępne w dodatku Wykop X Style. 
+
 
 ***
 
