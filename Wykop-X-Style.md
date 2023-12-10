@@ -1,11 +1,11 @@
 Ciekawe funkcje dodatku Wykop X Style:
 
 
-* [Blokowanie spamu zielonek](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style/#blokowanie-spamu-zielonek) (spam discordami, Fame MMA i.t.p)
+* [Blokowanie spamu zielonek](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style/#blokowanie-spamu-zielonek) - spam discordami, Fame MMA i.t.p
    
 * [Blokowanie reklam i wykopów sponsorowanych](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#blokowanie-reklam)
    
-* [PhotoViewer - widok mediów na #tagach](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#photoviewer)
+* [PhotoViewer](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#photoviewer) - widok mediów na #tagach
 
 * [Przycisk "Pobierz" nad obrazkami](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#przycisk-pobierz-obrazek)
 
@@ -15,7 +15,6 @@ Ciekawe funkcje dodatku Wykop X Style:
    
 
 Na tej stronie opisanych jest tylko kilka kilka z ponad 500 funkcji dostępne w dodatku Wykop X Style. 
-
 
 ***
 
@@ -282,8 +281,8 @@ Modyfikacje i dostosowanie kodu do Wykop X oraz dodanie graficznego wskażnika z
 ![zabawy z tagami](https://user-images.githubusercontent.com/123825950/218323315-cbee2147-377a-4bfe-89c8-d1d247a5722b.gif)
 
 
+***
 
-###
    
 # Ukrywanie wpisów z samym #tagiem
 
