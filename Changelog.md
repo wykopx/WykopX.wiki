@@ -35,7 +35,14 @@ Jeśli przekroczono limit znaków, pojawia się czerwone ostrzeżenie.
 Wykop X pozwala na usunięcie limitu znaków, aby można było swobodnie edytować tytuł i opis znaleziska.
 Pamiętaj, że nie uda Ci się dodać Znaleziska z większą liczbą znaków niż jest możliwa.
 
+❎ Uwaga:
+Ta funkcja działa po zainstalowaniu [Wykop XS](https://github.com/wykopx/WykopX/wiki/Wykop-XS). 
+Wyjątkowo do działania tej funkcji Wykop XS **nie jest wymagane włączenie Wykop X Style**.
 
+Za pomocą Wykop X Style można ją jednak wyłączyć :)
+   
+   
+   
 ***
 
 
