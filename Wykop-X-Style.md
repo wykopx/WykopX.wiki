@@ -1,5 +1,5 @@
 Wybrane funkcje w dodatku Wykop X Style:
-* [Blokowanie/ukrywanie wpisów Zielonek - AntyRumun + AntySpam](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style/#ukrywanie-wpis%C3%B3w-zielonek)
+* [Blokowanie/ukrywanie spamu zielonek](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style/#ukrywanie-wpis%C3%B3w-zielonek) (spam discordami, Fame MMA i.t.p)
    
 * [Blokowanie reklam i wykopów sponsorowanych](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#blokowanie-reklam)
    
