@@ -5,6 +5,11 @@ Nowa funkcja:
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/986bf7a7-8d5c-4b18-b691-978dc0e95f95)
 
+Demonstracja działania:
+   
+![limity znakow](https://github.com/wykopx/WykopX/assets/123825950/caffda2e-ac10-4517-8596-9a1be2369ff9)
+   
+   
 Prośba od [POPCORN-KERNAL](https://wykop.pl/ludzie/POPCORN-KERNAL) we wpisie:
 https://wykop.pl/wpis/73985357/limit-znakow-przy-wklejaniu-opisu-znaleziska#260952743
 
