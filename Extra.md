@@ -144,24 +144,8 @@ Z rozszerzeniem Wykop X dodanym do przeglądarki możesz także użyć szybkiego
 
 
 
-# [2.38.0] Limity znaków
-> 2023-11-10
+# Limity znaków
 
-Nowa funkcja:   
-
-![image](https://github.com/wykopx/WykopX/assets/123825950/986bf7a7-8d5c-4b18-b691-978dc0e95f95)
-
-Demonstracja działania:
-   
-![limity znakow](https://github.com/wykopx/WykopX/assets/123825950/caffda2e-ac10-4517-8596-9a1be2369ff9)
-   
-   
-Prośba od [POPCORN-KERNAL](https://wykop.pl/ludzie/POPCORN-KERNAL) we wpisie:   
-https://wykop.pl/wpis/73985357/limit-znakow-przy-wklejaniu-opisu-znaleziska#260952743   
-   
-![image](https://github.com/wykopx/WykopX/assets/123825950/72fd07da-e9c7-43c0-8753-caa7337c1fcf)
-   
-   
 Próbując wkleić tekst do pól "Tytuł" (przy dodawaniu Linka lub Artykułu) oraz "Opis" (przy dodawaniu linka) tekst jest urywany jeśli przekracza limit danego pola.   
    
 Dla pola "Tytuł" limit to **80 znaków**   
@@ -186,6 +170,14 @@ Pamiętaj, że nie uda Ci się dodać Znaleziska z większą liczbą znaków ni�
 Liczenie ile wpisano znaków i jaki jest limit podczas pisania nowego wpisu / komentarza:
       
 ![image](https://github.com/wykopx/WykopX/assets/123825950/637d42cf-cb57-4052-9a34-17f028fda11e)
+
+
+
+![limity znakow](https://github.com/wykopx/WykopX/assets/123825950/caffda2e-ac10-4517-8596-9a1be2369ff9)
+   
+   
+   
+   
 
 
 ❎ Uwaga:
