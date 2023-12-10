@@ -57,12 +57,7 @@ Jeśli chcesz, możesz też **całkowicie ukryć wszystkie wpisy Zielonek** i mi
 ![image](https://github.com/wykopx/WykopX/assets/123825950/14b62613-3497-4304-b2af-2ee34041532b)   
    
    
-Możesz także ukryć Znaleziska dodawane na Wykopalisko przez Zielonki:   
-- ukrycie wszystkich znalezisk dodanych przez zielonki
-- ukrycie znalezisk zielonek w wykopalisku (jeśli znalezisko dostanie się na główną - będzie wyświetlone)
-   
-![image](https://github.com/wykopx/WykopX/assets/123825950/a6af47b9-dab8-4a05-ade9-5a303c83e134)   
-   
+
 
    
 Pamiętaj, że każde nowe konto na Wykopie ma status "Zielonki" przez 31 dni od daty założenia.
@@ -74,6 +69,19 @@ Przykładowe wpisy, które domyślnie blokuje Wykop X Style:
 ![image](https://github.com/wykopx/WykopX/assets/123825950/2a0bc3e1-0652-4300-968b-c4d5cf416712)
 
 
+
+Możesz także ukryć Znaleziska dodawane na Wykopalisko przez Zielonki:   
+- ukrycie wszystkich znalezisk dodanych przez zielonki
+- ukrycie znalezisk zielonek w wykopalisku (jeśli znalezisko dostanie się na główną - będzie wyświetlone)
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/a6af47b9-dab8-4a05-ade9-5a303c83e134)   
+   
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/2983b917-e7e3-45ee-8f92-f9d4866517ec)
+
+    
+![image](https://github.com/wykopx/WykopX/assets/123825950/0058b446-c609-4101-bf09-f713d8ad8a07)   
+      
 
 
 ***
