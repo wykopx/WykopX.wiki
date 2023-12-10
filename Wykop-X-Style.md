@@ -1,5 +1,5 @@
 Wybrane funkcje w dodatku Wykop X Style:
-* [Blokowanie/ukrywanie spamu zielonek](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style/#ukrywanie-wpis%C3%B3w-zielonek) (spam discordami, Fame MMA i.t.p)
+* [Blokowanie/ukrywanie spamu zielonek](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style/#blokowanie-spamu-zielonek) (spam discordami, Fame MMA i.t.p)
    
 * [Blokowanie reklam i wykopów sponsorowanych](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#blokowanie-reklam)
    
@@ -15,7 +15,7 @@ Wybrane funkcje w dodatku Wykop X Style:
 ***
 
 
-# Ukrywanie wpisów Zielonek
+# Blokowanie spamu zielonek
 **AntyRumun - blokowanie/ukrywanie wpisów Zielonek** [[wpis na Mikroblogu](https://wykop.pl/wpis/73298939/funkcja-antyrumun-https-github-com-wykopx-wykopx-w)]
 
 Wykop nie radzi sobie z nowymi kontami (zielonkami). Założenie konta trwa dosłownie chwilę i każdy, od razu po założeniu nowego konta, może spamować na mikroblogu wpisami które łamią regulamin. Mogą również dodawać nowe znaleziska, które zazwyczaj nie lądują na głównej, ale utrudniają korzystanie z Wykopaliska.
