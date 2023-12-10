@@ -14,12 +14,11 @@ Nowe funkcje AntySpam do blokowania spamów zielonek:
       
   
      
-Przykładowe wpisy z linkami do discorda, których nie da zablokować się np. czarnolistując tagi, a które skutecznie blokuje funkcja    
    
-📵🔷 **Blokuj wpisy spamujące linkami na Discordy** (AntySpam)     
+Funkcja 📵🔷 **Blokuj wpisy spamujące linkami na Discordy** skutecznie blokuje wpisy z linkami do discorda, których nie da zablokować się np. czarnolistując tagi:   
         
 ![image](https://github.com/wykopx/WykopX/assets/123825950/9718a6d4-07f7-4940-9908-f493ce02a19a)      
-     
+      
     
 
 
