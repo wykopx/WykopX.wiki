@@ -180,9 +180,9 @@ Liczenie ile wpisano znaków i jaki jest limit podczas pisania nowego wpisu / ko
    
 
 
-❎ Uwaga:
-Ta funkcja działa po zainstalowaniu [Wykop XS](https://github.com/wykopx/WykopX/wiki/Wykop-XS). 
-Wyjątkowo do działania tej funkcji Wykop XS **nie jest wymagane włączenie Wykop X Style**.
-
-Za pomocą Wykop X Style można ją jednak wyłączyć :)
+❎ Uwaga:   
+Ta funkcja działa po zainstalowaniu [Wykop XS](https://github.com/wykopx/WykopX/wiki/Wykop-XS).    
+Wyjątkowo do działania tej funkcji Wykop XS **nie jest wymagane włączenie Wykop X Style**.   
    
+Za pomocą Wykop X Style można ją jednak wyłączyć :)   
+      
