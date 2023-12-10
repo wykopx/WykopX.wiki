@@ -1,6 +1,8 @@
 # [2.39.0] Przyciski formatowania
 > 2023-11-10
 
+**Funkcja `Zawsze widoczny pasek z przyciskam­i formatowan­ia`**   
+
 Przy pisaniu dłuższych wpisów lub komentarzy wysokość okna edytora powiększa się i znikają przyciski formatowania:
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/9585c3a7-7f21-4c4d-9c3d-a90f1820f0d9)
