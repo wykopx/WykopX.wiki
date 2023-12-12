@@ -2,11 +2,25 @@
 > 2023-11-12
 
 
-Możliwość ukrycia z belki nawigacyjnej przyciski "SEJM" przenoszącego do tagu [#sejm](https://wykop.pl/tag/sejm/wpisy) na Mikroblogu
-
-
+- Możliwość ukrycia z belki nawigacyjnej przyciski "SEJM" przenoszącego do tagu [#sejm](https://wykop.pl/tag/sejm/wpisy) na Mikroblogu
+   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/cf4369d6-9754-4614-96f5-19bc0918589b)
+   
+- ⛄ Wracają bałwanki okołosejmowe 
 
+Kilka nowych logo. Był PiS i Orlen. Nowe logo Wykopu z Platormą i Tuskiem
+
+Było:   
+![image](https://github.com/wykopx/WykopX/assets/123825950/3229e948-ae44-42b9-8f8d-7145e77ec0c4)
+
+
+Jest:   
+![image](https://github.com/wykopx/WykopX/assets/123825950/b96e8066-c4df-4e14-875c-59393bf3f146)
+   
+
+ 
+ 
+ ***
 
 
 # [2.39.0] Przyciski formatowania
