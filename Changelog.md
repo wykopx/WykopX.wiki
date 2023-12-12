@@ -2,13 +2,13 @@
 > 2023-11-12
 
 
-- Możliwość ukrycia z belki nawigacyjnej przyciski "SEJM" przenoszącego do tagu [#sejm](https://wykop.pl/tag/sejm/wpisy) na Mikroblogu
+- ⛄ Wracają bałwanki okołosejmowe 
+
+- Ukrywanie przycisku "SEJM" przenoszącego do tagu [#sejm](https://wykop.pl/tag/sejm/wpisy) na Mikroblogu
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/cf4369d6-9754-4614-96f5-19bc0918589b)
    
-- ⛄ Wracają bałwanki okołosejmowe 
-
-Kilka nowych logo. Był PiS i Orlen. Nowe logo Wykopu z Platormą i Tuskiem
+Kilka nowych logo Wykopu. Do sygnetów z PiS i Orlenem dołączają nowe z Platormą i Tuskiem
 
 Było:   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/3229e948-ae44-42b9-8f8d-7145e77ec0c4)
