@@ -1,3 +1,13 @@
+# [2.40.0] Doodle Sejm
+> 2023-11-12
+
+
+Możliwość ukrycia z belki nawigacyjnej przyciski "SEJM" przenoszącego do tagu #sejm na Mikroblogu
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/cf4369d6-9754-4614-96f5-19bc0918589b)
+
+
+
 # [2.39.0] Przyciski formatowania
 > 2023-11-10
 
