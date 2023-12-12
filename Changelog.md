@@ -6,7 +6,8 @@
 
 - Ukrywanie przycisku "SEJM" przenoszącego do tagu [#sejm](https://wykop.pl/tag/sejm/wpisy) na Mikroblogu
    
-![image](https://github.com/wykopx/WykopX/assets/123825950/cf4369d6-9754-4614-96f5-19bc0918589b)
+![image](https://github.com/wykopx/WykopX/assets/123825950/b6c3fc2d-5da1-4e84-9d3b-c155dc390f46)   
+   
    
 Kilka nowych logo Wykopu. Do sygnetów z PiS i Orlenem dołączają nowe z Platormą i Tuskiem
 
