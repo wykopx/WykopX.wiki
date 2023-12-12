@@ -2,7 +2,8 @@
 > 2023-11-12
 
 
-Możliwość ukrycia z belki nawigacyjnej przyciski "SEJM" przenoszącego do tagu #sejm na Mikroblogu
+Możliwość ukrycia z belki nawigacyjnej przyciski "SEJM" przenoszącego do tagu [#sejm](https://wykop.pl/tag/sejm/wpisy) na Mikroblogu
+
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/cf4369d6-9754-4614-96f5-19bc0918589b)
 
