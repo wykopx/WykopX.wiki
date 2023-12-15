@@ -31,12 +31,9 @@ jeśli masz **przeglądarkę Opera**:
 
 **Zainstaluj Wykop X Style:** 
 
-Najnowsza wersja stylu (plik `WykopX.user.css`) jest dostępna zawsze na: 
-http://style.wykopx.pl
 
-Możesz też wejść na stronę    
-https://userstyles.world/style/8174/wykop-x 
-i kliknąć na niebieski przycisk `Install`.
+Wejdź na stronę https://userstyles.world/style/8174/wykop-x 
+i kliknij na niebieski przycisk `Install` aby zainstalować Wykop X Style.
 
 Zamiast Wykop X Style możesz też zainstalować Wykop X Blank   (albo zainstalować oba równolegle)
 https://userstyles.world/style/8419/wykop-x-blank
@@ -47,6 +44,13 @@ Wykop X Blank posiada te same funkcje co Wykop X Style, lecz domyślnie wszystki
 Jeśli chcesz korzystać z dodatkowych kilkudziesięciu funkcji Wykop X Style (oznaczone są one ikonką ❎) - możesz od razu zainstalować też skrypt Wykop XS. Aby to zrobić wykonaj kolejne dwa kroki.
 Jeśli nie chcesz, przejdź do **Kroku 5. Konfiguracja Wykop X Style**
 
+___
+
+Najnowsza wersja stylu (plik `WykopX.user.css`) jest dostępna zawsze na: 
+http://style.wykopx.pl
+   
+   
+***  
 
 ### **Krok 3.** 
 **Zainstaluj rozszerzenie TamperMonkey:**
