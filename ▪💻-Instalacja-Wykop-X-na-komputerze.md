@@ -8,7 +8,7 @@ Poniżej instrukcja jak zainstalować Wykop X Style na komputerze:
 
 **Zainstaluj w przeglądarce rozszerzenie Stylus**
 
-Pobierz rozszerzenie odpowiednie dla swojej przeglądarki:
+Pobierz rozszerzenie odpowiednie dla swojej przeglądarki:    
 [Chrome](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)     
 [Edge](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)      
 [Firefox](https://addons.mozilla.org/pl/firefox/addon/styl-us/)      
