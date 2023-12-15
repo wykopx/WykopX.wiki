@@ -1,4 +1,50 @@
-### **Krok 1.** Zainstaluj w przeglądarce rozszerzenie Tampermonkey:
+Poniżej instrukcja jak zainstalować Wykop X Style na komputerze:
+
+
+
+***
+
+### **Krok 1.**
+
+**Zainstaluj w przeglądarce rozszerzenie Stylus**
+
+[[Chrome](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)]   
+[[Edge](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)]      
+[[Firefox](https://addons.mozilla.org/pl/firefox/addon/styl-us/)]      
+[[Safari - 'Cascadea'](https://apps.apple.com/app/cascadea/id1432182561)]    
+[[Kiwi Browser](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)] (Android) 
+    
+
+[[Opera](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)]   
+
+Opera - uwaga:    
+jeśli masz **przeglądarkę Opera**:     
+- nie instaluj Stylusa ze sklepu rozszerzeń Opery!    
+- zainstaluj rozszerzenie ze sklepu Chrome Web Store   
+[Więcej informacji](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%AB-Problemy:-Opera-Browser)   
+   
+
+   
+   
+### **Krok 2.** 
+
+**Zainstaluj Wykop X Style:** 
+
+Najnowsza wersja stylu (plik `WykopX.user.css`) jest dostępna zawsze na http://style.wykopx.pl
+
+Możesz też wejść na stronę [userstyles.world/style/8174/wykop-x](https://userstyles.world/style/8174/wykop-x) i kliknąć na niebieski przycisk `Install`.
+
+
+W zasadzie gotowe :)
+
+Jeśli chcesz korzystać z dodatkowych funkcji Wykop X Style (oznaczone są one ikonką ❎) - możesz od razu zainstalować też skrypt Wykop XS.
+Aby to zrobić wykonaj kolejne dwa kroki.
+Jeśli nie chcesz, przejdź do Kroku 5. Konfiguracja Wykop X Style
+
+
+### **Krok 3.** 
+**Zainstaluj rozszerzenie TamperMonkey:**
+Możesz też zainstalować dowolne inne rozszerzenie obsługujące skrypty np. ViolentMonkey)
 
 [[Chrome](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)]   
 [[Edge](https://microsoftedge.microsoft.com/addons/detail/tampermonkey/iikmkjmpaadaobahmlepeloendndfphd)]   
@@ -8,7 +54,8 @@
 [[Kiwi Browser](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)]   (Android)
 
 
-### **Krok 2.** Zainstaluj skrypt Wykop XS:
+### **Krok 4.** 
+**Zainstaluj skrypt Wykop XS:**
 
 Najnowsza wersja skryptu (plik `Wykop XS.user.js`) jest dostępna na http://script.wykopx.pl
 
@@ -19,68 +66,64 @@ Wykop XS na greasyfork.org: https://greasyfork.org/pl/scripts/458860-Wykop-XS
 Kliknij przycisk `Zainstaluj skrypt` i potwierdź instalację w Tampermonkey
   
 
-***
-
-### **Krok 3.** Zainstaluj w przeglądarce rozszerzenie Stylus:
-
-[[Chrome](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)]   
-[[Edge](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)]      
-[[Safari - 'Cascadea'](https://apps.apple.com/app/cascadea/id1432182561)]    
-[[Kiwi Browser (Android)](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)]    
-     
-[[Opera](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)]   
-Opera - uwaga:    
-jeśli masz **przeglądarkę Opera**:     
-- nie instaluj Stylusa ze sklepu rozszerzeń Opery!    
-- zainstaluj rozszerzenie ze sklepu Chrome Web Store   
-[Więcej informacji](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%AB-Problemy:-Opera-Browser)   
-   
-[[Firefox](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%AB-Problemy:-Mozilla-Firefox#a-zainstaluj-naprawion%C4%85-wersj%C4%99-rozszerzenia-stylus)]     
-Firefox - uwaga:   
-jeśli masz **przeglądarkę Firefox**:   
-- nie instaluj Stylusa ze sklepu rozszerzeń Mozilla Addons    
-- musisz mieć Firefoxa w wersji ESR, Developer lub Nightly
-- musisz wyłączyć opcję `xpinstall.signatures.required` na stronie `about:config`
-- musisz zainstalować specjalną, nową wersję Stylusa dostępną jako plik [stylus.zip](https://github.com/wykopx/WykopX/raw/main/stylus-for-firefox/stylus.zip)     
-[Więcej informacji](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%AB-Problemy:-Mozilla-Firefox#a-zainstaluj-naprawion%C4%85-wersj%C4%99-rozszerzenia-stylus)   
-   
-Firefox - uwaga 2:    
-Weź też pod uwagę, że **Firefox jest jedyną przeglądarką, która nie wspiera nowoczesnych selektorów CSS** :has() [[1](https://caniuse.com/?search=%3Ahas())], [[2](https://wpt.fyi/results/css/selectors?label=experimental&label=master&product=chrome&product=firefox&product=safari&aligned&view=interop&q=label%3Ainterop-2023-has)], [[3](https://bugzilla.mozilla.org/show_bug.cgi?id=418039)]   
-Przez to około 30% funkcji Wykop X (wykorzystujące ten selektor) po prostu nie będzie działać.  
-[Więcej informacji](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%AB-Problemy:-Mozilla-Firefox#a-zainstaluj-naprawion%C4%85-wersj%C4%99-rozszerzenia-stylus)  
-   
-   
-### **Krok 4.** Zainstaluj STYL Wykop X: 
-
-Najnowsza wersja stylu (plik `WykopX.user.css`) jest dostępna zawsze na http://style.wykopx.pl
-
-Możesz też wejść na stronę [userstyles.world/style/8174/wykop-x](https://userstyles.world/style/8174/wykop-x) i kliknąć na niebieski przycisk `Install`.
 
 
 ***
 
+### **Krok 5.** 
+Konfiguracja Wykop X Style
 
-### **Krok 5.** Kliknij w przeglądarce w ikonkę rozszerzenia Stylus: `{S}`
+Wykop X Style jest już zainstalowany. Zobaczmy jak włączać i wyłączać funkcje które udostępnia nam Wykop X Style.
+
+UWAGA.
+Warto skonfigurować rozszerzenie Stylus tak, żeby wyświetlał okienko konfiguracji w pełnej szerokości:   
+[Stylus: jak zmienić szerokość panelu zarządzania](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Stylus:-jak-zmieni%C4%87-szeroko%C5%9B%C4%87-panelu-zarz%C4%85dzania)
+
+
+***
+
+1. Kliknij w przeglądarce w ikonkę rozszerzenia Stylus: `{S}`
   
 ![image](https://user-images.githubusercontent.com/123825950/215942279-8b5c20c0-d450-4e3b-8a2f-c78f97bab9c3.png)
 
-
-### **Krok 6.** Na liście styli znajdź **Wykop X** i kliknij w ikonkę **⚙**.  
+2. Na liście styli znajdź **Wykop X Style ** i kliknij w ikonkę **⚙**.  
 
 ![image](https://user-images.githubusercontent.com/123825950/215942404-d8333f61-9c77-43d0-9d83-fc24580ad081.png)
 
-### **Krok 7.** W oknie z ustawieniami włącz lub wyłącz interesujące Cię ustawienia zmieniające Wykop.
+3. W oknie z ustawieniami włącz lub wyłącz interesujące Cię ustawienia zmieniające Wykop.
+   
 
-![image](https://user-images.githubusercontent.com/123825950/221302113-78bcb879-bc3a-4971-8183-727c4ce3a450.png)
+![image](https://github.com/wykopx/WykopX/assets/123825950/237b82f2-518b-4c62-91b2-9ad5ca1eac0d)
 
+Pamiętaj, że funkcje oznaczone ikonką: 
+❎ - wymagają włączonego skryptu Wykop XS (Krok 3 i Krok 4)
 
-***
+Niektóre inne ikonki przy funkcjach:
 
+📱 - ta funkcja działa tylko na smartfonie
 
-Warto też skonfigurować Stylus tak, żeby wyświetlał okienko konfiguracji w pełnej szerokości:   
-[Stylus: jak zmienić szerokość panelu zarządzania](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Stylus:-jak-zmieni%C4%87-szeroko%C5%9B%C4%87-panelu-zarz%C4%85dzania)
+💻 - ta funkcja działa tylko na komputerze (i/lub tylko na tablecie)
+
+⭐ - ta funkcja jest nowa, została dodana niedawno, w jednej z najnowszych aktualizacji
+
+🔶 - funkcje dotyczące strony głównej, wykopaliska i kategorii (strony ze znaleziskami)
+🔸 - dotyczą strony otwartego znaleziska
+
+🔷 - dotyczą stron "Mirko" - mikrobloga z wpisami użytkowników (tagi, kategorie, obserwowane tagi, profile)
+🔹 - dotyczą wpisów z mikrobloga
+
+🐁 - dotyczą tylko działania myszką (np. najechanie myszką na element, kliknięcie jednym z przycisków myszy)
+
+✔ - ta funkcja naprawia irytujący błąd Wykopu
+
+🌞 - działają tylko dla tryby dziennego
+🌘 - działają tylko dla trybu nocnego
+
+Sprawdź też co oznaczają pozostałe ikonki przy nazwach funkcji, aby lepiej i łatwiej korzystać z Wykop X Style:
+[Co oznaczają ikonki](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Co-oznaczaj%C4%85-ikonki-%F0%9F%93%B1%F0%9F%92%BB%E2%9D%8E%E2%AD%90-przy-nazwach-funkcji)
 
 ***
 
 Ta strona dostępna jest pod skróconym URL:  
 http://pc.wykopx.pl/
+
