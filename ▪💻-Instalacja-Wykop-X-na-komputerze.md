@@ -33,15 +33,18 @@ jeśli masz **przeglądarkę Opera**:
 
 
 Wejdź na stronę https://userstyles.world/style/8174/wykop-x 
-i kliknij na niebieski przycisk `Install` aby zainstalować Wykop X Style.
+i kliknij na niebieski przycisk `Install` aby zainstalować **Wykop X Style**.
 
-Zamiast Wykop X Style możesz też zainstalować Wykop X Blank   (albo zainstalować oba równolegle)
+![image](https://github.com/wykopx/WykopX/assets/123825950/b0cf295e-3a1e-4a0c-9776-89cde7286052)
+
+Zamiast **Wykop X Style** możesz też zainstalować **Wykop X Blank** (albo zainstalować oba równolegle)
 https://userstyles.world/style/8419/wykop-x-blank
 
-Wykop X Blank posiada te same funkcje co Wykop X Style, lecz domyślnie wszystkie funkcje są tu wyłączone.
+**Wykop X Blank** posiada te same funkcje co **Wykop X Style**, lecz domyślnie wszystkie funkcje są tu wyłączone.
 
 
-Jeśli chcesz korzystać z dodatkowych kilkudziesięciu funkcji Wykop X Style (oznaczone są one ikonką ❎) - możesz od razu zainstalować też skrypt Wykop XS. Aby to zrobić wykonaj kolejne dwa kroki.
+Jeśli chcesz korzystać z dodatkowych kilkudziesięciu funkcji Wykop X Style (oznaczone są one ikonką ❎) - możesz od razu zainstalować też **skrypt Wykop XS**. Aby to zrobić wykonaj kolejne dwa kroki (Krok 3. i Krok 4.)
+
 Jeśli nie chcesz, przejdź do **Kroku 5. Konfiguracja Wykop X Style**
     
 ___  
@@ -69,11 +72,11 @@ _(Możesz też zainstalować dowolne inne rozszerzenie obsługujące skrypty np.
 
 Wykop XS na greasyfork.org: https://greasyfork.org/pl/scripts/458860-Wykop-XS  
 
-![image](https://user-images.githubusercontent.com/123825950/217402891-f5f2b38c-5b86-4e63-9757-fc862e5a1307.png)
-
 Kliknij przycisk `Zainstaluj skrypt` i potwierdź instalację w Tampermonkey
-  
 
+![image](https://github.com/wykopx/WykopX/assets/123825950/2753b0c0-4dbe-437f-b216-f1025f3e5b44)
+   
+     
 ___  
     
 Najnowsza wersja skryptu (plik `WykopXS.user.js`) jest dostępna na http://script.wykopx.pl
@@ -84,7 +87,9 @@ Najnowsza wersja skryptu (plik `WykopXS.user.js`) jest dostępna na http://scrip
 ### **Krok 5.** 
 Konfiguracja Wykop X Style
 
-Wykop X Style jest już zainstalowany. Zobaczmy jak włączać i wyłączać funkcje które udostępnia nam Wykop X Style.
+Wykop X Style jest już zainstalowany. 
+   
+Zobaczmy jak włączać i wyłączać funkcje które udostępnia nam Wykop X Style.
 
 UWAGA.
 Warto skonfigurować rozszerzenie Stylus tak, żeby wyświetlał okienko konfiguracji w pełnej szerokości:   
@@ -96,7 +101,7 @@ Warto skonfigurować rozszerzenie Stylus tak, żeby wyświetlał okienko konfigu
 
 1. Kliknij w przeglądarce w ikonkę rozszerzenia Stylus: `{S}`
   
-![image](https://user-images.githubusercontent.com/123825950/215942279-8b5c20c0-d450-4e3b-8a2f-c78f97bab9c3.png)
+![image](https://github.com/wykopx/WykopX/assets/123825950/00e332db-d676-4b40-9382-066d2e2677f8)
 
 2. Na liście styli znajdź **Wykop X Style ** i kliknij w ikonkę **⚙**.  
 
