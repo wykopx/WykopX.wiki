@@ -4,7 +4,7 @@ Poniżej instrukcja jak zainstalować Wykop X Style na komputerze:
 
 ***
 
-### **Krok 1.**
+# **Krok 1.**
 
 **Zainstaluj w przeglądarce rozszerzenie Stylus**
 
@@ -27,20 +27,24 @@ jeśli masz **przeglądarkę Opera**:
 
    
    
-### **Krok 2.** 
+# **Krok 2.** 
 
 **Zainstaluj Wykop X Style:** 
 
 
-Wejdź na stronę https://userstyles.world/style/8174/wykop-x 
+Wejdź na stronę https://userstyles.world/style/8174/wykop-x    
 i kliknij na niebieski przycisk `Install` aby zainstalować **Wykop X Style**.
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/b0cf295e-3a1e-4a0c-9776-89cde7286052)
+
+### Wykop X Blank
 
 Zamiast **Wykop X Style** możesz też zainstalować **Wykop X Blank** (albo zainstalować oba równolegle)
 https://userstyles.world/style/8419/wykop-x-blank
 
 **Wykop X Blank** posiada te same funkcje co **Wykop X Style**, lecz domyślnie wszystkie funkcje są tu wyłączone.
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/b113657a-9fd2-4d28-bc52-1e76604bf271)
 
 
 Jeśli chcesz korzystać z dodatkowych kilkudziesięciu funkcji Wykop X Style (oznaczone są one ikonką ❎) - możesz od razu zainstalować też **skrypt Wykop XS**. Aby to zrobić wykonaj kolejne dwa kroki (Krok 3. i Krok 4.)
@@ -54,11 +58,11 @@ Najnowsza wersja Wykop X Style jest dostępna zawsze na http://style.wykopx.pl
    
 ***  
 
-### **Krok 3.** 
+# **Krok 3.** 
 **Zainstaluj rozszerzenie TamperMonkey:**
 _(Możesz też zainstalować dowolne inne rozszerzenie obsługujące skrypty np. ViolentMonkey)_
 
-[Chrome](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)]     
+[Chrome](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)     
 [Edge](https://microsoftedge.microsoft.com/addons/detail/tampermonkey/iikmkjmpaadaobahmlepeloendndfphd)      
 [Firefox](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/)     
 [Opera](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=en)   
@@ -66,7 +70,7 @@ _(Możesz też zainstalować dowolne inne rozszerzenie obsługujące skrypty np.
 [Kiwi Browser](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)   (Android)
 
 
-### **Krok 4.** 
+# **Krok 4.** 
 **Zainstaluj skrypt Wykop XS:**
 
 
@@ -103,9 +107,9 @@ Warto skonfigurować rozszerzenie Stylus tak, żeby wyświetlał okienko konfigu
   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/00e332db-d676-4b40-9382-066d2e2677f8)
 
-2. Na liście styli znajdź **Wykop X Style ** i kliknij w ikonkę **⚙**.  
+2. Na liście styli znajdź **Wykop X Style** i kliknij w ikonkę **⚙**.  
 
-![image](https://user-images.githubusercontent.com/123825950/215942404-d8333f61-9c77-43d0-9d83-fc24580ad081.png)
+![image](https://github.com/wykopx/WykopX/assets/123825950/5c469bd6-ae87-4d33-ad92-b83d6141c81e)
 
 3. W oknie z ustawieniami włącz lub wyłącz interesujące Cię ustawienia zmieniające Wykop.
    
