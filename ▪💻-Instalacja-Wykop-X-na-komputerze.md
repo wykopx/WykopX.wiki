@@ -141,7 +141,7 @@ Niektóre inne ikonki przy funkcjach:
 🌞 - działają tylko dla tryby dziennego
 🌘 - działają tylko dla trybu nocnego
 
-Sprawdź też co oznaczają pozostałe ikonki przy nazwach funkcji, aby lepiej i łatwiej korzystać z Wykop X Style:
+Sprawdź też co oznaczają pozostałe ikonki przy nazwach funkcji, aby lepiej i łatwiej korzystać z Wykop X Style:   
 [Co oznaczają ikonki](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Co-oznaczaj%C4%85-ikonki-%F0%9F%93%B1%F0%9F%92%BB%E2%9D%8E%E2%AD%90-przy-nazwach-funkcji)
 
 ***
