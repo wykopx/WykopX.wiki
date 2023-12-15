@@ -1,16 +1,3 @@
-1. Otwórz w Firefoxie stronę `about:config`   
-   
-![image](https://user-images.githubusercontent.com/123825950/221294962-e6a57c74-4238-45eb-8764-6aab9e8e8efb.png)
-
-2. Wyszukaj opcję `layout.css.has-selector.enabled`    
-   
-![image](https://user-images.githubusercontent.com/123825950/221295170-e7bcd383-a7ee-4492-941d-85f465b45350.png)
-
-3. Zmień wartość `layout.css.has-selector.enabled` na `"true"`    
-   
-![image](https://user-images.githubusercontent.com/123825950/221295231-65e6a09e-3c8d-4d9a-a616-3621d3c31eb9.png)
-
-
 ## UWAGA - BARDZO WAŻNE
 
 **W FIREFOXIE NIE DZIAŁA BARDZO DUŻO FUNKCJI STYLU WYKOP X ORAZ SKRYPTU WYKOP XS**   
