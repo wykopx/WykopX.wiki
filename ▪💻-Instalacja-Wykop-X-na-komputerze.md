@@ -8,14 +8,15 @@ Poniżej instrukcja jak zainstalować Wykop X Style na komputerze:
 
 **Zainstaluj w przeglądarce rozszerzenie Stylus**
 
-[[Chrome](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)]   
-[[Edge](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)]      
-[[Firefox](https://addons.mozilla.org/pl/firefox/addon/styl-us/)]      
-[[Safari - 'Cascadea'](https://apps.apple.com/app/cascadea/id1432182561)]    
-[[Kiwi Browser](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)] (Android) 
+Pobierz rozszerzenie odpowiednie dla swojej przeglądarki:
+[Chrome](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)     
+[Edge](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)      
+[Firefox](https://addons.mozilla.org/pl/firefox/addon/styl-us/)      
+[Safari - 'Cascadea'](https://apps.apple.com/app/cascadea/id1432182561)    
+[Kiwi Browser](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne) (Android) 
     
 
-[[Opera](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)]   
+[Opera](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)     
 
 Opera - uwaga:    
 jeśli masz **przeglądarkę Opera**:     
@@ -30,28 +31,33 @@ jeśli masz **przeglądarkę Opera**:
 
 **Zainstaluj Wykop X Style:** 
 
-Najnowsza wersja stylu (plik `WykopX.user.css`) jest dostępna zawsze na http://style.wykopx.pl
+Najnowsza wersja stylu (plik `WykopX.user.css`) jest dostępna zawsze na: 
+http://style.wykopx.pl
 
-Możesz też wejść na stronę [userstyles.world/style/8174/wykop-x](https://userstyles.world/style/8174/wykop-x) i kliknąć na niebieski przycisk `Install`.
+Możesz też wejść na stronę    
+https://userstyles.world/style/8174/wykop-x 
+i kliknąć na niebieski przycisk `Install`.
+
+Zamiast Wykop X Style możesz też zainstalować Wykop X Blank   (albo zainstalować oba równolegle)
+https://userstyles.world/style/8419/wykop-x-blank
+
+Wykop X Blank posiada te same funkcje co Wykop X Style, lecz domyślnie wszystkie funkcje są tu wyłączone.
 
 
-W zasadzie gotowe :)
-
-Jeśli chcesz korzystać z dodatkowych funkcji Wykop X Style (oznaczone są one ikonką ❎) - możesz od razu zainstalować też skrypt Wykop XS.
-Aby to zrobić wykonaj kolejne dwa kroki.
-Jeśli nie chcesz, przejdź do Kroku 5. Konfiguracja Wykop X Style
+Jeśli chcesz korzystać z dodatkowych kilkudziesięciu funkcji Wykop X Style (oznaczone są one ikonką ❎) - możesz od razu zainstalować też skrypt Wykop XS. Aby to zrobić wykonaj kolejne dwa kroki.
+Jeśli nie chcesz, przejdź do **Kroku 5. Konfiguracja Wykop X Style**
 
 
 ### **Krok 3.** 
 **Zainstaluj rozszerzenie TamperMonkey:**
-Możesz też zainstalować dowolne inne rozszerzenie obsługujące skrypty np. ViolentMonkey)
+_(Możesz też zainstalować dowolne inne rozszerzenie obsługujące skrypty np. ViolentMonkey)_
 
-[[Chrome](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)]   
-[[Edge](https://microsoftedge.microsoft.com/addons/detail/tampermonkey/iikmkjmpaadaobahmlepeloendndfphd)]   
-[[Firefox](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/)]   
-[[Opera](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=en)]   
-[[Safari](https://apps.apple.com/us/app/tampermonkey/id1482490089)]   
-[[Kiwi Browser](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)]   (Android)
+[Chrome](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)]     
+[Edge](https://microsoftedge.microsoft.com/addons/detail/tampermonkey/iikmkjmpaadaobahmlepeloendndfphd)      
+[Firefox](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/)     
+[Opera](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=en)   
+[Safari](https://apps.apple.com/us/app/tampermonkey/id1482490089)   
+[Kiwi Browser](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)   (Android)
 
 
 ### **Krok 4.** 
@@ -77,6 +83,7 @@ Wykop X Style jest już zainstalowany. Zobaczmy jak włączać i wyłączać fun
 
 UWAGA.
 Warto skonfigurować rozszerzenie Stylus tak, żeby wyświetlał okienko konfiguracji w pełnej szerokości:   
+
 [Stylus: jak zmienić szerokość panelu zarządzania](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Stylus:-jak-zmieni%C4%87-szeroko%C5%9B%C4%87-panelu-zarz%C4%85dzania)
 
 
