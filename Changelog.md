@@ -1,12 +1,24 @@
-# [2.41.4]
+# [2.42.0] #nsfw i 18+
 > 2023-11-15
+
+Możliwość zablokowania wpisów, które mają tag #nsfw i/lub są oznaczone 18+
+Możliwość wyświetlania wyłącznie wpisów, które mają tag #nsfw i/lub są oznaczone 18+
+
+Blokowanie wpisów wysyłanych przez pomyłkę
+- poprawienie działania (nie blokowało wpisów z samym tagiem, które ktoś zaplusował)
+- możliwość ukrycia wpisów  samym #tagiem ale tylko tych, które dodały zielonki (zazwyczaj użytkownicy z dłuższyms stażem garniają działanie mikrobloga)
+
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/09fe6e58-fdd0-4398-b039-5e2c7e25caac)
+
+
 
 - naprawienie niedziałającej funkcji  `🔴 Ukrywaj wpisy bordo na mikroblogu` > `Zwinięte`   
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/6252c203-1214-4fb4-a273-be9f7d357e5e)
    
 
-
+***
 
 # [2.41.2] ANTI EMBARRASSMENT
 > 2023-11-15
