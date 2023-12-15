@@ -1,4 +1,4 @@
-# [2.41.3]
+# [2.41.4]
 > 2023-11-15
 
 - naprawienie niedziałającej funkcji  `🔴 Ukrywaj wpisy bordo na mikroblogu` > `Zwinięte`   
@@ -14,7 +14,11 @@
 - [PRESET] ANTI EMBARRASSMENT MODE 
 Jest to preset ustawień. Jeśli włączysz tę funkcję aktywowane zostaną **wszystkie** funkcje Wykopu, które ukrywają słowa "Wykop", logo Wykopu i wszystkie inne elementy kojarzące się z wykopem. Na ich miejsce wstawione są słowa typu "Najnowsze" (zamiast Wykopalisko) "Obserwowane" (zamiast "Mój Wykop") "Strona główna" (zamiast "Wykop.pl"). Logo Wykopu zamienia się w logo YouTube, tak samo jak ikonka i tytuł karty. Ukrywany jest Twój nick oraz avatar.
 
-Uwaga. Funkcje oznaczone jako [PRESET] mają priorytet. 
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/efbd5ead-4a76-4b20-9cf1-a11b7b30da59)
+
+
+**Uwaga. Funkcje oznaczone jako [PRESET] mają priorytet. **
 Jeśli włączysz [PRESET] funkcje, które on zmienia nie będą reagowały na włączanie i wyłączanie.
 Na przykład jeśli włączysz [PRESET] ANTI EMBARRASSMENT MODE - nie będzieszm mógł zmienić logo Wykopu albo wyłączyć funkcji zmiany nazwy "Obserwowane" na "Mój Wykop".
 
@@ -34,9 +38,13 @@ Nowe funkcje:
 - zmiana tytulu karty wykopu na dowolny tekst lub jeden z predefiniowanych np. YouTube
 - liczba powiadomień w tytule karty (suma liczby powiadomień np. `(7)` lub osobno:  `✉1 🕭4 #2`
 - możliwość zmiany tytułu i faviconki karty wykopu tylko, kiedy jest w tle   
-   
+  
+
 ![image](https://github.com/wykopx/WykopX/assets/123825950/ac1ae4bf-e4cd-4d53-8f65-20c64e4964e0) 
    
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/a4071c53-86f0-4c28-8895-8ea31a83af8d)
+
      
 - Funkcja: `💻❎ Zmień nazwę `**Mój wykop**` na `**Obserwowane**`   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/b1b62b06-2382-4901-b2f3-4d633668a906)
