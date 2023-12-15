@@ -27,7 +27,7 @@ Wszystkie funkcje [PRESET] są domyślnie WYŁĄCZONE w dodatku Wykop X Style
 
 
 # [2.41.1] Favicony i YouTube
-> 2023-11-15
+> 2023-11-15 [[wpis na mirko]](https://wykop.pl/wpis/74144227/wykop-x-style-oraz-wykop-xs-v-2-41-2-wykopwnowymst)
 
 Nowe funkcje:
 - zmiana favicona w kartach wykopu
