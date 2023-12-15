@@ -22,7 +22,7 @@ Opera - uwaga:
 jeśli masz **przeglądarkę Opera**:     
 - nie instaluj Stylusa ze sklepu rozszerzeń Opery!    
 - zainstaluj rozszerzenie ze sklepu Chrome Web Store   
-[Więcej informacji](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%AB-Problemy:-Opera-Browser)   
+[Więcej informacji o problemach z przeglądarką Opera](https://github.com/wykopx/WykopX/wiki/%F0%9F%9A%AB-Problemy:-Opera-Browser)   
    
 
    
