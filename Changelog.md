@@ -1,3 +1,62 @@
+# [2.41.3]
+> 2023-11-15
+
+- naprawienie niedziałającej funkcji  `🔴 Ukrywaj wpisy bordo na mikroblogu` > `Zwinięte`   
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/6252c203-1214-4fb4-a273-be9f7d357e5e)
+   
+
+
+
+# [2.41.2] ANTI EMBARRASSMENT
+> 2023-11-15
+
+- [PRESET] ANTI EMBARRASSMENT MODE 
+Jest to preset ustawień. Jeśli włączysz tę funkcję aktywowane zostaną **wszystkie** funkcje Wykopu, które ukrywają słowa "Wykop", logo Wykopu i wszystkie inne elementy kojarzące się z wykopem. Na ich miejsce wstawione są słowa typu "Najnowsze" (zamiast Wykopalisko) "Obserwowane" (zamiast "Mój Wykop") "Strona główna" (zamiast "Wykop.pl"). Logo Wykopu zamienia się w logo YouTube, tak samo jak ikonka i tytuł karty. Ukrywany jest Twój nick oraz avatar.
+
+Uwaga. Funkcje oznaczone jako [PRESET] mają priorytet. 
+Jeśli włączysz [PRESET] funkcje, które on zmienia nie będą reagowały na włączanie i wyłączanie.
+Na przykład jeśli włączysz [PRESET] ANTI EMBARRASSMENT MODE - nie będzieszm mógł zmienić logo Wykopu albo wyłączyć funkcji zmiany nazwy "Obserwowane" na "Mój Wykop".
+
+Jeślij przełączaszj jakąś funkcję i nie widzisz żadnej zmiany - prawdopodonnie jest ona modyfikowana przez włączony [PRESET]
+
+Wszystkie funkcje [PRESET] są domyślnie WYŁĄCZONE w dodatku Wykop X Style
+
+
+
+
+
+# [2.41.1] Favicony i YouTube
+> 2023-11-15
+
+Nowe funkcje:
+- zmiana favicona w kartach wykopu
+- zmiana tytulu karty wykopu na dowolny tekst lub jeden z predefiniowanych np. YouTube
+- liczba powiadomień w tytule karty (suma liczby powiadomień np. `(7)` lub osobno:  `✉1 🕭4 #2`
+- możliwość zmiany tytułu i faviconki karty wykopu tylko, kiedy jest w tle   
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/ac1ae4bf-e4cd-4d53-8f65-20c64e4964e0) 
+   
+     
+- Funkcja: `💻❎ Zmień nazwę `**Mój wykop**` na `**Obserwowane**`   
+![image](https://github.com/wykopx/WykopX/assets/123825950/b1b62b06-2382-4901-b2f3-4d633668a906)
+     
+   
+Poprawki w funkcji `Logotyp 𝘄𝘆𝗸𝗼𝗽.𝗽𝗹`
+- możliwość zmiany logotypu na logo YouTube
+    
+ 
+
+Poprawki w funkcji zmiany przycisku profilowego (w prawym górnym rogu)
+- możliwość ustawienia dowolnego tekstu koło avatara np. "UStawienia"
+- możliwość zamiany avatara na jedną z emoji: 👤 ⚙ 🔻
+    
+![image](https://github.com/wykopx/WykopX/assets/123825950/2e922399-3169-48b3-85db-40e47a379edd)
+   
+
+
+***
+
 # [2.40.2]
 > 2023-11-14
    
@@ -7,10 +66,7 @@ Teraz blokowane będą także discord.com/channel/....
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/4c9aed6d-f5e0-4359-968f-433d901ecc04)   
    
-- naprawienie niedziałającej funkcji  `🔴 Ukrywaj wpisy bordo na mikroblogu` > `Zwinięte`   
-   
-![image](https://github.com/wykopx/WykopX/assets/123825950/6252c203-1214-4fb4-a273-be9f7d357e5e)
-   
+
    
 ***
    
