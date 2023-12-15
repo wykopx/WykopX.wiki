@@ -43,11 +43,10 @@ Wykop X Blank posiada te same funkcje co Wykop X Style, lecz domyślnie wszystki
 
 Jeśli chcesz korzystać z dodatkowych kilkudziesięciu funkcji Wykop X Style (oznaczone są one ikonką ❎) - możesz od razu zainstalować też skrypt Wykop XS. Aby to zrobić wykonaj kolejne dwa kroki.
 Jeśli nie chcesz, przejdź do **Kroku 5. Konfiguracja Wykop X Style**
-
-___
-
-Najnowsza wersja stylu (plik `WykopX.user.css`) jest dostępna zawsze na: 
-http://style.wykopx.pl
+    
+___  
+    
+Najnowsza wersja Wykop X Style jest dostępna zawsze na http://style.wykopx.pl
    
    
 ***  
@@ -67,7 +66,6 @@ _(Możesz też zainstalować dowolne inne rozszerzenie obsługujące skrypty np.
 ### **Krok 4.** 
 **Zainstaluj skrypt Wykop XS:**
 
-Najnowsza wersja skryptu (plik `Wykop XS.user.js`) jest dostępna na http://script.wykopx.pl
 
 Wykop XS na greasyfork.org: https://greasyfork.org/pl/scripts/458860-Wykop-XS  
 
@@ -76,8 +74,11 @@ Wykop XS na greasyfork.org: https://greasyfork.org/pl/scripts/458860-Wykop-XS
 Kliknij przycisk `Zainstaluj skrypt` i potwierdź instalację w Tampermonkey
   
 
-
-
+___  
+    
+Najnowsza wersja skryptu (plik `WykopXS.user.js`) jest dostępna na http://script.wykopx.pl
+   
+   
 ***
 
 ### **Krok 5.** 
