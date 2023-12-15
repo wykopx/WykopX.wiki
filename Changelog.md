@@ -1,5 +1,5 @@
 # [2.42.0] #nsfw i 18+
-> 2023-11-15
+> 2023-11-15 [wpis na mirko](https://wykop.pl/wpis/74153125/wykop-x-style-2-42)
 
 Możliwość zablokowania wpisów, które mają tag #nsfw i/lub są oznaczone 18+
 Możliwość wyświetlania wyłącznie wpisów, które mają tag #nsfw i/lub są oznaczone 18+
