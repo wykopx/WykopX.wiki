@@ -7,6 +7,9 @@ Teraz blokowane będą także discord.com/channel/....
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/4c9aed6d-f5e0-4359-968f-433d901ecc04)
 
+- naprawienie niedziałającej funkcji  🔴 Ukrywaj wpisy bordo na mikroblogu > Zwinięte
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/6252c203-1214-4fb4-a273-be9f7d357e5e)
 
 
 # [2.40.0] Doodle Sejm
