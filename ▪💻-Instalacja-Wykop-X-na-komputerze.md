@@ -105,7 +105,8 @@ Warto skonfigurować rozszerzenie Stylus tak, żeby wyświetlał okienko konfigu
 3. W oknie z ustawieniami włącz lub wyłącz interesujące Cię ustawienia zmieniające Wykop.
    
 
-![image](https://github.com/wykopx/WykopX/assets/123825950/237b82f2-518b-4c62-91b2-9ad5ca1eac0d)
+![image](https://github.com/wykopx/WykopX/assets/123825950/63cd35c4-633b-44ec-9bf0-34f1c0c39887)
+
 
 Pamiętaj, że funkcje oznaczone ikonką: 
 ❎ - wymagają włączonego skryptu Wykop XS (Krok 3 i Krok 4)
