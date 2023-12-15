@@ -5,7 +5,7 @@
 [[Firefox](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/)]   
 [[Opera](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=en)]   
 [[Safari](https://apps.apple.com/us/app/tampermonkey/id1482490089)]   
-[[Kiwi Browser (Android)](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)]   
+[[Kiwi Browser](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)]   (Android)
 
 
 ### **Krok 2.** Zainstaluj skrypt Wykop XS:
