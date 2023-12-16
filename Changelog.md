@@ -1,3 +1,15 @@
+# [2.42.3] Ban na Wykopie
+> 2023-11-16 
+
+🍌 Dla zbanowanych:
+- możliwość ukrycia panelu z informacją o banie
+- możliwość przeniesienia panelu z informacją o banie 
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/694296d4-fcbd-4240-9f8e-2efbd627d1d6)
+
+
+*** 
+
 # [2.42.0] #nsfw i 18+
 > 2023-11-15 [wpis na mirko](https://wykop.pl/wpis/74153125/wykop-x-style-2-42)
 
