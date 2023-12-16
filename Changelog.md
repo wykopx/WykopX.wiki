@@ -7,6 +7,16 @@
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/694296d4-fcbd-4240-9f8e-2efbd627d1d6)
 
+**Kolor na przycisku "Obserwujesz" jeśli obserwujesz dany tag**
+Zaproponowane przez użytkownika @Goglez [[wpis na mirko](https://wykop.pl/wpis/70566025/wygodniej)]
+[Issue #75](https://github.com/wykopx/WykopX/issues/75)
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/6dad92ca-82a4-4fab-843d-319dae4987b2)
+
+Kolor tła przycisku "Obserwujesz tag" to kolor wiodący, który można ustawić samodzielnie:
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/8b612e2a-0ded-4d8a-b8cf-0fb18a1699d1)
+
 
 *** 
 
