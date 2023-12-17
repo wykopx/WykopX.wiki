@@ -1,6 +1,17 @@
 # [2.42.3] Ban na Wykopie
 > 2023-11-16 
 
+
+Poprawki
+- poprawki w wyświetlaniu niektórych elementów (np. nazw użytkowników w niektorych miejscach), które były mikroskopijne
+- na stronie /wiadomosci podczas rozmowy zużytkownikiem sekcja "Twoje obserwowane tagi" nie jest już wyświetlana jako pierwsza tylko pod listą ostatnich konwersacji
+
+
+***
+
+# [2.42.3] Ban na Wykopie
+> 2023-11-16 
+
 🍌 Dla zbanowanych:
 - możliwość ukrycia panelu z informacją o banie
 - możliwość przeniesienia panelu z informacją o banie 
