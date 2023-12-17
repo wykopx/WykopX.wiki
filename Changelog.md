@@ -2,7 +2,22 @@
 > 2023-11-17 
 
 
+Przy włączonych opcjach ukrywania przycisków "Wykopalisko" oraz "Mikroblog" i włączonych opcjach pokazywania przycisków "Dodaj nowe znalezisko" oraz "Dodaj nowy wpis na mikroblogu" zamiast samego plusa " + " pojawia się teraz dodatkowy tekst opisujący ten przycisk.
+   
+   
+Przyciski "Wykopalisko" oraz "Mikroblog" włączone:   
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/e238646a-8ab4-455c-85e5-0d68658d7e41)
+   
+   
+Przyciski "Wykopalisko" oraz "Mikroblog" wyłączone:    
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/a70ecc83-275d-46bf-9866-88f516cf7283)
+
+
+
 Poprawki
+- naprawienie błędu ukrywania przycisków "Główna", "Wykopalisko" i "Mikroblog" z górnej belki nawigacyjnej
 - poprawki w wyświetlaniu niektórych elementów (np. nazw użytkowników w niektorych miejscach), które były mikroskopijne
 - na stronie /wiadomosci podczas rozmowy zużytkownikiem sekcja "Twoje obserwowane tagi" nie jest już wyświetlana jako pierwsza tylko pod listą ostatnich konwersacji
 
