@@ -1,6 +1,3 @@
-💲 Wsparcie finansowe? Całkowicie dobrowolnie, jeślim masz ochotę możesz postawić mi kawę ☕ na [https://buycoffee.to/wykopx](https://buycoffee.to/wykopx)    
-***   
-   
 ⭐ **Wykop XS** https://greasyfork.org/en/scripts/458860-wykop-xs   
     
 ⭐ **Wykop X Style**: https://userstyles.world/style/8174/wykop-x-style   
@@ -8,8 +5,10 @@
      
 - **Wykop X Blank** https://userstyles.world/style/8419/wykop-x-blank   
 - **Wykop XS** https://userstyles.world/style/8179/wykop-xs
-    
-
+  
+***     
+💲 Wsparcie finansowe? Całkowicie dobrowolnie, jeślim masz ochotę możesz postawić mi kawę ☕ na [https://buycoffee.to/wykopx](https://buycoffee.to/wykopx)    
+***   
 
 LEGENDA - co oznaczają różne ikonki przy opcjach Wykop X?
 
