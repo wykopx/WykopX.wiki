@@ -4,13 +4,27 @@
 
 Stworzenie stylu **Wykop XS ❎**
 
-Dla osób, które nie chcą mieć włączonego stylu Wykop X Style/Wykop X Blank - osobny styl, w którym będą wyłącznie funkcje do włączania, wyłączania i konfigurowania ustawień Wykop XS, czyli oznaczone ikonką: ❎
+Dla osób, które nie chcą mieć włączonego stylu Wykop X Style/Wykop X Blank powstał osobny styl, w którym będą wyłącznie funkcje do włączania, wyłączania i konfigurowania ustawień Wykop XS, czyli te, które oznaczone są ikonką: ❎ i działają po włączeniu skryptu Wykop XS.
 
-https://userstyles.world/style/8174/wykop-x-style
+Styl dla **Wykop XS** dostępny jest tutaj:
+https://userstyles.world/style/8179/wykop-xs
+
+Przypominam, że sam **skrypt Wykop XS** jest tu:
+https://greasyfork.org/en/scripts/458860-wykop-xs
     
+![image](https://github.com/wykopx/WykopX/assets/123825950/a07423aa-ff6e-49b0-80c0-cf6170256471)
+
+
+Oczywiście w stylach 
+- Wykop X Style oraz 
+- Wykop X Blank nadal znajdują się opcje do konfiguracji Wykop XS
+
+Jeśli korzystasz z jednego z nich, nie potrzebujesz nowego stylu. Jest on tylko dla osób, które szukaja wyłącznie funkcjonalności dodawanej przez skrypt np. Notatkowatora, Mirkowołacz, Eksplozja plusowania, Infinite scroll, Wklejanie obrazków CTRL+V itd.
+
+Więcej informacji o Wykop XS na Wiki: https://github.com/wykopx/WykopX/wiki/Wykop-XS
    
-   
-   
+
+
 **Ulepszenie sktuktury kodu**
 - przeniesienie nowych funkcji w odpowiednie miejsca w sekcjach tematycznych
 - reorganizacja kolejności sekcji tematycznych
