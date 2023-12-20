@@ -3,7 +3,7 @@
 
 
 
-Ulepszenie sktuktury kodu
+**Ulepszenie sktuktury kodu**
 - przeniesienie nowych funkcji w odpowiednie miejsca w sekcjach tematycznych
 - reorganizacja kolejności sekcji tematycznych
 - poprawki pomagające w łatwiejszym przygotowywaniu Wykop X Blank
@@ -14,7 +14,7 @@ Nazwa każdej z funkcji jest teraz góry, a pole wyboru u dołu - zajmują dzię
 ![image](https://github.com/wykopx/WykopX/assets/123825950/515b84b9-b8d5-4447-8f61-4924879055d2)   
 
    
-Poprawki błędów
+**Poprawki błędów**
 - błąd czarnego koloru tekstu w przyciskach na belce
 - błąd przycisku Mirkoukrywacza otwierającego stronę ustawień
 
@@ -22,7 +22,7 @@ Poprawki błędów
 # [2.44.2] Umieść na 𝕏
 > 2023-11-19
 
-Nowe opcje ukrywania elementów wpisów na mikroblogu i znalezisk z głównej
+**Nowe opcje ukrywania elementów wpisów na mikroblogu i znalezisk z głównej**
 - ukrywanie przycisków Udostępnij na Twitterze/Facebooku
 - poprawienie działania ukrywania przycisków "Zgłoś" oraz całego menu akcji
 
@@ -32,8 +32,8 @@ Nowe opcje ukrywania elementów wpisów na mikroblogu i znalezisk z głównej
 ![image](https://github.com/wykopx/WykopX/assets/123825950/f5982be9-5b34-49c9-ad44-61cc0b0f6c00)
 
 
-W odpowiedzi na spostrzeżenie 
-- zgodnie z sugestią użytkownika [MikroblogPytania](https://wykop.pl/ludzie/MikroblogPytania) - zmiana w przyciskach nazwy z "TT" oraz "Twitter" na "X"
+W odpowiedzi na spostrzeżenie i sugestię użytkownika [MikroblogPytania](https://wykop.pl/ludzie/MikroblogPytania) 
+- **zmiana w przyciskach nazwy z "TT" oraz "Twitter" na "𝕏"**
 [[wpis na mirko](https://wykop.pl/wpis/74180083/pytanie-heheszki-wykop)]
 ![image](https://github.com/wykopx/WykopX/assets/123825950/0b5c1251-0d8f-4472-88b2-cc0a96707c3b)
    
