@@ -1,8 +1,16 @@
-# [2.44.3]
+# [2.44.3] Styl dla Wykop XS ❎
 > 2023-11-19
 
 
+Stworzenie stylu **Wykop XS ❎**
 
+Dla osób, które nie chcą mieć włączonego stylu Wykop X Style/Wykop X Blank - osobny styl, w którym będą wyłącznie funkcje do włączania, wyłączania i konfigurowania ustawień Wykop XS, czyli oznaczone ikonką: ❎
+
+https://userstyles.world/style/8174/wykop-x-style
+    
+   
+   
+   
 **Ulepszenie sktuktury kodu**
 - przeniesienie nowych funkcji w odpowiednie miejsca w sekcjach tematycznych
 - reorganizacja kolejności sekcji tematycznych
