@@ -17,6 +17,12 @@ Dodaje do przeglądarki funkcje takie jak
   - sprawdzanie, czy możesz odpowiedzieć we wpisie (czy jesteś zablokowany przez autora)
 - i dużo, dużo więcej...   
 
+
+***
+Chcesz wesprzeć i wysłać kilka złotych za dobrą robotę?
+Możesz postawić mi kawkę ☕ na [https://buycoffee.to/wykopx](https://buycoffee.to/wykopx)
+***
+
 Przeczytaj więcej o [rozszerzeniu Wykop X](https://wykopx.pl/x/wykopx)   
 
 Rozszerzenie "Wykop X" do przeglądarek Chrome/Edge/Opera/Kiwi/Firefox w Chrome Web Store będzie dostępne już wkrótce pod tym adresem: 
@@ -73,8 +79,7 @@ każda z opcji jest opisana i zilustrowana grafiką lub filmikiem demonstrujący
 ***
 
 
-Pozdrawiam,  
-Jeśli masz dobry dzień, możesz postawić mi kawkę ☕ [https://buycoffee.to/sebastiandosiadlgo](https://buycoffee.to/sebastiandosiadlgo)
+
 
 
  
