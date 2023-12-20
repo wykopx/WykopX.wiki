@@ -6,6 +6,7 @@
 Ulepszenie sktuktury kodu
 - przeniesienie nowych funkcji w odpowiednie miejsca w sekcjach tematycznych
 - reorganizacja kolejności sekcji tematycznych
+- poprawki pomagające w łatwiejszym przygotowywaniu Wykop X Blank
 
 Zmiana wyglądu panelu Stylusa na telefonach - bardziej czytelne wyświetlanie poszczególnych opcji   
 Nazwa każdej z funkcji jest teraz góry, a pole wyboru u dołu - zajmują dzięki temu teraz całą dostępną szerokość   
