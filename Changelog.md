@@ -1,3 +1,88 @@
+# [2.44.3]
+> 2023-11-19
+
+
+
+Ulepszenie sktuktury kodu
+- przeniesienie nowych funkcji w odpowiednie miejsca w sekcjach tematycznych
+- reorganizacja kolejności sekcji tematycznych
+
+Zmiana wyglądu panelu Stylusa na telefonach - bardziej czytelne wyświetlanie poszczególnych opcji   
+Nazwa każdej z funkcji jest teraz góry, a pole wyboru u dołu - zajmują dzięki temu teraz całą dostępną szerokość   
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/515b84b9-b8d5-4447-8f61-4924879055d2)   
+
+   
+Poprawki błędów
+- błąd czarnego koloru tekstu w przyciskach na belce
+- błąd przycisku Mirkoukrywacza otwierającego stronę ustawień
+
+
+# [2.44.2] Umieść na 𝕏
+> 2023-11-19
+
+Nowe opcje ukrywania elementów wpisów na mikroblogu i znalezisk z głównej
+- ukrywanie przycisków Udostępnij na Twitterze/Facebooku
+- poprawienie działania ukrywania przycisków "Zgłoś" oraz całego menu akcji
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/49be2de7-5e35-485f-b2a0-c8aed7b08e05)
+
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/f5982be9-5b34-49c9-ad44-61cc0b0f6c00)
+
+
+W odpowiedzi na spostrzeżenie 
+- zgodnie z sugestią użytkownika [MikroblogPytania](https://wykop.pl/ludzie/MikroblogPytania) - zmiana w przyciskach nazwy z "TT" oraz "Twitter" na "X"
+[[wpis na mirko](https://wykop.pl/wpis/74180083/pytanie-heheszki-wykop)]
+![image](https://github.com/wykopx/WykopX/assets/123825950/0b5c1251-0d8f-4472-88b2-cc0a96707c3b)
+   
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/8568a9de-956d-403e-bc51-d1bb5dbb74ff)
+   
+   
+- możliwość wyświetlenia nazwy Facebook/Twitter/X obok przycisków udostępniania zamiast samej ikonki
+   
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/00853f9f-b879-4469-a649-c55493979cf9)
+   
+
+
+# [2.44.0] 
+> 2023-11-19
+
+Zaawansowane funkcje blokowania wpisów na mikroblogu 
+- ukrywanie wpisów na mikroblogu, komentarzy pod wpisami i/lub pod znaleziskami
+- filtr czy we wpisie/komentarzu jest dołączony obrazek
+- filtr czy oprócz obrazka jest jakaś treść
+- możliwość ukrywania obrazka lub całego wpisu
+- możliwość ukrywania komentarza pod znaleziskiem + dodatkowo ukrywanie samego obrazka jeśli są odpowiedzi na komentarz
+
+- **Bez nocnej zmiany** - ukrywanie wpisów, które nie mają żadnego #tagu
+- **Tylko nocna** - ukrywanie wpisów, które zawierają chociaż jeden #tag
+
+- Ukrywanie wpisów z ustawionym zakresem liczby tagów w treści np. zawierających mniej niż 2 #tagi lub więcej niż 10 #tagów
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/917366f7-e332-48b9-98f7-944522ffc8bb)
+
+
+# [2.43.0] 
+> 2023-11-18
+
+- Poprawki i ulepszenie działania funkcji zmiany tytułu karty Wykopu
+- rozdzielenie funkcji zmiany ikonki karty, tytułu karty i wyświetlenia w karcie liczby powiadomień    
+Można teraz włączyć liczbę powiadomień nie zmieniając tytułu karty   
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/dad647bb-82fa-4922-b465-f30925078b92)
+   
+- Dodatkowa funkcja usuwania z tytułów stron wykopu obciachowej części ":: Wykop.pl"
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/fcd06060-f06d-4517-8c32-a2e7eb8919ed)
+
+- Poprawki w wyświetlaniu powiadomień w tytule karty
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/9357d2fe-8ea7-48c9-8005-7784a0a8784a)
+
+
 # [2.42.5] 
 > 2023-11-17 
 
