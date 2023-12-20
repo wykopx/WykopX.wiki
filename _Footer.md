@@ -7,7 +7,8 @@
 - **Wykop XS** https://userstyles.world/style/8179/wykop-xs
   
 ***     
-💲 Wsparcie finansowe? Całkowicie dobrowolnie, jeślim masz ochotę możesz postawić mi kawę ☕ na [https://buycoffee.to/wykopx](https://buycoffee.to/wykopx)    
+💲 Wsparcie finansowe? Całkowicie dobrowolnie, jeśli chcesz możesz postawić mi kawę 😃
+☕ na [https://buycoffee.to/wykopx](https://buycoffee.to/wykopx)    
 ***   
 
 LEGENDA - co oznaczają różne ikonki przy opcjach Wykop X?
