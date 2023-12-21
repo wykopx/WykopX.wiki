@@ -1,3 +1,30 @@
+Edit: 2023-12-19
+
+Wykop X Style oraz Wykop XS od 19 grudnia DZIAŁA na Firefoxie!
+
+Po 16 latach w końcu nadszedł ten dzień - Firefox jako ostatnia przeglądarka wprowadza obsługę selektora :has() 
+
+https://bugzilla.mozilla.org/show_bug.cgi?id=418039=
+
+https://github.com/wykopx/WykopX/wiki/Changelog#2450-firefox-121
+
+https://www.mozilla.org/en-US/firefox/121.0/releasenotes/
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/eb1ed563-bec8-488b-8a0c-85115a58a018)
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/4d944877-2578-4507-9a27-c9742ce92109)
+
+
+
+
+***
+
+***
+
+
+***
+
+
 ## UWAGA - BARDZO WAŻNE
 
 **W FIREFOXIE NIE DZIAŁA BARDZO DUŻO FUNKCJI STYLU WYKOP X ORAZ SKRYPTU WYKOP XS**   
