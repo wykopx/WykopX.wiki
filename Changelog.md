@@ -1,3 +1,28 @@
+# [2.45.0] Quick Links
+> 2023-11-20
+
+Nowa funkcja "QuickLinks" - szybkie linki do kategorii Strony głównej, Wykopaliska, Mikrobloga, Mojego wykopu, Profilu, itp.
+
+- Konfiguracja Wykop X Style jest teraz dostępna w Stylusie na każdej stronie, nie tylko na stronie Wykopu
+    
+![image](https://github.com/wykopx/WykopX/assets/123825950/cdd6b6d9-2062-487a-8934-a13dc94fb70e)
+
+
+Ulepszenie wyświetlania panelu konfiguracji Stylusa dla wąskich ekranów
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/0a789e8a-951b-4898-93fa-a4dcd901cd1b)
+   
+   
+   
+Poprawki   
+- poprawka stopki z numerem wersji Wykop X Style na dole strony
+- poprawki napisów w belce nawigacyjnej dla Wykop XS
+    
+
+   
+
+***
+
 # [2.44.3] Styl dla Wykop XS ❎
 > 2023-11-19
 
