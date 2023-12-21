@@ -1,8 +1,9 @@
 Edit: 2023-12-19
 
-Wykop X Style oraz Wykop XS od 19 grudnia DZIAŁA na Firefoxie!
+Wykop X Style oraz Wykop XS od 19 grudnia DZIAŁA na Firefoxie w wersji 121 i nowszych!
 
 Po 16 latach w końcu nadszedł ten dzień - Firefox jako ostatnia przeglądarka wprowadza obsługę selektora :has() 
+
 
 https://bugzilla.mozilla.org/show_bug.cgi?id=418039=
 
