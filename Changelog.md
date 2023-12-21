@@ -1,4 +1,4 @@
-# [2.45.0] Quick Links
+# [2.45.1] Quick Links
 > 2023-11-20
 
 💻❎ QuickLinks - Szybkie linki do przycisków w górnej belce ⭐
@@ -17,6 +17,25 @@ Nowa funkcja "**QuickLinks**" - szybkie linki do kategorii Strony głównej, Wyk
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/350d29b8-2045-4218-bbcd-6b8d9aea36e5)
     
+
+
+# [2.45.1] Firefox 121
+> 2023-11-20
+
+Wykop X Style oraz Wykop XS działają w Firefoxie!
+Zapowiadana od jakiegoś czasu obsługa selektora :has() w końcu została zaimplementowana w Firefoxie.
+Webdeveloperzy czekali na ten moment 16 lat, ale w końcu się stało! 
+19 grudnia 2023 roku przeglądarka Firefox - jako ostatnia - nauczyła się rozpoznawać selektor :has()
+
+Dzięki temu Wykop X Style oraz skrypt Wykop XS oficjalnie działa już także w Firefoxie
+
+Z tej okazji w najnowszej wersji nowa tapeta belki nawigacyjnej oraz nowe logo Wykopu przedstawiające liska:
+
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/039c2613-d17e-43b6-a7e1-2a1e1f13669a)
+
+
+
 
    
 - Możliwość zmiany wielkości czcionki w górnej belce nawigacyjnej
@@ -57,8 +76,6 @@ Poprawki
 - błąd czarnego koloru tekstu w przyciskach na belce
 - błąd przycisku Mirkoukrywacza otwierającego stronę ustawień
 
-
-   
 
 ***
 
