@@ -1,11 +1,45 @@
 # [2.45.0] Quick Links
 > 2023-11-20
 
-Nowa funkcja "QuickLinks" - szybkie linki do kategorii Strony głównej, Wykopaliska, Mikrobloga, Mojego wykopu, Profilu, itp.
+💻❎ QuickLinks - Szybkie linki do przycisków w górnej belce ⭐
+
+Nowa funkcja "**QuickLinks**" - szybkie linki do kategorii Strony głównej, Wykopaliska, Mikrobloga, Mojego wykopu, Profilu, itp.
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/fd583d6a-e9a1-4e19-91a1-e6037fc480e9)
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/ce6f4c13-4ab9-4559-8322-12b9042bd6fa)
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/ca97e841-b7a2-43d6-abd3-f52b38eff34b)
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/fbfa132b-b040-44b8-a362-06b7cb4dfbf5)
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/22922ec5-a527-47d2-86db-87eef90c77b3)
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/350d29b8-2045-4218-bbcd-6b8d9aea36e5)
+
+
+   
+   
+   
 
 - Konfiguracja Wykop X Style jest teraz dostępna w Stylusie na każdej stronie, nie tylko na stronie Wykopu
     
 ![image](https://github.com/wykopx/WykopX/assets/123825950/cdd6b6d9-2062-487a-8934-a13dc94fb70e)
+
+
+Wykop XS:
+Od tej wersji w Wykop XS poniższe funkcje działają już bez Wykop X Style
+
+- 💻❎ Pokaż przycisk 𝗨𝗹𝘂𝗯𝗶𝗼𝗻𝗲
+- 💻❎ Pokaż przycisk 𝗛𝗶𝘁𝘆
+- 💻❎ Pokaż przycisk 𝗠𝗼𝗷 𝘄𝘆𝗸𝗼𝗽
+- 💻❎ Pokaż przycisk + (Dodaj Znalezisko­)
+- 💻❎ Pokaż przycisk + (Dodaj wpis na Mirko)
+    
+Za pomocą Wykop X Style lub [Wykop XS Config](https://userstyles.world/style/8179/wykop-xs) można je wyłączyć :)
+    
+![image](https://github.com/wykopx/WykopX/assets/123825950/df6e53f6-420f-48cf-b3a9-75dc57e25cc7)
+
 
 
 Ulepszenie wyświetlania panelu konfiguracji Stylusa dla wąskich ekranów
@@ -17,7 +51,9 @@ Ulepszenie wyświetlania panelu konfiguracji Stylusa dla wąskich ekranów
 Poprawki   
 - poprawka stopki z numerem wersji Wykop X Style na dole strony
 - poprawki napisów w belce nawigacyjnej dla Wykop XS
-    
+- błąd czarnego koloru tekstu w przyciskach na belce
+- błąd przycisku Mirkoukrywacza otwierającego stronę ustawień
+
 
    
 
@@ -27,11 +63,11 @@ Poprawki
 > 2023-11-19
 
 
-Stworzenie stylu **Wykop XS ❎**
+Stworzenie stylu **Wykop XS Config ❎**
 
 Dla osób, które nie chcą mieć włączonego stylu Wykop X Style/Wykop X Blank powstał osobny styl, w którym będą wyłącznie funkcje do włączania, wyłączania i konfigurowania ustawień Wykop XS, czyli te, które oznaczone są ikonką: ❎ i działają po włączeniu skryptu Wykop XS.
 
-Styl dla **Wykop XS** dostępny jest tutaj:   
+Styl dla **Wykop XS Config** dostępny jest tutaj:   
 https://userstyles.world/style/8179/wykop-xs   
    
 Przypominam, że sam **skrypt Wykop XS** jest tu:   
@@ -61,9 +97,6 @@ Nazwa każdej z funkcji jest teraz góry, a pole wyboru u dołu - zajmują dzię
 ![image](https://github.com/wykopx/WykopX/assets/123825950/515b84b9-b8d5-4447-8f61-4924879055d2)   
 
    
-**Poprawki błędów**
-- błąd czarnego koloru tekstu w przyciskach na belce
-- błąd przycisku Mirkoukrywacza otwierającego stronę ustawień
 
 
 # [2.44.2] Umieść na 𝕏
