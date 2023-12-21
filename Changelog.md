@@ -32,8 +32,7 @@ Dzięki temu Wykop X Style oraz skrypt Wykop XS oficjalnie działa już także w
 Z tej okazji w najnowszej wersji nowa tapeta belki nawigacyjnej oraz nowe logo Wykopu przedstawiające liska:
 
 
-![image](https://github.com/wykopx/WykopX/assets/123825950/039c2613-d17e-43b6-a7e1-2a1e1f13669a)
-
+![image](https://github.com/wykopx/WykopX/assets/123825950/bff41534-6372-4416-94c3-3e5e0141c877)
 
 
 
