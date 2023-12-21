@@ -5,6 +5,9 @@
 
 Nowa funkcja "**QuickLinks**" - szybkie linki do kategorii Strony głównej, Wykopaliska, Mikrobloga, Mojego wykopu, Profilu, itp.
 
+![image](https://github.com/wykopx/WykopX/assets/123825950/ad874ddf-b27c-4ff3-bca2-e3ee13b51217)
+
+
 ![image](https://github.com/wykopx/WykopX/assets/123825950/fd583d6a-e9a1-4e19-91a1-e6037fc480e9)
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/ce6f4c13-4ab9-4559-8322-12b9042bd6fa)
