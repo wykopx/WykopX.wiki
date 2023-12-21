@@ -4,13 +4,17 @@ Wykop X Style oraz Wykop XS od 19 grudnia DZIAŁA na Firefoxie w wersji 121 i no
 
 Po 16 latach w końcu nadszedł ten dzień - Firefox jako ostatnia przeglądarka wprowadza obsługę selektora :has() 
 
-Wpis na mirko: https://wykop.pl/wpis/74044135/firefox-jako-ostatnia-przegladarka
+Wpis na mirko:    
+https://wykop.pl/wpis/74044135/firefox-jako-ostatnia-przegladarka
    
    
+Changelog Wykop X:    
 https://github.com/wykopx/WykopX/wiki/Changelog#2450-firefox-121
 
-https://www.mozilla.org/en-US/firefox/121.0/releasenotes/
-
+Mozilla Firefox v.121 Release Note:   
+https://www.mozilla.org/en-US/firefox/121.0/releasenotes/   
+   
+    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/eb1ed563-bec8-488b-8a0c-85115a58a018)
 
     
