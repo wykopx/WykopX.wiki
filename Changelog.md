@@ -39,12 +39,21 @@ Z tej okazji w najnowszej wersji nowa tapeta belki nawigacyjnej oraz nowe logo W
 
 
 
-   
+**BELKA NAWIGACYJNA**   
 - Możliwość zmiany wielkości czcionki w górnej belce nawigacyjnej
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/8e700a5c-08b1-4509-9494-6f00b4fee4c9)
     
    
+**ULUBIONY TAG**   
+- można teraz wybrać dwa ulubione tagi
+- nowa funkcja przypinająca na liście powiadomień wpisy/znaleziska z ulubionymi tagami na szczyt listy
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/df2f8a81-248b-4e2c-a6be-5e0cc612b732)
+
+
+   
+    
 
 - Konfiguracja Wykop X Style jest teraz dostępna w Stylusie na każdej stronie, nie tylko na stronie Wykopu
     
