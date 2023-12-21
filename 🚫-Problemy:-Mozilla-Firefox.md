@@ -17,7 +17,8 @@ https://www.mozilla.org/en-US/firefox/121.0/releasenotes/
     
 ![image](https://github.com/wykopx/WykopX/assets/123825950/eb1ed563-bec8-488b-8a0c-85115a58a018)
 
-    
+
+Request sprzed 16 lat:       
 https://bugzilla.mozilla.org/show_bug.cgi?id=418039=
 
     
