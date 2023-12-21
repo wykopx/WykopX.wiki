@@ -16,10 +16,13 @@ Nowa funkcja "**QuickLinks**" - szybkie linki do kategorii Strony głównej, Wyk
 ![image](https://github.com/wykopx/WykopX/assets/123825950/22922ec5-a527-47d2-86db-87eef90c77b3)
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/350d29b8-2045-4218-bbcd-6b8d9aea36e5)
-
+    
 
    
+- Możliwość zmiany wielkości czcionki w górnej belce nawigacyjnej
    
+![image](https://github.com/wykopx/WykopX/assets/123825950/8e700a5c-08b1-4509-9494-6f00b4fee4c9)
+    
    
 
 - Konfiguracja Wykop X Style jest teraz dostępna w Stylusie na każdej stronie, nie tylko na stronie Wykopu
