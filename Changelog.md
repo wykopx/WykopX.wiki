@@ -19,7 +19,7 @@ Nowa funkcja "**QuickLinks**" - szybkie linki do kategorii Strony głównej, Wyk
     
 
 
-# [2.45.1] Firefox 121
+# [2.45.0] Firefox 121
 > 2023-11-20
 
 Wykop X Style oraz Wykop XS działają w Firefoxie!
