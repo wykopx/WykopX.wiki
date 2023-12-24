@@ -1,4 +1,4 @@
-# Wesołych Świąt :)
+# Wesołych Świąt
 
 https://go.wykopx.pl/.97UGC     
    
