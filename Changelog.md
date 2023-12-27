@@ -14,6 +14,7 @@ Wykop XS - Notatkowator
 
 
 Wykop XS - Mirkoukrywacz
+- możliwość ukrywania Znalezisk na głównej i w Wykopalisku
 - poprawki Mirkoukrywacza
 - optymalizacja szybkosci dzialania
 - możliwość wyczyszczenia starych wpisów z Mirkowołacza jednym kliknięciem - usunięcie np. wszystkich elementów ukrytych ponad 7 dni temu
