@@ -1,3 +1,38 @@
+# [2.50.0] Wkrótce w 2024
+
+
+
+
+Mirkowołacz
+
+
+
+Wykop XS - Notatkowator
+- nowy styl wyswietlania notatek znany ze starego Notatkowatora2000 - notatka wyswietla sie koło profilu
+- mozliwosc wybrania separatora / ikonki oddzielajacej notatke od nazwy uzytkownika lub wybranie dowolnego własnego znaku, emoji lub tekstu
+- funkcja vertical | 
+
+
+Wykop XS - Mirkoukrywacz
+- poprawki Mirkoukrywacza
+- optymalizacja szybkosci dzialania
+- możliwość wyczyszczenia starych wpisów z Mirkowołacza jednym kliknięciem - usunięcie np. wszystkich elementów ukrytych ponad 7 dni temu
+
+
+Wykop XS - wyświetlania liczby powiadomień w tytule karty Wykopu
+
+- naprawienie błędu nie wyswietlania liczby nowych znalezisk z obserwowanym tagiem
+
+
+
+
+
+
+
+***
+
+
+
 # Wesołych Świąt
 
 https://go.wykopx.pl/.97UGC     
