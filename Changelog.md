@@ -25,7 +25,8 @@ Wykop XS - wyświetlania liczby powiadomień w tytule karty Wykopu
 - naprawienie błędu nie wyswietlania liczby nowych znalezisk z obserwowanym tagiem
 
 
-
+Inne:
+- poprawki przy wyświetlaniu oznaczeń "Przeczytanych" znalezisk
 
 
 
