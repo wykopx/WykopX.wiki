@@ -31,6 +31,25 @@ Wykop XS - wyświetlania liczby powiadomień w tytule karty Wykopu
 - naprawienie błędu nie wyswietlania liczby nowych znalezisk z obserwowanym tagiem
 
 
+***
+
+Znaleziska na stronie głównej / wykopalisko
+
+
+- Czarne tło podczas odtwarzania wideo bezpośrednio ze strony głównej / wykopaliska
+![image](https://github.com/wykopx/WykopX/assets/123825950/368fe32e-4ccc-48ea-ab9f-dab6d866f1c9)
+
+
+Przed:
+![image](https://github.com/wykopx/WykopX/assets/123825950/5df253ad-a15b-4104-8136-153c56b5338c)
+
+Po: 
+![image](https://github.com/wykopx/WykopX/assets/123825950/9d2da43d-d392-4721-8dd0-6d3d176662e9)
+
+
+
+
+
 Inne:
 - poprawki przy wyświetlaniu oznaczeń "Przeczytanych" znalezisk
 
