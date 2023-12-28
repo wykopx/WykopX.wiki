@@ -5,6 +5,7 @@ Ogromne zmiany w "Wykop X Style" oraz w skrypcie "Wykop XS".
 Mnóstwo nowych funkcji, optymalizacja kodu, szybsze działanie i sporo nowych udogodnień.
    
    
+
    
 ## Wklejanie zdjęć CTRL+V   
    
@@ -46,12 +47,18 @@ Niestety z takim zachowaniem zabawa w ostatnią cyfrę po zaplusowaniu nie ma ż
 - liczba po zaplusowaniu nie jest aktualna
 
 Wykop XS znowu umożliwia udział w tej zabawie:
-- liczba plusów jest ukryta np. zamiast ![image](https://github.com/wykopx/WykopX/assets/123825950/23dff769-fff2-4f04-936d-6f986b70a977) wyświetla się liczba ![image](https://github.com/wykopx/WykopX/assets/123825950/ca397ef0-f014-400b-a923-bc08fc9ffa3f) 
-- po zaplusowaniu sprawdzana jest aktualna liczba plusów we wpisie
+- liczba plusów jest ukryta np. zamiast 
+![image](https://github.com/wykopx/WykopX/assets/123825950/d8af4874-2899-43f2-9cdc-f0c658d4ad91) 
+wyświetla się liczba 
+![image](https://github.com/wykopx/WykopX/assets/123825950/bfba982e-693b-490d-8635-ac81257439ab)
+aby nie zdradzać od razu jaki będzie wynik "losowania".
+ 
+- po zaplusowaniu sprawdzana jest aktualna liczba plusów we wpisie z danymi z serwera Wykopu
+
 - wyświetlona jest liczba Twojego plusa wraz z animacją pokazującą którą liczbę od 0 do 9 wylosowałeś 
+    
    
-   
-   
+     
 ***
     
    
