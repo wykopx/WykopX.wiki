@@ -95,13 +95,14 @@ Jeśli w notatce umieścisz jeden z przełączników włączysz jedną z wybrany
 
 - oznaczenie prawdziwej płci użytkownika (kolor paska) tzw. "fałszywy różowy pasek".
 Na przykład jeżeli wiesz, że jakiś Mirek ukrywa się za kontem z różowym paskiem, 
-dodaj notatkę: `+m` (m od "mężczyzna") lub np. `Ten kolega próbuje wystrychnąć mnie na dudka +m`
-
-Za każdym razem, gdy znów trafisz na jego wpisy lub komentarze - jego pasek będzie niebieski, a nie różowy. 
-Niebieski będzie też jego avatar czy nazwa nicku - jeśli włączysz odpowiednie funkcje w Wykop X Style.
-
-Przełącznik możesz umieścić w dowolnym miejscu notatki, zarówno na początku, na końcu jak i w środku notatki 
+dodaj notatkę: `+m` (m od "mężczyzna")    
+lub np. `Ten kolega próbuje wystrychnąć mnie na dudka +m`
    
+Za każdym razem, gdy znów trafisz na jego wpisy lub komentarze - Wykop XS zmieni jego pasek z rózowego na niebieski.    
+Niebieski może być także jego avatar, a nawet nazwa nicku - jeśli włączysz odpowiednie funkcje w Wykop X Style.
+    
+Przełącznik możesz umieścić w dowolnym miejscu notatki, zarówno na początku, na końcu jak i w środku notatki 
+      
 | przełącznik | nazwa skrótu | opis działania
 |---|---|---|
 |     |     |     |
