@@ -78,19 +78,26 @@ Nowy Notatkowator wzbogacony o więcej przydatnych funkcji i poprawioną szybko�
 - nowy styl wyswietlania notatek znany ze starego Notatkowatora2000 - notatka wyswietla sie koło profilu
 
 - mozliwosc wybrania separatora / ikonki oddzielajacej notatke od nazwy uzytkownika lub wybranie dowolnego własnego znaku, emoji lub tekstu
-
-**Lista wszystkich notatek** 
-Wykop XS buduje tabelę w której znajdują się wszyscy użytkownicy wraz z notatkami, które przy nich zapisałeś.
-
-**Ukrywanie fragmentu notatki znakiem |**
-- funkcja ukrywania fragmentu notatki który znajduje się za znakiem |   
-
-Na przykład w notatce `fajny kolega | urodziny w styczniu` notatka koło nazwy użytkownika pokaże: "**fajny kolega...**" oznaczając wielokropkiem, że jest jeszze ukryta część notatki. Po najechaniu myszą na notatkę zobaczysz jej pełną treść.
-      
-![image](https://github.com/wykopx/WykopX/assets/123825950/440d9abc-1e6b-42fd-942b-68daf48c8e00)
-
    
-**Przełączniki +m**   
+- całkowicie nowy, usprawniony sposób sprawdzania notatek z serwera wykopu
+    
+    
+**LISTA WSZYSTKICH NOTATEK** 
+Wykop XS buduje tabelę w której znajdują się wszyscy użytkownicy wraz z notatkami, które przy nich zapisałeś.
+   
+   
+   
+**UKRYWANIE FRAGMENTU NOTATKI ZNAKIE PIONOEWJ KRESKI |**
+- funkcja ukrywania fragmentu notatki który znajduje się za znakiem |   
+   
+Na przykład w notatce `fajny kolega | urodziny w styczniu` notatka koło nazwy użytkownika pokaże: "**fajny kolega...**" oznaczając wielokropkiem, że jest jeszze ukryta część notatki. Po najechaniu myszą na notatkę zobaczysz jej pełną treść.
+       
+![image](https://github.com/wykopx/WykopX/assets/123825950/440d9abc-1e6b-42fd-942b-68daf48c8e00)
+   
+   
+      
+**PRZEŁĄCZNIKI**    
+   
 Jeśli w notatce umieścisz jeden z przełączników włączysz jedną z wybranych funkcji:   
 
 - zmiana koloru notatki    
@@ -145,28 +152,6 @@ Przełącznik możesz umieścić w dowolnym miejscu notatki, zarówno na począt
 
 ***
 
-
-***
-
-Znaleziska na stronie głównej / wykopalisko
-
-    
-- Czarne tło podczas odtwarzania wideo bezpośrednio ze strony głównej / wykopaliska.
-Działa dla YouTube, Streamable a także podczas wczytywania Tweetów
-   
-![image](https://github.com/wykopx/WykopX/assets/123825950/368fe32e-4ccc-48ea-ab9f-dab6d866f1c9)
-   
-   
-Przed:   
-![image](https://github.com/wykopx/WykopX/assets/123825950/5df253ad-a15b-4104-8136-153c56b5338c)   
-    
-Po:    
-![image](https://github.com/wykopx/WykopX/assets/123825950/9d2da43d-d392-4721-8dd0-6d3d176662e9)   
-   
-Twitter:   
-![image](https://github.com/wykopx/WykopX/assets/123825950/261b3cc9-3a1f-449f-ac70-22762d3252f8)
-   
-
 ##Lista plusujących
 Zaawansowane dostosowanie listy plusujących
 
@@ -202,6 +187,32 @@ Do wyboru możliwość osobnego włączenia/wyłączenia wyświetlania koloru zi
 Nowa funkcja automatycznego rozwijania spoilerów umieszczanych w tekście za wykrzyknikami np.:
 
 ! treść ukrytego spoilera
+
+
+    
+***
+   
+   
+**INNE NOWE FUNKCJE:**   
+   
+**Znaleziska na stronie głównej / wykopalisko**   
+   
+- Czarne tło podczas odtwarzania wideo bezpośrednio ze strony głównej / wykopaliska.
+Działa dla YouTube, Streamable a także podczas wczytywania Tweetów   
+      
+![image](https://github.com/wykopx/WykopX/assets/123825950/368fe32e-4ccc-48ea-ab9f-dab6d866f1c9)
+      
+     
+Przed:    
+![image](https://github.com/wykopx/WykopX/assets/123825950/5df253ad-a15b-4104-8136-153c56b5338c)   
+    
+Po:    
+![image](https://github.com/wykopx/WykopX/assets/123825950/9d2da43d-d392-4721-8dd0-6d3d176662e9)   
+   
+Twitter:   
+![image](https://github.com/wykopx/WykopX/assets/123825950/261b3cc9-3a1f-449f-ac70-22762d3252f8)
+   
+
 
    
 ***
