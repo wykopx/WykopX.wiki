@@ -1,9 +1,49 @@
-# [2.50.0] Wkrótce w 2024
+# [3.0.0] Wkrótce w 2024
 
+Ogromne zmiany w "Wykop X Style" oraz w skrypcie "Wykop XS".   
+    
+Mnóstwo nowych funkcji, optymalizacja kodu, szybsze działanie i sporo nowych udogodnień.
+   
+   
+   
+## Wykop XS - CTRL+V   
+   
+**Wklejanie zdjęć CTRL+V ze schowka prosto do wpisu podczas pisania wpisu lub komentarza **   
+- Możesz zaznaczyć plik *.jpg, *.png, *.webp na pulpicie i wcisnąć CTRL+C
+- Możesz dowolny obrazek znaleziony w internecie kliknąć prawym przyciskiem myszy i z menu wybrać "Kopiuj"  
+...a następnie w polu edycji pisanego komentarza **wciśnij CTRL + V**. Zdjęcie zostanie dodane automatycznie.
+   
+**Obsługa formatu obrazków "WEBP"**    
+Jeśli wklejany plik graficzny będzie w formacie *.webp Wykop XS automatycznie przekonkwertuje go na *.png i od razu doda do wpisu/komentarza.   
+Nie musisz już bawić się w konwertowanie zdjęcia *.webp w programach graficznych, przesyłania do serwisów konwertujących czy robienia screenshota obrazka. 
+   
+    
+***
+    
+   
+**Wykop XS - Plusy na żywo**    
+   
+Skrolujesz mikroblog, stronę jakiegoś #tagu lub po prostu czytasz komentarze pod popularnym wpisem. 
+Wykop XS na bieżąco sprawdza liczbę plusów i pokazuje Ci zarówno aktualny stan liczby plusów/minusów oraz krótką animację ile ich przybyło.
+
+Możesz otworzyć wpis, który ma nawet kilkaset komentarzy! Sprawdzanie plusów na żywo jest specjalnie zoptymalizowane i sprawdza na bieżąco wyłącznie wpisy i komentarze, które widzisz aktualnie w przeglądarce (najczęściej są to 3-4 wpisy lub komentarze w zależności od tego jak wielki masz ekran).
+
+Plusy we wpisach i komentarzach które są wyżej lub niżej nie są aktualizowane, aż do momentu kiedy przeskrolujesz stronę, aby je zobaczyć.
+Nie są sprawdzane również plusy na nieaktywnych kartach Wykopu. 
+
+Dzięki temu pobieranych jest bardzo mało danych, a procesor Twojego komputera praktycznie w ogóle tego nie odczuwa.
+
+    
+**Wykop XS - Zabawa w ostatnią cyfrę po plusowaniu**    
+
+W starym Wykopie z 2022 roku po zaplusowaniu Wykop sprawdzał w bazie danych ile nowych plusów przybyło odkąd wpis/komentarz zostały otworzone, dodawał Twojego plusa i wyświetlał łączną, zaktualizowaną liczbę. 
+
+Nowy Wykop 2023 niestety zawsze po prostu dodaje +1 do liczby, nawet jeśli międzycz
 
 ***
-
-Wykop XS - Notatkowator
+    
+   
+**Wykop XS - Notatkowator**    
 - nowy styl wyswietlania notatek znany ze starego Notatkowatora2000 - notatka wyswietla sie koło profilu
 - mozliwosc wybrania separatora / ikonki oddzielajacej notatke od nazwy uzytkownika lub wybranie dowolnego własnego znaku, emoji lub tekstu
 - funkcja vertical | 
