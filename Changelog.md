@@ -1,10 +1,12 @@
-# [3.0.0] 
+# [3.0] 
 
-### Premiera wersji 3.0.0 już wkrótce! Na początku 2024 roku.
-
+### Premiera Wykop X Style 3.0 już wkrótce!   
+Na początku 2024 roku.   
+   
 Ogromne zmiany w "Wykop X Style" oraz w skrypcie "Wykop XS".   
     
 Mnóstwo nowych funkcji, optymalizacja kodu, szybsze działanie i sporo nowych udogodnień.
+   
    
    
 
