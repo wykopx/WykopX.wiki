@@ -236,20 +236,8 @@ Wykop XS - wyświetlania liczby powiadomień w tytule karty Wykopu
 
 ***
 
+## QuickLinks
 
-
-# Wesołych Świąt
-
-https://go.wykopx.pl/.97UGC     
-   
-[![WykopX-Wesolych-Swiat](https://github.com/wykopx/WykopX/assets/123825950/5e83d30c-ff44-4305-af9f-e5a898fee9f5)](https://go.wykopx.pl/.97UGC)
-
-
-
-
-
-
-# [2.45.1] Quick Links
 > 2023-11-20
 
 💻❎ QuickLinks - Szybkie linki do przycisków w górnej belce ⭐
@@ -273,20 +261,6 @@ Nowa funkcja "**QuickLinks**" - szybkie linki do kategorii Strony głównej, Wyk
     
 
 
-# [2.45.0] Firefox 121
-> 2023-11-20
-
-Wykop X Style oraz Wykop XS działają w Firefoxie!
-Zapowiadana od jakiegoś czasu obsługa selektora :has() w końcu została zaimplementowana w Firefoxie.
-Webdeveloperzy czekali na ten moment 16 lat, ale w końcu się stało! 
-19 grudnia 2023 roku przeglądarka Firefox - jako ostatnia - nauczyła się rozpoznawać selektor :has()
-
-Dzięki temu Wykop X Style oraz skrypt Wykop XS oficjalnie działa już także w Firefoxie
-
-Z tej okazji w najnowszej wersji nowa tapeta belki nawigacyjnej oraz nowe logo Wykopu przedstawiające liska:
-
-
-![image](https://github.com/wykopx/WykopX/assets/123825950/bff41534-6372-4416-94c3-3e5e0141c877)
 
 
 
@@ -337,6 +311,48 @@ Poprawki
 - poprawki napisów w belce nawigacyjnej dla Wykop XS
 - błąd czarnego koloru tekstu w przyciskach na belce
 - błąd przycisku Mirkoukrywacza otwierającego stronę ustawień
+
+
+
+
+
+
+
+
+   
+***
+   
+
+
+
+
+# Wesołych Świąt
+> 2023-12-24
+
+https://go.wykopx.pl/.97UGC     
+   
+[![WykopX-Wesolych-Swiat](https://github.com/wykopx/WykopX/assets/123825950/5e83d30c-ff44-4305-af9f-e5a898fee9f5)](https://go.wykopx.pl/.97UGC)
+
+   
+***
+   
+
+# [2.45.0] Firefox 121
+> 2023-11-20
+
+Wykop X Style oraz Wykop XS działają w Firefoxie!
+Zapowiadana od jakiegoś czasu obsługa selektora :has() w końcu została zaimplementowana w Firefoxie.
+Webdeveloperzy czekali na ten moment 16 lat, ale w końcu się stało! 
+19 grudnia 2023 roku przeglądarka Firefox - jako ostatnia - nauczyła się rozpoznawać selektor :has()
+
+Dzięki temu Wykop X Style oraz skrypt Wykop XS oficjalnie działa już także w Firefoxie
+
+Z tej okazji w najnowszej wersji nowa tapeta belki nawigacyjnej oraz nowe logo Wykopu przedstawiające liska:
+
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/bff41534-6372-4416-94c3-3e5e0141c877)
+
+
 
 
 ***
