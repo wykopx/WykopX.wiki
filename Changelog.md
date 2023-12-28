@@ -152,7 +152,7 @@ Przełącznik możesz umieścić w dowolnym miejscu notatki, zarówno na począt
 
 ***
 
-##Lista plusujących
+## Lista plusujących
 Zaawansowane dostosowanie listy plusujących
 
 - włączenie wyświetlania nazw użytkowników w odpowiadających im kolorach
@@ -183,7 +183,8 @@ Do wyboru możliwość osobnego włączenia/wyłączenia wyświetlania koloru zi
 - wyróżnienie nazwy ulubionych Mireczków na liście plusujących osób za pomocą pogrubionej czcionki i czarnego tła pod nickiem
 
    
-##Rozwijanie spoilerów
+## Spoilery w tekście
+Rozwijanie spoilerów
 Nowa funkcja automatycznego rozwijania spoilerów umieszczanych w tekście za wykrzyknikami np.:
 
 ! treść ukrytego spoilera
@@ -261,16 +262,18 @@ Nowa funkcja "**QuickLinks**" - szybkie linki do kategorii Strony głównej, Wyk
     
 
 
+***
 
-
-
+   
 **BELKA NAWIGACYJNA**   
 - Możliwość zmiany wielkości czcionki w górnej belce nawigacyjnej
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/8e700a5c-08b1-4509-9494-6f00b4fee4c9)
+       
+     
+***  
     
-   
-**ULUBIONY TAG**   
+## ULUBIONY TAG   
 - można teraz wybrać dwa ulubione tagi
 - nowa funkcja przypinająca na liście powiadomień wpisy/znaleziska z ulubionymi tagami na szczyt listy
 
