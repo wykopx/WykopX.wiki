@@ -50,12 +50,16 @@ Niestety z takim zachowaniem zabawa w ostatnią cyfrę po zaplusowaniu nie ma ż
 - wiesz jaka liczba będzie po zaplusowaniu
 - liczba po zaplusowaniu nie jest aktualna
 
-Wykop XS znowu umożliwia udział w tej zabawie:
-- liczba plusów jest ukryta np. zamiast 
-![image](https://github.com/wykopx/WykopX/assets/123825950/d8af4874-2899-43f2-9cdc-f0c658d4ad91) 
-wyświetla się liczba 
-![image](https://github.com/wykopx/WykopX/assets/123825950/bfba982e-693b-490d-8635-ac81257439ab)
-aby nie zdradzać od razu jaki będzie wynik "losowania".
+Wykop XS przywraca sens udziału w tej zabawie:      
+- liczba plusów jest ukryta np. zamiast    
+    
+![image](https://github.com/wykopx/WykopX/assets/123825950/d8af4874-2899-43f2-9cdc-f0c658d4ad91)    
+   
+wyświetla się liczba      
+    
+![image](https://github.com/wykopx/WykopX/assets/123825950/bfba982e-693b-490d-8635-ac81257439ab)      
+   
+aby nie zdradzać od razu jaki będzie wynik "losowania".   
  
 - po zaplusowaniu sprawdzana jest aktualna liczba plusów we wpisie z danymi z serwera Wykopu
 
