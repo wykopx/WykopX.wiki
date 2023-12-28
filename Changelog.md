@@ -52,6 +52,29 @@ Twitter:
 ![image](https://github.com/wykopx/WykopX/assets/123825950/261b3cc9-3a1f-449f-ac70-22762d3252f8)
    
 
+**Lista plusujących wpis / komentarz**
+Zaawansowane dostosowanie listy plusujących
+
+- włączenie wyświetlania nazw użytkowników w odpowiadających im kolorach
+Do wyboru możliwość osobnego włączenia/wyłączenia wyświetlania koloru zielonek/bordo/pomarańczek
+
+
+- sortowanie według kolorów (według jednej z 6 kolejności)
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/9aeb5273-26a3-48e8-ac04-2edfdb576c21)
+
+- wyświetlenie plusów od oficjalnych kont Wykopowych aka 'moderacja' np. od Michała, Ani lub konta @wykop jako pierwszych na liście
+
+- usunięcie podkreślenia z linków po najechaniu na nazwę użytkownika
+
+- możliwość usunięcia z listy plusujących kont które są już usunięte lub przesunięcie ich na sam koniec listy
+
+
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/66d67ee8-7471-4210-b849-208fe4f49952)
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/fdfab66d-1346-4d37-9bdc-bdb257005eb9)
+
    
 
 Inne:
