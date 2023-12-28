@@ -62,18 +62,59 @@ aby nie zdradzać od razu jaki będzie wynik "losowania".
 ***
     
    
-**Wykop XS - Notatkowator**    
+## Notatkowator
+
+Nowy Notatkowator wzbogacony o więcej przydatnych funkcji i poprawioną szybkością działania    
+
 - nowy styl wyswietlania notatek znany ze starego Notatkowatora2000 - notatka wyswietla sie koło profilu
+
 - mozliwosc wybrania separatora / ikonki oddzielajacej notatke od nazwy uzytkownika lub wybranie dowolnego własnego znaku, emoji lub tekstu
-- funkcja vertical | 
 
-***
+**Ukrywanie części notatki znakiem |**
+- funkcja ukrywania fragmentu notatki który znajduje się za znakiem |   
 
-Wykop XS - Mirkoukrywacz
-- możliwość ukrywania Znalezisk na głównej i w Wykopalisku
-- poprawki Mirkoukrywacza
-- optymalizacja szybkosci dzialania
-- możliwość wyczyszczenia starych wpisów z Mirkowołacza jednym kliknięciem - usunięcie np. wszystkich elementów ukrytych ponad 7 dni temu
+Na przykład w notatce `fajny kolega | urodziny w styczniu` notatka koło nazwy użytkownika pokaże: "**fajny kolega...**" oznaczając wielokropkiem, że jest jeszze ukryta część notatki. Po najechaniu myszą na notatkę zobaczysz jej pełną treść.
+      
+   
+**Przełączniki +m**   
+Jeśli w notatce umieścisz jeden z przełączników włączysz jedną z wybranych funkcji:   
+
+- zmiana koloru notatki    
+- oznaczenie prawdziwej płci użytkownika (kolor paska) tzw. "fałszywy różowy pasek".
+Na przykład jeżeli wiesz, że jakiś Mirek ukrywa się za kontem z różowym paskiem, 
+dodaj notatkę: `+m` (m od "mężczyzna") lub np. `Ten kolega próbuje wystrychnąć mnie na dudka +m`
+
+Za każdym razem, gdy znów trafisz na jego wpisy lub komentarze - jego pasek będzie niebieski, a nie różowy. 
+Niebieski będzie też jego avatar czy nazwa nicku - jeśli włączysz odpowiednie funkcje w Wykop X Style.
+
+Przełącznik możesz umieścić w dowolnym miejscu notatki, zarówno na początku, na końcu jak i w środku notatki 
+   
+| przełącznik | nazwa skrótu | opis działania
+|---|---|---|
+|     |     |     |
+| +m | **m**ężczyzna | zmienia pasek użytkownika na niebieski |
+|     |     |     |
+| +f  | **f**emale | zmienia pasek użytkownka na różowy |
+| +k  | **k**obieta  |  zmienia pasek użytkownika na różowy |
+|     |     |     |
+| c | **c**zerwony | kolor notatki: czerwony 
+| z | **z**ielony | kolor notatki: zielony
+| n | **n**iebieski | kolor notatki: niebieski
+| p | **p**omarańczowy | kolor notatki: pomarańczowy
+| r | **r**óżowy | kolor notatki: różowy
+| ż | **ż**ółty | kolor notatki: żółty
+
+   
+  
+   
+***   
+     
+   
+## Mirkoukrywacz   
+- możliwość **ukrywania Znalezisk na głównej i w Wykopalisku**    
+- poprawki Mirkoukrywacza   
+- optymalizacja szybkosci dzialania   
+- możliwość **wyczyszczenia starych wpisów z Mirkowołacza jednym kliknięciem** - usunięcie np. wszystkich elementów ukrytych ponad 7 dni temu   
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/22f4d9f1-32c7-4618-a068-b9e5be2b1aeb)
 
@@ -84,10 +125,6 @@ Wykop XS - Mirkoukrywacz
 
 
 ***
-
-Wykop XS - wyświetlania liczby powiadomień w tytule karty Wykopu
-
-- naprawienie błędu nie wyswietlania liczby nowych znalezisk z obserwowanym tagiem
 
 
 ***
@@ -135,12 +172,31 @@ Do wyboru możliwość osobnego włączenia/wyłączenia wyświetlania koloru zi
 ![image](https://github.com/wykopx/WykopX/assets/123825950/fdfab66d-1346-4d37-9bdc-bdb257005eb9)
 
    
+**Rozwijanie spoilerów**
+Nowa funkcja automatycznego rozwijania spoilerów umieszczanych w tekście za wykrzyknikami np.:
+
+! treść ukrytego spoilera
+
 
 Inne:
 - poprawki przy wyświetlaniu oznaczeń "Przeczytanych" znalezisk
 
 
+Wykop XS - wyświetlania liczby powiadomień w tytule karty Wykopu
 
+- naprawienie błędu nie wyswietlania liczby nowych znalezisk z obserwowanym tagiem
+
+
+- obrazek Doodle nie zasłania już przycisków "Mikroblog", "Mój Wykop", "Ulubione" itd.
+
+-- "--autoOpenMoreContentEverywhere" domyslnie włączona i dziala bez Wykop X Style
+
+
+- poprawiona animacja eksplozji plusowania przy wpisach, które mają obrazek/wideo
+
+
+- poprawienie wyświetlania nazwy obserwowanego Mireczka wśród plusujących wpis
+- dodatkowe wyróznienie nazwy obserwowanych Mireczków na liście plusujących osób za pomocą pogrubionej czcionki i czarnego tła pod nickiem
 
 ***
 
