@@ -6,7 +6,7 @@ Mnóstwo nowych funkcji, optymalizacja kodu, szybsze działanie i sporo nowych u
    
    
    
-## Wykop XS - CTRL+V   
+## Wklejanie zdjęć CTRL+V   
    
 **Wklejanie zdjęć CTRL+V ze schowka prosto do wpisu podczas pisania wpisu lub komentarza **   
 - Możesz zaznaczyć plik *.jpg, *.png, *.webp na pulpicie i wcisnąć CTRL+C
@@ -21,7 +21,8 @@ Nie musisz już bawić się w konwertowanie zdjęcia *.webp w programach graficz
 ***
     
    
-**Wykop XS - Plusy na żywo**    
+## Plusy na żywo   
+**Wykop XS - Aktualizowane liczby plusów** 
    
 Skrolujesz mikroblog, stronę jakiegoś #tagu lub po prostu czytasz komentarze pod popularnym wpisem. 
 Wykop XS na bieżąco sprawdza liczbę plusów i pokazuje Ci zarówno aktualny stan liczby plusów/minusów oraz krótką animację ile ich przybyło.
@@ -34,12 +35,23 @@ Nie są sprawdzane również plusy na nieaktywnych kartach Wykopu.
 Dzięki temu pobieranych jest bardzo mało danych, a procesor Twojego komputera praktycznie w ogóle tego nie odczuwa.
 
     
+## Ostatnia cyfra
 **Wykop XS - Zabawa w ostatnią cyfrę po plusowaniu**    
 
 W starym Wykopie z 2022 roku po zaplusowaniu Wykop sprawdzał w bazie danych ile nowych plusów przybyło odkąd wpis/komentarz zostały otworzone, dodawał Twojego plusa i wyświetlał łączną, zaktualizowaną liczbę. 
 
-Nowy Wykop 2023 niestety zawsze po prostu dodaje +1 do liczby, nawet jeśli międzycz
+Nowy Wykop 2023 niestety zawsze po prostu dodaje +1 do liczby, nawet jeśli międzyczasie ktoś ten wpis zaplusował.   
+Niestety z takim zachowaniem zabawa w ostatnią cyfrę po zaplusowaniu nie ma żadnego sensu bo:
+- wiesz jaka liczba będzie po zaplusowaniu
+- liczba po zaplusowaniu nie jest aktualna
 
+Wykop XS znowu umożliwia udział w tej zabawie:
+- liczba plusów jest ukryta np. zamiast ![image](https://github.com/wykopx/WykopX/assets/123825950/23dff769-fff2-4f04-936d-6f986b70a977) wyświetla się liczba ![image](https://github.com/wykopx/WykopX/assets/123825950/ca397ef0-f014-400b-a923-bc08fc9ffa3f) 
+- po zaplusowaniu sprawdzana jest aktualna liczba plusów we wpisie
+- wyświetlona jest liczba Twojego plusa wraz z animacją pokazującą którą liczbę od 0 do 9 wylosowałeś 
+   
+   
+   
 ***
     
    
