@@ -337,7 +337,7 @@ https://go.wykopx.pl/.97UGC
 ***
    
 
-# [2.45.0] Firefox 121
+# Firefox 121
 > 2023-11-20
 
 Wykop X Style oraz Wykop XS działają w Firefoxie!
