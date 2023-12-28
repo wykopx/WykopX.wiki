@@ -273,7 +273,7 @@ Nowa funkcja "**QuickLinks**" - szybkie linki do kategorii Strony głównej, Wyk
      
 ***  
     
-## ULUBIONY TAG   
+## Ulubione #tagi  
 - można teraz wybrać dwa ulubione tagi
 - nowa funkcja przypinająca na liście powiadomień wpisy/znaleziska z ulubionymi tagami na szczyt listy
 
