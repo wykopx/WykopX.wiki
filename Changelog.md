@@ -120,22 +120,27 @@ Niebieski może być także jego avatar, a nawet nazwa nicku - jeśli włączysz
 
 Przykład:
 ### Fałszywy różowy pasek
-
+     
+    
 1.   Spotykasz komentarz fałszywego różowego paska:    
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/4fae4fb6-ac17-4db7-9525-4ac5c8cf82b0)
-   
-2.   Dodaj notatkę zawierającą w treści **+m**  (m - od "mężczyzna"):
+     
+    
+    
+2.   Dodaj notatkę zawierającą w treści **+m**  (m od "mężczyzna"):
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/53276673-342d-45fa-b158-234b270277a2)
-   
+      
+    
+    
 3.   Od tej pory ten użytkownik będzie oznaczany niebieskim, a nie różowym paskiem:
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/b17a8fb5-1e5c-4d17-a0fe-92fdc7b7c811)
 
-
-
-Przełącznik możesz umieścić w dowolnym miejscu notatki, zarówno na początku, na końcu jak i w środku notatki 
+     
+     
+Przełącznik możesz umieścić w dowolnym miejscu w treści notatki, zarówno na początku, na końcu jak i w środku 
       
 | przełącznik | nazwa skrótu | opis działania
 |---|---|---|
@@ -145,12 +150,12 @@ Przełącznik możesz umieścić w dowolnym miejscu notatki, zarówno na począt
 | +f  | **f**emale | zmienia pasek użytkownka na różowy |
 | +k  | **k**obieta  |  zmienia pasek użytkownika na różowy |
 |     |     |     |
-| c | **c**zerwony | kolor notatki: czerwony 
-| z | **z**ielony | kolor notatki: zielony
-| n | **n**iebieski | kolor notatki: niebieski
-| p | **p**omarańczowy | kolor notatki: pomarańczowy
-| r | **r**óżowy | kolor notatki: różowy
-| ż | **ż**ółty | kolor notatki: żółty
+| +c | **c**zerwony | kolor notatki: czerwony 
+| +z | **z**ielony | kolor notatki: zielony
+| +n | **n**iebieski | kolor notatki: niebieski
+| +p | **p**omarańczowy | kolor notatki: pomarańczowy
+| +r | **r**óżowy | kolor notatki: różowy
+| +ż | **ż**ółty | kolor notatki: żółty
 
    
   
