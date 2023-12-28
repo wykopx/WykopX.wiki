@@ -70,16 +70,25 @@ Nowy Notatkowator wzbogacony o więcej przydatnych funkcji i poprawioną szybko�
 
 - mozliwosc wybrania separatora / ikonki oddzielajacej notatke od nazwy uzytkownika lub wybranie dowolnego własnego znaku, emoji lub tekstu
 
-**Ukrywanie części notatki znakiem |**
+**Lista wszystkich notatek** 
+Wykop XS buduje tabelę w której znajdują się wszyscy użytkownicy wraz z notatkami, które przy nich zapisałeś.
+
+**Ukrywanie fragmentu notatki znakiem |**
 - funkcja ukrywania fragmentu notatki który znajduje się za znakiem |   
 
 Na przykład w notatce `fajny kolega | urodziny w styczniu` notatka koło nazwy użytkownika pokaże: "**fajny kolega...**" oznaczając wielokropkiem, że jest jeszze ukryta część notatki. Po najechaniu myszą na notatkę zobaczysz jej pełną treść.
       
+![image](https://github.com/wykopx/WykopX/assets/123825950/440d9abc-1e6b-42fd-942b-68daf48c8e00)
+
    
 **Przełączniki +m**   
 Jeśli w notatce umieścisz jeden z przełączników włączysz jedną z wybranych funkcji:   
 
 - zmiana koloru notatki    
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/5165f688-fa9e-4caf-9094-b4bb77344355)
+
+
 - oznaczenie prawdziwej płci użytkownika (kolor paska) tzw. "fałszywy różowy pasek".
 Na przykład jeżeli wiesz, że jakiś Mirek ukrywa się za kontem z różowym paskiem, 
 dodaj notatkę: `+m` (m od "mężczyzna") lub np. `Ten kolega próbuje wystrychnąć mnie na dudka +m`
@@ -148,7 +157,7 @@ Twitter:
 ![image](https://github.com/wykopx/WykopX/assets/123825950/261b3cc9-3a1f-449f-ac70-22762d3252f8)
    
 
-**Lista plusujących wpis / komentarz**
+##Lista plusujących
 Zaawansowane dostosowanie listy plusujących
 
 - włączenie wyświetlania nazw użytkowników w odpowiadających im kolorach
@@ -156,47 +165,53 @@ Do wyboru możliwość osobnego włączenia/wyłączenia wyświetlania koloru zi
 
 
 - sortowanie według kolorów (według jednej z 6 kolejności)
-
+   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/9aeb5273-26a3-48e8-ac04-2edfdb576c21)
-
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/091db9e5-37e9-42e5-9f65-c1f11feb6b8d)
+   
+   
 - wyświetlenie plusów od oficjalnych kont Wykopowych aka 'moderacja' np. od Michała, Ani lub konta @wykop jako pierwszych na liście
-
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/4e534210-e3a8-4e32-8378-8fba61aea476)
+   
+   
 - usunięcie podkreślenia z linków po najechaniu na nazwę użytkownika
 
 - możliwość usunięcia z listy plusujących kont które są już usunięte lub przesunięcie ich na sam koniec listy
-
 
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/66d67ee8-7471-4210-b849-208fe4f49952)
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/fdfab66d-1346-4d37-9bdc-bdb257005eb9)
 
+- wyróżnienie nazwy ulubionych Mireczków na liście plusujących osób za pomocą pogrubionej czcionki i czarnego tła pod nickiem
+
    
-**Rozwijanie spoilerów**
+##Rozwijanie spoilerów
 Nowa funkcja automatycznego rozwijania spoilerów umieszczanych w tekście za wykrzyknikami np.:
 
 ! treść ukrytego spoilera
 
-
-Inne:
-- poprawki przy wyświetlaniu oznaczeń "Przeczytanych" znalezisk
+   
+***
+   
+   
 
 
 Wykop XS - wyświetlania liczby powiadomień w tytule karty Wykopu
+- naprawienie błędu nie wyswietlania liczby powiedomień o nowych znaleziskach z obserwowanym tagiem
 
-- naprawienie błędu nie wyswietlania liczby nowych znalezisk z obserwowanym tagiem
-
+- poprawki przy wyświetlaniu oznaczeń "Przeczytanych" znalezisk
 
 - obrazek Doodle nie zasłania już przycisków "Mikroblog", "Mój Wykop", "Ulubione" itd.
 
 -- "--autoOpenMoreContentEverywhere" domyslnie włączona i dziala bez Wykop X Style
 
-
-- poprawiona animacja eksplozji plusowania przy wpisach, które mają obrazek/wideo
-
+- poprawiona animacja eksplozji plusowania przy wpisach, które mają obrazek/wideo - plusy nie znikają za obrazkiem we wpisie
 
 - poprawienie wyświetlania nazwy obserwowanego Mireczka wśród plusujących wpis
-- dodatkowe wyróznienie nazwy obserwowanych Mireczków na liście plusujących osób za pomocą pogrubionej czcionki i czarnego tła pod nickiem
+
 
 ***
 
