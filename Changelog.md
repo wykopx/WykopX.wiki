@@ -1,4 +1,6 @@
-# [3.0.0] Wkrótce w 2024
+# [3.0.0] 
+
+### Premiera wersji 3.0.0 już wkrótce! Na początku 2024 roku.
 
 Ogromne zmiany w "Wykop X Style" oraz w skrypcie "Wykop XS".   
     
