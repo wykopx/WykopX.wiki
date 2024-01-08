@@ -142,20 +142,23 @@ Przykład:
      
 Przełącznik możesz umieścić w dowolnym miejscu w treści notatki, zarówno na początku, na końcu jak i w środku 
       
-| przełącznik | nazwa skrótu | opis działania
-|---|---|---|
-|     |     |     |
-| +m | **m**ężczyzna | zmienia pasek użytkownika na niebieski |
-|     |     |     |
-| +f  | **f**emale | zmienia pasek użytkownka na różowy |
-| +k  | **k**obieta  |  zmienia pasek użytkownika na różowy |
-|     |     |     |
-| +c | **c**zerwony | kolor notatki: czerwony 
-| +z | **z**ielony | kolor notatki: zielony
-| +n | **n**iebieski | kolor notatki: niebieski
-| +p | **p**omarańczowy | kolor notatki: pomarańczowy
-| +r | **r**óżowy | kolor notatki: różowy
-| +ż | **ż**ółty | kolor notatki: żółty
+| przełącznik | nazwa skrótu | opis działania | alternatywne skróty
+|---|---|---|---|
+|     |     |     |    |
+| **+m** | **m**ężczyzna | zmienia pasek użytkownika na niebieski | +male +mężczyzna +niebieski
+|     |     |     |    |
+| **+k**  | **k**obieta  |  zmienia pasek użytkownika na różowy | +kobieta +f +female +różowa
+|     |     |     |    |
+| **+c** | **c**zerwony | kolor notatki: czerwony | +czerwony +red
+| **+z** | **z**ielony | kolor notatki: zielony | +zielony +green
+| **+n **| **n**iebieski | kolor notatki: niebieski | +blue
+| **+p** | **p**omarańczowy | kolor notatki: pomarańczowy | +pomarańcz +pomarańczowy +orange
+| **+r** | **r**óżowy | kolor notatki: różowy | +róż +różowy +pink
+| **+ż** | **ż**ółty | kolor notatki: żółty | +z +żółty +yellow
+|     |     |     |    |
+| **+b** | **b**old | **notatka pogrubiona** | +bold +bolder +strong +pogrubienie
+| **+i** | **i**talics | __notatka kursywą__ | +kursywa +italics
+| **+u** | **u**nderline | podkreślenie pod notatką | +underline +podkreślenie
 
    
   
