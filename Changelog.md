@@ -38,6 +38,11 @@ Ikonka pojawia się:
 - przy nicku w dodanym znalezisku
 - przy nicku na liście plusujących
 
+Przykład znaleziska zbanowanego użytkownika:
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/efc1b2e6-5643-4586-83b6-fb2583599bfa)
+
+
 Informacja o banie
 Na stronie profilowej zbanowanego użytkownika pojawia się szczegółowa informacja:
 - za co użytkownik dostał bana
@@ -50,8 +55,7 @@ Na stronie profilowej zbanowanego użytkownika pojawia się szczegółowa inform
 
 Dodatkowa informacja o błędzie Wykopu źle wyświetlającym czas końca bana zimą i jesienią (w trakcie trwania czasu zimowego)
 
-![image](https://github.com/wykopx/WykopX/assets/123825950/4b152594-3065-41af-813f-1a4d974f20b1)
-
+![image](https://github.com/wykopx/WykopX/assets/123825950/10aa0dd3-a8cf-4a63-83b8-7d21175a9417)
 
 
     
