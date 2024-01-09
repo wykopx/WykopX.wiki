@@ -48,9 +48,9 @@ Na stronie profilowej zbanowanego użytkownika pojawia się szczegółowa inform
 ![image](https://github.com/wykopx/WykopX/assets/123825950/c71db271-7fb3-4290-a4c9-5df5a31535f1)
 
 
-Dodatkowa informacja o błędzie Wykopu źle wyświetlającym czas końca bana zimą
+Dodatkowa informacja o błędzie Wykopu źle wyświetlającym czas końca bana zimą i jesienią (w trakcie trwania czasu zimowego)
 
-![image](https://github.com/wykopx/WykopX/assets/123825950/34992f40-2fca-40c9-9a5d-d84141dcb5f1)
+![image](https://github.com/wykopx/WykopX/assets/123825950/4b152594-3065-41af-813f-1a4d974f20b1)
 
 
 
