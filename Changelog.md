@@ -22,6 +22,38 @@ Mnóstwo nowych funkcji, optymalizacja kodu, szybsze działanie i sporo nowych u
 Jeśli wklejany plik graficzny będzie w formacie *.webp Wykop XS automatycznie przekonkwertuje go na *.png i od razu doda do wpisu/komentarza.   
 Nie musisz już bawić się w konwertowanie zdjęcia *.webp w programach graficznych, przesyłania do serwisów konwertujących czy robienia screenshota obrazka. 
    
+
+***
+
+Wyróżnianie zbanowanych użytkowników
+- wyróżnienie użytkowników, którzy mają bana za pomocą koloru
+- domyślnie jest to kolor "bananowy" (żółty), można go zmienić np. na szary lub czerwony
+- można włączyć wyróżnianie kolorów zbanowanych użytkowników we wpisach i komentarzach oraz osobno na liście plusujących
+
+Ikonka banana 🍌
+Przy nicku użtkownika, który ma bana pojawia się ikonka 🍌
+- ikonkę banana można zmienić na inną np. 🚫 lub ❌
+Ikonka pojawia się:
+- przy nicku we wpisach i komentarzach
+- przy nicku w dodanym znalezisku
+- przy nicku na liście plusujących
+
+Informacja o banie
+Na stronie profilowej zbanowanego użytkownika pojawia się szczegółowa informacja:
+- za co użytkownik dostał bana
+- na jak długo (np. "Ban kończy się za 4 miesiące")
+- dokładna data i czas końca bana
+
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/c71db271-7fb3-4290-a4c9-5df5a31535f1)
+
+
+Dodatkowa informacja o błędzie Wykopu źle wyświetlającym czas końca bana zimą
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/34992f40-2fca-40c9-9a5d-d84141dcb5f1)
+
+
+
     
 ***
     
