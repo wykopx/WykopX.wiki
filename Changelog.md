@@ -120,13 +120,13 @@ Nowy Notatkowator wzbogacony o więcej przydatnych funkcji i poprawioną szybko�
 - całkowicie nowy, usprawniony sposób sprawdzania notatek z serwera wykopu
     
     
-**LISTA WSZYSTKICH NOTATEK** 
+### Lista wszystkich notatek
 Wykop XS buduje tabelę w której znajdują się wszyscy użytkownicy wraz z notatkami, które przy nich zapisałeś.
    
 
 ***
    
-   
+### Ukrywanie fragmentu notatki   
 **UKRYWANIE FRAGMENTU NOTATKI ZNAKIEM PIONOWEJ KRESKI |**
 - funkcja ukrywania fragmentu notatki który znajduje się za znakiem |   
    
@@ -137,8 +137,8 @@ Na przykład w notatce `fajny kolega | urodziny w styczniu` notatka koło nazwy 
     
 ***
     
-         
-**PRZEŁĄCZNIKI**    
+
+### Przełączniki    
    
 Jeśli w notatce umieścisz jeden z przełączników włączysz jedną z wybranych funkcji:   
 
