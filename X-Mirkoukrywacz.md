@@ -54,7 +54,9 @@ Klikając na ❌ możesz usunąć dowolny element z listy aby ponownie wyświetl
 
 ### Mirkoukrywacz
 Skrypt z 2016, którego autorem był [https://wykop.pl/ludzie/zranoI](@zranoI)   
-Mirkoukrywacz ukrywał wpisy na Mikroblogu. Zobacz: [[wpis na mirko](https://go.wykopx.pl/.2uzVf)] | [[skrypt](https://greasyfork.org/pl/scripts/19459-mirkoukrywacz)]
+Mirkoukrywacz ukrywał wpisy na Mikroblogu.    
+   
+Zobacz: [[wpis na mirko](https://go.wykopx.pl/.2uzVf)] | [[skrypt](https://greasyfork.org/pl/scripts/19459-mirkoukrywacz)]
 
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/e7ea8414-2b16-44bd-bca1-d9c8ff4964bb)
@@ -63,8 +65,13 @@ Mirkoukrywacz ukrywał wpisy na Mikroblogu. Zobacz: [[wpis na mirko](https://go.
 ### Krawężnik
 Skrypt z 2017 roku, którego autorem byli @ZasilaczKomputerowy oraz @shar
 
-Krawężnik pozwalał na proste "zwinięcie" wpisów na mikroblogu Zobacz: [[wpis na mirko 1.](https://go.wykopx.pl/.3KuWx)] | [wpis na mirko 2.](https://go.wykopx.pl/.3Kqby)]| [[skrypt](https://greasyfork.org/en/scripts/26217-kraw%C4%99%C5%BCnik)] | [[GitHub](https://github.com/sagittarius89/kerbstone)]
+Krawężnik pozwalał na proste "zwinięcie" wpisów na mikroblogu   
+   
+Zobacz: [[wpis na mirko 1.](https://go.wykopx.pl/.3KuWx)] | [wpis na mirko 2.](https://go.wykopx.pl/.3Kqby)]| [[skrypt](https://greasyfork.org/en/scripts/26217-kraw%C4%99%C5%BCnik)] | [[GitHub](https://github.com/sagittarius89/kerbstone)]
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/6b286873-b5e9-406c-9047-254614276bdb)
 
 
+https://wykop.pl/wpis/21437073/od-dluzszego-czasu-mialem-w-planach-dopisanie-funk
+https://wykop.pl/wpis/21448897/stworzylem-nowy-dodatek-do-wykopu-kraweznik-mozesz
+https://wykop.pl/wpis/70084619/randomanimeshit-hyde-hololive-shirakamifubuki-kuro
