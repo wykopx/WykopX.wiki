@@ -23,7 +23,8 @@ i wybierając opcję `Wykop X - Notatkowator`
    
 ***
    
-### Ukrywanie fragmentu notatki   
+# Ukrywanie fragmentu notatki  
+ 
 **UKRYWANIE FRAGMENTU NOTATKI ZNAKIEM PIONOWEJ KRESKI |**
 - funkcja ukrywania fragmentu notatki który znajduje się za znakiem |   
    
