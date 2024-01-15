@@ -1,4 +1,5 @@
-## Notatkowator
+## Notatkowator 
+Czyli pokazywanie notatek zapisanych przy użytkownikach
 
 **Nowy Notatkowator** wzbogacony o więcej przydatnych funkcji i poprawioną szybkością działania    
 
