@@ -23,12 +23,10 @@ Możesz ukryć pojedynczy komentarz lub cały wpis razem ze wszystkimi komentarz
    
    
    
-![image](https://github.com/wykopx/WykopX/assets/123825950/501bd722-9803-4e14-be10-35f364665b87)
-   
-![image](https://github.com/wykopx/WykopX/assets/123825950/e1106c71-2367-4b8f-a1ed-26d12018c545)
+![image](https://github.com/wykopx/WykopX/assets/123825950/4456fd78-aa67-4ada-ae5d-daee27fdaf51)
    
 
-   
+
 
 # Lista ukrytych i zwiniętych elementów
       
