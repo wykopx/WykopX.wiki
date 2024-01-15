@@ -29,6 +29,10 @@ Jeśli wklejany plik graficzny będzie w formacie *.webp Wykop XS automatycznie 
 Nie musisz już bawić się w konwertowanie zdjęcia *.webp w programach graficznych, przesyłania do serwisów konwertujących czy robienia screenshota obrazka. 
    
 
+![image](https://github.com/wykopx/WykopX/assets/123825950/deae0364-b4c2-4f71-ba3b-777e6dacc65a)
+
+
+
 ***
 
 Wyróżnianie zbanowanych użytkowników
