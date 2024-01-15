@@ -48,11 +48,11 @@ Klikając na ❌ możesz usunąć dowolny element z listy aby ponownie wyświetl
 
 
 
-### Historia
+# Historia
 **Wykop X Mirkoukrywacz** to połączenie i rozwinięcie dwóch starych, niedziałających wtyczek, dodających proste funkcjonalności. Wtyczki te były popularne kilka lat temu na wykopie jednak w 2023 roku przestały działać, ponieważ kod strony Wykopu został całkowicie zmieniony.
 
 
-- Mirkoukrywacz
+### Mirkoukrywacz
 Skrypt z 2016, którego autorem był [https://wykop.pl/ludzie/zranoI](@zranoI)   
 Mirkoukrywacz ukrywał wpisy na Mikroblogu. Zobacz: [[wpis na mirko](https://go.wykopx.pl/.2uzVf)] | [[skrypt](https://greasyfork.org/pl/scripts/19459-mirkoukrywacz)]
 
@@ -60,10 +60,10 @@ Mirkoukrywacz ukrywał wpisy na Mikroblogu. Zobacz: [[wpis na mirko](https://go.
 ![image](https://github.com/wykopx/WykopX/assets/123825950/e7ea8414-2b16-44bd-bca1-d9c8ff4964bb)
 
 
-- Krawężnik
+### Krawężnik
 Skrypt z 2017 roku, którego autorem byli @ZasilaczKomputerowy oraz @shar
 
-Krawężnik pozwalał na proste "zwinięcie" wpisów na mikroblogu Zobacz: [[wpis na mirko](https://go.wykopx.pl/.2uzVf)] | [[skrypt](https://greasyfork.org/en/scripts/26217-kraw%C4%99%C5%BCnik)]
+Krawężnik pozwalał na proste "zwinięcie" wpisów na mikroblogu Zobacz: [[wpis na mirko 1.](https://go.wykopx.pl/.3KuWx)] | [wpis na mirko 2.](https://go.wykopx.pl/.3Kqby)]| [[skrypt](https://greasyfork.org/en/scripts/26217-kraw%C4%99%C5%BCnik)] | [[GitHub](https://github.com/sagittarius89/kerbstone)]
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/6b286873-b5e9-406c-9047-254614276bdb)
 
