@@ -1,8 +1,16 @@
  # Mirkoukrywacz   
 
-- możliwość **ukrywania Znalezisk na głównej i w Wykopalisku**    
-- poprawki Mirkoukrywacza   
-- optymalizacja szybkosci dzialania   
+Każdy wpis, komentarz i znalezisko możesz na zawsze ukryć z wykopu za pomocą Mirkoukrywacza.
+ 
+Nie zobaczysz go więcej wyświetlanego w żadnym miejscu na Wykopie.
+
+Możesz ukryć pojedynczy komentarz lub cały wpis razem ze wszystkimi komentarzami pod nim.
+
+   
+- **ukrywanie Znalezisk na głównej i w Wykopalisku**    
+- ukrywanie wpisów z mikrobloga i stron #tagów
+- ukrywanie komentarzy pod znaleziskami i wpisami na mikroblogu
+- lista wszystkich ukrytych elementów
 - możliwość **wyczyszczenia starych wpisów z Mirkowołacza jednym kliknięciem** - usunięcie np. wszystkich elementów ukrytych ponad 7 dni temu   
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/22f4d9f1-32c7-4618-a068-b9e5be2b1aeb)
@@ -12,13 +20,8 @@
 ![image](https://github.com/wykopx/WykopX/assets/123825950/e1106c71-2367-4b8f-a1ed-26d12018c545)
 
 
-# Mirkoukrywacz   
-Każdy wpis i komentarz możesz ukryć. 
-Nie zobaczysz go więcej wyświetlanego na Mikroblogu czy pod znaleziskiem.
 
-Możesz ukryć pojedynczy komentarz lub cały wpis razem ze wszystkimi komentarzami pod nim.
 
-   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/2266b882-63dc-4b16-82ef-b44a21282d54)
    
 ![image](https://user-images.githubusercontent.com/123825950/218318851-5c3c0a13-fa91-4506-86ad-216e9ec6b57f.png)    
