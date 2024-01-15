@@ -35,6 +35,8 @@ Nie musisz już bawić się w konwertowanie zdjęcia *.webp w programach graficz
 
 ***
 
+## Zbanowani użytkownicy 🍌
+
 Wyróżnianie zbanowanych użytkowników
 - wyróżnienie użytkowników, którzy mają bana za pomocą koloru
 - domyślnie jest to kolor "bananowy" (żółty), można go zmienić np. na szary lub czerwony
@@ -119,16 +121,18 @@ wyświetla się liczba
    
 ## Notatkowator
 
-Nowy Notatkowator wzbogacony o więcej przydatnych funkcji i poprawioną szybkością działania    
+**Nowy Notatkowator** wzbogacony o więcej przydatnych funkcji i poprawioną szybkością działania    
 
 - nowy styl wyswietlania notatek znany ze starego Notatkowatora2000 - notatka wyswietla sie koło profilu
 
 - mozliwosc wybrania separatora / ikonki oddzielajacej notatke od nazwy uzytkownika lub wybranie dowolnego własnego znaku, emoji lub tekstu
    
-- całkowicie nowy, usprawniony sposób sprawdzania notatek z serwera wykopu
+- całkowicie nowy, usprawniony i szybszy sposób sprawdzania notatek z serwera wykopu
     
+Szczegółówy opis działania nowego Notatkowatora na stronie:    
+https://github.com/wykopx/WykopX/wiki/X-Notatkowator
     
-### Lista wszystkich notatek
+## Lista wszystkich notatek
 Wykop XS buduje tabelę w której znajdują się wszyscy użytkownicy wraz z notatkami, które przy nich zapisałeś.
    
 
