@@ -1,5 +1,6 @@
  # Mirkoukrywacz   
 
+
 Każdy wpis, komentarz i znalezisko możesz na zawsze ukryć z wykopu za pomocą Mirkoukrywacza.
  
 Nie zobaczysz go więcej wyświetlanego w żadnym miejscu na Wykopie.
@@ -12,6 +13,31 @@ Możesz ukryć pojedynczy komentarz lub cały wpis razem ze wszystkimi komentarz
 - ukrywanie komentarzy pod znaleziskami i wpisami na mikroblogu
 - lista wszystkich ukrytych elementów
 - możliwość **wyczyszczenia starych wpisów z Mirkowołacza jednym kliknięciem** - usunięcie np. wszystkich elementów ukrytych ponad 7 dni temu   
+
+
+
+### Historia
+**Wykop X Mirkoukrywacz** to połączenie i rozwinięcie dwóch starych, niedziałających wtyczek, dodających proste funkcjonalności. Wtyczki te były popularne kilka lat temu na wykopie jednak w 2023 roku przestały działać, ponieważ kod strony Wykopu został całkowicie zmieniony.
+
+
+- Mirkoukrywacz
+Skrypt z 2016, którego autorem był [https://wykop.pl/ludzie/zranoI](@zranoI)   
+Mirkoukrywacz ukrywał wpisy na Mikroblogu. Zobacz: [[wpis na mirko](https://go.wykopx.pl/.2uzVf)] | [[skrypt](https://greasyfork.org/pl/scripts/19459-mirkoukrywacz)]
+
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/e7ea8414-2b16-44bd-bca1-d9c8ff4964bb)
+
+
+- Krawężnik
+Skrypt z 2017 roku, którego autorem byli @ZasilaczKomputerowy oraz @shar
+
+Krawężnik pozwalał na proste "zwinięcie" wpisów na mikroblogu Zobacz: [[wpis na mirko](https://go.wykopx.pl/.2uzVf)] | [[skrypt](https://greasyfork.org/en/scripts/26217-kraw%C4%99%C5%BCnik)]
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/6b286873-b5e9-406c-9047-254614276bdb)
+
+
+
+
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/22f4d9f1-32c7-4618-a068-b9e5be2b1aeb)
 
