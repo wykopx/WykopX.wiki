@@ -41,15 +41,36 @@ W menu znajdującym się pod przyciskiem obrazka profilowego znajdziesz opcję:
    
 Otworzy się panel wyświetlający listę wszystkich ukrytych wpisów i komentarzy.     
    
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/bb18f8d1-ffd0-4196-a2d9-4b207584b588)
+
+
+
 Klikając na ❌ możesz usunąć dowolny element z listy aby ponownie wyświetlał się na wykopie.
   
-![image](https://user-images.githubusercontent.com/123825950/218319000-140cb7e5-139f-4781-96cc-0161769cefca.png)
-  
-
-![image](https://user-images.githubusercontent.com/123825950/218318960-f318c30c-050b-46da-b6fd-410cb683ae3f.png)
+![image](https://github.com/wykopx/WykopX/assets/123825950/29897555-46bd-4f93-852c-c16f7e1191bb)
 
 
+Możesz też skorzystać z menu pozwalające na usunięcie wszystkich lub wybranych elementów starszych niż np. 3 dni:
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/a097696d-83b9-4107-bd3c-2a74e518de4c)
 
+- Wybierz czy chcesz usunąć elementy zwinięte (Krawężnik) czy ukryte (Mirkoukrywacz)
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/5774518b-fb7d-49ff-a7dc-cb29882e8dc6)
+
+- Wybierz czy chcesz usunąć wpisy, komentarze czy znaleziska
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/fcae46ca-56e1-48f4-a8af-1a0ddd828085)
+
+- Wybierz zakres czasu czyli kiedy dany element został ukryty/zwinięty (nie chodzi tu o datę dodania wpisu czy komentarza)
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/923bfe5e-dfa8-4741-a9be-afcdc3d8806e)
+
+
+Możesz usunąć też wszystkie ukryte i zwinięte elementy jednym kliknięciem:
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/efb13629-2cdc-4227-8acc-b34d25ea17ec)
 
 
 
@@ -58,7 +79,7 @@ Klikając na ❌ możesz usunąć dowolny element z listy aby ponownie wyświetl
 
 
 ### Mirkoukrywacz
-Skrypt z 2016, którego autorem był [https://wykop.pl/ludzie/zranoI](@zranoI)   
+Skrypt z 2016, którego autorem był [zranoI](https://wykop.pl/ludzie/zranoI)
 Mirkoukrywacz ukrywał wpisy na Mikroblogu.    
    
 Zobacz: [[wpis na mirko](https://go.wykopx.pl/.2uzVf)] | [[skrypt](https://greasyfork.org/pl/scripts/19459-mirkoukrywacz)]
