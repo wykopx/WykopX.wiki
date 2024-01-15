@@ -38,7 +38,9 @@ Pamiętaj, że:
 Dopóki trwa animacja wysyłania, nie klikaj na przycisk "Wyślij" bo dodasz wpis/komentarz bez obrazka.
 
 
-![Uploading test ctrlv11111 gif.gif…]()
+
+https://github.com/wykopx/WykopX/assets/123825950/e977f9da-db23-4bf8-bf83-a29e78654c2e
+
 
 
 
