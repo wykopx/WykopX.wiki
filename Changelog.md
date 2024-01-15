@@ -15,7 +15,11 @@ Zmiany w "Wykop X Style" oraz w skrypcie "Wykop XS".
    
 ## Wklejanie obrazkow CTRL+V   
    
-**Wklejanie zdjęć CTRL+V ze schowka prosto do wpisu podczas pisania wpisu lub komentarza **   
+**Wklejanie zdjęć CTRL+V ze schowka prosto do wpisu podczas pisania wpisu lub komentarza**   
+   
+Szczegółówy opis wklejania obrazków ze schowka znajdziesz na stronie:   
+https://github.com/wykopx/WykopX/wiki/X-Wklejanie-obrazkow-ze-schowka    
+   
 - Możesz zaznaczyć plik *.jpg, *.png, *.webp na pulpicie i wcisnąć CTRL+C
 - Możesz dowolny obrazek znaleziony w internecie kliknąć prawym przyciskiem myszy i z menu wybrać "Kopiuj"  
 ...a następnie w polu edycji pisanego komentarza **wciśnij CTRL + V**. Zdjęcie zostanie dodane automatycznie.
