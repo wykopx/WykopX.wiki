@@ -35,5 +35,5 @@ Nie musisz bawić się w konwertowanie zdjęcia *.webp w programach graficznych 
 
 ---
 
-❎ Do działania tej funkcji wymagany jest skrypt Wykop XS.
+❎ Do działania tej funkcji wymagany jest skrypt [Wykop XS](https://github.com/wykopx/WykopX/wiki/Wykop-XS).
 
