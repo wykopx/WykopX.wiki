@@ -83,7 +83,7 @@ Przełącznik możesz umieścić w dowolnym miejscu w treści notatki, zarówno 
 |     |     |     |    |
 | **+c** | **c**zerwony | kolor notatki: czerwony | +czerwony +red
 | **+z** | **z**ielony | kolor notatki: zielony | +zielony +green
-| **+n **| **n**iebieski | kolor notatki: niebieski | +blue
+| **+n**| **n**iebieski | kolor notatki: niebieski | +blue
 | **+p** | **p**omarańczowy | kolor notatki: pomarańczowy | +pomarańcz +pomarańczowy +orange
 | **+r** | **r**óżowy | kolor notatki: różowy | +róż +różowy +pink
 | **+ż** | **ż**ółty | kolor notatki: żółty | +z +żółty +yellow
