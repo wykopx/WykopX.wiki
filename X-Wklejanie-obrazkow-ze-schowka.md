@@ -14,7 +14,11 @@ Zdjęcie zostanie dodane automatycznie a pod edytorem pojawi się podgląd wklej
    
 
 
-**Obsługa formatu obrazków "WEBP"**    
-Jeśli wklejany plik graficzny będzie w formacie *.webp Wykop XS automatycznie przekonkwertuje go na *.png i od razu doda do wpisu/komentarza.   
-Nie musisz już bawić się w konwertowanie zdjęcia *.webp w programach graficznych, przesyłania do serwisów konwertujących czy robienia screenshota obrazka. 
+## Pliki *.webp
+
+ **Obsługa formatu obrazków "WEBP"**
+    
+Jeśli wklejany plik graficzny będzie w formacie *.webp Wykop X automatycznie przekonkwertuje go na *.png i od razu doda do wpisu/komentarza.   
+
+Nie musisz bawić się w konwertowanie zdjęcia *.webp w programach graficznych albo przesyłania do serwisów konwertujących czy robienia screenshota obrazka. 
    
