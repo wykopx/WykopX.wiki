@@ -3,34 +3,87 @@
    
 **Wklejanie zdjęć CTRL+V ze schowka w trakcie pisania/edycji wpisu lub komentarza**   
 
-1. Skopiuj obrazek do schowka
+**1. Skopiuj obrazek do schowka**
 - Możesz zaznaczyć dowolny plik `*.jpg`, `*.png` lub *.gif na pulpicie czy w folderze i wcisnąć `CTRL`+`C`
 - Możesz dowolny obrazek znaleziony w internecie kliknąć prawym przyciskiem myszy i z menu wybrać "Kopiuj"  
-
-2. Wklej skrótem CTRL+V
+    
+   
+**2. Wklej skrótem CTRL+V**
 Będąc w polu edycji wpisu lub komentarza po prostu **wciśnij `CTRL` + `V`**. 
 
 Zdjęcie zostanie dodane automatycznie a pod edytorem pojawi się podgląd wklejonego zdjęcia.
 
-Format pliku (PNG/JPEG/GIF) pojawi się bezpośrednio na miniaturce.
+Format pliku (PNG/JPG/GIF) pojawi się bezpośrednio na miniaturce.
 Jeśli chcesz zobaczyć szczegóły - najedź kursorem myszy na miniaturkę.
 Wykop X pokaże Ci w dymku wagę obrazka (W KB lub MB) oraz jego rozmiary (szerokość i wysokość w pikselach).
+         
    
-![image](https://github.com/wykopx/WykopX/assets/123825950/7d6f245c-8ae0-46a1-a8d4-cc41d3ff2d98)
+Do wpisu/komentarza można dodać **tylko jeden obrazek** ORAZ jeden filmik (np. ze streamable lub YouTube).   
+Wykop X umożliwia wklejenie dowolnej liczby zdjęć, jednak pamietaj, że do wpisu zostanie dołączony jeden - ten, który został wybrany jako ostatni.   
 
+![image](https://github.com/wykopx/WykopX/assets/123825950/f1d6d343-b03a-4fb5-9e49-82115865396c)
+   
 
-Do wpisu/komentarza można dodać **tylko jeden obrazek** ORAZ jeden filmik (np. ze streamable lub YouTube).
-Wykop X umożliwia wklejenie dowolnej liczby zdjęć, jednak pamietaj, że do wpisu zostanie dołączony jeden - ten, który został wybrany jako ostatni.
-
-Wspierane jest wklejanie ze schowka również animowanych GIF-ów. 
-Podgląd wklejanego GIF-a będzie statyczny, jednak po opublikowaniu GIF oczywiście nadal będzie animowany.
-
-Pamiętaj, że:
-
+Wspierane jest wklejanie ze schowka również animowanych GIF-ów.    
+Podgląd wklejanego GIF-a będzie statyczny, jednak po opublikowaniu GIF oczywiście nadal będzie animowany.   
+   
+Pamiętaj, że:   
+   
 - dołączane pliki graficzne wrzucane na Wykop mogą mieć maksymalnie 10 MB
 - jeśli plik waży kilka megabajtów, zwróć uwagę czy skończył się wysyłać. 
 Dopóki trwa animacja wysyłania, nie klikaj na przycisk "Wyślij" bo dodasz wpis/komentarz bez obrazka.
 
+   
+---
+   
+
+Przykład 1. Wklejanie obrazka PNG ze strony internetowej:      
+1. Klkiknij prawym przciskiem myszki na dowolny obrazek na stronie internetowej i wybierz "Kopiuj obraz"   
+   
+2. Wklej do edytora skrótem `CTRL`+`V`   
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/8540e11b-b6f6-454d-8993-f0928cbafa8e)
+
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/7d6f245c-8ae0-46a1-a8d4-cc41d3ff2d98)
+   
+---
+   
+
+Przykład 2. Wklejanie obrazka z pliku zapisanego na komputerze   
+   
+1. Zaznacz plik    
+   
+2. Wciśnij `CTRL`+`C` aby skopiować lub wybierz opcję "Kopiuj" z menu kontekstowego.   
+   
+3. Wklej do edytora skrótem `CTRL`+`V`   
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/72a71e86-67b4-4d7b-b79a-deb0fff2566e)
+
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/a81d4a6a-c1a2-4d96-93b6-583484766939)
+
+   
+---
+      
+**Przykład 3. Wklejanie animowanego GIF-a**   
+   
+1. Wybierz dowolny animowany obrazek GIF, który waży mniej niż 10 MB.   
+   
+2. Wklej go do edytora skrótem `CTRL`+`V`     
+     
+3. Miniaturka GIF-a pokazuje pierwszą klatkę animacji.   
+     
+4. Po opublikowaniu GIF-we wpisie jest animowany        
+      
+![image](https://github.com/wykopx/WykopX/assets/123825950/1e095f21-e054-4058-bda5-addad704a2ba)   
+   
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/9bf6e1f7-6fed-4512-be53-eb3b96879304)   
+
+   
+---
+   
 
 ## Pliki *.webp
 
