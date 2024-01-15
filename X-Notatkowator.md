@@ -11,7 +11,8 @@ Czyli pokazywanie notatek zapisanych przy użytkownikach
     
     
 # Lista wszystkich notatek
-Wykop XS buduje tabelę w której znajdują się wszyscy użytkownicy wraz z notatkami, które przy nich zapisałeś.
+Wykop XS może wyświetlić tabelę wszystkich notatek, które zapisane zostały przy użytkownikach wykopu
+  
 
 Listę notatek otworzysz klikając w przycisk swojego profilu (w prawym gónym rogu)    
 i wybierając opcję `Wykop X - Notatkowator`    
