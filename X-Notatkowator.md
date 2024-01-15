@@ -1,4 +1,4 @@
-## Notatkowator 
+# Notatkowator 
 Czyli pokazywanie notatek zapisanych przy użytkownikach
 
 **Nowy Notatkowator** wzbogacony o więcej przydatnych funkcji i poprawioną szybkością działania    
@@ -10,7 +10,7 @@ Czyli pokazywanie notatek zapisanych przy użytkownikach
 - całkowicie nowy, usprawniony i szybszy sposób sprawdzania notatek z serwera wykopu
     
     
-## Lista wszystkich notatek
+# Lista wszystkich notatek
 Wykop XS buduje tabelę w której znajdują się wszyscy użytkownicy wraz z notatkami, które przy nich zapisałeś.
    
 
@@ -28,7 +28,7 @@ Na przykład w notatce `fajny kolega | urodziny w styczniu` notatka koło nazwy 
 ***
     
 
-### Przełączniki    
+# Przełączniki    
    
 Jeśli w notatce umieścisz jeden z przełączników włączysz jedną z wybranych funkcji:   
 
@@ -46,8 +46,9 @@ Za każdym razem, gdy znów trafisz na jego wpisy lub komentarze - Wykop XS zmie
 Niebieski może być także jego avatar, a nawet nazwa nicku - jeśli włączysz odpowiednie funkcje w Wykop X Style.
     
 
-Przykład:
-### Fałszywy różowy pasek
+
+
+# Fałszywy różowy pasek
      
     
 1.   Spotykasz komentarz fałszywego różowego paska:    
@@ -69,6 +70,9 @@ Przykład:
      
      
 Przełącznik możesz umieścić w dowolnym miejscu w treści notatki, zarówno na początku, na końcu jak i w środku 
+   
+
+# Lista przełączników w notatkach
       
 | przełącznik | nazwa skrótu | opis działania | alternatywne skróty
 |---|---|---|---|
