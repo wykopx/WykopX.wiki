@@ -13,7 +13,8 @@ Możesz ukryć pojedynczy komentarz lub cały wpis razem ze wszystkimi komentarz
 - ukrywanie komentarzy pod znaleziskami i wpisami na mikroblogu
 - lista wszystkich ukrytych elementów
 - możliwość **wyczyszczenia starych wpisów z Mirkowołacza jednym kliknięciem** - usunięcie np. wszystkich elementów ukrytych ponad 7 dni temu   
-
+   
+   
 ## Konfiguracja:
     
 ![image](https://github.com/wykopx/WykopX/assets/123825950/ab4b7128-84b4-45dd-bad8-be6d5972f72b)
