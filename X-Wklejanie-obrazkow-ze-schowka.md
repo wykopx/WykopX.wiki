@@ -23,7 +23,7 @@ Wykop X umożliwia wklejenie dowolnej liczby zdjęć, jednak pamietaj, że do wp
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/f1d6d343-b03a-4fb5-9e49-82115865396c)
    
-
+### Animowane pliki GIF   
 Wspierane jest wklejanie ze schowka również animowanych GIF-ów.    
 Podgląd wklejanego GIF-a będzie statyczny, jednak po opublikowaniu GIF oczywiście nadal będzie animowany.   
    
