@@ -65,20 +65,32 @@ Niebieski może być także jego avatar, a nawet nazwa nicku - jeśli włączysz
 
 # Lista przełączników w notatkach
       
+### Przełączniki zmieniające płeć użytkownika
+   
 | przełącznik | nazwa skrótu | opis działania | alternatywne skróty
 |---|---|---|---|
 |     |     |     |    |
 | **+m** | **m**ężczyzna | zmienia pasek użytkownika na niebieski | +male +mężczyzna +niebieski
 |     |     |     |    |
 | **+k**  | **k**obieta  |  zmienia pasek użytkownika na różowy | +kobieta +f +female +różowa
-|     |     |     |    |
+   
+   
+### Przełączniki zmieniające kolor notatki
+      
+| przełącznik | nazwa skrótu | opis działania | alternatywne skróty
+|---|---|---|---|
 | **+c** | **c**zerwony | kolor notatki: czerwony | +czerwony +red
 | **+z** | **z**ielony | kolor notatki: zielony | +zielony +green
 | **+n**| **n**iebieski | kolor notatki: niebieski | +blue
 | **+p** | **p**omarańczowy | kolor notatki: pomarańczowy | +pomarańcz +pomarańczowy +orange
 | **+r** | **r**óżowy | kolor notatki: różowy | +róż +różowy +pink
 | **+ż** | **ż**ółty | kolor notatki: żółty | +z +żółty +yellow
-|     |     |     |    |
+   
+   
+### Przełączniki zmieniające wygląd notatki
+      
+| przełącznik | nazwa skrótu | opis działania | alternatywne skróty
+|---|---|---|---|
 | **+b** | **b**old | **notatka pogrubiona** | +bold +bolder +strong +pogrubienie
 | **+i** | **i**talics | __notatka kursywą__ | +kursywa +italics
 | **+u** | **u**nderline | podkreślenie pod notatką | +underline +podkreślenie
