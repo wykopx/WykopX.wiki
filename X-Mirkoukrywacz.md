@@ -12,7 +12,8 @@ Możesz ukryć pojedynczy komentarz lub cały wpis razem ze wszystkimi komentarz
 - ukrywanie wpisów z mikrobloga i stron #tagów
 - ukrywanie komentarzy pod znaleziskami i wpisami na mikroblogu
 - lista wszystkich ukrytych elementów
-- możliwość **wyczyszczenia starych wpisów z Mirkowołacza jednym kliknięciem** - usunięcie np. wszystkich elementów ukrytych ponad 7 dni temu   
+- możliwość **wyczyszczenia starych wpisów z Mirkowołacza** 
+usunięcie wszystkich ukrytych elementów lub np. tylko tych, które ukryte zostały dwa tygodnie temu   
    
    
 ## Konfiguracja:
