@@ -32,3 +32,8 @@ Jeśli wklejany plik graficzny będzie w formacie *.webp Wykop X automatycznie p
 
 Nie musisz bawić się w konwertowanie zdjęcia *.webp w programach graficznych albo przesyłania do serwisów konwertujących czy robienia screenshota obrazka. 
    
+
+---
+
+❎ Do działania tej funkcji wymagany jest skrypt Wykop XS.
+
