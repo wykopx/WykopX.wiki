@@ -54,7 +54,7 @@ Funkcje dostępne za pomocą przełączników notatek
 - oznaczenie prawdziwej płci użytkownika (kolor paska) tzw. "fałszywy różowy pasek"
 
 Na przykład jeżeli wiesz, że jakiś Mirek ukrywa się za kontem z różowym paskiem, 
-dodaj notatkę: `+m` (m od "mężczyzna") albo `+facet`  czy `+chłopak`.
+dodaj notatkę: `+m` (m od "mężczyzna") 
   
 Przykład notatki: `Ten kolega próbuje wystrychnąć mnie na dudka +m`
    
