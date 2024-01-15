@@ -33,6 +33,10 @@ Pamiętaj, że:
 - jeśli plik waży kilka megabajtów, zwróć uwagę czy skończył się wysyłać. 
 Dopóki trwa animacja wysyłania, nie klikaj na przycisk "Wyślij" bo dodasz wpis/komentarz bez obrazka.
 
+
+
+
+
    
 ---
    
@@ -98,3 +102,5 @@ Nie musisz bawić się w konwertowanie zdjęcia *.webp w programach graficznych 
 
 ❎ Do działania tej funkcji wymagany jest skrypt [Wykop XS](https://github.com/wykopx/WykopX/wiki/Wykop-XS).
 
+
+Wpis na mirko: https://wykop.pl/wpis/74617525/wklejanie-obrazkow-ze-schowka
