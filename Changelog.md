@@ -222,6 +222,10 @@ Przełącznik możesz umieścić w dowolnym miejscu w treści notatki, zarówno 
 - optymalizacja szybkosci dzialania   
 - możliwość **wyczyszczenia starych wpisów z Mirkowołacza jednym kliknięciem** - usunięcie np. wszystkich elementów ukrytych ponad 7 dni temu   
 
+
+Szczegółówy opis działania nowego Notatkowatora na stronie:    
+https://github.com/wykopx/WykopX/wiki/X-Mirkoukrywacz
+
 ![image](https://github.com/wykopx/WykopX/assets/123825950/22f4d9f1-32c7-4618-a068-b9e5be2b1aeb)
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/501bd722-9803-4e14-be10-35f364665b87)
