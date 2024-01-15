@@ -1,5 +1,5 @@
    
-## Wklejanie obrazkow CTRL+V   
+## Wklejanie obrazków ze schowka skrótem klawiaturowym CTRL+V   
    
 **Wklejanie zdjęć CTRL+V ze schowka prosto do wpisu podczas pisania wpisu lub komentarza **   
 - Możesz zaznaczyć plik *.jpg, *.png, *.webp na pulpicie i wcisnąć CTRL+C
