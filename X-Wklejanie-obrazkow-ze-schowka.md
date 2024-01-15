@@ -1,7 +1,7 @@
    
 ## Wklejanie obrazków ze schowka skrótem klawiaturowym CTRL+V   
    
-**Wklejanie zdjęć CTRL+V ze schowka w trakcie pisania/edycji wpisu lub komentarza**   
+**Wklejanie plików graficznych JPG, PNG, GIF ze schowka w trakcie pisania/edycji wpisu lub komentarza**   
 
 **1. Skopiuj obrazek do schowka**
 - Możesz zaznaczyć dowolny plik `*.jpg`, `*.png` lub *.gif na pulpicie czy w folderze i wcisnąć `CTRL`+`C`
@@ -14,6 +14,7 @@ Będąc w polu edycji wpisu lub komentarza po prostu **wciśnij `CTRL` + `V`**.
 Zdjęcie zostanie dodane automatycznie a pod edytorem pojawi się podgląd wklejonego zdjęcia.
 
 Format pliku (PNG/JPG/GIF) pojawi się bezpośrednio na miniaturce.
+   
 Jeśli chcesz zobaczyć szczegóły - najedź kursorem myszy na miniaturkę.
 Wykop X pokaże Ci w dymku wagę obrazka (W KB lub MB) oraz jego rozmiary (szerokość i wysokość w pikselach).
          
@@ -23,10 +24,13 @@ Wykop X umożliwia wklejenie dowolnej liczby zdjęć, jednak pamietaj, że do wp
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/f1d6d343-b03a-4fb5-9e49-82115865396c)
    
-### Animowane pliki GIF   
+## Animowane pliki GIF   
 Wspierane jest wklejanie ze schowka również animowanych GIF-ów.    
 Podgląd wklejanego GIF-a będzie statyczny, jednak po opublikowaniu GIF oczywiście nadal będzie animowany.   
+      
    
+   
+
 Pamiętaj, że:   
    
 - dołączane pliki graficzne wrzucane na Wykop mogą mieć maksymalnie 10 MB
@@ -34,6 +38,7 @@ Pamiętaj, że:
 Dopóki trwa animacja wysyłania, nie klikaj na przycisk "Wyślij" bo dodasz wpis/komentarz bez obrazka.
 
 
+![Uploading test ctrlv11111 gif.gif…]()
 
 
 
