@@ -39,22 +39,51 @@ Na przykład w notatce `fajny kolega | urodziny w styczniu` notatka koło nazwy 
 
 # Przełączniki    
    
-Jeśli w notatce umieścisz jeden z przełączników włączysz jedną z wybranych funkcji:   
+Przełączniki notatek to specjalne słowa lub litery rozpoczynające się znakiem plusa + 
+Nie wyświetlają się one w notatce lecz zmieniają sposób jej wyświetlania. 
+   
+Przełącznik możesz umieścić w dowolnym miejscu w treści notatki, zarówno na początku, na końcu jak i w środku 
+
+Funkcje dostępne za pomocą przełączników notatek
 
 - zmiana koloru notatki    
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/5165f688-fa9e-4caf-9094-b4bb77344355)
 
 
-- oznaczenie prawdziwej płci użytkownika (kolor paska) tzw. "fałszywy różowy pasek".
+- oznaczenie prawdziwej płci użytkownika (kolor paska) tzw. "fałszywy różowy pasek"
+
 Na przykład jeżeli wiesz, że jakiś Mirek ukrywa się za kontem z różowym paskiem, 
-dodaj notatkę: `+m` (m od "mężczyzna")    
-lub np. `Ten kolega próbuje wystrychnąć mnie na dudka +m`
+dodaj notatkę: `+m` (m od "mężczyzna") albo `+facet`  czy `+chłopak`.
+  
+Przykład notatki: `Ten kolega próbuje wystrychnąć mnie na dudka +m`
    
-Za każdym razem, gdy znów trafisz na jego wpisy lub komentarze - Wykop XS zmieni jego pasek z rózowego na niebieski.    
+Za każdym razem, gdy znów trafisz na jego wpisy lub komentarze - Wykop X zmieni kolor jego paska z różowego na niebieski.
+    
 Niebieski może być także jego avatar, a nawet nazwa nicku - jeśli włączysz odpowiednie funkcje w Wykop X Style.
     
 
+# Lista przełączników w notatkach
+      
+| przełącznik | nazwa skrótu | opis działania | alternatywne skróty
+|---|---|---|---|
+|     |     |     |    |
+| **+m** | **m**ężczyzna | zmienia pasek użytkownika na niebieski | +male +mężczyzna +niebieski
+|     |     |     |    |
+| **+k**  | **k**obieta  |  zmienia pasek użytkownika na różowy | +kobieta +f +female +różowa
+|     |     |     |    |
+| **+c** | **c**zerwony | kolor notatki: czerwony | +czerwony +red
+| **+z** | **z**ielony | kolor notatki: zielony | +zielony +green
+| **+n**| **n**iebieski | kolor notatki: niebieski | +blue
+| **+p** | **p**omarańczowy | kolor notatki: pomarańczowy | +pomarańcz +pomarańczowy +orange
+| **+r** | **r**óżowy | kolor notatki: różowy | +róż +różowy +pink
+| **+ż** | **ż**ółty | kolor notatki: żółty | +z +żółty +yellow
+|     |     |     |    |
+| **+b** | **b**old | **notatka pogrubiona** | +bold +bolder +strong +pogrubienie
+| **+i** | **i**talics | __notatka kursywą__ | +kursywa +italics
+| **+u** | **u**nderline | podkreślenie pod notatką | +underline +podkreślenie
+
+   
 
 
 # Fałszywy różowy pasek
@@ -78,28 +107,7 @@ Niebieski może być także jego avatar, a nawet nazwa nicku - jeśli włączysz
 
      
      
-Przełącznik możesz umieścić w dowolnym miejscu w treści notatki, zarówno na początku, na końcu jak i w środku 
    
 
-# Lista przełączników w notatkach
-      
-| przełącznik | nazwa skrótu | opis działania | alternatywne skróty
-|---|---|---|---|
-|     |     |     |    |
-| **+m** | **m**ężczyzna | zmienia pasek użytkownika na niebieski | +male +mężczyzna +niebieski
-|     |     |     |    |
-| **+k**  | **k**obieta  |  zmienia pasek użytkownika na różowy | +kobieta +f +female +różowa
-|     |     |     |    |
-| **+c** | **c**zerwony | kolor notatki: czerwony | +czerwony +red
-| **+z** | **z**ielony | kolor notatki: zielony | +zielony +green
-| **+n**| **n**iebieski | kolor notatki: niebieski | +blue
-| **+p** | **p**omarańczowy | kolor notatki: pomarańczowy | +pomarańcz +pomarańczowy +orange
-| **+r** | **r**óżowy | kolor notatki: różowy | +róż +różowy +pink
-| **+ż** | **ż**ółty | kolor notatki: żółty | +z +żółty +yellow
-|     |     |     |    |
-| **+b** | **b**old | **notatka pogrubiona** | +bold +bolder +strong +pogrubienie
-| **+i** | **i**talics | __notatka kursywą__ | +kursywa +italics
-| **+u** | **u**nderline | podkreślenie pod notatką | +underline +podkreślenie
 
-   
   
