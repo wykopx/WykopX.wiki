@@ -19,17 +19,16 @@ Możesz ukryć pojedynczy komentarz lub cały wpis razem ze wszystkimi komentarz
     
 ![image](https://github.com/wykopx/WykopX/assets/123825950/ab4b7128-84b4-45dd-bad8-be6d5972f72b)
 
-
-
-
-![image](https://github.com/wykopx/WykopX/assets/123825950/22f4d9f1-32c7-4618-a068-b9e5be2b1aeb)
-
+   
+   
+   
+   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/501bd722-9803-4e14-be10-35f364665b87)
-
+   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/e1106c71-2367-4b8f-a1ed-26d12018c545)
+   
 
-
-
+   
 
 # Lista ukrytych i zwiniętych elementów
       
