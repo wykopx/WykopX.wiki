@@ -38,7 +38,7 @@ Przy losowaniu większej liczby użytkowników, użytkownicy już wylosowani nie
 
 
 
-### Porównanie aplikacji
+### Porownanie aplikacji do wolania na wykopie
 
 
 |                                                                                           |      | Wykop X                        | Mirkowołacz                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      | O, Wołacz!                                                                                                                                                                                                        |
