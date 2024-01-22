@@ -1,7 +1,7 @@
 # [2.45] Pobieranie obrazków
 2024-01-22 [wpis na mikroblogu]()
 
-Podczas gdy nowa wersja - 3.0 - Wykop X Style i Wykop XS nadal jest w fazie przygotowywania, po 9 miesiącach od wprowadzenia przycisku "Pobierz obrazek" Wykop zmienił w końcu, na wielokrotne prośby użytkowników - umiejscowienie tego przycisku. Od 12 kwietnia zasłaniał on całkiem sporą część obrazka w jego prawym górnym rogu.   
+Podczas gdy nowa wersja Wykop X Style i Wykop XS ([v.3.0](https://github.com/wykopx/WykopX/wiki/Changelog#30)) nadal jest w fazie przygotowywania, po 9 miesiącach od wprowadzenia przycisku "Pobierz obrazek" Wykop zmienił w końcu, na wielokrotne prośby użytkowników - umiejscowienie tego przycisku. Od 12 kwietnia zasłaniał on całkiem sporą część obrazka w jego prawym górnym rogu.   
    
 Użytkownicy Wykop X Style już dwa dni później - 14 kwietnia ([zobacz changelog v. 2.11.20](https://github.com/wykopx/WykopX/wiki/Changelog#21120)) mogli ukryć ten przycisk lub przesunąć go w dowolne miejsce albo ustawić jego stopień przezroczystości:   
    
