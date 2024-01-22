@@ -1,6 +1,10 @@
 # [2.45] Pobieranie obrazków
+2024-01-22 [wpis na mikroblogu]()
 
-Podczas gdy nowa wersja - 3.0 - Wykop X Style i Wykop XS nadal jest w fazie przygotowywania, po 9 miesiącach od wprowadzenia przycisku "Pobierz obrazek" Wykop zmienił w końcu, na wielokrotne prośby użytkowników - umiejscowienie tego przycisku. Od 12 kwietnia zasłaniał on całkiem sporą część obrazka w jego prawym górnym rogu. Użytkownicy Wykop X Style już dwa dni później - 14 kwietnia mogli ukryć ten przycisk lub przesunąć go w dowolne miejsce albo ustawić jego stopień przezroczystości.
+Podczas gdy nowa wersja - 3.0 - Wykop X Style i Wykop XS nadal jest w fazie przygotowywania, po 9 miesiącach od wprowadzenia przycisku "Pobierz obrazek" Wykop zmienił w końcu, na wielokrotne prośby użytkowników - umiejscowienie tego przycisku. Od 12 kwietnia zasłaniał on całkiem sporą część obrazka w jego prawym górnym rogu. Użytkownicy Wykop X Style już dwa dni później - 14 kwietnia mogli ukryć ten przycisk lub przesunąć go w dowolne miejsce albo ustawić jego stopień przezroczystości:
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/70bc276c-51c7-4c2e-be71-ea7ac90f8b7f)
+
 
 Wraz z przesunięciem przycisku w inne miejsce - kod strony trochę się zmienił, przez co - naturalnie - opcje Wykop X Style dotyczące tego przycisku przestały działać. Wersja 2.45 usuwa więc tymczasowo funkcje zmiany przezroczystości i położenia przycisku "pobierz obrazek" wprowadzając w zamian nową funkcję: 
 
@@ -1810,7 +1814,7 @@ Usunięte funkcje:
 
 ***
 
-# [2.11.20]
+# [2.11.20] Pobieranie obrazków
 2023-04-14 [wpis na mikroblogu](https://wykop.pl/wpis/71026839/wykop-x-wersja-2-11-20-od-dwoch-dni-mamy-nowy-ficz)
 
 Od dwóch dni mamy nowy ficzer na wykopie - przycisk pobierz. O ile na kompie jest spoko, to na telefonie jest umiejscowiony w prawym górnym rogu i zawsze widoczny - może to trochę irytować i przeszkadzać. Na tablecie przycisk w ogóle jest niewidoczny, więc nie da się go użyć.
