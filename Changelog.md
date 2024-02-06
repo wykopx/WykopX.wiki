@@ -1,3 +1,15 @@
+
+# [2.46.0] 
+_2024-02-06_
+
+Możliwość kopiowania treści wpisów umieszczonych w sidebarze po prawej stronie. [[Issue #177](https://github.com/wykopx/WykopX/issues/177)] [[Wpis na mirko](https://wykop.pl/wpis/74932507/obserwuj-mirkoanonim-jak-mnie-wkurwia-te-umobilnia)]
+
+
+
+# [2.46.0] Bot @wykop-gpt
+_2024-02-06_
+
+
 # [2.45] Pobieranie obrazkow
 **Przesunięty przycisk do pobierania obrazków**
 
