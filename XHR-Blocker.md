@@ -1,3 +1,15 @@
+### Wykop XS - XHR Blocker
+
+XHR Blocker to funkcja, która pozwala na całkowite zablokowanie żądań, które Wykop próbuje wysłać podczas otwierania strony internetowej.   
+
+Blokuje requesty XHR (XmlHttpRequest), które podczas wczytywania strony wykop wysyła do:
+
+- zewnętrznych serwerów
+- wykopowego API z reklamami (https://wykop.pl/api/v3/ads)
+
+Przy włączonym **XHR Blocker** wczytywanie Wykopu jest odczuwalnie szybsze - wzrost szybkości ładowania sięgać może nawet do 200-400% (w zalezności od Twojego komputera, przeglądarki i połączenia internetowego).
+
+
 Funkcja dostępna w:
 
 ```
@@ -5,20 +17,61 @@ Skrypt Wykop XS
 Skrypt Wykop XS - XHR Blocker
 ```
 
-Przykład działania:
-Przy otwarciu strony Głównej https://wykop.pl Wykop strona wysyła około 40 żądań do zewnętrznych adresów próbując pobrać różnego rodzaju trackery śledzące użytkownika, zbierające informacje i wyświetlające reklamy.
+Domyślnie Wykop przy pierwszym otwarciu strony próbuje wczytać mniej więcej 30-50 różnego rodzaju skryptów reklamowych oraz trackerów śledzących użytkownika z takich serwererów jak:
 
-Wszystkie te żądania zostają zablokowane przez Wykop XS - XHR Blocker i nie zostają wysłane
+- a.spolecznosci.net
+- prebid.smilewanted.com
+- bidder.adquery.io
+- hpopenbid.pubmatic.com
+- prg.smartadserver.com
+- prebid.eu.creativecdn.com
+- gpl.adocean.pl
+- adx.adform.net
+- delivery.clickonometrics.pl
+- i.connectad.io
+- hb.adscale.de
+- t.visx.net
+- script.3dex.io
+- 1x1.a-mo.net
+- ssp.wp.pl
+
+... i wielu innych.
+
+Wysłanie tak dużej liczby zapytań oraz oczekiwanie na wczytanie danych powoduje spowolnienie i często zawieszanie się wczytywanej strony oraz nadmiarowe wykorzystanie pamięci RAM i mocy obliczeniowej CPU.
+ 
+Skrypty nawet po wczytaniu obciążają przeglądarkę regularnie analizując kliknięcia i zachowania użytkownika.
+
+Wszystko to skutkuje tym, że
+- wczytywanie kolejnych stron Wykopu jest powolne
+- powolnością przy korzystaniu z przeglądarki (także na innych stronach)
+- uruchomione wentylatory chłodzące nagrzewający się procesor
+- dane o Tobie oraz twojej aktywności na stronie są przekazywane reklamodawcom
+- śledzony jest dosłownie każdy Twój ruch myszką i każde wciśnięcie klawisza 
+- zapisywane mogą być statystyki dotyczące całego pobytu na stronie
+
+Możesz zobaczyć na przykładzie jak działają tego typu trackery śledzące użytkownika na przykładzie [Microsoft Clarity](https://clarity.microsoft.com/demo/projects/view/3t0wlogvdz/impressions?date=Last%203%20days)
+
+
+### Przykład działania XHR Blocker
+
+Przy otwarciu strony głównej https://wykop.pl Wykop próbuje wysłać około 40 żądań do zewnętrznych.
+
+Wszystkie te żądania zostają zablokowane przez XHR Blocker i nie zostają wysłane
+
 - żadna informacja nie zostaje wysłana do zewnętrznych serwerów o tym, że wszedłeś na Wykop
 - Twoje dane nie zostają nigdzie przekazane
-- zablokowanie wysłania żądania powoduje, że przeglądarka nie oczekuje na zewnętrzne skrypty, nie próbuje ich pobrać
-- oszczędzamy czas ładowania, transfer pobieranych plików
+- zablokowanie wysłania żądania powoduje, że przeglądarka nie oczekuje na zewnętrzne skrypty, nie próbuje ich pobrać natomiast od razu dalej wczytuje stronę (np. znaleziska lub wpisy)
+- oszczędzamy czas ładowania i transfer pobieranych plików
 - znacząco mniejsze obciążenie procesora oraz pamięci RAM
 
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/b4819b99-c5a4-4b07-b015-5d41ab05d801)
 
 
-Greasyfork.org:   
+Aby skorzystać z XHR Blocker możesz zainstalować userscript:
 Skrypt [Wykop XS](https://greasyfork.org/en/scripts/458860-wykop-xs)   
 Skrypt [Wykop XS - XHR Blocker](https://greasyfork.org/en/scripts/486722-wykop-xs-xhr-blocker)   
+
+Jeśli korzystasz z Wykop XS nie instaluj tego skryptu - Wykop XS od wersji 3.0 ma wbudowaną obsługę XHR Blockera
+
+ 
