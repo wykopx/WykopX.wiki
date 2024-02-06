@@ -1,14 +1,6 @@
 ### Wykop XS - XHR Blocker
 
-XHR Blocker to funkcja, która pozwala na całkowite zablokowanie żądań, które Wykop próbuje wysłać podczas otwierania strony internetowej.   
-
-Blokuje requesty XHR (XmlHttpRequest), które podczas wczytywania strony wykop wysyła do:
-
-- zewnętrznych serwerów
-- wykopowego API z reklamami (https://wykop.pl/api/v3/ads)
-
-Przy włączonym **XHR Blocker** wczytywanie Wykopu jest odczuwalnie szybsze - wzrost szybkości ładowania sięgać może nawet do 200-400% (w zalezności od Twojego komputera, przeglądarki i połączenia internetowego).
-
+**XHR Blocker** pozwala na całkowite zablokowanie żądań, które Wykop próbuje wysłać podczas otwierania strony internetowej.   
 
 Funkcja dostępna w:
 
@@ -16,6 +8,18 @@ Funkcja dostępna w:
 Skrypt Wykop XS
 Skrypt Wykop XS - XHR Blocker
 ```
+
+**XHR Blocker** blokuje requesty XHR (XMLHttpRequest), które podczas wczytywania strony wykop wysyła do:
+
+- zewnętrznych serwerów
+- wykopowego API z reklamami (https://wykop.pl/api/v3/ads)
+
+Przy włączonym **XHR Blocker** wczytywanie Wykopu jest odczuwalnie szybsze - wzrost szybkości ładowania sięgać może nawet do 200-400% (w zalezności od Twojego komputera, przeglądarki i połączenia internetowego).
+
+
+---
+
+### Opis działania
 
 Domyślnie Wykop przy pierwszym otwarciu strony próbuje wczytać mniej więcej 30-50 różnego rodzaju skryptów reklamowych oraz trackerów śledzących użytkownika z takich serwererów jak:
 
