@@ -1,21 +1,18 @@
 Skrypty:   
 ⭐ **Wykop XS** https://greasyfork.org/en/scripts/458860-wykop-xs   
 ⭐ **Wykop XS - XHR Blocker** https://greasyfork.org/pl/scripts/486722-wykop-xs-xhr-blocker   
-    
+
 ---
-   
 Style:   
 ⭐ **Wykop X Style**: https://userstyles.world/style/8174/wykop-x-style   
 ⭐ **Wykop X Blank** https://userstyles.world/style/8419/wykop-x-blank   
 
-- **Wykop X Blocker**: https://userstyles.world/style/8175/wykop-x-blocker   
-- **Wykop XS** https://userstyles.world/style/8179/wykop-xs
+🔘 **Wykop X Blocker**: https://userstyles.world/style/8175/wykop-x-blocker   
+🔘 **Wykop XS** https://userstyles.world/style/8179/wykop-xs
   
----
-
 ***     
-💲 Wsparcie finansowe? Całkowicie dobrowolnie, jeśli chcesz możesz postawić mi kawę 😃
-☕ na [https://buycoffee.to/wykopx](https://buycoffee.to/wykopx)    
+💲 Przydatne? Jeśli chcesz możesz wysłać mi kilka złotych na dalszy rozwój 
+😃 [https://buycoffee.to/wykopx](https://buycoffee.to/wykopx)    
 ***   
 
 LEGENDA - co oznaczają różne ikonki przy opcjach Wykop X?
