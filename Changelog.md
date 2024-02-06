@@ -2,9 +2,17 @@
 # [2.46.1] 
 _2024-02-06_
 
-Możliwość kopiowania treści wpisów umieszczonych w sidebarze po prawej stronie. [[Issue #177](https://github.com/wykopx/WykopX/issues/177)] [[Wpis na mirko](https://wykop.pl/wpis/74932507/obserwuj-mirkoanonim-jak-mnie-wkurwia-te-umobilnia)]
+Możliwość kopiowania treści wpisów umieszczonych w sidebarze po prawej stronie.    
+   
+[[Issue #177](https://github.com/wykopx/WykopX/issues/177)] | [[Wpis z pomysłem na mirko](https://wykop.pl/wpis/74932507/obserwuj-mirkoanonim-jak-mnie-wkurwia-te-umobilnia)]
+   
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/650dc8da-1e14-4853-bed9-88fad6c19c94)
 
-
+   
+   
+---
+   
 
 # [2.46.0] Bot @wykop-gpt
 _2024-02-06_
