@@ -2,6 +2,13 @@ Wszystkie poniższe funkcje wymagają do działania zainstalowanego skryptu [Wyk
 
    
 ***
+
+# XHR Blocker
+
+https://github.com/wykopx/WykopX/wiki/XHR-Blocker
+   
+   
+***
        
 # Animacja plusowania
 
