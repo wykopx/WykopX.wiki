@@ -29,7 +29,10 @@ i wybierając opcję `Wykop X - Notatkowator`
 **UKRYWANIE FRAGMENTU NOTATKI ZNAKIEM PIONOWEJ KRESKI |**
 - funkcja ukrywania fragmentu notatki który znajduje się za znakiem |   
    
-Na przykład w notatce `fajny kolega | urodziny w styczniu` notatka koło nazwy użytkownika pokaże: "**fajny kolega...**" oznaczając wielokropkiem, że jest jeszze ukryta część notatki. Po najechaniu myszą na notatkę zobaczysz jej pełną treść.
+Na przykład w notatce `fajny kolega | urodziny w styczniu` notatka koło nazwy użytkownika pokaże:    
+"**fajny kolega...**" oznaczając wielokropkiem, że jest jeszcze ukryta część notatki.    
+   
+Po najechaniu myszą na notatkę zobaczysz jej pełną treść.
        
 ![image](https://github.com/wykopx/WykopX/assets/123825950/440d9abc-1e6b-42fd-942b-68daf48c8e00)
      
