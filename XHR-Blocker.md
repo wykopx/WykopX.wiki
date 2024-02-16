@@ -24,7 +24,7 @@ Po aktywowaniu **XHR Blocker** wczytywanie Wykopu jest odczuwalnie szybsze - wzr
    
 ### Czym są requesty XHR na Wykopie?
    
-Domyślnie Wykop przy każdym otwarciu i odświeżeniu strony próbuje wczytać mniej więcej 30-50 różnego rodzaju skryptów reklamowych oraz trackerów śledzących użytkownika z takich serwererów jak:
+Domyślnie Wykop przy każdym otwarciu i odświeżeniu strony próbuje wczytać mniej więcej 30-50 różnego rodzaju skryptów reklamowych oraz trackerów śledzących użytkownika z takich serwerów jak:
    
 - a.spolecznosci.net
 - prebid.smilewanted.com
