@@ -305,3 +305,15 @@ Po włączeniu funkcji
 `🚫 Ukrywaj wpisy z samym #tagiem (bez żadnej treści)`    
 wszystkie wpisy na Mikroblogu, które zostały wysłane przez przypadek i **nie zawierają żadnej dodatkowej treści oprócz #tagu, będą ukryte**.
    
+
+
+# Bladd czarnych nickow
+
+W niektórych sytuacjach, szczególnie przy sporym obciążeniu serwerów, Wykop nie wczytuje poprawnie kolorów nicków użytkowników - są one wtedy czarne, co powoduje, że są nieczytelne na motywie nocnym.
+
+Wykop X Style posiada specjalną opcję do naprawiania tego błędu - nicki zawsze wyświetlają się w odpowiednim kolorze (bordo, pomarańczki, zielonki).
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/034cf70c-f158-47f0-b8a1-4f878dd40fb5)
+
+
+
