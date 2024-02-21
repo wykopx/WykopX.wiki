@@ -34,12 +34,7 @@ UWAGA: jeśli masz **przeglądarkę Opera**:
 Wejdź na stronę https://userstyles.world/style/8174/wykop-x    
 i kliknij na niebieski przycisk `Install` aby zainstalować **Wykop X Style**.
    
-   
-***
-   
-UWAGA: Najnowsza wersja Wykop X Style jest dostępna zawsze na http://style.wykopx.pl
-   
-***
+
    
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/b0cf295e-3a1e-4a0c-9776-89cde7286052)
