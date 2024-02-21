@@ -12,7 +12,10 @@ Ciekawe funkcje dodatku Wykop X Style:
 * [Lista sugerowanych tagów](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#lista-sugerowanych-tag%C3%B3w)
    
 * [Ukrywanie wpisów z samym #tagiem](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#ukrywanie-wpis%C3%B3w-z-samym-tagiem)
+     
+* [Czarne loginy/nicki użytkowników](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#czarne-nazwy-uzytkownikow)
    
+
 
 Na tej stronie opisanych jest tylko kilka kilka z ponad 500 funkcji dostępne w dodatku Wykop X Style. 
 
