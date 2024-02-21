@@ -315,7 +315,9 @@ wszystkie wpisy na Mikroblogu, które zostały wysłane przez przypadek i **nie 
 W niektórych sytuacjach, szczególnie przy sporym obciążeniu serwerów, Wykop nie wczytuje poprawnie kolorów nicków użytkowników - są one wtedy czarne, co powoduje, że są nieczytelne na motywie nocnym. Dodatkowo powodują niemałą zagwostkę dla części użytkowników:   
 https://www.google.com/search?q=czarne+nicki+site%3Awykop.pl
    
-Wykop X Style posiada specjalną opcję do naprawiania tego błędu - nicki zawsze wyświetlają się w odpowiednim kolorze (bordo, pomarańczki, zielonki).
+Wykop X Style naprawia ten błąd - nicki zawsze wyświetlają się w odpowiednim kolorze (bordo, pomarańczki, zielonki).
+
+Dodatkowo można też zmienić kolory nicków np. żeby wszyscy użytkownicy mieli pomarańczowe kolory nicków, albo żeby kolor nicku odpowiadał kolorowi paska - zamiast bordo, pomarańczek i zielonek wszystkie nazwy użytkowników są niebieskie lub czarne. Można też wyróżnić swój nick ustawiając mu unikalny, ulubiony kolor.
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/034cf70c-f158-47f0-b8a1-4f878dd40fb5)
    
