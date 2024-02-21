@@ -94,7 +94,7 @@ Kliknij przycisk `Zainstaluj skrypt` i potwierdź instalację w Tampermonkey
    
 
 
-**Krok 5.** 
+# Krok 5.
 Konfiguracja Wykop X Style
 
 Wykop X Style jest już zainstalowany. 
