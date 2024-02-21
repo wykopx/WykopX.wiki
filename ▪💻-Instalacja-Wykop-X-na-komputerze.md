@@ -1,4 +1,5 @@
-Poniżej instrukcja jak zainstalować Wykop X Style na komputerze:
+Poniższa instrukcja pomoże Ci zainstalować i skonfigurować Wykop X Style oraz Wykop XS.
+
 
 
 
