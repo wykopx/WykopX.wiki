@@ -31,8 +31,8 @@ Maksymalnie możesz ustawić tę wartość na 800 pikseli.
 4. Zamknij więc okienko ustawień krzyzykiem `✖` w prawym górnym rogu.    
       
    
-5. Gotowe. Dużo lepiej, prawda?   
-      
-![image](https://github.com/wykopx/WykopX/assets/123825950/f70ff01c-d2cd-4d48-972f-d319cd56fce7)   
+5. Gotowe. Dużo lepiej, prawda?     
+         
+![image](https://github.com/wykopx/WykopX/assets/123825950/aa8f5315-ac31-4cee-8294-d046407f3717)      
       
    
