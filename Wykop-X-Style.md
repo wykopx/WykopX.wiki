@@ -311,13 +311,16 @@ wszystkie wpisy na Mikroblogu, które zostały wysłane przez przypadek i **nie 
 
 
 # Czarne nazwy uzytkownikow
-
+   
 W niektórych sytuacjach, szczególnie przy sporym obciążeniu serwerów, Wykop nie wczytuje poprawnie kolorów nicków użytkowników - są one wtedy czarne, co powoduje, że są nieczytelne na motywie nocnym. Dodatkowo powodują niemałą zagwostkę dla części użytkowników:   
 https://www.google.com/search?q=czarne+nicki+site%3Awykop.pl
-
+   
 Wykop X Style posiada specjalną opcję do naprawiania tego błędu - nicki zawsze wyświetlają się w odpowiednim kolorze (bordo, pomarańczki, zielonki).
-
+   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/034cf70c-f158-47f0-b8a1-4f878dd40fb5)
+   
+Wpis na mirko:
+https://wykop.pl/wpis/75142903/czarne-nicki-na-wykopie
 
 
 
