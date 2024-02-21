@@ -88,13 +88,8 @@ Kliknij przycisk `Zainstaluj skrypt` i potwierdź instalację w Tampermonkey
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/2753b0c0-4dbe-437f-b216-f1025f3e5b44)
    
-     
-___  
-    
-Najnowsza wersja skryptu (plik `WykopXS.user.js`) jest dostępna na http://script.wykopx.pl
-   
-   
-***
+
+
 
 ### **Krok 5.** 
 Konfiguracja Wykop X Style
