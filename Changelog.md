@@ -86,6 +86,15 @@ Nie musisz już bawić się w konwertowanie zdjęcia *.webp w programach graficz
 
 
 ***
+   
+Informacja z jakiego konta wysyłasz komentarz lub dodajesz nowy wpis
+   
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/6cdbdf0f-bacc-4703-a510-49891ba7cb67)
+
+   
+   
+***
 
 ## Zbanowani użytkownicy 🍌
 
