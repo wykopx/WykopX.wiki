@@ -290,7 +290,23 @@ Nowa funkcja automatycznego rozwijania spoilerów umieszczanych w tekście za wy
 ! treść ukrytego spoilera
 
 
+
     
+***
+    
+## Nazwa konta przy dodawaniu wpisu/komentarza
+      
+Masz multikonto? Oj, nieładnie ( ͡º ͜ʖ͡º) 
+   
+Nowa funkcja dodaje jasną informację z jakiego konta dodajesz komentarz lub nowy wpis. 
+Nazwa konta, na które jesteś aktualnie zalogowany pojawia się w przycisku "WYŚLIJ" i w edytorze przed wpisywanym tekstem.
+Pojawia się także w nagłówku na stronie mikrobloga i stronach #tagów przy dodawaniu nowego wpisu ("DODAJ WPIS JAKO <nazwa użytkownika>").
+       
+      
+![image](https://github.com/wykopx/WykopX/assets/123825950/9fb58ea5-e9ea-40ca-b4b7-a04934db8282)
+   
+   
+   
 ***
    
    
