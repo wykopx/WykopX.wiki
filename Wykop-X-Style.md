@@ -17,7 +17,7 @@ Ciekawe funkcje dodatku Wykop X Style:
    
 
 
-Na tej stronie opisanych jest tylko kilka kilka z ponad 500 funkcji dostępne w dodatku Wykop X Style. 
+Na tej stronie opisanych jest tylko kilka kilka z ponad 500 funkcji dostępnych w dodatku Wykop X Style. 
 
 ***
 
