@@ -51,16 +51,18 @@ https://userstyles.world/style/8419/wykop-x-blank
 ![image](https://github.com/wykopx/WykopX/assets/123825950/b113657a-9fd2-4d28-bc52-1e76604bf271)
    
    
+   
+   
+***
+   
+   
 ### Dodatkowe funkcje ❎
 
 Jeśli chcesz korzystać z dodatkowych kilkudziesięciu funkcji Wykop X Style (oznaczone są one ikonką ❎) - możesz od razu zainstalować też **skrypt Wykop XS**. Aby to zrobić wykonaj kolejne dwa kroki (Krok 3. i Krok 4.)
 
 Jeśli nie chcesz, przejdź do **Kroku 5. Konfiguracja Wykop X Style**
     
-___  
-    
-
-   
+  
 ***  
 
 # **Krok 3.** 
