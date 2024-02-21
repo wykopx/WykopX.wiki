@@ -307,7 +307,7 @@ wszystkie wpisy na Mikroblogu, które zostały wysłane przez przypadek i **nie 
    
 
 
-# Czarne nicki uzytkownikow
+# Czarne nazwy uzytkownikow
 
 W niektórych sytuacjach, szczególnie przy sporym obciążeniu serwerów, Wykop nie wczytuje poprawnie kolorów nicków użytkowników - są one wtedy czarne, co powoduje, że są nieczytelne na motywie nocnym.
 
