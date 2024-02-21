@@ -11,7 +11,7 @@ Wykop X - Rozszerzenie do przeglądarek Chrome, Opera, Edge
 
 - [WykopCloud](https://github.com/wykopx/WykopX/wiki/Wykop-X#wykop-cloud) - darmowy hosting grafik
 
-- [Jesteś na czarnej liście](https://github.com/wykopx/WykopX/wiki/Wykop-X#autor-wpisu-ci%C4%99-blokuje) i nie możesz wysłać komentarza
+- [Jesteś na czarnej liście](https://github.com/wykopx/WykopX/wiki/Wykop-X#autor-wpisu-cie-blokuje) i nie możesz wysłać komentarza
    
 - [Tymczasowe blokowanie #tagu](https://github.com/wykopx/WykopX/wiki/Wykop-X#tymczasowe-blokowanie-tagu) - zablokuj dowolny #tag na X dni
 - [Tymczasowe obserwowanie #tagu](https://github.com/wykopx/WykopX/wiki/Wykop-X#tymczasowe-obserwowanie-tagu) - obserwuj dowolny #tag przez X dni
@@ -162,7 +162,7 @@ https://github.com/wykopx/WykopX/wiki/MirkoCzat
 
 
 
-# Autor wpisu Cię blokuje
+# Autor wpisu Cie blokuje
 
 Po wejściu na każdy wpis na Mikroblogu Wykop X dokonuje sprawdzenia, czy możesz odpisać komentarz w tym konkretnym wpisie.
 Jeśli **autor wpisu Cię zablokował i nie możesz dodać komentarza**, Wykop X informuje Cię o tym komunikatami na czerwono:
