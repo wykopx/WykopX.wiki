@@ -35,6 +35,4 @@ Maksymalnie możesz ustawić tę wartość na 800 pikseli.
       
 ![image](https://github.com/wykopx/WykopX/assets/123825950/f70ff01c-d2cd-4d48-972f-d319cd56fce7)   
       
-      
-Niestety nawet przy ustawieniu szerokości okienka na 800 pikseli, sam panel zarządzania stylem nie rozszerza się na całą szerokość. 
-Maksymalnie może on się rozszerzyć do 430 pikseli. 
+   
