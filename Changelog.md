@@ -1,55 +1,3 @@
-
-# [2.46.1] 
-_2024-02-06_
-
-Możliwość kopiowania treści wpisów umieszczonych w sidebarze po prawej stronie.    
-   
-[[Issue #177](https://github.com/wykopx/WykopX/issues/177)] | [[Wpis z pomysłem na mirko](https://wykop.pl/wpis/74932507/obserwuj-mirkoanonim-jak-mnie-wkurwia-te-umobilnia)]
-   
-   
-![image](https://github.com/wykopx/WykopX/assets/123825950/650dc8da-1e14-4853-bed9-88fad6c19c94)
-
-   
-   
----
-   
-
-# [2.46.0] Bot @wykop-gpt
-_2024-02-06_
-
-
-# [2.45] Pobieranie obrazkow
-**Przesunięty przycisk do pobierania obrazków**
-
-2024-01-22 [wpis na mikroblogu](https://wykop.pl/wpis/74719571/wykopx)
-
-Podczas gdy nowa wersja Wykop X Style i Wykop XS ([v.3.0](https://github.com/wykopx/WykopX/wiki/Changelog#30)) nadal jest w fazie przygotowywania, po 9 miesiącach od wprowadzenia przycisku "Pobierz obrazek" Wykop zmienił w końcu, na wielokrotne prośby użytkowników - umiejscowienie tego przycisku. Od 12 kwietnia zasłaniał on całkiem sporą część obrazka w jego prawym górnym rogu.   
-   
-Użytkownicy Wykop X Style już dwa dni później - 14 kwietnia ([zobacz changelog v. 2.11.20](https://github.com/wykopx/WykopX/wiki/Changelog#21120)) mogli ukryć ten przycisk lub przesunąć go w dowolne miejsce albo ustawić jego stopień przezroczystości:   
-   
-![image](https://github.com/wykopx/WykopX/assets/123825950/70bc276c-51c7-4c2e-be71-ea7ac90f8b7f)
-   
-   
-Porównanie przycisku z 14 kwietnia oraz 16 stycznia:    
-   
-![image](https://github.com/wykopx/WykopX/assets/123825950/4c4835c8-9fb5-47cb-8be6-bac4401d9aa5)
-   
-
-
-Wraz z przesunięciem przycisku w inne miejsce - kod strony trochę się zmienił, przez co - naturalnie - opcje Wykop X Style dotyczące tego przycisku przestały działać. Wersja 2.45 usuwa więc tymczasowo funkcje zmiany przezroczystości i położenia przycisku "pobierz obrazek" wprowadzając w zamian nową funkcję:     
-   
-`Ukryj przycisk do pobierania obrazków`
-   
-![image](https://github.com/wykopx/WykopX/assets/123825950/e082284e-0e8e-4131-a2e0-44109ef95047)
-   
-   
-   
-![image](https://github.com/wykopx/WykopX/assets/123825950/eb0a06fd-ec62-4baf-b921-fc100bef7b8a)
-
-   
- ***
-   
- 
 # [3.0] 
 
 ### Premiera aktualizacji Wykop X Style 3.0 już wkrótce!   
@@ -386,6 +334,59 @@ Wykop XS - wyświetlania liczby powiadomień w tytule karty Wykopu
 
 - poprawienie wyświetlania nazwy obserwowanego Mireczka wśród plusujących wpis
 
+
+***
+
+
+# [2.46.1] 
+_2024-02-06_
+
+Możliwość kopiowania treści wpisów umieszczonych w sidebarze po prawej stronie.    
+   
+[[Issue #177](https://github.com/wykopx/WykopX/issues/177)] | [[Wpis z pomysłem na mirko](https://wykop.pl/wpis/74932507/obserwuj-mirkoanonim-jak-mnie-wkurwia-te-umobilnia)]
+   
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/650dc8da-1e14-4853-bed9-88fad6c19c94)
+
+   
+   
+---
+   
+
+# [2.46.0] Bot @wykop-gpt
+_2024-02-06_
+
+
+# [2.45] Pobieranie obrazkow
+**Przesunięty przycisk do pobierania obrazków**
+
+2024-01-22 [wpis na mikroblogu](https://wykop.pl/wpis/74719571/wykopx)
+
+Podczas gdy nowa wersja Wykop X Style i Wykop XS ([v.3.0](https://github.com/wykopx/WykopX/wiki/Changelog#30)) nadal jest w fazie przygotowywania, po 9 miesiącach od wprowadzenia przycisku "Pobierz obrazek" Wykop zmienił w końcu, na wielokrotne prośby użytkowników - umiejscowienie tego przycisku. Od 12 kwietnia zasłaniał on całkiem sporą część obrazka w jego prawym górnym rogu.   
+   
+Użytkownicy Wykop X Style już dwa dni później - 14 kwietnia ([zobacz changelog v. 2.11.20](https://github.com/wykopx/WykopX/wiki/Changelog#21120)) mogli ukryć ten przycisk lub przesunąć go w dowolne miejsce albo ustawić jego stopień przezroczystości:   
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/70bc276c-51c7-4c2e-be71-ea7ac90f8b7f)
+   
+   
+Porównanie przycisku z 14 kwietnia oraz 16 stycznia:    
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/4c4835c8-9fb5-47cb-8be6-bac4401d9aa5)
+   
+
+
+Wraz z przesunięciem przycisku w inne miejsce - kod strony trochę się zmienił, przez co - naturalnie - opcje Wykop X Style dotyczące tego przycisku przestały działać. Wersja 2.45 usuwa więc tymczasowo funkcje zmiany przezroczystości i położenia przycisku "pobierz obrazek" wprowadzając w zamian nową funkcję:     
+   
+`Ukryj przycisk do pobierania obrazków`
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/e082284e-0e8e-4131-a2e0-44109ef95047)
+   
+   
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/eb0a06fd-ec62-4baf-b921-fc100bef7b8a)
+
+   
+ ***
 
 ***
 
