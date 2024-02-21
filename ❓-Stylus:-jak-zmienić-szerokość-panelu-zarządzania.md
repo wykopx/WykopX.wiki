@@ -10,24 +10,31 @@ Na szczęście bardzo łatwo to zmienić.
 
 ### Większa szerokość okienka ustawień
 
-1. Wejdź w opcje klikając na przycisk `⚙`  
+1. Wejdź w opcje klikając na przycisk `⚙`     
+   
 ![image](https://user-images.githubusercontent.com/123825950/215978308-ff9bcbd0-5463-45b5-8fcd-36719ba71d6c.png)
-
-
-2. Znajdź opcję `Popup` > `Popup width (in pixels)`
-
-Domyślna wartość to 246 piksele, dlatego okienko ustawień jest takie wąskie.  
+   
+   
+2. Znajdź opcję `Popup` > `Popup width (in pixels)`   
+   
+Domyślna wartość to 246 piksele, dlatego okienko ustawień jest takie wąskie.     
+   
 ![image](https://user-images.githubusercontent.com/123825950/215978597-305ccd19-cf9c-432e-abdf-af2647f986e7.png)
-
-3. Ustaw dowolną wartość pomiędzy 400 a 800. Przykładowo `wpisz "600"`.  
+   
+   
+3. Ustaw dowolną wartość pomiędzy 400 a 800. Przykładowo `wpisz "600"`.     
+   
 Maksymalnie możesz ustawić tę wartość na 800 pikseli.  
+   
 
-4. Przycisk `Close` prawdopodobnie nie będzie u Ciebie działał, tak jak i umnie.  
-Zamknij więc okienko ustawień krzyzykiem `✖` w prawym górnym rogu.
-
-5. Gotowe. Dużo lepiej, prawda?
-
-![image](https://user-images.githubusercontent.com/123825950/215979264-1cb3faa7-39bb-4291-8149-58b70bb9be79.png)
-
+   
+4. Zamknij więc okienko ustawień krzyzykiem `✖` w prawym górnym rogu.    
+      
+   
+5. Gotowe. Dużo lepiej, prawda?   
+      
+![image](https://github.com/wykopx/WykopX/assets/123825950/f70ff01c-d2cd-4d48-972f-d319cd56fce7)   
+      
+      
 Niestety nawet przy ustawieniu szerokości okienka na 800 pikseli, sam panel zarządzania stylem nie rozszerza się na całą szerokość. 
 Maksymalnie może on się rozszerzyć do 430 pikseli. 
