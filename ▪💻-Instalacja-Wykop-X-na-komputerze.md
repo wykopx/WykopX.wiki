@@ -127,26 +127,26 @@ Pamiętaj, że funkcje oznaczone ikonką:
 ❎ - wymagają włączonego skryptu Wykop XS (Krok 3 i Krok 4)
 
 Niektóre inne ikonki przy funkcjach:
-
+   
 📱 - ta funkcja działa tylko na smartfonie
-
+   
 💻 - ta funkcja działa tylko na komputerze (i/lub tylko na tablecie)
-
+   
 ⭐ - ta funkcja jest nowa, została dodana niedawno, w jednej z najnowszych aktualizacji
-
-🔶 - funkcje dotyczące strony głównej, wykopaliska i kategorii (strony ze znaleziskami)
-🔸 - dotyczą strony otwartego znaleziska
-
-🔷 - dotyczą stron "Mirko" - mikrobloga z wpisami użytkowników (tagi, kategorie, obserwowane tagi, profile)
-🔹 - dotyczą wpisów z mikrobloga
-
-🐁 - dotyczą tylko działania myszką (np. najechanie myszką na element, kliknięcie jednym z przycisków myszy)
-
-✔ - ta funkcja naprawia irytujący błąd Wykopu
-
-🌞 - działają tylko dla tryby dziennego
-🌘 - działają tylko dla trybu nocnego
-
+   
+🔶 - funkcje dotyczące strony głównej, wykopaliska i kategorii (strony ze znaleziskami)   
+🔸 - dotyczą strony otwartego znaleziska   
+   
+🔷 - dotyczą stron "Mirko" - mikrobloga z wpisami użytkowników (tagi, kategorie, obserwowane tagi, profile)   
+🔹 - dotyczą wpisów z mikrobloga   
+   
+🐁 - dotyczą tylko działania myszką (np. najechanie myszką na element, kliknięcie jednym z przycisków myszy)   
+   
+✔ - ta funkcja naprawia irytujący błąd Wykopu   
+   
+🌞 - działają tylko dla tryby dziennego   
+🌘 - działają tylko dla trybu nocnego   
+   
 Sprawdź też co oznaczają pozostałe ikonki przy nazwach funkcji, aby lepiej i łatwiej korzystać z Wykop X Style:   
 [Co oznaczają ikonki](https://github.com/wykopx/WykopX/wiki/%E2%9D%93-Co-oznaczaj%C4%85-ikonki-%F0%9F%93%B1%F0%9F%92%BB%E2%9D%8E%E2%AD%90-przy-nazwach-funkcji)
 
