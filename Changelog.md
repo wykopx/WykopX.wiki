@@ -13,7 +13,7 @@ Zmiany w "Wykop X Style" oraz w skrypcie "Wykop XS".
    
 
    
-## CTRL˖V Wklejanie obrazkow ze schowka 
+## CTRL＋V Wklejanie obrazkow ze schowka 
    
 **Wklejanie zdjęć CTRL+V ze schowka prosto do wpisu podczas pisania wpisu lub komentarza**   
    
