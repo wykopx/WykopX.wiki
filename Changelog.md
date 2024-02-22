@@ -13,7 +13,7 @@ Zmiany w "Wykop X Style" oraz w skrypcie "Wykop XS".
    
 
    
-## Wklejanie obrazkow CTRL+V   
+## CTRL + V Wklejanie obrazkow ze schowka 
    
 **Wklejanie zdjęć CTRL+V ze schowka prosto do wpisu podczas pisania wpisu lub komentarza**   
    
@@ -307,7 +307,7 @@ Pojawia się także w nagłówku na stronie mikrobloga i stronach #tagów przy d
    
 ***
 
-## Wysyłanie skrótem CTRL+ENTER
+## CTRL + ENTER Wysyłanie komentarzy
       
 Możesz wybrać skrót klawiaturowy, który w trakcie pisania/edycji komentarza lub wpisu wyśle go.  
 Nie trzeba w ten sposób klikać na przycisk WYŚLIJ.    
