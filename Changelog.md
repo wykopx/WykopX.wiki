@@ -52,7 +52,10 @@ oraz w ustawieniach profilu:
 ![image](https://github.com/wykopx/WykopX/assets/123825950/9f356ae8-97af-4017-b1aa-8a2c219ede41)
    
    
-Wysyłanie klawiszem ENTER może być dla niektórych niewygodne, ponieważ w trakcie edycji nową linię można wtedy uzyskać wyłącznie za pomocą skrótu `SHIFT` + `ENTER`. Standardem w aplikacjach jest możliwość wysłania za pomocą skrótu `CTRL` + `ENTER` i ten skrót jest domyślnie włączony w Wykop X. 
+Wysyłanie klawiszem ENTER może być dla niektórych niewygodne, ponieważ w trakcie edycji nową linię można wtedy uzyskać wyłącznie    
+za pomocą skrótu `SHIFT` + `ENTER`.    
+Standardem w aplikacjach jest możliwość wysłania    
+za pomocą skrótu `CTRL` + `ENTER` i ten skrót jest **domyślnie włączony w Wykop X**. 
    
 Dostępne skróty klawiaturowe:
 - `ENTER`
