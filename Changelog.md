@@ -40,7 +40,9 @@ Nie musisz już bawić się w konwertowanie zdjęcia *.webp w programach graficz
       
 Możesz wybrać skrót klawiaturowy, który w trakcie pisania/edycji komentarza lub wpisu wyśle go.  
 Nie trzeba w ten sposób klikać na przycisk WYŚLIJ.    
-   
+
+[Wpis na mikroblogu](https://wykop.pl/wpis/75158719/wyslij-ctrl-enter)   
+
 Domyślnie, aby wysłać komentarz, należy kliknąc przycisk `WYŚLIJ`.       
 Wykop udostępnia wysyłania za pomocą klawisza `ENTER`.    
 Można ją włączyć za pomocą przycisku `↲`   
