@@ -305,6 +305,41 @@ Pojawia się także w nagłówku na stronie mikrobloga i stronach #tagów przy d
       
 ![image](https://github.com/wykopx/WykopX/assets/123825950/9fb58ea5-e9ea-40ca-b4b7-a04934db8282)
    
+***
+
+## Wysyłanie skrótem CTRL+ENTER
+      
+Możesz wybrać skrót klawiaturowy, który w trakcie pisania/edycji komentarza lub wpisu wyśle go.  
+Nie trzeba w ten sposób klikać na przycisk WYŚLIJ.    
+   
+Domyślnie, aby wysłać komentarz, należy kliknąc przycisk `WYŚLIJ`.       
+Wykop udostępnia wysyłania za pomocą klawisza `ENTER`.    
+Można ją włączyć za pomocą przycisku `↲`   
+      
+![image](https://github.com/wykopx/WykopX/assets/123825950/6f69d49a-e5c6-4b9b-863c-b9027fe9539f)
+   
+oraz w ustawieniach profilu:   
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/9f356ae8-97af-4017-b1aa-8a2c219ede41)
+   
+   
+Wysyłanie klawiszem ENTER może być dla niektórych niewygodne, ponieważ w trakcie edycji nową linię można wtedy uzyskać wyłącznie za pomocą skrótu `SHIFT` + `ENTER`. Standardem w aplikacjach jest możliwość wysłania za pomocą skrótu `CTRL` + `ENTER` i ten skrót jest domyślnie włączony w Wykop X. 
+   
+Dostępne skróty klawiaturowe:
+- `ENTER`
+- `CTRL` + `ENTER`  (włączony domyślnie)
+- `CTRL` + `S`
+
+Wybrany skrót klawiaturowy wyświetli się na przycisku "WYŚLIJ". 
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/6dd02b7c-56d0-404a-b9d3-1b7fff7c17eb)
+   
+   
+Nowe opcje edytora wpisów/komentarzy:   
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/46442ba7-bb22-4bb6-8402-c8d13fea605d)
+      
+
    
    
 ***
