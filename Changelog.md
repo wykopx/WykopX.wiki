@@ -13,16 +13,16 @@ Zmiany w "Wykop X Style" oraz w skrypcie "Wykop XS".
    
 
    
-## CTRL+V Wklejanie obrazkow ze schowka 
+## `CTRL`+`V` Wklejanie obrazkow ze schowka 
    
 **Wklejanie zdjęć skrótem `CTRL` + `V` ze schowka prosto do wpisu podczas pisania wpisu lub komentarza**   
    
 Szczegółówy opis wklejania obrazków ze schowka znajdziesz na stronie:   
 https://github.com/wykopx/WykopX/wiki/X-Wklejanie-obrazkow-ze-schowka    
    
-- Możesz zaznaczyć plik *.jpg, *.png, *.webp na pulpicie i wcisnąć CTRL+C
+- Możesz zaznaczyć plik *.jpg, *.png, *.webp na pulpicie i wcisnąć `CTRL` + `C`
 - Możesz dowolny obrazek znaleziony w internecie kliknąć prawym przyciskiem myszy i z menu wybrać "Kopiuj"  
-...a następnie w polu edycji pisanego komentarza **wciśnij CTRL + V**. Zdjęcie zostanie dodane automatycznie.
+...a następnie w polu edycji pisanego komentarza **wciśnij `CTRL` + `V`**. Zdjęcie zostanie dodane automatycznie.
    
 **Obsługa formatu obrazków "WEBP"**    
 Jeśli wklejany plik graficzny będzie w formacie *.webp Wykop XS automatycznie przekonkwertuje go na *.png i od razu doda do wpisu/komentarza.   
@@ -307,7 +307,7 @@ Pojawia się także w nagłówku na stronie mikrobloga i stronach #tagów przy d
    
 ***
 
-## CTRL+ENTER Wysyłanie komentarzy
+## `CTRL`+`ENTER` Wysyłanie komentarzy
       
 Możesz wybrać skrót klawiaturowy, który w trakcie pisania/edycji komentarza lub wpisu wyśle go.  
 Nie trzeba w ten sposób klikać na przycisk WYŚLIJ.    
