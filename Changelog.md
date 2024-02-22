@@ -11,7 +11,7 @@ Zmiany w "Wykop X Style" oraz w skrypcie "Wykop XS".
    
    
    
-
+# Edytor wpisów/komentarzy
    
 ## `CTRL`+`V` Wklejanie obrazkow ze schowka 
    
