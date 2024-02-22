@@ -36,7 +36,7 @@ Nie musisz już bawić się w konwertowanie zdjęcia *.webp w programach graficz
 ***
     
 
-## `CTRL`+`ENTER` Wysyłanie komentarzy
+## `CTRL`+`ENTER` Wysylanie komentarzy
       
 Możesz wybrać skrót klawiaturowy, który w trakcie pisania/edycji komentarza lub wpisu wyśle go.  
 Nie trzeba w ten sposób klikać na przycisk WYŚLIJ.    
