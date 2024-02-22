@@ -32,59 +32,110 @@ Nie musisz już bawić się w konwertowanie zdjęcia *.webp w programach graficz
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/deae0364-b4c2-4f71-ba3b-777e6dacc65a)
 
+    
+***
+    
 
+## `CTRL`+`ENTER` Wysyłanie komentarzy
+      
+Możesz wybrać skrót klawiaturowy, który w trakcie pisania/edycji komentarza lub wpisu wyśle go.  
+Nie trzeba w ten sposób klikać na przycisk WYŚLIJ.    
+   
+Domyślnie, aby wysłać komentarz, należy kliknąc przycisk `WYŚLIJ`.       
+Wykop udostępnia wysyłania za pomocą klawisza `ENTER`.    
+Można ją włączyć za pomocą przycisku `↲`   
+      
+![image](https://github.com/wykopx/WykopX/assets/123825950/6f69d49a-e5c6-4b9b-863c-b9027fe9539f)
+   
+oraz w ustawieniach profilu:   
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/9f356ae8-97af-4017-b1aa-8a2c219ede41)
+   
+   
+Wysyłanie klawiszem ENTER może być dla niektórych niewygodne, ponieważ w trakcie edycji nową linię można wtedy uzyskać wyłącznie za pomocą skrótu `SHIFT` + `ENTER`. Standardem w aplikacjach jest możliwość wysłania za pomocą skrótu `CTRL` + `ENTER` i ten skrót jest domyślnie włączony w Wykop X. 
+   
+Dostępne skróty klawiaturowe:
+- `ENTER`
+- `CTRL` + `ENTER`  (włączony domyślnie)
+- `CTRL` + `S`
+
+Wybrany skrót klawiaturowy wyświetli się na przycisku "WYŚLIJ". 
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/6dd02b7c-56d0-404a-b9d3-1b7fff7c17eb)
+   
+   
+Nowe opcje edytora wpisów/komentarzy:   
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/46442ba7-bb22-4bb6-8402-c8d13fea605d)
+     
 
 ***
    
-Informacja z jakiego konta wysyłasz komentarz lub dodajesz nowy wpis
+## Nazwa konta przy dodawaniu wpisu/komentarza
+      
+Masz multikonto? Oj, nieładnie ( ͡º ͜ʖ͡º) 
    
+Nowa funkcja dodaje jasną informację **z jakiego konta** dodajesz komentarz lub nowy wpis.    
    
-![image](https://github.com/wykopx/WykopX/assets/123825950/6cdbdf0f-bacc-4703-a510-49891ba7cb67)
-
+Nazwa konta, na które jesteś aktualnie zalogowany pojawia się w kilku miejscach:
+- w przycisku "WYŚLIJ"
+- w edytorze przed wpisywanym tekstem
+- w nagłówku na stronie mikrobloga i stronach #tagów przy dodawaniu nowego wpisu ("DODAJ WPIS JAKO <nazwa użytkownika>").
+            
+            
+![image](https://github.com/wykopx/WykopX/assets/123825950/9fb58ea5-e9ea-40ca-b4b7-a04934db8282)
+        
    
    
 ***
 
-## Zbanowani użytkownicy 🍌
+# Zbanowani użytkownicy 🍌
 
-Wyróżnianie zbanowanych użytkowników
+Na starym wykopie użytkownicy, którzy dostali bana oraz ci, którzy usunęli konto byli wyróżniani innym kolorem niż pomarańczowy/zielony/bordo.
+Nowy wykop nie pokazuje kolorem kto ma bana, więc nie widać działań moderacji i banowanych masowo kont. O tym, że ktoś ma bana widzisz dopiero po wejściu na jego profil. 
+   
+Wykop X zmienia tę sytuację - od razu widać, którzy użytkownicy dostali bana.
+   
+## Wyróżnianie zbanowanych
 - wyróżnienie użytkowników, którzy mają bana za pomocą koloru
 - domyślnie jest to kolor "bananowy" (żółty), można go zmienić np. na szary lub czerwony
 - można włączyć wyróżnianie kolorów zbanowanych użytkowników we wpisach i komentarzach oraz osobno na liście plusujących
 
 Ikonka banana 🍌
-Przy nicku użtkownika, który ma bana pojawia się ikonka 🍌
+Przy nicku użytkownika, który ma bana pojawia się ikonka 🍌
 - ikonkę banana można zmienić na inną np. 🚫 lub ❌
+   
 Ikonka pojawia się:
 - przy nicku we wpisach i komentarzach
 - przy nicku w dodanym znalezisku
 - przy nicku na liście plusujących
-
-Przykład znaleziska zbanowanego użytkownika:
-
-![image](https://github.com/wykopx/WykopX/assets/123825950/efc1b2e6-5643-4586-83b6-fb2583599bfa)
-
-
-Informacja o banie
-Na stronie profilowej zbanowanego użytkownika pojawia się szczegółowa informacja:
-- za co użytkownik dostał bana
-- na jak długo (np. "Ban kończy się za 4 miesiące")
-- dokładna data i czas końca bana
-
-
-![image](https://github.com/wykopx/WykopX/assets/123825950/c71db271-7fb3-4290-a4c9-5df5a31535f1)
-
-
-Dodatkowa informacja o błędzie Wykopu źle wyświetlającym czas końca bana zimą i jesienią (w trakcie trwania czasu zimowego)
-
-![image](https://github.com/wykopx/WykopX/assets/123825950/10aa0dd3-a8cf-4a63-83b8-7d21175a9417)
-
-
-    
-***
-    
    
-## Plusy na żywo   
+Przykład znaleziska zbanowanego użytkownika:
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/efc1b2e6-5643-4586-83b6-fb2583599bfa)
+   
+     
+## Informacja o banie   
+   
+Na **stronie profilowej zbanowanego użytkownika** pojawia się szczegółowa informacja:   
+- za co użytkownik dostał bana   
+- na jak długo (np. "Ban kończy się za 4 miesiące")   
+- dokładna data i czas końca bana  
+   
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/c71db271-7fb3-4290-a4c9-5df5a31535f1)
+   
+  
+Dodatkowa informacja o błędzie Wykopu źle wyświetlającym czas końca bana zimą i jesienią (w trakcie trwania czasu zimowego)
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/10aa0dd3-a8cf-4a63-83b8-7d21175a9417)
+   
+   
+       
+***
+     
+      
+# Plusy na żywo   
 **Wykop XS - Aktualizowane liczby plusów** 
    
 Skrolujesz mikroblog, stronę jakiegoś #tagu lub po prostu czytasz komentarze pod popularnym wpisem. 
@@ -103,30 +154,30 @@ Dzięki temu pobieranych jest bardzo mało danych, a procesor Twojego komputera 
 
 
 
-
+***
     
-## Ostatnia cyfra
+# Ostatnia cyfra
+   
 **Wykop XS - Zabawa w ostatnią cyfrę po plusowaniu**    
-
-W starym Wykopie z 2022 roku po zaplusowaniu Wykop sprawdzał w bazie danych ile nowych plusów przybyło odkąd wpis/komentarz zostały otworzone, dodawał Twojego plusa i wyświetlał łączną, zaktualizowaną liczbę. 
-
-Nowy Wykop 2023 niestety zawsze po prostu dodaje +1 do liczby, nawet jeśli międzyczasie ktoś ten wpis zaplusował.   
-Niestety z takim zachowaniem zabawa w "ostatnią cyfrę po zaplusowaniu" nie ma żadnego sensu:
-
+   
+W starym Wykopie z 2022 roku po zaplusowaniu Wykop sprawdzał w bazie danych ile nowych plusów przybyło odkąd wpis/komentarz zostały otworzone, dodawał Twojego plusa i wyświetlał łączną, zaktualizowaną liczbę.    
+   
+Nowy Wykop 2023 niestety zawsze po prostu dodaje +1 do liczby, nawet jeśli międzyczasie ktoś ten wpis zaplusował.      
+Niestety z takim zachowaniem zabawa w "ostatnią cyfrę po zaplusowaniu" nie ma żadnego sensu:   
+   
 - wiesz jaką liczbę wylosujesz jeszcze przed oddaniem plusa
 - liczba po zaplusowaniu nie jest aktualna, więc tak naprawdę nie znasz prawdziwej liczby
-
-Wykop XS przywraca sens udziału w tej zabawie:      
-- aby nie zdradzać od razu jaki będzie wynik "losowania" - liczba plusów jest ukryta np. zamiast    
-    
-![image](https://github.com/wykopx/WykopX/assets/123825950/d8af4874-2899-43f2-9cdc-f0c658d4ad91)    
    
-wyświetla się liczba      
+Wykop X przywraca sens udziału w tej zabawie:         
+- aby nie zdradzać od razu jaki będzie wynik "losowania" - liczba plusów jest ukryta np. zamiast    
+       
+![image](https://github.com/wykopx/WykopX/assets/123825950/d8af4874-2899-43f2-9cdc-f0c658d4ad91)    
     
+wyświetla się liczba        
+      
 ![image](https://github.com/wykopx/WykopX/assets/123825950/bfba982e-693b-490d-8635-ac81257439ab)      
    
-  
- 
+
 - po zaplusowaniu sprawdzana jest aktualna liczba plusów we wpisie z danymi z serwera Wykopu
 
 - wyświetlona jest liczba Twojego plusa wraz z animacją pokazującą którą liczbę od **0** do **9** wylosowałeś 
@@ -136,7 +187,7 @@ wyświetla się liczba
 ***
     
    
-## Notatkowator
+# Notatki
 
 **Nowy Notatkowator** wzbogacony o więcej przydatnych funkcji i poprawioną szybkością działania    
 
@@ -155,7 +206,7 @@ Wykop XS buduje tabelę w której znajdują się wszyscy użytkownicy wraz z not
 
 ***
    
-### Ukrywanie fragmentu notatki   
+## Ukrywanie fragmentu notatki   
 **UKRYWANIE FRAGMENTU NOTATKI ZNAKIEM PIONOWEJ KRESKI |**
 - funkcja ukrywania fragmentu notatki który znajduje się za znakiem |   
    
@@ -167,7 +218,7 @@ Na przykład w notatce `fajny kolega | urodziny w styczniu` notatka koło nazwy 
 ***
     
 
-### Przełączniki    
+## Przełączniki    
    
 Jeśli w notatce umieścisz jeden z przełączników włączysz jedną z wybranych funkcji:   
 
@@ -233,7 +284,7 @@ Przełącznik możesz umieścić w dowolnym miejscu w treści notatki, zarówno 
 ***   
      
    
-## Mirkoukrywacz   
+# Mirkoukrywacz   
 - możliwość **ukrywania Znalezisk na głównej i w Wykopalisku**    
 - poprawki Mirkoukrywacza   
 - optymalizacja szybkosci dzialania   
@@ -253,7 +304,7 @@ https://github.com/wykopx/WykopX/wiki/X-Mirkoukrywacz
 
 ***
 
-## Lista plusujących
+# Lista plusujących
 Zaawansowane dostosowanie listy plusujących
 
 - włączenie wyświetlania nazw użytkowników w odpowiadających im kolorach
@@ -284,62 +335,10 @@ Do wyboru możliwość osobnego włączenia/wyłączenia wyświetlania koloru zi
 - wyróżnienie nazwy ulubionych Mireczków na liście plusujących osób za pomocą pogrubionej czcionki i czarnego tła pod nickiem
 
    
-## Spoilery w tekście
-Rozwijanie spoilerów
-Nowa funkcja automatycznego rozwijania spoilerów umieszczanych w tekście za wykrzyknikami np.:
-
-! treść ukrytego spoilera
 
 
 
-    
-***
-    
-## Nazwa konta przy dodawaniu wpisu/komentarza
-      
-Masz multikonto? Oj, nieładnie ( ͡º ͜ʖ͡º) 
-   
-Nowa funkcja dodaje jasną informację z jakiego konta dodajesz komentarz lub nowy wpis. 
-Nazwa konta, na które jesteś aktualnie zalogowany pojawia się w przycisku "WYŚLIJ" i w edytorze przed wpisywanym tekstem.
-Pojawia się także w nagłówku na stronie mikrobloga i stronach #tagów przy dodawaniu nowego wpisu ("DODAJ WPIS JAKO <nazwa użytkownika>").
-       
-      
-![image](https://github.com/wykopx/WykopX/assets/123825950/9fb58ea5-e9ea-40ca-b4b7-a04934db8282)
-   
-***
-
-## `CTRL`+`ENTER` Wysyłanie komentarzy
-      
-Możesz wybrać skrót klawiaturowy, który w trakcie pisania/edycji komentarza lub wpisu wyśle go.  
-Nie trzeba w ten sposób klikać na przycisk WYŚLIJ.    
-   
-Domyślnie, aby wysłać komentarz, należy kliknąc przycisk `WYŚLIJ`.       
-Wykop udostępnia wysyłania za pomocą klawisza `ENTER`.    
-Można ją włączyć za pomocą przycisku `↲`   
-      
-![image](https://github.com/wykopx/WykopX/assets/123825950/6f69d49a-e5c6-4b9b-863c-b9027fe9539f)
-   
-oraz w ustawieniach profilu:   
-   
-![image](https://github.com/wykopx/WykopX/assets/123825950/9f356ae8-97af-4017-b1aa-8a2c219ede41)
-   
-   
-Wysyłanie klawiszem ENTER może być dla niektórych niewygodne, ponieważ w trakcie edycji nową linię można wtedy uzyskać wyłącznie za pomocą skrótu `SHIFT` + `ENTER`. Standardem w aplikacjach jest możliwość wysłania za pomocą skrótu `CTRL` + `ENTER` i ten skrót jest domyślnie włączony w Wykop X. 
-   
-Dostępne skróty klawiaturowe:
-- `ENTER`
-- `CTRL` + `ENTER`  (włączony domyślnie)
-- `CTRL` + `S`
-
-Wybrany skrót klawiaturowy wyświetli się na przycisku "WYŚLIJ". 
-   
-![image](https://github.com/wykopx/WykopX/assets/123825950/6dd02b7c-56d0-404a-b9d3-1b7fff7c17eb)
-   
-   
-Nowe opcje edytora wpisów/komentarzy:   
-   
-![image](https://github.com/wykopx/WykopX/assets/123825950/46442ba7-bb22-4bb6-8402-c8d13fea605d)
-      
+ 
 
    
    
@@ -348,6 +347,15 @@ Nowe opcje edytora wpisów/komentarzy:
    
 **INNE NOWE FUNKCJE:**   
    
+
+## Spoilery w tekście
+Rozwijanie spoilerów
+Nowa funkcja automatycznego rozwijania spoilerów umieszczanych w tekście za wykrzyknikami np.:
+
+! treść ukrytego spoilera
+
+
+## Strona główna
 **Znaleziska na stronie głównej / wykopalisko**   
    
 - Czarne tło podczas odtwarzania wideo bezpośrednio ze strony głównej / wykopaliska.
