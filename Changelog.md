@@ -22,6 +22,7 @@ https://github.com/wykopx/WykopX/wiki/X-Wklejanie-obrazkow-ze-schowka
    
 - Możesz zaznaczyć plik *.jpg, *.png, *.webp na pulpicie i wcisnąć `CTRL` + `C`
 - Możesz dowolny obrazek znaleziony w internecie kliknąć prawym przyciskiem myszy i z menu wybrać "Kopiuj"  
+   
 ...a następnie w polu edycji pisanego komentarza **wciśnij `CTRL` + `V`**. Zdjęcie zostanie dodane automatycznie.
    
 **Obsługa formatu obrazków "WEBP"**    
