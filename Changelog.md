@@ -95,14 +95,14 @@ Nazwa konta, na które jesteś aktualnie zalogowany pojawia się w kilku miejsca
    
 ***
 
-# 🍌Zbanowani uzytkownicy 
+# Zbanowani uzytkownicy🍌
 
 Na starym wykopie użytkownicy, którzy dostali bana oraz ci, którzy usunęli konto byli wyróżniani innym kolorem niż pomarańczowy/zielony/bordo.
 Nowy wykop nie pokazuje kolorem kto ma bana, więc nie widać działań moderacji i banowanych masowo kont. O tym, że ktoś ma bana widzisz dopiero po wejściu na jego profil. 
    
 Wykop X zmienia tę sytuację - od razu widać, którzy użytkownicy dostali bana.
    
-## Wyróżnianie zbanowanych
+## Wyróżnianie zbanowanych🍌
 - wyróżnienie użytkowników, którzy mają bana za pomocą koloru
 - domyślnie jest to kolor "bananowy" (żółty), można go zmienić np. na szary lub czerwony
 - można włączyć wyróżnianie kolorów zbanowanych użytkowników we wpisach i komentarzach oraz osobno na liście plusujących
