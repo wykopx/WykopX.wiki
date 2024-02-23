@@ -95,7 +95,7 @@ Nazwa konta, na które jesteś aktualnie zalogowany pojawia się w kilku miejsca
    
 ***
 
-# Zbanowani uzytkownicy 🍌
+# 🍌Zbanowani uzytkownicy 
 
 Na starym wykopie użytkownicy, którzy dostali bana oraz ci, którzy usunęli konto byli wyróżniani innym kolorem niż pomarańczowy/zielony/bordo.
 Nowy wykop nie pokazuje kolorem kto ma bana, więc nie widać działań moderacji i banowanych masowo kont. O tym, że ktoś ma bana widzisz dopiero po wejściu na jego profil. 
