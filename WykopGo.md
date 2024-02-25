@@ -11,14 +11,14 @@ http://go.wykopx.pl
 | szybkie przechodzenie na tagi	|  https://go.wykopx.pl/ciekawostki	|  
 |  szybkie przechodzenie na profile użytkowników	|  https://go.wykopx.pl/@NadiaFrance	| 
    
-   .   
+➖  
    
 |  [Szybkie wyszukiwanie](https://github.com/wykopx/WykopX/wiki/WykopGo/_edit#Wyszukiwanie-aktywno%C5%9Bci-u%C5%BCytkownika) |  Przykład |  
 |---|---|
 | wyszukiwanie aktywności użytkownika na tagu | https://go.wykopx.pl/@NadiaFrance/#ciekawostki |
 | wyszukiwanie aktywności użytkownika na kilku tagach | https://go.wykopx.pl/@NadiaFrance/#ciekawostki,francja |
    
-   .   
+➖   
    
 
 | [Skracanie adresów URL](https://github.com/wykopx/WykopX/wiki/WykopGo#skracacz-link%C3%B3w-wykop-go) (kody GXC) | Skrócony adres |
