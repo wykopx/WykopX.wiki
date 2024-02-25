@@ -4,8 +4,15 @@
    
 ---
 
+Wykop X posiada funkcje pozwalające na manipulacje wyglądu kart z otwartymi stronami Wykopu
+- możliwość zmiany ikonki
+- możliwość zmiany tytułu karty
+- możliwość wyświetlenia liczby nowych powiadomień
+   
 ![Modyfikacje karty wykopu](https://github.com/wykopx/WykopX/assets/123825950/7e275552-911c-432c-8805-139da1b74007)
-
+   
+---
+   
 
 
 # Zmiana ikonki favicon w karcie 
