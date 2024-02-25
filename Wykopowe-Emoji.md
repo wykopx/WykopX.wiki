@@ -1,4 +1,18 @@
+## Emoji na Wykopie
+   
+Od 26 stycznia 2024 roku Wykop.pl zmienił kodowanie bazy danych i potrafi obsłużyć zapisywanie i wyświetlanie większości dostępnych emoji.
+    
+Wpis na Mirko:   
+https://wykop.pl/wpis/74776151/emoji-na-wykopie
+   
+  
+   
+## Historia
+
+Do stycznia 2024 roku Wykop jako jeden z nielicznych portali używał starego kodowania bazy danych, które nie pozwalało na zapisywanie większości istniejących emoj
+
 Lista Emoji, których można używać na Wykopie:
+
 
 ----
 
