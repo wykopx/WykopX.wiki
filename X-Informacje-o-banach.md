@@ -22,7 +22,7 @@ Wykop X zmienia tę sytuację - od razu widać, który użytkownik dostał bana.
    
  
 ### Ikonka banana 🍌
-`XS` lub `X Style` 
+`X Style` lub `XS`
    
 Przy nicku użytkownika, **który ma bana pojawia się ikonka** 🍌
 - `X Style` ikonkę banana można zmienić na inną np. 🚫 lub ❌ w ustawieniach `Wykop X Style`
