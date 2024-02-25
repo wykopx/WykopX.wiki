@@ -20,7 +20,8 @@ Skrypt Wykop XS - XHR Blocker
 - zewnętrznych serwerów
 - wykopowego API z reklamami (https://wykop.pl/api/v3/ads)
    
-Po aktywowaniu **XHR Blocker** wczytywanie Wykopu jest odczuwalnie szybsze - wzrost szybkości ładowania sięgać może nawet do 200-400%    
+Po aktywowaniu **XHR Blocker** wczytywanie Wykopu jest odczuwalnie szybsze    
+- wzrost szybkości ładowania sięgać może nawet do 200-400%    
 (w zalezności od Twojego komputera, przeglądarki i połączenia internetowego).
    
    
