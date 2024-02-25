@@ -1,1 +1,27 @@
 # Informacje o uzytkowniku
+❎
+
+InfoBox to funkcja, która dodaje do każdego użytkownika informacje o jego koncie:
+- rok założenia konta
+- liczbę aktywności na Wykopie (dodanych znalezisk, komentarzy, zaplusowanych wpisów itp)
+- informację o banie - czas trwania i za co został nałożone
+
+InfoBox wyświetla się przy nickach każdego użytkownika w postaci
+- roku założenia konta (domyślnie)
+- wybranej ikonki np. ℹ
+
+Przykład informacji o użytkowniku, który jest zbanowany:   
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/8e8276b7-a6a7-494f-9c6b-31b65c4ef8ce)
+
+
+Konfiguracja InfoBox
+
+Możesz skonfigurować ustawienia InfoBox za pomocą Wykop X Style:
+   
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/08418c02-4dba-48a1-be20-979aa1bb1075)
+   
+   
+   
+
