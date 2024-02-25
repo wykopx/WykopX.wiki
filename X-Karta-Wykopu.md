@@ -22,9 +22,10 @@ Możliwośc zmiany favicony czyli ikonki, która wyświetla się obok tytułu ka
    
 Możesz wybrać jedną z kilkunastu ikonek np. ikonę Wykopu w innym kolorze czy ikonki portali takich jak **𝕏**, **Reddit**, **Google**
 czy **Wirtualna Polska** 
-   
-![image](https://github.com/wykopx/WykopX/assets/123825950/7b2e717f-570e-48c9-85ca-7b7608c79c87)
-
+      
+![image](https://github.com/wykopx/WykopX/assets/123825950/f1b6778d-d84e-45b0-b442-7ce3eb910db1)
+      
+---
    
 
 # Zmiana tytuły karty
@@ -37,6 +38,8 @@ czy **Wirtualna Polska**
 W tytule karty wyświetlić można liczbę aktualnych powiadomień
 
 
+---   
+    
 
 # Konfiguracja 
   
