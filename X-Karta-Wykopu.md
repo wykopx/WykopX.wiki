@@ -16,17 +16,14 @@ Wykop X posiada funkcje pozwalające na manipulacje wyglądu kart z otwartymi st
 
 
 # Zmiana ikonki favicon w karcie 
-
-[[wpis na mirko]](https://wykop.pl/wpis/74144227/wykop-x-style-oraz-wykop-xs-v-2-41-2-wykopwnowymst)
-
-
+   
+   
 Możliwośc zmiany favicony czyli ikonki, która wyświetla się obok tytułu karty oraz w pasku adresu przeglądarki
+   
+Możesz wybrać jedną z kilkunastu ikonek np. ikonę Wykopu w innym kolorze czy ikonki portali takich jak **𝕏**, **Reddit**, **Google **czy **Wirtualna Polska** 
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/7b2e717f-570e-48c9-85ca-7b7608c79c87)
 
-- liczba powiadomień w tytule karty (suma liczby powiadomień np. `(7)` lub osobno:  `✉1 🕭4 #2`
-- możliwość zmiany tytułu i faviconki karty wykopu tylko, kiedy jest w tle   
-  
-
-![image](https://github.com/wykopx/WykopX/assets/123825950/ac1ae4bf-e4cd-4d53-8f65-20c64e4964e0) 
    
 
 # Zmiana tytuły karty
