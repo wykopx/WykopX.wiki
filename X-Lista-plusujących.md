@@ -1,6 +1,9 @@
-
-
 # Lista plusujących
+
+- `X Style` te funkcja dostępne są w [Wykop X Style](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style)     
+   
+---
+
 Zaawansowane dostosowanie listy plusujących
 
 - włączenie wyświetlania nazw użytkowników w odpowiadających im kolorach
@@ -32,4 +35,9 @@ Do wyboru możliwość osobnego włączenia/wyłączenia wyświetlania koloru zi
 
    
 
+## Konfiguracja opcji listy plusujacych
 
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/6b4119a1-bd1f-4b7b-9876-951152264605)
+
+   
