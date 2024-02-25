@@ -29,7 +29,6 @@ Do wyboru możliwość osobnego włączenia/wyłączenia wyświetlania koloru zi
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/66d67ee8-7471-4210-b849-208fe4f49952)
 
-![image](https://github.com/wykopx/WykopX/assets/123825950/fdfab66d-1346-4d37-9bdc-bdb257005eb9)
 
 - wyróżnienie nazwy ulubionych Mireczków na liście plusujących osób za pomocą pogrubionej czcionki i czarnego tła pod nickiem
 
