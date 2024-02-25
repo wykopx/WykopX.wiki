@@ -72,23 +72,24 @@ UWAGA
 
 
 # Testowanie czarnych list
-
-Jeśli chcesz sprawdzić co zostanie ukryte, możesz włączyć `Tryb testowania czarnych list`
-
+    
+Jeśli chcesz sprawdzić co zostanie ukryte, możesz włączyć `Tryb sprawdzani­a czarnych list`
+    
 Polega on na tym, że znalezisk, wpisów oraz komentarzy, które zostały zakwalifikowane przez dodane przez Ciebie filtry czarnych list, nie ukrywa, lecz dodaje do nich grubą, kolorową ramkę. 
-
+   
 Kolor ramki odpowiada dopasowanemu filtrowi:
-
+   
 fioletowy - czarnolistowany tag
 czerwony - czarnolistowany użytkownik
 różowy - czarnolistowana domena (dotyczy tylko znalezisk)
 zielony - brak jakiegokolwiek tagu we wpisie (dotyczy tylko wpisów na Mikroblogu)
-
-
+   
+   
 Do normalnego użytkowania `Tryb testowania czarnych list` powinien być `WYŁĄCZONY`
-
-![image](https://user-images.githubusercontent.com/123825950/216201600-f699a9ad-3474-462e-ba7d-bbf7e380476e.png)
-
+    
+![image](https://github.com/wykopx/WykopX/assets/123825950/fe9299b9-5b0c-4173-8497-0591790ef4b4)
+   
+   
 
 # Czarne listy na Wykopie
 
