@@ -13,7 +13,7 @@ Do stycznia 2024 roku Wykop jako jeden z nielicznych portali używał starego ko
 
 https://wykop.pl/wpis/72338789/mamy-2k23-a-wykop-nie-umie-wyswietlic-poprawnie-na
 
-Lista Emoji, które działały do stycznia 2024 na Wykopie:
+## Lista Emoji, które działały do stycznia 2024 na Wykopie:
 
 ----
 
