@@ -1,10 +1,10 @@
    
-# Wklejanie obrazków ze schowka skrótem CTRL+V   
+# Wklejanie obrazków ze schowka skrótem `CTRL`+`V`  
      
 `XS`   
     
-Do działania tej funkcji konieczny jest skrypt Wykop XS.    
-   
+Do działania tej funkcji konieczny jest skrypt [Wykop XS](https://github.com/wykopx/WykopX/wiki/Wykop-XS)      
+Wpis na mirko: https://wykop.pl/wpis/74617525/wklejanie-obrazkow-ze-schowka
    
 ---
 
@@ -15,11 +15,11 @@ Do działania tej funkcji konieczny jest skrypt Wykop XS.
 
 
 **1. Skopiuj obrazek do schowka**
-- Możesz zaznaczyć dowolny plik `*.jpg`, `*.png` lub *.gif na pulpicie czy w folderze i wcisnąć `CTRL`+`C`
+- Możesz zaznaczyć dowolny plik `*.jpg`, `*.png` lub *.gif na pulpicie czy w folderze i wcisnąć `CTRL` + `C`
 - Możesz dowolny obrazek znaleziony w internecie kliknąć prawym przyciskiem myszy i z menu wybrać "Kopiuj"  
     
    
-**2. Wklej skrótem CTRL+V**
+**2. Wklej skrótem `CTRL` + `V`**
 Będąc w polu edycji wpisu lub komentarza po prostu **wciśnij `CTRL` + `V`**. 
 
 Zdjęcie zostanie dodane automatycznie a pod edytorem pojawi się podgląd wklejonego zdjęcia.
@@ -62,7 +62,7 @@ https://github.com/wykopx/WykopX/assets/123825950/e977f9da-db23-4bf8-bf83-a29e78
 Przykład 1. Wklejanie obrazka PNG ze strony internetowej:      
 1. Klkiknij prawym przciskiem myszki na dowolny obrazek na stronie internetowej i wybierz "Kopiuj obraz"   
    
-2. Wklej do edytora skrótem `CTRL`+`V`   
+2. Wklej do edytora skrótem `CTRL` + `V`   
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/8540e11b-b6f6-454d-8993-f0928cbafa8e)
 
@@ -76,9 +76,9 @@ Przykład 2. Wklejanie obrazka z pliku zapisanego na komputerze
    
 1. Zaznacz plik    
    
-2. Wciśnij `CTRL`+`C` aby skopiować lub wybierz opcję "Kopiuj" z menu kontekstowego.   
+2. Wciśnij `CTRL` + `C` aby skopiować lub wybierz opcję "Kopiuj" z menu kontekstowego.   
    
-3. Wklej do edytora skrótem `CTRL`+`V`   
+3. Wklej do edytora skrótem `CTRL` + `V`   
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/72a71e86-67b4-4d7b-b79a-deb0fff2566e)
 
@@ -92,7 +92,7 @@ Przykład 2. Wklejanie obrazka z pliku zapisanego na komputerze
    
 1. Wybierz dowolny animowany obrazek GIF, który waży mniej niż 10 MB.   
    
-2. Wklej go do edytora skrótem `CTRL`+`V`     
+2. Wklej go do edytora skrótem `CTRL` + `V`     
      
 3. Miniaturka GIF-a pokazuje pierwszą klatkę animacji.   
      
@@ -116,9 +116,5 @@ Jeśli wklejany plik graficzny będzie w formacie *.webp Wykop X automatycznie p
 Nie musisz bawić się w konwertowanie zdjęcia *.webp w programach graficznych albo przesyłania do serwisów konwertujących czy robienia screenshota obrazka. 
    
 
----
-
-❎ Do działania tej funkcji wymagany jest skrypt [Wykop XS](https://github.com/wykopx/WykopX/wiki/Wykop-XS).
 
 
-Wpis na mirko: https://wykop.pl/wpis/74617525/wklejanie-obrazkow-ze-schowka
