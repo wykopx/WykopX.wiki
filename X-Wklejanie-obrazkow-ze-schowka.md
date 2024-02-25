@@ -1,5 +1,5 @@
    
-# Wklejanie obrazków ze schowka skrótem klawiaturowym CTRL+V   
+# Wklejanie obrazków ze schowka skrótem CTRL+V   
      
 `XS`   
     
