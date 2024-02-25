@@ -9,7 +9,6 @@
 
 
 # Plusy na żywo   
-**Wykop XS - Aktualizowane liczby plusów** 
    
 Skrolujesz mikroblog, stronę jakiegoś #tagu lub po prostu czytasz komentarze pod popularnym wpisem. 
 Wykop XS na bieżąco sprawdza liczbę plusów i pokazuje Ci zarówno aktualny stan liczby plusów/minusów oraz krótką animację ile ich przybyło.
@@ -31,7 +30,7 @@ Dzięki temu pobieranych jest bardzo mało danych, a procesor Twojego komputera 
     
 # Ostatnia cyfra
    
-**Wykop XS - Zabawa w ostatnią cyfrę po plusowaniu**    
+**Zabawa w ostatnią cyfrę po plusowaniu**    
    
 W starym Wykopie z 2022 roku po zaplusowaniu Wykop sprawdzał w bazie danych ile nowych plusów przybyło odkąd wpis/komentarz zostały otworzone, dodawał Twojego plusa i wyświetlał łączną, zaktualizowaną liczbę.    
    
