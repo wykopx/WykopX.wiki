@@ -61,6 +61,9 @@ Jeśli pozostawisz oryginalny tytuł możesz także włączyć usuwanie tekstu `
 W tytule karty wyświetlić można liczbę aktualnych powiadomień
 
 
+![image](https://github.com/wykopx/WykopX/assets/123825950/d8b5e57e-0265-4101-a3c0-0366132e2436)
+
+
 ---   
     
 
