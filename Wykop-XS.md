@@ -15,7 +15,7 @@ Funkcje oznaczone `XS` działają niezależnie od tego czy masz również Wykop 
 - ❎ **[Mirkowukrywacz](https://github.com/wykopx/WykopX/wiki/Extra#mirkoukrywacz)** - przycisk do ukrywania wpisów/komentarzy/znalezisk
 - ❎ **[Notatkowator](https://github.com/wykopx/WykopX/wiki/Extra#notatkowator)** - pokazywanie we wpisie lub komentarzu notatki, którą zapisaliśmy o użytkowniku
 - `XS` **[InfiniteScroll](https://github.com/wykopx/WykopX/wiki/Extra#infinitescroll)** - usuwa paginację przy wpisach i znaleziskach z dużą liczbą komentarzy - wszystkie komentarze są na jednej stronie
-- `XS` Wklejanie obrazkow - wklejanie obrazków ze schowka za pomocą skrótu `CTRL` + `V`
+- `XS` [Wklejanie obrazków CTRL+V](https://github.com/wykopx/WykopX/wiki/X-Wklejanie-obrazkow-ze-schowka) - wklejanie obrazków ze schowka za pomocą skrótu `CTRL` + `V`
 - `XS` Wysyłanie skrótem - wysyłanie edytowanych komentarzy/wpisów skrótem klawiaturowym `CTRL` + `ENTER`
 - `XS` Nazwa konta przy dodawaniu wpisu/komentarza
 - `XS` Informacja o banie 🍌 - wyświetla szczegółową informację o banie na stronie profilu użytkownika
