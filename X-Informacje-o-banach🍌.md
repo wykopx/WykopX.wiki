@@ -31,6 +31,7 @@ Przykład znaleziska zbanowanego użytkownika:
    
      
 ## Informacja o banie   
+`XS`
    
 Na **stronie profilowej zbanowanego użytkownika** pojawia się szczegółowa informacja:   
 - za co użytkownik dostał bana   
