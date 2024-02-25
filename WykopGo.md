@@ -37,7 +37,7 @@ Za pomocą skracacza linków Wykop Go! ten sam link skrócisz do:
 Przenosi on bezpośrednio do linkowanego komentarza pod znaleziskiem.
    
    
-### Linkowanie do profili @użytkowników i stron #tagów.
+## Linkowanie do profili @użytkowników i stron #tagów.
 
 Wykop Go! to także najszybszy sposób, żeby przejśc na dowolny tag na mikroblogu lub profil dowolnego użytkownika.
 Wpisz adres go.wykopx.pl/ i dodaj 
@@ -58,7 +58,7 @@ tak więc adresy poniżej również przekierują Cię na odpowiednie strony wyko
 
 Przykłady skróconych linków Wykop Go!:
 
-### Wyszukiwanie
+## Wyszukiwanie
 
 **Użytkownik:** (profil)   
 https://go.wykopx.pl/@NadiaFrance   
@@ -71,7 +71,7 @@ https://go.wykopx.pl/@NadiaFrance/#francja
 https://go.wykopx.pl/@NadiaFrance/#francja,paryz      
    
    
-###    Przekierowanie 
+##    Przekierowanie 
 Wpis:   
 https://go.wykopx.pl/.8rSMq   
    
