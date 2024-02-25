@@ -77,6 +77,3 @@ https://go.wykopx.pl/!jyAC.Dq9vH.DqBKQ
 # Kody GXC
 
 
-
-***
-Ta strona dostępna jest pod adresem: https://wykopgo.wykopx.pl/
