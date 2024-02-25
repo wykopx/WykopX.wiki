@@ -11,10 +11,12 @@ Aby ukryć wszystkie znaleziska, wpisy oraz komentarze wybranego użytkownika wp
 
 Przykład: nie chcesz widzieć komentarzy uzytkownika @paliwoda, wpisz:  
 
-`"paliwoda"`
+`paliwoda`
 
-![image](https://user-images.githubusercontent.com/123825950/216201820-65e73abb-4430-4892-8810-8329d899e760.png)
 
+![image](https://github.com/wykopx/WykopX/assets/123825950/d6accce1-09c2-45cc-9db0-c4a4db6c3a03)
+   
+   
 
 
 # Czarnolistowanie # tagów
@@ -23,18 +25,21 @@ Wpisz samą nazwę taga, nie dodając "#" na początku.
 
 Przykład: nie chcesz widzieć wpisów i znalezisk dotyczących Fame MMA, wpisz:  
 
-`"famemma"`
+`famemma`
 
-![image](https://user-images.githubusercontent.com/123825950/216201725-d7b9a2cd-28ba-4eed-ae9b-fe5237ce301a.png)
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/409a0e65-3079-4502-9f03-d75bf0b18297)
+
 
 
 # Czarnolistowanie znalezisk z domen internetowych
 
-Od wersji 2.4.2 można czarnolistować również znaleziska z konkretych domen, subdomen i ścieżek na stronach internetowych
+Możesz dodać do czarnej listy **pełną domenę**, **subdomenę** lub **konkretną ścieżkę w danej domenie**    
+Ta funkcja jest bardziej zaawansowana od blokowania domen za pomocą czarnych list Wykopowych.
 
-Można dodać do czarnej listy **pełną domenę**, **subdomenę** lub **konkretną ścieżkę w danej domenie** 
+![image](https://github.com/wykopx/WykopX/assets/123825950/b902233e-33d9-4577-81fa-91eef0a22eae)
 
-![image](https://user-images.githubusercontent.com/123825950/216199359-e8af11b8-58c0-4dee-97fd-71530bdeacfa.png)
+
 
 UWAGA
 - każdy wpis trzeba ująć w cudzysłów
