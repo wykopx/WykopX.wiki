@@ -45,11 +45,12 @@ Przykład znaleziska zbanowanego użytkownika:
 `❎`
 
 Jeśli włączona jest funkcja [InfoBox](https://github.com/wykopx/WykopX/wiki/X-InfoBox), Wykop X wyświetli szczegółowe informacje o banie na każdej stronie - zarówno w znaleziskach, wpisach i komentarzach. Najedź myszą na InfoBox (domyślnie jest to rok założenia konta użytkownika lub ikonka `ℹ`). W dymku podpowiedzi zobaczysz szczegółowe informacje o tym za co został nałożony ban i kiedy kończy się kończy (data oraz za ile dni/miesięcy/lat)
- 
+    
+      
+![image](https://github.com/wykopx/WykopX/assets/123825950/166a1d7a-9f0c-4a85-8e63-4395211f9e88)
    
-![image](https://github.com/wykopx/WykopX/assets/123825950/2a16ac37-47e4-42db-9456-a8fdc2b6f6a1)  
- 
-   
+    
+      
 ### Na stronie profilu zbanowanego użytkownika
 
 Na **stronie profilowej zbanowanego użytkownika** pojawia się szczegółowa informacja:   
