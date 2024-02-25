@@ -8,7 +8,7 @@ Notatkowator to funkcja wyświetlająca notatki zapisane do użytkowników na Wy
 
 **Notatkowator** Wykop X wzbogacony jest o więcej przydatnych funkcji   
 
-- kilka styli wyswietlania notatek w tym znany ze starego Notatkowatora2000 - notatka wyswietla sie koło profilu
+- kilka styli wyswietlania notatek w tym znany ze starego Notatkowatora2000 - koło nazwy użytkownika 
 
 - mozliwosc wybrania separatora / ikonki oddzielajacej notatke od nazwy uzytkownika lub wybranie dowolnego własnego znaku, emoji lub tekstu
    
