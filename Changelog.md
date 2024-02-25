@@ -1,3 +1,7 @@
+Ta strona dostępna jest pod adresem `https://changelog.wykopx.pl`
+
+---
+   
 # [3.0] 
 
 ## Premiera aktualizacji Wykop X Style 3.0 już wkrótce!   
