@@ -3,7 +3,11 @@
      
 `XS`   
     
+Do działania tej funkcji konieczny jest skrypt Wykop XS.    
+   
+   
 **Wklejanie plików graficznych JPG, PNG, GIF ze schowka w trakcie pisania/edycji wpisu lub komentarza**   
+
 
 **1. Skopiuj obrazek do schowka**
 - Możesz zaznaczyć dowolny plik `*.jpg`, `*.png` lub *.gif na pulpicie czy w folderze i wcisnąć `CTRL`+`C`
