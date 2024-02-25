@@ -1,6 +1,8 @@
    
 ## Wklejanie obrazków ze schowka skrótem klawiaturowym CTRL+V   
-   
+     
+`XS`   
+    
 **Wklejanie plików graficznych JPG, PNG, GIF ze schowka w trakcie pisania/edycji wpisu lub komentarza**   
 
 **1. Skopiuj obrazek do schowka**
