@@ -9,10 +9,10 @@ Pozwala ona na kilka trików ułatwiających korzystanie z Wykopu:
 |  Funkcja |  Przykład |  
 |---|---|
 | skracanie linków do znalezisk/wpisów/komentarzy 	|  	|  
-| szybkie przechodzenie na tagi	|  go.wykopx.pl/ciekawostki	|  
-|  szybkie przechodzenie na profile użytkowników	|  go.wykopx.pl/@NadiaFrance	| 
-| wyszukiwanie aktywności użytkownika na tagu | go.wykopx.pl/@NadiaFrance/#ciekawostki |
-| wyszukiwanie aktywności użytkownika na kilku tagach | go.wykopx.pl/@NadiaFrance/#ciekawostki,francja |
+| szybkie przechodzenie na tagi	|  https://go.wykopx.pl/ciekawostki	|  
+|  szybkie przechodzenie na profile użytkowników	|  https://go.wykopx.pl/@NadiaFrance	| 
+| wyszukiwanie aktywności użytkownika na tagu | https://go.wykopx.pl/@NadiaFrance/#ciekawostki |
+| wyszukiwanie aktywności użytkownika na kilku tagach | https://go.wykopx.pl/@NadiaFrance/#ciekawostki,francja |
 
 
 
