@@ -100,7 +100,14 @@ https://go.wykopx.pl/!jyAC.Dq9vH.DqBKQ
    
    
 # Kody GXC
-Kody GXC takie jak `!mXr4`, `.8ro3d` czy `.8rnf8.Uo8Ne` to skrócone za pomocą specjalnego algorytmu odpowiedniki numerów ID wpisów / komentarzy / znalezisk na Wykopie. 
+   
+Kody GXC takie jak:    
+- `!mXr4`
+- `.8ro3d`
+- `.8rnf8.Uo8Ne`
+- `!mXr4.E5V3H.E5Vig`
+   
+to skrócone za pomocą specjalnego algorytmu odpowiedniki numerów ID wpisów / komentarzy / znalezisk na Wykopie. 
 
 Kazdy kod GXC w sposób jednoznaczny identyfikuje dowolny wpis, komentarz pod wpisem, znalezisko, komentarz w znalezisku lub komentarz pod komentarzem w znalezisku, dlatego wygenerowany kod GXC to sposób na dokładne i unikalne określenie treści, do każdej treści na wykopie.
 
