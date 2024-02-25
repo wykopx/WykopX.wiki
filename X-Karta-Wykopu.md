@@ -4,6 +4,7 @@
    
 ---
 
+![Modyfikacje karty wykopu](https://github.com/wykopx/WykopX/assets/123825950/7e275552-911c-432c-8805-139da1b74007)
 
 
 
