@@ -1,5 +1,10 @@
 # Notatkowator 
-Czyli pokazywanie notatek zapisanych przy użytkownikach
+
+- ❎ do działania tej funkcji wymagany jest [Wykop XS](https://github.com/wykopx/WykopX/wiki/Wykop-XS) oraz [Wykop X Style](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style)     
+   
+---
+
+Notatkowator to funkcja wyświetlająca notatki zapisane do użytkowników na Wykopie 
 
 **Nowy Notatkowator** wzbogacony o więcej przydatnych funkcji i poprawioną szybkością działania    
 
