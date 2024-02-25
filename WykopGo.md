@@ -1,11 +1,21 @@
-# Wykop Go (go.wykopx.pl)
+# Wykop Go! (go.wykopx.pl)
 
-`Wykop Go` to usługa uruchomiona na domenie wykopx.pl pod adresem 
+`Wykop Go!` to usługa uruchomiona na domenie wykopx.pl pod adresem 
 http://go.wykopx.pl   
    
-Pozwala ona na kilka trików ułatwiających korzystanie z Wykopu.
- 
    
+Pozwala ona na kilka trików ułatwiających korzystanie z Wykopu:
+   
+|  Funkcja |  Przykład |  
+|---|---|
+| skracanie linków do znalezisk/wpisów/komentarzy 	|  	|  
+| szybkie przechodzenie na tagi	|  go.wykopx.pl/ciekawostki	|  
+|  szybkie przechodzenie na profile użytkowników	|  go.wykopx.pl/@NadiaFrance	| 
+| wyszukiwanie aktywności użytkownika na tagu | go.wykopx.pl/@NadiaFrance/#ciekawostki |
+| wyszukiwanie aktywności użytkownika na kilku tagach | go.wykopx.pl/@NadiaFrance/#ciekawostki,francja |
+
+
+
 ___
     
 # Skracacz linków Wykop Go!
