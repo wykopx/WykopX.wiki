@@ -10,7 +10,7 @@ ActionBox to funkcja Wykop X, która do każdego wpisu i komentarza dodaje panel
 - zapisanie jego treści na wypadek edycji lub usunięcia
    
    
-## Mirkoukrywacz
+# Mirkoukrywacz
 Każdy wpis, komentarz i znalezisko możesz na zawsze ukryć z wykopu za pomocą Mirkoukrywacza.
  
 Nie zobaczysz go więcej wyświetlanego w żadnym miejscu na Wykopie.
@@ -26,7 +26,7 @@ Możesz ukryć pojedynczy komentarz lub cały wpis razem ze wszystkimi komentarz
 usunięcie wszystkich ukrytych elementów lub np. tylko tych, które ukryte zostały dwa tygodnie temu   
    
    
-## Konfiguracja:
+# Konfiguracja:
     
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/04b99c1c-201c-4871-a897-d0d7605fc6e8)
@@ -85,11 +85,11 @@ Możesz usunąć też wszystkie ukryte i zwinięte elementy jednym kliknięciem:
 
 
 
-# Historia
+# Historia Mirkoukrywacza i Krawężnika
 **Wykop X Mirkoukrywacz** to połączenie i rozwinięcie dwóch starych, niedziałających wtyczek, dodających proste funkcjonalności. Wtyczki te były popularne kilka lat temu na wykopie jednak w 2023 roku przestały działać, ponieważ kod strony Wykopu został całkowicie zmieniony.
 
 
-### Mirkoukrywacz
+## Mirkoukrywacz
 Skrypt z 2016, którego autorem był [zranoI](https://wykop.pl/ludzie/zranoI)
 Mirkoukrywacz ukrywał wpisy na Mikroblogu.    
    
@@ -99,7 +99,7 @@ Zobacz: [[wpis na mirko](https://go.wykopx.pl/.2uzVf)] | [[skrypt](https://greas
 ![image](https://github.com/wykopx/WykopX/assets/123825950/e7ea8414-2b16-44bd-bca1-d9c8ff4964bb)
 
 
-### Krawężnik
+## Krawężnik
 Skrypt z 2017 roku, którego autorem byli @ZasilaczKomputerowy oraz @shar
 
 Krawężnik pozwalał na proste "zwinięcie" wpisów na mikroblogu   
