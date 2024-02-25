@@ -11,10 +11,10 @@ Pozwala ona na kilka trików ułatwiających korzystanie z Wykopu:
 | skracanie linków do wpisów	|  https://go.wykopx.pl/.8ro3d	|  
 | skracanie linków do komentarzy |  https://go.wykopx.pl/.8rnf8.Uo8Ne	|  
 | skracanie linków do znalezisk	|  https://go.wykopx.pl/!mXr4	|  
-
-
+|---|---|
 | szybkie przechodzenie na tagi	|  https://go.wykopx.pl/ciekawostki	|  
 |  szybkie przechodzenie na profile użytkowników	|  https://go.wykopx.pl/@NadiaFrance	| 
+|---|---|
 | wyszukiwanie aktywności użytkownika na tagu | https://go.wykopx.pl/@NadiaFrance/#ciekawostki |
 | wyszukiwanie aktywności użytkownika na kilku tagach | https://go.wykopx.pl/@NadiaFrance/#ciekawostki,francja |
 
