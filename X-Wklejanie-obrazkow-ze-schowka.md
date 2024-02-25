@@ -3,8 +3,8 @@
      
 `XS`   
     
-Do działania tej funkcji konieczny jest skrypt [Wykop XS](https://github.com/wykopx/WykopX/wiki/Wykop-XS)      
-Wpis na mikroblogu: https://wykop.pl/wpis/74617525/wklejanie-obrazkow-ze-schowka
+- do działania tej funkcji konieczny jest skrypt [Wykop XS](https://github.com/wykopx/WykopX/wiki/Wykop-XS)      
+- wpis na mikroblogu: https://wykop.pl/wpis/74617525/wklejanie-obrazkow-ze-schowka
    
 ---
 
