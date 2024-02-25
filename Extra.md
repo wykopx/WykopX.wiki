@@ -1,12 +1,6 @@
 Wszystkie poniższe funkcje wymagają do działania zainstalowanego skryptu [Wykop XS](https://github.com/wykopx/WykopX/wiki/Wykop-XS)   
 
    
-***
-
-# XHR Blocker
-
-https://github.com/wykopx/WykopX/wiki/XHR-Blocker
-   
    
 ***
        
