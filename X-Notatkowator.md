@@ -16,10 +16,16 @@ Notatkowator to funkcja wyświetlająca notatki zapisane do użytkowników na Wy
     
 - adresy www zapisane w notatce wyświetlają się jako klikalne przyciski
     
+- możliwość oznaczania użytkowników np. fałszywych różowych pasków
+   
+   
+---
+   
+   
 # Lista wszystkich notatek
 Wykop XS może wyświetlić tabelę wszystkich notatek, które zapisane zostały przy użytkownikach wykopu
   
-
+   
 Listę notatek otworzysz klikając w przycisk swojego profilu (w prawym gónym rogu)    
 i wybierając opcję `Wykop X - Notatkowator`    
    
