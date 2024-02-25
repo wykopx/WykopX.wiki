@@ -6,14 +6,15 @@
 
 Notatkowator to funkcja wyświetlająca notatki zapisane do użytkowników na Wykopie 
 
-**Nowy Notatkowator** wzbogacony o więcej przydatnych funkcji i poprawioną szybkością działania    
+**Notatkowator** Wykop X wzbogacony jest o więcej przydatnych funkcji   
 
-- nowy styl wyswietlania notatek znany ze starego Notatkowatora2000 - notatka wyswietla sie koło profilu
+- kilka styli wyswietlania notatek w tym znany ze starego Notatkowatora2000 - notatka wyswietla sie koło profilu
 
 - mozliwosc wybrania separatora / ikonki oddzielajacej notatke od nazwy uzytkownika lub wybranie dowolnego własnego znaku, emoji lub tekstu
    
 - całkowicie nowy, usprawniony i szybszy sposób sprawdzania notatek z serwera wykopu
     
+- adresy www zapisane w notatce wyświetlają się jako klikalne przyciski
     
 # Lista wszystkich notatek
 Wykop XS może wyświetlić tabelę wszystkich notatek, które zapisane zostały przy użytkownikach wykopu
