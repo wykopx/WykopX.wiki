@@ -1,3 +1,10 @@
+# Zaawansowane czarnolistowanie
+
+- `X Style` ta funkcja dostępna jest w [Wykop X Style](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style)     
+   
+---
+       
+    
 # Czarnolistowanie @ użytkownków
 
 Aby ukryć wszystkie znaleziska, wpisy oraz komentarze wybranego użytkownika wpisz jego nick ujmując go w cudzysłów. Wpisz sam nick, nie dodawaj "@" na początku.  
