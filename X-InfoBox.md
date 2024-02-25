@@ -1,7 +1,5 @@
 # Informacje o uzytkowniku
-❎
-    
-- do działania tej funkcji wymagany jest [Wykop XS](https://github.com/wykopx/WykopX/wiki/Wykop-XS) oraz [Wykop X Style](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style)       
+- ❎ do działania tej funkcji wymagany jest [Wykop XS](https://github.com/wykopx/WykopX/wiki/Wykop-XS) oraz [Wykop X Style](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style)       
       
 ---
 InfoBox to funkcja, która dodaje do każdego użytkownika informacje o jego koncie:
