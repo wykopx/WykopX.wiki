@@ -1,12 +1,15 @@
    
-## Wklejanie obrazków ze schowka skrótem klawiaturowym CTRL+V   
+# Wklejanie obrazków ze schowka skrótem klawiaturowym CTRL+V   
      
 `XS`   
     
 Do działania tej funkcji konieczny jest skrypt Wykop XS.    
    
    
-### Instrukcja   
+---
+
+
+## Instrukcja   
    
 **Wklejanie plików graficznych JPG, PNG, GIF ze schowka w trakcie pisania/edycji wpisu lub komentarza**   
 
