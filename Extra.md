@@ -23,14 +23,7 @@ https://github.com/wykopx/WykopX/wiki/XHR-Blocker
 
 ![Animation](https://github.com/wykopx/WykopX/assets/123825950/44e77bc7-3625-4917-9ea3-92b6a4ab58b8)
 
-***
-    
-# Notatkowator
-Wyświetla notatki, które dodałeś do użytkowników bezpośrednio przy ich nicku.
 
-![image](https://user-images.githubusercontent.com/123825950/219882266-3227e27b-22f7-4a4b-b7e8-d78fb5b366ed.png)
-   
-***
     
 
 
