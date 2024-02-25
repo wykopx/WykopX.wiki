@@ -1,5 +1,9 @@
 # Zbanowani uzytkownicy🍌
 
+- `XS` część opisanych tu funkcji wymaga włączonego skryptu [Wykop XS](https://github.com/wykopx/WykopX/wiki/Wykop-XS)      
+- `X Style` część opisanych tu funkcji wymaga włączonego stylu [Wykop X Style](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style)      
+   
+---
 Na starym wykopie użytkownicy, którzy dostali bana oraz ci, którzy usunęli konto byli wyróżniani innym kolorem niż pomarańczowy/zielony/bordo.
 
 **Nowy wykop nie pokazuje kolorem kto ma bana, więc nie widać działań moderacji i banowanych masowo kont.** 
