@@ -37,23 +37,25 @@ ___
    
 ##  Szybkie linki do profili @użytkowników i stron #tagów.
 
-Wykop Go! to najszybszy sposób, żeby przejśc na dowolny #tag na mikroblogu lub profil dowolnego @użytkownika
+Wykop Go! to najszybszy sposób, żeby przejśc na dowolny **#tag na mikroblogu** lub **profil dowolnego @użytkownika**
       
 ### Profile @użytkowników 
       
-Wpisz w przeglądarce adres `go.wykopx.pl/` i dodaj po nim
-   
-- nazwę użytkownika poprzedzając ją małpą `@`
-   - `go.wykopx.pl/@NadiaFrance`
-
+Wpisz w przeglądarce adres `go.wykopx.pl/` i dodaj po nim nazwę użytkownika poprzedzając ją małpą `@`
+- `go.wykopx.pl/@NadiaFrance`
+    
 Przykładowy adres    
-https://go.wykopx.pl/@NadiaFrance    
+https://go.wykopx.pl/@NadiaFrance   
+     
 przeniesie Cię natychmiastowo na profil użytkownika   
 `www.wykop.pl/ludzie/NadiaFrance`   
      
    
+---
+   
+   
 ### Strony #tagów
-- tag - możesz poprzedzić go znakiem hash `#` ale nie jest to konieczne
+Wpisz w przeglądarce adres `go.wykopx.pl/` i dodaj po nim nazwę tagu - możesz poprzedzić ją znakiem hash `#` ale nie jest to konieczne:
   - `go.wykopx.pl/heheszki`
   - `go.wykopx.pl/#heheszki`
    
