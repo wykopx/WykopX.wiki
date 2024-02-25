@@ -1,4 +1,4 @@
-# Zakopywanie znalezisk prosto ze storny głównej 
+# Zakopywanie znalezisk prosto ze strony głównej 
 
 - `XS` do działania tej funkcji konieczny jest skrypt [Wykop XS](https://github.com/wykopx/WykopX/wiki/Wykop-XS)      
    
