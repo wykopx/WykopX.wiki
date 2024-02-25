@@ -16,5 +16,12 @@ Zakopanie następuje od razu po kliknięciu przycisku - nie trzeba wybierać ża
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/a8369b9d-6b15-4c8f-a0f2-907b1b16e962)
    
+   ---
    
-   
+Konfiguracja
+
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/bff228f1-74fe-4187-9a8a-4322aff7b378)
+
+
+
