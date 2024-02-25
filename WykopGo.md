@@ -89,5 +89,7 @@ https://go.wykopx.pl/!jyAC.Dq9vH.DqBKQ
    
    
 # Kody GXC
+Kody GXC takie jak `!mXr4`, `.8ro3d` czy `.8rnf8.Uo8Ne` to skrócone za pomocą specjalnego algorytmu odpowiedniki numerów ID wpisów / komentarzy / znalezisk na Wykopie. 
+
 
 
