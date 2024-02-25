@@ -3,8 +3,17 @@
 - `X Style` ta funkcja dostępna jest w [Wykop X Style](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style)     
    
 ---
-       
+        
+Wykop umożliwia czarnolistowanie użytkowników, tagów oraz domen. 
     
+Użytkownicy wielokrotnie jednak zgłaszali, że nadal wyświetlają im się:
+- znaleziska i wpisy, które zawierają czarnolistowany przez nich # tag  
+- znaleziska, wpisy i komentarze użytkowników, których zczarnolistowali
+   
+Dodanie tagu, użytkownika i domeny do czarnych list w Wykop X rozwiązuje ten problem - nie zobaczysz żadnego z odfiltrowanych wyników.
+   
+    
+       
 # Czarnolistowanie @ użytkownków
 
 Aby ukryć wszystkie znaleziska, wpisy oraz komentarze wybranego użytkownika wpisz jego nick ujmując go w cudzysłów. Wpisz sam nick, nie dodawaj "@" na początku.  
@@ -93,13 +102,6 @@ Do normalnego użytkowania `Tryb testowania czarnych list` powinien być `WYŁĄ
 
 # Czarne listy na Wykopie
 
-Wykop umożliwia czarnolistowanie użytkowników, tagów oraz domen. 
-
-Użytkownicy wielokrotnie jednak zgłaszali, że nadal wyświetlają im się:
-- znaleziska i wpisy, które zawierają czarnolistowany przez nich # tag  
-- znaleziska, wpisy i komentarze użytkowników, których zczarnolistowali
-
-Dodanie tagu, użytkownika i domeny do czarnych list w Wykop X rozwiązuje ten problem - nie zobaczysz żadnego z odfiltrowanych wyników.
 
 ### Czarnolistowanie domen na Wykopie
 
