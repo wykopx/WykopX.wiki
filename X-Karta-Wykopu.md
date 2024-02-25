@@ -29,8 +29,6 @@ Możliwośc zmiany favicony czyli ikonki, która wyświetla się obok tytułu ka
 ![image](https://github.com/wykopx/WykopX/assets/123825950/ac1ae4bf-e4cd-4d53-8f65-20c64e4964e0) 
    
 
-![image](https://github.com/wykopx/WykopX/assets/123825950/a4071c53-86f0-4c28-8895-8ea31a83af8d)
-
 # Zmiana tytuły karty
 
 - zmiana tytulu karty wykopu na dowolny tekst lub jeden z predefiniowanych np. `YouTube` zamiast `:: Wykop.pl`
@@ -39,3 +37,11 @@ Możliwośc zmiany favicony czyli ikonki, która wyświetla się obok tytułu ka
 # Liczba powiadomień w tytule karty
 
 W tytule karty wyświetlić można liczbę aktualnych powiadomień
+
+
+
+# Konfiguracja 
+  
+   
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/3342a152-7194-442a-8949-f3baa9082d0b)
