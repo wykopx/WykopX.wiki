@@ -12,6 +12,8 @@ Funkcja dostępna w:
 Skrypt Wykop XS
 Skrypt Wykop XS - XHR Blocker
 ```   
+      
+---
    
 **XHR Blocker** blokuje requesty XHR (XMLHttpRequest), które podczas wczytywania strony wykop wysyła do:
    
