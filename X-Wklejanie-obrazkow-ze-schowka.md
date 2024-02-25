@@ -18,8 +18,7 @@ Możesz ją **wyłączyć** za pomocą okna ustawień Wykop X Style:
    
    
    
-
-**Wklejanie plików graficznych JPG, PNG, GIF ze schowka w trakcie pisania/edycji wpisu lub komentarza**   
+###Wklejanie plików graficznych JPG, PNG, GIF ze schowka w trakcie edycji wpisu lub komentarza**   
 
 
 **1. Skopiuj obrazek do schowka**
