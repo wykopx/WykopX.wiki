@@ -1,30 +1,41 @@
 ## Czym jest Wykop XS
 
-**Wykop XS** to prosty i mały skrypt, który wspomaga działanie głównego i rozbudowanego dodatku _Wykop X_.
-Umożliwia włączenie dodatkowych kilkunastu funkcji, który nie da się dodać do wykopu za pomocą samych stylów CSS (czyli dodatku głónego _Wykop X_).
+**Wykop XS** to skrypt (tzw. userscript) to skrypt, który dodaje kilkadziesiąt nowych funkcji do Wykopu. Może działać niezależnie lub razem ze stylami Wykop X Style oraz rozszerzeniem Wykop X. 
 
+Jeśli używasz Wykop XS samodzielnie część jego funkcji jest wyłączona i do ich włączenia potrzebny jest Wykop X Style, który jednocześnie służy jako panel sterowania do włączania i wyłączania poszczególnych funkcji.
+
+Poniżej lista niektórych funkcji Wykop XS.     
+Funkcje oznaczone są ❎ - wymagają, aby zainstalowane były jednocześnie Wykop XS oraz Wykop X Style.    
+Funkcje oznaczone `XS` działają niezależnie od tego czy masz również Wykop X Style (jednak w Wykop X Style możesz je **wyłączyć**)   
+   
+   
 ***
 
 ## Najciekawsze funkcje:
-- **[Mirkowukrywacz](https://github.com/wykopx/WykopX/wiki/Extra#mirkoukrywacz)** - przycisk do ukrywania wpisów/komentarzy/znalezisk
-- **[Notatkowator](https://github.com/wykopx/WykopX/wiki/Extra#notatkowator)** - pokazywanie we wpisie lub komentarzu notatki, którą zapisaliśmy o użytkowniku
-- **[InfiniteScroll](https://github.com/wykopx/WykopX/wiki/Extra#infinitescroll)** - usuwa paginację przy wpisach z dużą liczbą komentarzy - wszystkie komentarze są na jednej stronie
-- **[Animacja plusowania](https://github.com/wykopx/WykopX/wiki/Extra#animacja-plusowania)** - eksplozja plusów po zaplusowaniu wpisów i komentarzy
-- **Kategorie z Mirko** - do każdej kategorii w bocznym menu dodaje przycisk "M" przenoszący od razu do Mikrobloga danej kategorii zamiast do Wykopaliska
-- **Pokaż całość** - automatycznie klika na wszystkie przyciski we wpisach i komentarzach rozwijając ukrytą treść
-- **Mój Wykop** - przywraca na górną belkę przyciski "Mój Wykop" oraz "Hity" - jak w starym Wykopie
-- **Liczba obserwowanych** - przy wpisywaniu taga dodaje do wyświetlonych podpowiedzi informację o liczbie obserwujących dany tag osób
-- **Liczba powiadomień** - pokazuje przy ikonkach powiadomień liczbę nieprzeczytanych powiadomień
-- **Przycisk "+ dodaj znalezisko"** - dodaje "+" do przycisku "Znaleziska", który przenosi na dodawanie nowego znaleziska lub artykułu
-- **[Przycisk "+ dodaj wpis"](https://github.com/wykopx/WykopX/wiki/Extra#aktywacja-edytora)** - dodaje "+" do przycisku "Mikroblog" - który przenosi od razu na dodawanie nowego wpisu na Mirko
-- **[Przekierowania URL](https://github.com/wykopx/WykopX/wiki/Extra#przekierowania-url)** - pozwalają na szybkie wyszukiwanie @użytkowników i ich wpisów na #tagach
+- ❎ **[Mirkowukrywacz](https://github.com/wykopx/WykopX/wiki/Extra#mirkoukrywacz)** - przycisk do ukrywania wpisów/komentarzy/znalezisk
+- ❎ **[Notatkowator](https://github.com/wykopx/WykopX/wiki/Extra#notatkowator)** - pokazywanie we wpisie lub komentarzu notatki, którą zapisaliśmy o użytkowniku
+- `XS` **[InfiniteScroll](https://github.com/wykopx/WykopX/wiki/Extra#infinitescroll)** - usuwa paginację przy wpisach i znaleziskach z dużą liczbą komentarzy - wszystkie komentarze są na jednej stronie
+- `XS` Wklejanie obrazkow - wklejanie obrazków ze schowka za pomocą skrótu `CTRL` + `V`
+- `XS` Wysyłanie skrótem - wysyłanie edytowanych komentarzy/wpisów skrótem klawiaturowym `CTRL` + `ENTER`
+- `XS` Nazwa konta przy dodawaniu wpisu/komentarza
+- `XS` Informacja o banie 🍌 - wyświetla szczegółową informację o banie na stronie profilu użytkownika
+  
+- ❎ **[Animacja plusowania](https://github.com/wykopx/WykopX/wiki/Extra#animacja-plusowania)** - eksplozja plusów po zaplusowaniu wpisów i komentarzy
+- ❎ **Kategorie z Mirko** - do każdej kategorii w bocznym menu dodaje przycisk "M" przenoszący od razu do Mikrobloga danej kategorii zamiast do Wykopaliska
+- `XS` **Pokaż całość** - automatycznie klika na wszystkie przyciski we wpisach i komentarzach rozwijając ukrytą treść
+- `XS` **Mój Wykop** - przywraca na górną belkę przyciski "Mój Wykop" oraz "Hity" - jak w starym Wykopie
+- `XS` **Liczba obserwowanych** - przy wpisywaniu taga dodaje do wyświetlonych podpowiedzi informację o liczbie obserwujących dany tag osób
+- `XS` **Liczba powiadomień** - pokazuje przy ikonkach powiadomień liczbę nieprzeczytanych powiadomień
+- `XS` **Przycisk "+ dodaj znalezisko"** - dodaje "+" do przycisku "Znaleziska", który przenosi na dodawanie nowego znaleziska lub artykułu
+- `XS` **[Przycisk "+ dodaj wpis"](https://github.com/wykopx/WykopX/wiki/Extra#aktywacja-edytora)** - dodaje "+" do przycisku "Mikroblog" - który przenosi od razu na dodawanie nowego wpisu na Mirko
+- `XS` **[Przekierowania URL](https://github.com/wykopx/WykopX/wiki/Extra#przekierowania-url)** - pozwalają na szybkie wyszukiwanie @użytkowników i ich wpisów na #tagach
 
 Inne funkcje:
-- wyświetla listy typu [Najnowsze, Aktywne, Gorące] czy [2h, 6h, 12h, 24h] jako przyciski zamiast menu kontekstowego
-- dodaje ikonę Mikrobloga koło avatara profilowego oraz na dolnej belce mobilnej
-- dodaje do dolnej belki mobilnej przycisk MW otwierający "Mój Wykop"
-- dodaje do dolnej belki mobilnej przycisk ✉ otwierający stronę wiadomości prywatnych
-- dodaje do dolnej belki mobilnej przycisk 👤 otwierający stronę profilu użytkownika
+- ❎ wyświetla listy typu [Najnowsze, Aktywne, Gorące] czy [2h, 6h, 12h, 24h] jako przyciski zamiast menu kontekstowego
+- ❎ dodaje ikonę Mikrobloga koło avatara profilowego oraz na dolnej belce mobilnej
+- ❎ dodaje do dolnej belki mobilnej przycisk MW otwierający "Mój Wykop"
+- ❎ dodaje do dolnej belki mobilnej przycisk ✉ otwierający stronę wiadomości prywatnych
+- ❎ dodaje do dolnej belki mobilnej przycisk 👤 otwierający stronę profilu użytkownika
 
 
 ***
