@@ -6,12 +6,9 @@ Skrypty:
 Style:   
 ⭐ **Wykop X Style**: https://userstyles.world/style/8174/wykop-x-style   
 ⭐ **Wykop X Blank** https://userstyles.world/style/8419/wykop-x-blank   
-
-🔘 **Wykop X Blocker**: https://userstyles.world/style/8175/wykop-x-blocker   
-🔘 **Wykop XS** https://userstyles.world/style/8179/wykop-xs
   
 ***     
-💲 Wspomóz rozwój Wykop X na [https://buycoffee.to/wykopx](https://buycoffee.to/wykopx)    
+💲 Wspomóż rozwój Wykop X na [https://buycoffee.to/wykopx](https://buycoffee.to/wykopx)    
 ***   
 
 LEGENDA - co oznaczają różne ikonki przy opcjach Wykop X?
