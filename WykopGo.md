@@ -81,12 +81,15 @@ tak więc adresy poniżej również przekierują Cię na odpowiednie strony wyko
 ---
 
 
-## Wyszukiwanie
+## wyszukiwanie aktywności użytkownika
 
-
-**Wyszukiwanie wpisów użytkownika na konkretnym tagu** lub kilku tagach:      
+   
+Wyszukiwanie wpisów użytkownika na **konkretnym tagu**
 https://go.wykopx.pl/@NadiaFrance/#francja      
+   
+Wyszukiwanie wpisów użytkownika na **kilku #tagach**
 https://go.wykopx.pl/@NadiaFrance/#francja,paryz      
+    
 
 
 ---
