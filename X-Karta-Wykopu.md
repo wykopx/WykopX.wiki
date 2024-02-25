@@ -1,7 +1,6 @@
 # Modyfikacje karty przeglądarki 
-- `XS` do działania tej funkcji konieczny jest skrypt [Wykop XS](https://github.com/wykopx/WykopX/wiki/Wykop-XS)      
-- wpis na mikroblogu: https://wykop.pl/wpis/74617525/wklejanie-obrazkow-ze-schowka
-   
+- ❎ do działania tej funkcji wymagany jest [Wykop XS](https://github.com/wykopx/WykopX/wiki/Wykop-XS) oraz [Wykop X Style](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style)     
+      
 ---
 
 Wykop X posiada funkcje pozwalające na manipulacje wyglądu kart z otwartymi stronami Wykopu
