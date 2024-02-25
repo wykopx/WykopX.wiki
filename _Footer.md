@@ -11,7 +11,7 @@ Style:
 🔘 **Wykop XS** https://userstyles.world/style/8179/wykop-xs
   
 ***     
-💲 Wspomóz rozwój Wykop X: [https://buycoffee.to/wykopx](https://buycoffee.to/wykopx)    
+💲 Wspomóz rozwój Wykop X na [https://buycoffee.to/wykopx](https://buycoffee.to/wykopx)    
 ***   
 
 LEGENDA - co oznaczają różne ikonki przy opcjach Wykop X?
