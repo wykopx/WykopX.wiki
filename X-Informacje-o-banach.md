@@ -38,7 +38,6 @@ Przykład znaleziska zbanowanego użytkownika:
    
      
 ## Informacja o banie   
-`XS`
    
 
 ### Informacje na każdej stronie przy nicku zbanowanego użytkownika
@@ -52,7 +51,8 @@ Jeśli włączona jest funkcja [InfoBox](https://github.com/wykopx/WykopX/wiki/X
     
       
 ### Na stronie profilu zbanowanego użytkownika
-
+`XS`   
+   
 Na **stronie profilowej zbanowanego użytkownika** pojawia się szczegółowa informacja:   
 - za co użytkownik dostał bana   
 - na jak długo (np. "Ban kończy się za 4 miesiące")   
