@@ -24,7 +24,9 @@ Możesz ją **wyłączyć** za pomocą okna ustawień Wykop X Style:
 **1. Skopiuj obrazek do schowka**
 - Możesz zaznaczyć dowolny plik `*.jpg`, `*.png`, `*.gif` lub `.webp` na pulpicie czy w folderze i wcisnąć `CTRL` + `C`
 - Możesz dowolny obrazek znaleziony w internecie kliknąć prawym przyciskiem myszy i z menu wybrać `Kopiuj`  
-    
+      
+![image](https://github.com/wykopx/WykopX/assets/123825950/28651334-8bea-44eb-8baa-826ad4534134)
+
    
 **2. Wklej skrótem `CTRL` + `V`**
 Będąc w polu edycji wpisu lub komentarza po prostu **wciśnij `CTRL` + `V`**. 
