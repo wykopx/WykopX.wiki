@@ -1,9 +1,13 @@
 # Zbanowani uzytkownicy🍌
 
 Na starym wykopie użytkownicy, którzy dostali bana oraz ci, którzy usunęli konto byli wyróżniani innym kolorem niż pomarańczowy/zielony/bordo.
-Nowy wykop nie pokazuje kolorem kto ma bana, więc nie widać działań moderacji i banowanych masowo kont. O tym, że ktoś ma bana widzisz dopiero po wejściu na jego profil. 
+
+**Nowy wykop nie pokazuje kolorem kto ma bana, więc nie widać działań moderacji i banowanych masowo kont.** 
+Domyślnie o tym, że użytkownik ma bana dowiesz się dopiero po wejściu na jego profil. 
    
-Wykop X zmienia tę sytuację - od razu widać, którzy użytkownicy dostali bana.
+   
+Wykop X zmienia tę sytuację - od razu widać, który użytkownik dostał bana. Możesz też od razu sprawdzić za co i na jak długo.
+      
    
 ## Wyróżnianie zbanowanych🍌
 - wyróżnienie użytkowników, którzy mają bana za pomocą koloru
