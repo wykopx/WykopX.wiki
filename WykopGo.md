@@ -1,6 +1,6 @@
 # Wykop Go! (go.wykopx.pl)
 
-`Wykop Go!` to usługa uruchomiona na domenie wykopx.pl pod adresem 
+`Wykop Go` to usługa uruchomiona na domenie wykopx.pl pod adresem 
 http://go.wykopx.pl   
    
    
