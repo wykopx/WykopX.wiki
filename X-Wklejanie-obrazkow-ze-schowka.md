@@ -4,7 +4,7 @@
 `XS`   
     
 Do działania tej funkcji konieczny jest skrypt [Wykop XS](https://github.com/wykopx/WykopX/wiki/Wykop-XS)      
-Wpis na mirko: https://wykop.pl/wpis/74617525/wklejanie-obrazkow-ze-schowka
+Wpis na mikroblogu: https://wykop.pl/wpis/74617525/wklejanie-obrazkow-ze-schowka
    
 ---
 
