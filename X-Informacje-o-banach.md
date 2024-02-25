@@ -14,8 +14,13 @@ Wykop X zmienia tę sytuację - od razu widać, który użytkownik dostał bana.
    
 - wyróżnienie użytkowników, którzy mają bana za pomocą koloru
 - domyślnie jest to kolor "bananowy" (żółty), można go zmienić np. na szary lub czerwony
-- można włączyć wyróżnianie kolorów zbanowanych użytkowników we wpisach i komentarzach oraz osobno na liście plusujących
+- można włączyć wyróżnianie kolorów zbanowanych użytkowników:
+  - we wpisach i komentarzach 
+  - na liście plusujących
 
+ 
+   
+ 
 ### Ikonka banana 🍌
 `XS` lub `X Style` 
    
