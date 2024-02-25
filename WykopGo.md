@@ -21,7 +21,7 @@ http://go.wykopx.pl
    .   
    
 
-| **[Skracanie adresów URL](https://github.com/wykopx/WykopX/wiki/WykopGo#skracacz-link%C3%B3w-wykop-go) (kody GXC) | Skrócony adres |
+| [Skracanie adresów URL](https://github.com/wykopx/WykopX/wiki/WykopGo#skracacz-link%C3%B3w-wykop-go) (kody GXC) | Skrócony adres |
 |---|---|
 | skracanie linków do wpisów	|  https://go.wykopx.pl/.8ro3d	|  
 | skracanie linków do komentarzy pod wpisami |  https://go.wykopx.pl/.8rnf8.Uo8Ne	|  
