@@ -15,6 +15,8 @@ Skrypt Wykop XS - XHR Blocker
       
 ---
    
+## XHR Blocker
+   
 **XHR Blocker** blokuje requesty XHR (XMLHttpRequest), które podczas wczytywania strony wykop wysyła do:
    
 - zewnętrznych serwerów
@@ -27,7 +29,7 @@ Po aktywowaniu **XHR Blocker** wczytywanie Wykopu jest odczuwalnie szybsze
    
 ---   
    
-### Czym są requesty XHR na Wykopie?
+## Czym są requesty XHR na Wykopie?
    
 Domyślnie Wykop przy każdym otwarciu i odświeżeniu strony próbuje wczytać mniej więcej 30-50 różnego rodzaju skryptów reklamowych oraz trackerów śledzących użytkownika z takich serwerów jak:
    
@@ -66,7 +68,7 @@ Możesz zobaczyć jak działają trackery śledzące użytkowników na przykład
       
 ---   
    
-### Przykład działania XHR Blocker
+## Przykład 
    
 Przy otwarciu strony głównej https://wykop.pl Wykop próbuje wysłać około 40 żądań do zewnętrznych.
    
@@ -84,7 +86,7 @@ Wszystkie te żądania zostają zablokowane przez XHR Blocker i nie zostają wys
       
 ---   
       
-### Opis działania
+## Opis działania
    
 XHR Blocker jako skrypt, który masz zapisany w przeglądarce jest wstrzykiwany na samym początku ładowania strony wykopu - jeszcze przed wczytaniem reklam i skryptów.
    
@@ -102,7 +104,7 @@ Jedynym wyjątkiem jest blokowanie żądania do wewnętrznego API wykopu obsług
          
 ---   
    
-### Jak włączyć XHR Blocker
+## Jak włączyć XHR Blocker
       
 Aby skorzystać z XHR Blocker możesz zainstalować userscript: 
 [Wykop XS - XHR Blocker](https://greasyfork.org/en/scripts/486722-wykop-xs-xhr-blocker)   
@@ -116,7 +118,7 @@ Wykop XS od wersji 3.0 ma domyślnie wbudowaną funkcję XHR Blockera.
 
 ---   
    
-### Konfiguracja XHR Blocker
+## Konfiguracja XHR Blocker
    
 Domyślnie po zainstlowaniu Wykop XS oraz Wykop XS - XHR Blocker włączone jest blokowanie zarówno żądań zewnętrznych jak i żądania pod adres https://wykop.pl/api/v3/ads
       
@@ -133,7 +135,7 @@ oraz wybrana przez Ciebie opcja w sekcji **❎ XHR Blocker**
         
 ---
    
-### Logowanie zablokowanych żądań XHR
+## Logowanie zablokowanych żądań XHR
      
 Jeśli chcesz widzieć co zablokował XHR Blocker możesz włączyć tryb deweloperski Wykop XS w sekcji "Testowanie"
    
