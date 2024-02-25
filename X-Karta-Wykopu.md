@@ -13,8 +13,10 @@ Wykop X posiada funkcje pozwalające na manipulacje wyglądu kart z otwartymi st
    
 ---
    
-
-
+Jedną z opcji konfiguracyjnych jest uruchomienie wybranych modyfikacji tytułu i ikonki karty tylko wtedy, kiedy karta jest ukryta w tle.
+Po aktywowaniu karty Wykopu tytuł i ikonka są wtedy przywracane do normalnych.
+    
+    
 # Zmiana ikonki favicon w karcie 
    
    
@@ -30,7 +32,28 @@ czy **Wirtualna Polska**
 
 # Zmiana tytuły karty
 
-- zmiana tytulu karty wykopu na dowolny tekst lub jeden z predefiniowanych np. `YouTube` zamiast `:: Wykop.pl`
+Możesz zmienić tytuł karty z otwartą stroną Wykopu.
+
+Tytułem może być:
+   
+- pusty ciągn znaków - tytuł karty jest wtedy całkowicie pusty
+- adres URL strony czyli np. `https://wykop.pl/wpis/7654321`
+
+- własny, dowolny tekst, który możesz wpisać
+
+- jedna z predefiniowanych nazw identyczna z tą, która wyświetla się na wybranym portalu np. **Google**
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/fdc866ad-4bbd-43b6-86cf-b201a2924f24)
+
+
+
+Jeśli pozostawisz oryginalny tytuł możesz także włączyć usuwanie tekstu `::Wykop.pl` z tytułu karty
+
+
+
+
+![xxxxx](https://github.com/wykopx/WykopX/assets/123825950/357b65cb-de3f-4eb4-af27-0b3b1d22323b)
+
 
 
 # Liczba powiadomień w tytule karty
@@ -44,6 +67,7 @@ W tytule karty wyświetlić można liczbę aktualnych powiadomień
 # Konfiguracja 
   
    
+
    
 ![Konfiguracja Wykop XS](https://github.com/wykopx/WykopX/assets/123825950/c4795da7-df58-416a-ae8e-86ef4ad2733b)
 
