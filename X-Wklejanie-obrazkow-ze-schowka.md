@@ -6,6 +6,8 @@
 Do działania tej funkcji konieczny jest skrypt Wykop XS.    
    
    
+### Instrukcja   
+   
 **Wklejanie plików graficznych JPG, PNG, GIF ze schowka w trakcie pisania/edycji wpisu lub komentarza**   
 
 
