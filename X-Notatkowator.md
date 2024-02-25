@@ -123,6 +123,11 @@ Niebieski może być także jego avatar, a nawet nazwa nicku - jeśli włączysz
      
      
    
+## Konfiguracja w Wykop X Style
+
+Możesz zmienić wygląd notatki z wyświetlania obok nicku użytkownika na osobne, bardziej czytelne pole. Notatka wyświetla się wtedy w nowej lini:
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/01c155a0-0d00-4b94-8d85-80acfc8246c3)
 
 
   
