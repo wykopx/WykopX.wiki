@@ -18,7 +18,9 @@ Notatkowator to funkcja wyświetlająca notatki zapisane do użytkowników na Wy
     
 - możliwość oznaczania użytkowników np. fałszywych różowych pasków
    
+- wyświetlenie listy wszystkich zapisanych notatek
    
+      
 ---
    
    
