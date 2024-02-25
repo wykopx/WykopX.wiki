@@ -1,0 +1,42 @@
+# Zbanowani uzytkownicy🍌
+
+Na starym wykopie użytkownicy, którzy dostali bana oraz ci, którzy usunęli konto byli wyróżniani innym kolorem niż pomarańczowy/zielony/bordo.
+Nowy wykop nie pokazuje kolorem kto ma bana, więc nie widać działań moderacji i banowanych masowo kont. O tym, że ktoś ma bana widzisz dopiero po wejściu na jego profil. 
+   
+Wykop X zmienia tę sytuację - od razu widać, którzy użytkownicy dostali bana.
+   
+## Wyróżnianie zbanowanych🍌
+- wyróżnienie użytkowników, którzy mają bana za pomocą koloru
+- domyślnie jest to kolor "bananowy" (żółty), można go zmienić np. na szary lub czerwony
+- można włączyć wyróżnianie kolorów zbanowanych użytkowników we wpisach i komentarzach oraz osobno na liście plusujących
+
+Ikonka banana 🍌
+Przy nicku użytkownika, który ma bana pojawia się ikonka 🍌
+- ikonkę banana można zmienić na inną np. 🚫 lub ❌
+   
+Ikonka pojawia się:
+- przy nicku we wpisach i komentarzach
+- przy nicku w dodanym znalezisku
+- przy nicku na liście plusujących
+   
+Przykład znaleziska zbanowanego użytkownika:
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/efc1b2e6-5643-4586-83b6-fb2583599bfa)
+   
+     
+## Informacja o banie   
+   
+Na **stronie profilowej zbanowanego użytkownika** pojawia się szczegółowa informacja:   
+- za co użytkownik dostał bana   
+- na jak długo (np. "Ban kończy się za 4 miesiące")   
+- dokładna data i czas końca bana  
+   
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/c71db271-7fb3-4290-a4c9-5df5a31535f1)
+   
+  
+Dodatkowa informacja o błędzie Wykopu źle wyświetlającym czas końca bana zimą i jesienią (w trakcie trwania czasu zimowego)
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/10aa0dd3-a8cf-4a63-83b8-7d21175a9417)
+   
+   
