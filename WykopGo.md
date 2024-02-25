@@ -6,14 +6,14 @@ http://go.wykopx.pl
    
 `Wykop Go` pozwala na kilka trików ułatwiających korzystanie z Wykopu:
    
-|  Szybkie linki |  Przykład |  
+|  [Szybkie linki](https://github.com/wykopx/WykopX/wiki/WykopGo#szybkie-linki-do-profili-u%C5%BCytkownik%C3%B3w-i-stron-tag%C3%B3w) |  Przykład |  
 |---|---|
 | szybkie przechodzenie na tagi	|  https://go.wykopx.pl/ciekawostki	|  
 |  szybkie przechodzenie na profile użytkowników	|  https://go.wykopx.pl/@NadiaFrance	| 
    
    .   
    
-|  Szybkie wyszukiwanie |  Przykład |  
+|  [Szybkie wyszukiwanie](https://github.com/wykopx/WykopX/wiki/WykopGo/_edit#Wyszukiwanie-aktywno%C5%9Bci-u%C5%BCytkownika) |  Przykład |  
 |---|---|
 | wyszukiwanie aktywności użytkownika na tagu | https://go.wykopx.pl/@NadiaFrance/#ciekawostki |
 | wyszukiwanie aktywności użytkownika na kilku tagach | https://go.wykopx.pl/@NadiaFrance/#ciekawostki,francja |
@@ -21,7 +21,7 @@ http://go.wykopx.pl
    .   
    
 
-| **Skracanie linków URL za pomocą kodów GXC** | Skrócony adres |
+| **[Skracanie adresów URL](https://github.com/wykopx/WykopX/wiki/WykopGo#skracacz-link%C3%B3w-wykop-go) za pomocą kodów GXC** | Skrócony adres |
 |---|---|
 | skracanie linków do wpisów	|  https://go.wykopx.pl/.8ro3d	|  
 | skracanie linków do komentarzy pod wpisami |  https://go.wykopx.pl/.8rnf8.Uo8Ne	|  
@@ -81,7 +81,7 @@ tak więc adresy poniżej również przekierują Cię na odpowiednie strony wyko
 ---
 
 
-## wyszukiwanie aktywności użytkownika
+## Wyszukiwanie aktywności użytkownika
 
    
 Wyszukiwanie wpisów użytkownika na **konkretnym tagu**
