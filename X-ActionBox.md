@@ -21,8 +21,11 @@ usunięcie wszystkich ukrytych elementów lub np. tylko tych, które ukryte zost
    
 ## Konfiguracja:
     
-![image](https://github.com/wykopx/WykopX/assets/123825950/ab4b7128-84b4-45dd-bad8-be6d5972f72b)
 
+![image](https://github.com/wykopx/WykopX/assets/123825950/04b99c1c-201c-4871-a897-d0d7605fc6e8)
+
+   
+   
    
    
    
