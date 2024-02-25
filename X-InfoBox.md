@@ -11,14 +11,14 @@ InfoBox wyświetla się przy nickach każdego użytkownika w postaci
 - roku założenia konta (domyślnie)
 - wybranej ikonki np. ℹ
 
-### Przykład
+## Przykład
     
 Przykład informacji o użytkowniku, który jest zbanowany:   
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/8e8276b7-a6a7-494f-9c6b-31b65c4ef8ce)
 
 
-### Konfiguracja InfoBox
+## Konfiguracja InfoBox
 
 Możesz skonfigurować ustawienia InfoBox za pomocą Wykop X Style:
    
