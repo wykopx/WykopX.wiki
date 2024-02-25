@@ -20,7 +20,7 @@ Wykop X posiada funkcje pozwalające na manipulacje wyglądu kart z otwartymi st
    
 Możliwośc zmiany favicony czyli ikonki, która wyświetla się obok tytułu karty oraz w pasku adresu przeglądarki
    
-Możesz wybrać jedną z kilkunastu ikonek np. ikonę Wykopu w innym kolorze czy ikonki portali takich jak **𝕏**, **Reddit**, **Google **
+Możesz wybrać jedną z kilkunastu ikonek np. ikonę Wykopu w innym kolorze czy ikonki portali takich jak **𝕏**, **Reddit**, **Google**
 czy **Wirtualna Polska** 
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/7b2e717f-570e-48c9-85ca-7b7608c79c87)
