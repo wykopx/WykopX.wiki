@@ -6,17 +6,28 @@ http://go.wykopx.pl
    
 Pozwala ona na kilka trików ułatwiających korzystanie z Wykopu:
    
-|  Funkcja |  Przykład |  
+|  Szybkie linki |  Przykład |  
 |---|---|
 | szybkie przechodzenie na tagi	|  https://go.wykopx.pl/ciekawostki	|  
 |  szybkie przechodzenie na profile użytkowników	|  https://go.wykopx.pl/@NadiaFrance	| 
-|||
+   
+   .   
+   
+|  Szybkie wyszukiwanie |  Przykład |  
+|---|---|
 | wyszukiwanie aktywności użytkownika na tagu | https://go.wykopx.pl/@NadiaFrance/#ciekawostki |
 | wyszukiwanie aktywności użytkownika na kilku tagach | https://go.wykopx.pl/@NadiaFrance/#ciekawostki,francja |
-| skracanie za pomocą kodów GXC |  |
-| skracanie linków do znalezisk	|  https://go.wykopx.pl/!mXr4	|  
+   
+   .   
+   
+
+| **Skracanie linków URL za pomocą kodów GXC** | Skrócony adres |
+|---|---|
 | skracanie linków do wpisów	|  https://go.wykopx.pl/.8ro3d	|  
-| skracanie linków do komentarzy |  https://go.wykopx.pl/.8rnf8.Uo8Ne	|  
+| skracanie linków do komentarzy pod wpisami |  https://go.wykopx.pl/.8rnf8.Uo8Ne	|  
+| skracanie linków do znalezisk	|  https://go.wykopx.pl/!mXr4	|  
+| skracanie linków do komentarzy pod znaleziskami |  https://go.wykopx.pl/!mXr4.E5V3H	|  
+| skracanie linków do podkomentarzy pod znaleziskami |  https://go.wykopx.pl/!mXr4.E5V3H.E5Vig	|  
 
 
 
