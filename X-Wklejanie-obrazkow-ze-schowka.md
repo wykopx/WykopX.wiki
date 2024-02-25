@@ -31,10 +31,13 @@ Będąc w polu edycji wpisu lub komentarza po prostu **wciśnij `CTRL` + `V`**.
 
 Zdjęcie zostanie dodane automatycznie a pod edytorem pojawi się podgląd wklejonego zdjęcia.
 
-Format pliku (PNG/JPG/GIF) pojawi się bezpośrednio na miniaturce.
+W miniaturce pojawi się format wklejonego pliku `PNG`/`JPG`/`GIF`/`WEBP`.   
    
-Jeśli chcesz zobaczyć szczegóły - najedź kursorem myszy na miniaturkę.
-Wykop X pokaże Ci w dymku wagę obrazka (W KB lub MB) oraz jego rozmiary (szerokość i wysokość w pikselach).
+Jeśli chcesz zobaczyć szczegóły pliku - najedź kursorem myszy na miniaturkę.   
+Wykop X pokaże Ci w dymku:
+   
+- wagę obrazka (w KB lub MB) 
+- jego rozmiary (szerokość i wysokość w pikselach)
          
    
 Do wpisu/komentarza można dodać **tylko jeden obrazek** ORAZ jeden filmik (np. ze streamable lub YouTube).   
