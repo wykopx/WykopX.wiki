@@ -4,6 +4,9 @@
    
 ---
 
+
+
+
 # Zmiana ikonki favicon w karcie 
 
 [[wpis na mirko]](https://wykop.pl/wpis/74144227/wykop-x-style-oraz-wykop-xs-v-2-41-2-wykopwnowymst)
