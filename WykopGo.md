@@ -32,6 +32,68 @@ Pozwala ona na kilka trików ułatwiających korzystanie z Wykopu:
 
 
 ___
+
+
+   
+##  Szybkie linki do profili @użytkowników i stron #tagów.
+
+Wykop Go! to najszybszy sposób, żeby przejśc na dowolny #tag na mikroblogu lub profil dowolnego @użytkownika
+      
+### Profile @użytkowników 
+      
+Wpisz w przeglądarce adres `go.wykopx.pl/` i dodaj po nim
+   
+- nazwę użytkownika poprzedzając ją małpą `@`
+   - `go.wykopx.pl/@NadiaFrance`
+
+Przykładowy adres    
+https://go.wykopx.pl/@NadiaFrance    
+przeniesie Cię natychmiastowo na profil użytkownika   
+`www.wykop.pl/ludzie/NadiaFrance`   
+     
+   
+### Strony #tagów
+- tag - możesz poprzedzić go znakiem hash `#` ale nie jest to konieczne
+  - `go.wykopx.pl/heheszki`
+  - `go.wykopx.pl/#heheszki`
+   
+   
+Oba adresy:
+**https://go.wykopx.pl/heheszki** oraz    
+**https://go.wykopx.pl/#heheszki**  
+przeniosą Cię natychmiastowo na mikroblog - na stronę tagu #heheszki:
+
+`www.wykop.pl/tag/heheszki`   
+   
+   
+Zamiast wpisywać `go.wykopx.pl` możesz także użyć po prostu adresu   `wykopx.pl`
+     
+
+tak więc adresy poniżej również przekierują Cię na odpowiednie strony wykopu:
+      
+`wykopx.pl/heheszki` albo    
+`wykopx.pl/#heheszki` 
+`wykopx.pl/@NadiaFrance`  
+    
+
+---
+
+
+## Wyszukiwanie
+
+**Użytkownik:** (profil)   
+https://go.wykopx.pl/@NadiaFrance   
+   
+**Tag:**   
+https://go.wykopx.pl/#heheszki   
+   
+**Wyszukiwanie wpisów użytkownika na konkretnym tagu** lub kilku tagach:      
+https://go.wykopx.pl/@NadiaFrance/#francja      
+https://go.wykopx.pl/@NadiaFrance/#francja,paryz      
+
+
+---
+
     
 # Skracacz linków Wykop Go!
 
@@ -47,39 +109,6 @@ Za pomocą skracacza linków Wykop Go! ten sam link skrócisz do:
 
 Przenosi on bezpośrednio do linkowanego komentarza pod znaleziskiem.
    
-   
-## Linkowanie do profili @użytkowników i stron #tagów.
-
-Wykop Go! to także najszybszy sposób, żeby przejśc na dowolny tag na mikroblogu lub profil dowolnego użytkownika.
-Wpisz adres go.wykopx.pl/ i dodaj 
-- małpę @ i nazwę użytkownika np.: **go.wykopx.pl/@NadiaFrance** 
-- tag (możesz poprzedzić go znakiem hash # ale nie jest to konieczne: 
-Oba adresy: **go.wykopx.pl/heheszki** oraz **go.wykopx.pl/#heheszki**  przenoszą na mikrobloga na stronę wykop.pl/tag/heheszki
-
-Zamiast wpisywać    
-"go.wykopx.pl"   
-możesz także użyć po prostu adresu    
-"wykopx.pl"      
-
-tak więc adresy poniżej również przekierują Cię na odpowiednie strony wykopu:   
-**wykopx.pl/heheszki** albo    
-**wykopx.pl/#heheszki**   
-**wykopx.pl/@NadiaFrance**   
-
-
-Przykłady skróconych linków Wykop Go!:
-
-## Wyszukiwanie
-
-**Użytkownik:** (profil)   
-https://go.wykopx.pl/@NadiaFrance   
-   
-**Tag:**   
-https://go.wykopx.pl/#heheszki   
-   
-**Wyszukiwanie wpisów użytkownika na konkretnym tagu** lub kilku tagach:      
-https://go.wykopx.pl/@NadiaFrance/#francja      
-https://go.wykopx.pl/@NadiaFrance/#francja,paryz      
    
    
 ##    Przekierowanie 
