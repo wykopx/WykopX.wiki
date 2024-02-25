@@ -4,6 +4,13 @@
    
 ---
    
+ActionBox to funkcja Wykop X, która do każdego wpisu i komentarza dodaje panel z przyciskami pozwalającymi na jego:
+- ukrycie - funkcja znana ze starego dodatku "Mirkoukrywacz"
+- zwinięcie (zminimalizowanie) - funkcja znana ze starego dodatku "Krawężnik"
+- zapisanie jego treści na wypadek edycji lub usunięcia
+   
+   
+## Mirkoukrywacz
 Każdy wpis, komentarz i znalezisko możesz na zawsze ukryć z wykopu za pomocą Mirkoukrywacza.
  
 Nie zobaczysz go więcej wyświetlanego w żadnym miejscu na Wykopie.
