@@ -4,7 +4,7 @@
 http://go.wykopx.pl   
    
    
-Pozwala ona na kilka trików ułatwiających korzystanie z Wykopu:
+`Wykop Go` pozwala na kilka trików ułatwiających korzystanie z Wykopu:
    
 |  Szybkie linki |  Przykład |  
 |---|---|
