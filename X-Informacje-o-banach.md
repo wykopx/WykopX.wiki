@@ -17,8 +17,10 @@ Wykop X zmienia tę sytuację - od razu widać, który użytkownik dostał bana.
 - można włączyć wyróżnianie kolorów zbanowanych użytkowników we wpisach i komentarzach oraz osobno na liście plusujących
 
 ### Ikonka banana 🍌
+`XS` lub `X Style` 
+   
 Przy nicku użytkownika, **który ma bana pojawia się ikonka** 🍌
-- ikonkę banana można zmienić na inną np. 🚫 lub ❌ w ustawieniach `Wykop X Style`
+- `X Style` ikonkę banana można zmienić na inną np. 🚫 lub ❌ w ustawieniach `Wykop X Style`
      
 Ikonka pojawia się domyślnie:
 - przy nicku we wpisach i komentarzach
@@ -26,7 +28,7 @@ Ikonka pojawia się domyślnie:
 - przy nicku na liście plusujących
    
 Przykład znaleziska zbanowanego użytkownika:
-   
+      
 ![image](https://github.com/wykopx/WykopX/assets/123825950/efc1b2e6-5643-4586-83b6-fb2583599bfa)
    
      
