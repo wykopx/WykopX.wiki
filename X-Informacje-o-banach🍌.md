@@ -16,11 +16,11 @@ Wykop X zmienia tę sytuację - od razu widać, który użytkownik dostał bana.
 - domyślnie jest to kolor "bananowy" (żółty), można go zmienić np. na szary lub czerwony
 - można włączyć wyróżnianie kolorów zbanowanych użytkowników we wpisach i komentarzach oraz osobno na liście plusujących
 
-Ikonka banana 🍌
-Przy nicku użytkownika, który ma bana pojawia się ikonka 🍌
-- ikonkę banana można zmienić na inną np. 🚫 lub ❌
-   
-Ikonka pojawia się:
+### Ikonka banana 🍌
+Przy nicku użytkownika, **który ma bana pojawia się ikonka** 🍌
+- ikonkę banana można zmienić na inną np. 🚫 lub ❌ w ustawieniach `Wykop X Style`
+     
+Ikonka pojawia się domyślnie:
 - przy nicku we wpisach i komentarzach
 - przy nicku w dodanym znalezisku
 - przy nicku na liście plusujących
