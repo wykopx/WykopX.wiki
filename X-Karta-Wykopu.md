@@ -41,5 +41,9 @@ W tytule karty wyświetlić można liczbę aktualnych powiadomień
 # Konfiguracja 
   
    
+   
+![Konfiguracja Wykop XS](https://github.com/wykopx/WykopX/assets/123825950/c4795da7-df58-416a-ae8e-86ef4ad2733b)
 
-![image](https://github.com/wykopx/WykopX/assets/123825950/3342a152-7194-442a-8949-f3baa9082d0b)
+   
+   
+   
