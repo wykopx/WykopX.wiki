@@ -83,12 +83,7 @@ tak więc adresy poniżej również przekierują Cię na odpowiednie strony wyko
 
 ## Wyszukiwanie
 
-**Użytkownik:** (profil)   
-https://go.wykopx.pl/@NadiaFrance   
-   
-**Tag:**   
-https://go.wykopx.pl/#heheszki   
-   
+
 **Wyszukiwanie wpisów użytkownika na konkretnym tagu** lub kilku tagach:      
 https://go.wykopx.pl/@NadiaFrance/#francja      
 https://go.wykopx.pl/@NadiaFrance/#francja,paryz      
