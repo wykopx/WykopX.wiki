@@ -26,7 +26,7 @@ Możesz ukryć pojedynczy komentarz lub cały wpis razem ze wszystkimi komentarz
 usunięcie wszystkich ukrytych elementów lub np. tylko tych, które ukryte zostały dwa tygodnie temu   
    
    
-# Konfiguracja:
+# Konfiguracja ActionBox
     
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/04b99c1c-201c-4871-a897-d0d7605fc6e8)
