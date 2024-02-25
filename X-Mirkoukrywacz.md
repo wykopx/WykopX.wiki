@@ -1,6 +1,9 @@
  # Mirkoukrywacz   
 
-
+- ❎ do działania tej funkcji wymagany jest [Wykop XS](https://github.com/wykopx/WykopX/wiki/Wykop-XS) oraz [Wykop X Style](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style)     
+   
+---
+   
 Każdy wpis, komentarz i znalezisko możesz na zawsze ukryć z wykopu za pomocą Mirkoukrywacza.
  
 Nie zobaczysz go więcej wyświetlanego w żadnym miejscu na Wykopie.
