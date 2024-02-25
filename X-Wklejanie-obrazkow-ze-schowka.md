@@ -9,7 +9,7 @@
 
 ## Instrukcja   
    
-Funkcja wklejania zdjęć skrótem  `CTRL`+`V`  jest domyślnie włączona w Wykop XS
+Funkcja wklejania zdjęć skrótem  `CTRL`+`V`  jest domyślnie włączona w Wykop XS.   
 Możesz ją **wyłączyć** za pomocą okna ustawień Wykop X Style:
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/eab4dc2f-093a-498a-83a7-9506449d002b)
