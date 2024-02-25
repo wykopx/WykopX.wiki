@@ -10,18 +10,16 @@ Jeśli we wpisie lub znalezisku jest ponad 50 komentarzy, wykop tworzy kolejne p
 Zobacz wideo o [InfiniteScroll na YouTubie](https://youtu.be/HETC95nDzow)
      
    
-![image](https://github.com/wykopx/WykopX/assets/123825950/055bf794-b4dc-46a9-a616-459f5db6d436)
-
+![image](https://github.com/wykopx/WykopX/assets/123825950/f79d51f3-49a8-45c4-bba2-72a04866f54e)
 
   
-![image](https://user-images.githubusercontent.com/123825950/218319139-35db04e2-c2da-4844-a00b-c09a88e02813.png)
   
-
+## Opis działania
    
 Wykop XS po wejściu we wpis automatycznie ładuje wszystkie komentarze z kolejnych podstron i umieszcza je bezpośrednio pod wpisem na jednej stronie.
    
    
-Od wersji Wykop X Style InfiniteScroll podzielony jest na dwie funkcje:
+Funkcja `InfiniteScroll` podzielona jest na dwie opcje:
    
 - `❎🔹 Wszystkie komentarze pod wpisem na jednej stronie (bez paginacji)`
 - `❎🔶 Wszystkie komentarze pod znaleziski­em na jednej stronie (bez paginacji)`
