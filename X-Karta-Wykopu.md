@@ -4,8 +4,12 @@
    
 ---
 
+# Zmiana ikonki favicon w karcie 
 
-Wyświetlanie liczby powiadomień w tytule karty Wykopu
+
+
+# Liczba powiadomień w tytule karty
+
 - naprawienie błędu nie wyswietlania liczby powiedomień o nowych znaleziskach z obserwowanym tagiem
 
 - poprawki przy wyświetlaniu oznaczeń "Przeczytanych" znalezisk
@@ -19,4 +23,3 @@ Wyświetlanie liczby powiadomień w tytule karty Wykopu
 - poprawienie wyświetlania nazwy obserwowanego Mireczka wśród plusujących wpis
 
 
-***
