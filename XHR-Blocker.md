@@ -1,5 +1,7 @@
 ### Wykop XS - XHR Blocker
    
+- `XS` do działania tej funkcji konieczny jest skrypt [Wykop XS](https://github.com/wykopx/WykopX/wiki/Wykop-XS) lub osobny skrypt XHR Blocker
+
 **XHR Blocker** pozwala na całkowite zablokowanie żądań, które Wykop próbuje wysłać podczas otwierania strony internetowej.   
    
 ---
