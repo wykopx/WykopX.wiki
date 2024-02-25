@@ -105,16 +105,16 @@ Do normalnego użytkowania `Tryb testowania czarnych list` powinien być `WYŁĄ
 
 ### Czarnolistowanie domen na Wykopie
 
-Wykop pozwala na czarnolistowanie domen oraz subdomen w znaleziskach.
-Niestety nie da się zablokować **ścieżek** na konkretnych stronach.
-   
+Wykop pozwala na czarnolistowanie domen oraz subdomen w znaleziskach.   
    
 Listę czarnolistowanych domen za pomocą Wykopu znajdziesz tutaj:   
 - https://wykop.pl/ustawienia/czarne-listy/domeny   
    
    
-Przykładowo, nie jest możliwe dodanie do czarnej listy znalezisk z Twittera konkretnej osoby.
-Przy takiej próbie czarnolistowana jest CAŁA DOMENA i nie zobaczymy wtedy żadnych znalezisk z Twittera
+Niestety czarnolistowanie domen na Wykopie jest mocno ograniczone, na przykład nie da się zablokować **ścieżek** na konkretnych stronach.
+   
+Nie jest możliwe więc dodanie do czarnej listy znalezisk z Twittera konkretnej osoby.    
+Przy takiej próbie czarnolistowana jest CAŁA DOMENA i nie zobaczymy wtedy żadnych znalezisk z Twittera:
 
 ![image](https://user-images.githubusercontent.com/123825950/216202413-8b23a313-c30e-4374-abba-8f95cdb72dff.png)
 
