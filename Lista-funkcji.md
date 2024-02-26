@@ -2,10 +2,11 @@ Poniżej znajduje się lista wszystkich funkcji jakie dostępne są w Wykop X St
    
    
    
-![WykopX](https://github.com/wykopx/WykopX/assets/123825950/3845d9dd-456f-4fb7-afb6-4faa8b624d9c)
 
  
  
  
+![WykopX2](https://github.com/wykopx/WykopX/assets/123825950/92b1de02-8f6b-4d12-ba92-7fdc7d4df7b9)
+
   
      
