@@ -18,6 +18,9 @@ Wykop X - Rozszerzenie do przeglądarek Chrome, Opera, Edge
 - [Tymczasowe blokowanie @użytkownika](https://github.com/wykopx/WykopX/wiki/Wykop-X#tymczasowe-blokowanie-użytkownika) - zablokuj dowolnego @użytkownika na X dni
 - [Tymczasowe obserwowanie @użytkownika](https://github.com/wykopx/WykopX/wiki/Wykop-X#tymczasowe-obserwowanie-użytkownika) - obserwuj dowolnego @użytkownika na X dni   
 
+
+
+
 # Menu kontekstowe
 
 Po zainstalowaniu rozszerzenia Wykop X dodaje w Twojej przeglądarce dynamiczne i bardzo rozbudowane Menu kontekstowe z wieloma opcjami usprawniającymi poruszanie się po Wykopie.
@@ -263,6 +266,25 @@ Użytkownik, którego obserwujesz:
 
 Wykop X automatycznie przestanie obserwować wybranego @użytkownika po określonym przez Ciebie czasie.
 
+
+
+***
+
+# Importowanie/eksportowanie list
+
+Wykop X posiada funkcję eksportu i importu:
+
+- listy obserwowanych #tagów
+- listy blokowanych #tagów
+- listy zablokowanych @użytkowników
+- listy obserwowanych @użytkowników
+- listy blokowanych domen
+
+Możesz więc wyeksportować na przykład starannie wyselekcjonowane patologiczne #tagi i udostępnić je innym użytkownikom.
+Udostępnione przez innych listy można zaimportować. Wszystko jednym kliknięciem.
+
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/aa33b305-3595-474d-b03f-c97a8f565bec)
 
 
 
