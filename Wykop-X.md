@@ -18,7 +18,10 @@ Wykop X - Rozszerzenie do przeglądarek Chrome, Opera, Edge
 - [Tymczasowe blokowanie @użytkownika](https://github.com/wykopx/WykopX/wiki/Wykop-X#tymczasowe-blokowanie-użytkownika) - zablokuj dowolnego @użytkownika na X dni
 - [Tymczasowe obserwowanie @użytkownika](https://github.com/wykopx/WykopX/wiki/Wykop-X#tymczasowe-obserwowanie-użytkownika) - obserwuj dowolnego @użytkownika na X dni   
 
+- [Importowanie/eksportowanie czarnych list](https://github.com/wykopx/WykopX/wiki/Wykop-X#importowanie-i-eksportowanie-list)
 
+
+---
 
 
 # Menu kontekstowe
