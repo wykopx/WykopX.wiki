@@ -270,7 +270,7 @@ Wykop X automatycznie przestanie obserwować wybranego @użytkownika po określo
 
 ***
 
-# Importowanie/eksportowanie list
+# Importowanie i eksportowanie list
 
 Wykop X posiada funkcję eksportu i importu:
 
