@@ -3,7 +3,7 @@ Ta strona dostępna jest pod adresem `https://changelog.wykopx.pl`
 ---
 
 # [2.48.0] Hity Wykopu
-2024-02-29 
+_2024-02-29_    
 **Pzywrócenie poziomej listy miniaturek z HITAMI WYKOPU na stronie głównej**
 
 28 lutego Wykop wprowadził nowy wygląd miniaturek Hitów Wykopu na stronie głównej. 
