@@ -13,25 +13,27 @@ Wykop X Style następnego dnia dodaje funkcję pozwalającą na przywrócenie kl
 Dodatkowo możemy ustawić rozmiary miniaturek, dzięki czemu możemy zmieścić więcej hitów wyświetlanych jednocześnie.
 
 
-Nowy wygląd Hitów Wykopu na stronie głównej - przed rozwinięciem   
-   
+NOWY UKŁAD HITÓW - KAFELKI   
+      
 ![image](https://github.com/wykopx/WykopX/assets/123825950/ab6338d7-468c-450f-a0c6-43ff8dc7c1f8)
    
-   
-Nowy wygląd Hitów Wykopu na stronie głównej - po rozwinięciu (układ kafelkowy)
-   
+      
+NOWY UKŁAD HITÓW - KAFELKI (PO ROZWINIĘCIU)   
+         
 ![image](https://github.com/wykopx/WykopX/assets/123825950/18ebeb68-6c90-494b-af44-14df72f948d1)
 
-
-Wyląd z włączonym Wykop X Style:
-
+   
+---   
+   
+KLASYCZNY POZIOMY UKŁAD HITÓW Z WŁĄCZONYM WYKOP X STYLE:   
+   
 ![Hity w poziomie](https://github.com/wykopx/WykopX/assets/123825950/9369abe8-8ab3-40d0-a20d-76b0a10a9a23)
-
-
+     
+      
 ![image](https://github.com/wykopx/WykopX/assets/123825950/8b3aec9b-329a-42b7-8905-a55e6a66a780)
-
-
----
+   
+   
+---   
 
    
 # [3.0] 
