@@ -2,7 +2,7 @@ Ta strona dostępna jest pod adresem `https://changelog.wykopx.pl`
 
 ---
 
-# [2.48] Hity Wykopu
+# [2.48.0] Hity Wykopu
 2024-02-29 
 **Pzywrócenie poziomej listy miniaturek z HITAMI WYKOPU na stronie głównej**
 
