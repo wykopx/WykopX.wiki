@@ -6,10 +6,10 @@ Ta strona dostępna jest pod adresem `https://changelog.wykopx.pl`
 _2024-02-29_    [wpis na mikroblogu](https://wykop.pl/wpis/75246127/wczoraj-wykop-wprowadzil-nowy-wyglad-hitow-wykopu-)   
 **Przywrócenie poziomej listy miniaturek z HITAMI WYKOPU na stronie głównej**
 
-28 lutego Wykop wprowadził nowy wygląd miniaturek Hitów Wykopu na stronie głównej. 
+29 lutego Wykop wprowadził nowy wygląd miniaturek Hitów Wykopu na stronie głównej. 
 Klasyczny, poziomy rząd miniaturek został zastąpiony dziwną kafelkową siatką miniaturek.
 
-Wykop X Style następnego dnia dodaje funkcję pozwalającą na przywrócenie klasycznej, poziomej listy Hitów.
+Wykop X Style dodaje funkcję pozwalającą na przywrócenie klasycznej, poziomej listy Hitów.
 Dodatkowo możemy ustawić rozmiary miniaturek, dzięki czemu możemy zmieścić więcej hitów wyświetlanych jednocześnie.
 
 
