@@ -6,14 +6,14 @@ http://go.wykopx.pl
    
 `Wykop Go` pozwala na kilka trików ułatwiających korzystanie z Wykopu:
    
-|  [Szybkie linki](https://github.com/wykopx/WykopX/wiki/WykopGo#szybkie-linki-do-profili-u%C5%BCytkownik%C3%B3w-i-stron-tag%C3%B3w) |  Przykład |  
+|  [Szybkie linki](https://github.com/wykopx/WykopX/wiki/WykopGo#szybkie-linki-do-profili-uxytkownikow-i-stron-tagow) |  Przykład |  
 |---|---|
 | szybkie przechodzenie na tagi	|  https://go.wykopx.pl/ciekawostki	|  
 |  szybkie przechodzenie na profile użytkowników	|  https://go.wykopx.pl/@NadiaFrance	| 
    
 ➖  
    
-|  [Szybkie wyszukiwanie](https://github.com/wykopx/WykopX/wiki/WykopGo/_edit#Wyszukiwanie-aktywno%C5%9Bci-u%C5%BCytkownika) |  Przykład |  
+|  [Szybkie wyszukiwanie](https://github.com/wykopx/WykopX/wiki/WykopGo#Wyszukiwanie-aktywnosci-uzytkownika) |  Przykład |  
 |---|---|
 | wyszukiwanie aktywności użytkownika na tagu | https://go.wykopx.pl/@NadiaFrance/#ciekawostki |
 | wyszukiwanie aktywności użytkownika na kilku tagach | https://go.wykopx.pl/@NadiaFrance/#ciekawostki,francja |
@@ -21,7 +21,7 @@ http://go.wykopx.pl
 ➖   
    
 
-| [Skracanie adresów URL](https://github.com/wykopx/WykopX/wiki/WykopGo#skracacz-link%C3%B3w-wykop-go) (kody GXC) | Skrócony adres |
+| [Skracanie adresów URL](https://github.com/wykopx/WykopX/wiki/WykopGo#skracacz-linkow-wykop-go) (kody GXC) | Skrócony adres |
 |---|---|
 | skracanie linków do wpisów	|  https://go.wykopx.pl/.8ro3d	|  
 | skracanie linków do komentarzy pod wpisami |  https://go.wykopx.pl/.8rnf8.Uo8Ne	|  
@@ -35,7 +35,7 @@ ___
 
 
    
-##  Szybkie linki do profili @użytkowników i stron #tagów.
+##  Szybkie linki do profili @uzytkownikow i stron #tagow.
 
 Wykop Go! to najszybszy sposób, żeby przejśc na dowolny **#tag na mikroblogu** lub **profil dowolnego @użytkownika**
       
@@ -81,7 +81,7 @@ tak więc adresy poniżej również przekierują Cię na odpowiednie strony wyko
 ---
 
 
-## Wyszukiwanie aktywności użytkownika
+## Wyszukiwanie aktywnosci uzytkownika
 
    
 Wyszukiwanie wpisów użytkownika na **konkretnym tagu**
@@ -95,7 +95,7 @@ https://go.wykopx.pl/@NadiaFrance/#francja,paryz
 ---
 
     
-# Skracacz linków Wykop Go!
+# Skracacz linkow Wykop Go!
 
 ## Skracanie długich linków do wpisów i znalezisk.
 
