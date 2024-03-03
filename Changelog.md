@@ -2,7 +2,9 @@ Ta strona dostępna jest pod adresem `https://changelog.wykopx.pl`
 
 
 # [3.0.0] Blokowanie powiadomien
-
+2024-03-02 [wpis na mikroblogu](https://wykop.pl/wpis/75284377/jesli-obserwujesz-popularne-tego-czesto-dostajesz-)   
+   
+   
 Do tej pory można było ukrywać znaleziska oraz wpisy zielonek (tak samo jako bordo i pomarańczek). 
 Powiadomienia o nowych wpisach i nowych znaleziskach pojawiały się jednak nadalw menu powiadomień.
 
