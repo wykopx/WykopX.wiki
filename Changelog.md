@@ -1,7 +1,7 @@
 Ta strona dostępna jest pod adresem `https://changelog.wykopx.pl`
 
 
-# [3.0.0] Blokowanie powiadomień
+# [3.0.0] Blokowanie powiadomien
 
 Do tej pory można było ukrywać znaleziska oraz wpisy zielonek (tak samo jako bordo i pomarańczek). 
 Powiadomienia o nowych wpisach i nowych znaleziskach pojawiały się jednak nadalw menu powiadomień.
