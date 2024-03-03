@@ -15,9 +15,9 @@ Dodatkowe opcje wyróżniania powiadomień od użytkowników bordo/pomarańczek/
 
 Przykład:   
    
-Po włączeniu opcji 
-` 🟢🔶🉑🚯 AntySpam: Blokuj powiadomie­nia o nowych znaleziska­ch zielonek `
-zaznaczone powiadomienia o nowych znaleziskach wysłane przez nowe konto spamujące 
+Po włączeniu opcji    
+` 🟢🔶🉑🚯 AntySpam: Blokuj powiadomie­nia o nowych znaleziska­ch zielonek `     
+zaznaczone powiadomienia o nowych znaleziskach wysłane przez nowe konto spamujące    
    
   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/8ca6fcc4-ee46-4e1b-8eeb-dec19873b0b5)
