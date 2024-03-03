@@ -1,5 +1,29 @@
 Ta strona dostępna jest pod adresem `https://changelog.wykopx.pl`
 
+
+# [3.0.0] Blokowanie powiadomień
+
+Do tej pory można było ukrywać znaleziska oraz wpisy zielonek (tak samo jako bordo i pomarańczek). 
+Powiadomienia o nowych wpisach i nowych znaleziskach pojawiały się jednak nadalw menu powiadomień.
+
+Kilka nowych funkcji pozwala na blokowanie:
+- powiadomień o nowym wpisie z obserwowanym tagiem dodanym przez zielonkę (AntySpam)
+- powiadomień o nowym znalezisku z obserwowanym tagiem dodanym przez zielonkę (AntySpam)
+- te same opcje również dla pomarańczek i bordo
+
+Dodatkowe opcje wyróżniania powiadomień od użytkowników bordo/pomarańczek/zielonek.
+
+Przykład:   
+   
+Po włączeniu opcji 
+` 🟢🔶🉑🚯 AntySpam: Blokuj powiadomie­nia o nowych znaleziska­ch zielonek `
+zaznaczone powiadomienia o nowych znaleziskach wysłane przez nowe konto spamujące 
+   
+  
+![image](https://github.com/wykopx/WykopX/assets/123825950/8ca6fcc4-ee46-4e1b-8eeb-dec19873b0b5)
+    
+    
+
 ---
 
 # [2.48.0] Hity Wykopu
