@@ -18,6 +18,12 @@ Przykład informacji o użytkowniku, który jest zbanowany:
 ![image](https://github.com/wykopx/WykopX/assets/123825950/8e8276b7-a6a7-494f-9c6b-31b65c4ef8ce)
 
 
+
+## Czas / rok zalozenia konta
+    
+![image](https://github.com/wykopx/WykopX/assets/123825950/9847476e-b155-4def-b99e-4e3c47535dc4)
+    
+
 ## Konfiguracja InfoBox
 
 Możesz skonfigurować ustawienia InfoBox za pomocą Wykop X Style:
