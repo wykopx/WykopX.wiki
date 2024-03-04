@@ -21,13 +21,21 @@ Przykład informacji o użytkowniku, który jest zbanowany:
 
 ## Czas / rok zalozenia konta
     
+[wpis na mikroblogu](https://wykop.pl/wpis/75294407/jedna-z-funkcji-wykop-x-jest-pokazywanie-od-jak-da)   
+   
+   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/9847476e-b155-4def-b99e-4e3c47535dc4)
     
 
-## Konfiguracja InfoBox
-
-Możesz skonfigurować ustawienia InfoBox za pomocą Wykop X Style:
    
+   
+---
+   
+## Konfiguracja InfoBox
+   
+   
+Możesz skonfigurować ustawienia InfoBox za pomocą Wykop X Style:   
+      
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/08418c02-4dba-48a1-be20-979aa1bb1075)
    
