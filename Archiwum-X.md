@@ -7,4 +7,11 @@ Już wkrótce Wykop X będzie udostępniał możliwość sprawdzenia usuniętych
 
 W panelu "naruszeń" zobaczysz treść wymoderowanego, usuniętego wpisu lub komentarza
 - treść Twojego wpisu/komentarza, który ktoś zgłosił i został usunięty
+
+
+
+
 - treść zgłaszanego przez Ciebie wpisu/komentarza 
+
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/5c03f8cd-eb85-4db0-ae19-0af1a941d871)
