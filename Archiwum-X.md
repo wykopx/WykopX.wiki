@@ -1,3 +1,10 @@
+**Czy wiesz, że...**   
+_... **ponad 10% wpisów** na Mikroblogu jest usuniętych w ciągu kilku godzin po dodaniu?_  ( ͡° ͜ʖ ͡°)
+
+
+---
+   
+
 Już wkrótce Wykop X będzie udostępniał możliwość sprawdzenia usuniętych treści na Wykopie :)
 
 - usunięte wpisy, komentarze i znaleziska
