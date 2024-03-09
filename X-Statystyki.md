@@ -36,12 +36,12 @@ Włącza lub wyłącza działanie analizatora. Jeśli wyłączysz tę opcję, po
 - 📊❎ Wyświetl procent liczby zakopów
 
 - 📊❎ Wykres słupkowy proporcji wykopów do zakopów
+   
+Możliwe jest posortowanie wyświetlonych znalezisk od najpopularniejszego:
+- 📊❎ według liczby wykopów
+- 📊❎ według liczby komentarzy
 
 
-
-Nowa funkcja pozwalająca na posortowanie wyświetlonych znalezisk od najpopularniejszego (według liczby zakopów)
-
-📊❎ Znaleziska na głównej sortowane wg liczby wykopów
 
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/b7582b71-ca2e-4e33-bbe7-1bcc0540a6aa)
