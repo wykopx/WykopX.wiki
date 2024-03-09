@@ -12,7 +12,9 @@
  
 Wpis na mirko: [/73909059](https://wykop.pl/wpis/73909059/wykop-x)
 
-   
+![image](https://github.com/wykopx/WykopX/assets/123825950/75112eeb-416e-4a66-8b1c-3aa5e9fa41bb)
+
+
 ![image](https://github.com/wykopx/WykopX/assets/123825950/aeaff554-2388-45c7-97b5-d665f9759fa5)
     
    
@@ -35,12 +37,12 @@ Włącza lub wyłącza działanie analizatora. Jeśli wyłączysz tę opcję, po
 
 - 📊❎ Wykres słupkowy proporcji wykopów do zakopów
 
-![image](https://github.com/wykopx/WykopX/assets/123825950/75112eeb-416e-4a66-8b1c-3aa5e9fa41bb)
 
 
 Nowa funkcja pozwalająca na posortowanie wyświetlonych znalezisk od najpopularniejszego (według liczby zakopów)
 
 📊❎ Znaleziska na głównej sortowane wg liczby wykopów
 
-![image](https://github.com/wykopx/WykopX/assets/123825950/c69e3183-719b-4acf-8a53-500882b610cc)
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/b7582b71-ca2e-4e33-bbe7-1bcc0540a6aa)
 
