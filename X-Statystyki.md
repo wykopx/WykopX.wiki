@@ -1,7 +1,5 @@
 ## Statystyki liczby Wykopow do Zakopow
-
-# [2.33.0] Statsy zakopów
-> 2023-11-02   
+ 
 Wpis na mirko: [/73909059](https://wykop.pl/wpis/73909059/wykop-x)
 
 
