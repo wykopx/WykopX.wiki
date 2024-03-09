@@ -8,6 +8,11 @@ _... **ponad 10% wpisów** na Mikroblogu jest usuniętych już kilka godzin po d
 
 Już wkrótce Wykop X będzie udostępniał możliwość sprawdzenia usuniętych treści na Wykopie :)
 
+![image](https://github.com/wykopx/WykopX/assets/123825950/2b209125-c5ec-485a-bc00-916fa0046ab3)
+
+
+
+
 - usunięte / ocenzurowane przez moderację **znaleziska**
 - usunięte wpisy i komentarze
 - "naruszenia" wymoderowane przez moderatorów
