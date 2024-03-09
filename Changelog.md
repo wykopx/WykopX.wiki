@@ -2,7 +2,7 @@ Ta strona dostępna jest pod adresem `https://changelog.wykopx.pl`
 
 
 # [2.50.0] Strona mobilna
-2024-03-09    
+2024-03-09    Wersje: `Wykop X Style 3`, `Wykop X Style 2`, `Wykop X Blank 2`
    
 Nowe funkcje pozwalające na   
 - ukrycie przycisków `Główna`, `Znalezisko`, `Mikroblog` na belce mobilnej
