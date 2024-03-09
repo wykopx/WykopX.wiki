@@ -1,7 +1,16 @@
-## Statystyki liczby Wykopow do Zakopow
+# Statystyki 
+
+- `X` część opisanych tu funkcji dostępna jest tylko w rozszerzeniu [Wykop X](https://github.com/wykopx/WykopX/wiki/Wykop-X)      
+- `XS` część opisanych tu funkcji wymaga włączonego skryptu [Wykop XS](https://github.com/wykopx/WykopX/wiki/Wykop-XS)      
+- `X Style` część opisanych tu funkcji wymaga włączonego stylu [Wykop X Style](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style)      
+      
+---
+     
+
+
+## Proporcje wykopow / zakopow
  
 Wpis na mirko: [/73909059](https://wykop.pl/wpis/73909059/wykop-x)
-
 
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/aeaff554-2388-45c7-97b5-d665f9759fa5)
@@ -13,12 +22,12 @@ Wpis na mirko: [/73909059](https://wykop.pl/wpis/73909059/wykop-x)
    
 
 
+### Konfiguracja proporcji wykopów / zakopów
 
-Wprowadzone w wersji [2.29.0](https://github.com/wykopx/WykopX/wiki/Changelog#2290-statsy-zakop%C3%B3w) Statystyki znalezisk można teraz konfigurować, włączać / wyłączać za pomocą panelu ustawień Wykop X Style:
+Statystyki znalezisk można konfigurować za pomocą panelu ustawień Wykop X Style:
 
 - 📊❎ Włącz analizowan­ie znalezisk   
 Włącza lub wyłącza działanie analizatora. Jeśli wyłączysz tę opcję, pozostałe opcje nie będą działać
-
 
 - 📊❎ Wyświetl liczbę ZAKOPÓW
 
