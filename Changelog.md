@@ -12,6 +12,18 @@ Nowe funkcje pozwalające na
 ![image](https://github.com/wykopx/WykopX/assets/123825950/d2fd39ad-ffa0-44c6-a911-8955809f31b8)
      
    
+
+**Stylus**
+
+Od tej wersji na stronie listy zainstalowanych stylów łatwiej znaleźć style Wykop X
+- włączone style Wykop X są podświetlone na zielono
+- wszystkie style Wykop X są wyświetlane pierwsze na liście
+- przycisk do otwierania okna ustawien Wykop X jest teraz powiększony i podświetlony
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/5f60627f-9f8a-43cc-b2b5-ebd8c2073c3d)
+
+
+
 ---   
    
    
