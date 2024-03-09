@@ -15,7 +15,8 @@ Nowe funkcje pozwalające na
 
 **Stylus**
 
-Od tej wersji na stronie listy zainstalowanych stylów łatwiej znaleźć style Wykop X
+Od tej wersji na stronie listy zainstalowanych stylów    
+łatwiej znaleźć **style z rodziny Wykop X**
 - włączone style Wykop X są podświetlone na zielono
 - wszystkie style Wykop X są wyświetlane pierwsze na liście
 - przycisk do otwierania okna ustawien Wykop X jest teraz powiększony i podświetlony
