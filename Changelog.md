@@ -1,6 +1,20 @@
 Ta strona dostępna jest pod adresem `https://changelog.wykopx.pl`
 
 
+# [2.50.0] Strona mobilna
+2024-03-09    
+   
+Nowe funkcje pozwalające na   
+- ukrycie przycisków `Główna`, `Znalezisko`, `Mikroblog` na belce mobilnej
+- ukrycie liczby znalezisk na przycisku `Znalezisko`
+- ukrycie stopki na dole strony mobilnej
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/d2fd39ad-ffa0-44c6-a911-8955809f31b8)
+     
+   
+---   
+   
+   
 # [3.0.0] Blokowanie powiadomien
 2024-03-02 [wpis na mikroblogu](https://wykop.pl/wpis/75284377/jesli-obserwujesz-popularne-tego-czesto-dostajesz-)   
    
