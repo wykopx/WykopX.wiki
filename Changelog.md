@@ -19,7 +19,7 @@ Od tej wersji na stronie listy zainstalowanych stylów
 łatwiej znaleźć **style z rodziny Wykop X**
 - włączone style Wykop X są podświetlone na zielono
 - wszystkie style Wykop X są wyświetlane pierwsze na liście
-- przycisk do otwierania okna ustawien Wykop X jest teraz powiększony i podświetlony
+- przycisk `⚙` do otwierania okna ustawien Wykop X jest teraz powiększony i podświetlony
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/5f60627f-9f8a-43cc-b2b5-ebd8c2073c3d)
 
