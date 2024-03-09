@@ -12,6 +12,7 @@ Nowe funkcje pozwalające na
 ![image](https://github.com/wykopx/WykopX/assets/123825950/d2fd39ad-ffa0-44c6-a911-8955809f31b8)
      
    
+---
 
 **Stylus**
 
