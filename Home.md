@@ -6,7 +6,8 @@ Możesz zaobserwować tag dedykowany Wykop X: [**#wykopwnowymstylu**](https://wy
 ***
    
 Co najważniejsze - Wykop X jest całkowicie darmowy. Możesz korzystać ze wszystkich funkcji Wykop X bez wykupywania jakiegokolwiek dostępu ani abonamentu. 
-Utrzymanie serwera hostingowego trochę mnie jednak kosztuje i opłacam to oczywiście z własnych, prywatnych pieniążków. 
+    
+Utrzymanie serwera na rozwijanie nowych funkcji trochę jednak kosztuje i opłacam to oczywiście z własnych, prywatnych pieniążków. 
 
 Jeśli chcesz się dorzucić i wesprzeć projekt Wykop X - możesz to zrobić 
 wysyłając kilka złotych na [https://buycoffee.to/wykopx](https://buycoffee.to/wykopx)
