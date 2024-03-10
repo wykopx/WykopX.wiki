@@ -5,14 +5,16 @@ Możesz zaobserwować tag dedykowany Wykop X: [**#wykopwnowymstylu**](https://wy
    
 ***
    
-Możesz korzystać z wszystkich funkcji Wykop X całkowicie za darmo.
-Utrzymanie serwera hostingowego trochę jednak kosztuje i opłacam to hobbistycznie z własnych pieniążków. 
+Co najważniejsze - Wykop X jest całkowicie darmowy. Możesz korzystać ze wszystkich funkcji Wykop X bez wykupywania jakiegokolwiek dostępu ani abonamentu. 
+Utrzymanie serwera hostingowego trochę mnie jednak kosztuje i opłacam to oczywiście z własnych, prywatnych pieniążków. 
 
-Jeśli chcesz się dorzucić, możesz wesprzeć projekt Wykop X wysyłając kilka złotych na [https://buycoffee.to/wykopx](https://buycoffee.to/wykopx)
-Z góry serdecznie dziękuję :)
-   
-***
-   
+Jeśli chcesz się dorzucić i wesprzeć projekt Wykop X - możesz to zrobić 
+wysyłając kilka złotych na [https://buycoffee.to/wykopx](https://buycoffee.to/wykopx)
+    
+Z góry serdecznie dziękuję :)   
+     
+***  
+     
 
 # Wykop X
 **Wykop X** to rozszerzenie do zainstalowania w przeglądarce (działa na przeglądarkach Chrome, Opera, Edge w komputerze oraz na Kiwi Browser na smartfonie). 
