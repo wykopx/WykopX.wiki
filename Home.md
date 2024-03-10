@@ -1,7 +1,18 @@
 Wykop X to zestaw trzech narzędzi zmieniających stronę `www.wykop.pl` i dodającą do niej setki nowych udogodnień.   
 Tak, setki - bo różnych funkcji z których możesz skorzystać jest ponad 500.
 
-Jeśli chcesz to zerknij i zaobserwuj tag [**#wykopwnowymstylu**](https://wykop.pl/tag/wykopwnowymstylu) na Wykopie.
+Możesz zaobserwować tag dedykowany Wykop X: [**#wykopwnowymstylu**](https://wykop.pl/tag/wykopwnowymstylu) na Wykopie.
+   
+***
+   
+Możesz korzystać z wszystkich funkcji Wykop X całkowicie za darmo.
+Utrzymanie serwera hostingowego trochę jednak kosztuje i opłacam to hobbistycznie z własnych pieniążków. 
+
+Jeśli chcesz się dorzucić, możesz wesprzeć projekt Wykop X wysyłając kilka złotych na [https://buycoffee.to/wykopx](https://buycoffee.to/wykopx)
+Z góry serdecznie dziękuję :)
+   
+***
+   
 
 # Wykop X
 **Wykop X** to rozszerzenie do zainstalowania w przeglądarce (działa na przeglądarkach Chrome, Opera, Edge w komputerze oraz na Kiwi Browser na smartfonie). 
@@ -18,10 +29,7 @@ Dodaje do przeglądarki funkcje takie jak
 - i dużo, dużo więcej...   
 
 
-***
-Chcesz wesprzeć i wysłać kilka złotych za dobrą robotę?
-Możesz postawić mi kawkę ☕ na [https://buycoffee.to/wykopx](https://buycoffee.to/wykopx)
-***
+
 
 Przeczytaj więcej o [rozszerzeniu Wykop X](https://wykopx.pl/x/wykopx)   
 
