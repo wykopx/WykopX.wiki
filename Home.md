@@ -1,7 +1,6 @@
 Wykop X to zestaw trzech narzędzi zmieniających stronę `www.wykop.pl` i dodającą do niej setki nowych udogodnień.   
 Tak, setki - bo różnych funkcji z których możesz skorzystać jest ponad 500.
 
-Możesz zaobserwować tag dedykowany Wykop X: [**#wykopwnowymstylu**](https://wykop.pl/tag/wykopwnowymstylu) na Wykopie.
    
 ***
    
@@ -15,7 +14,12 @@ wysyłając kilka złotych na [https://buycoffee.to/wykopx](https://buycoffee.to
 Z góry serdecznie dziękuję :)   
      
 ***  
+   
+
+Możesz też zaobserwować tag dedykowany Wykop X: [**#wykopwnowymstylu**](https://wykop.pl/tag/wykopwnowymstylu) na Wykopie.
      
+   
+***  
 
 # Wykop X
 **Wykop X** to rozszerzenie do zainstalowania w przeglądarce (działa na przeglądarkach Chrome, Opera, Edge w komputerze oraz na Kiwi Browser na smartfonie). 
