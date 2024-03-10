@@ -3,7 +3,7 @@ Tak, setki - bo różnych funkcji z których możesz skorzystać jest ponad 500.
 
 Jeśli chcesz to zerknij i zaobserwuj tag [**#wykopwnowymstylu**](https://wykop.pl/tag/wykopwnowymstylu) na Wykopie.
 
-### Wykop X
+# Wykop X
 **Wykop X** to rozszerzenie do zainstalowania w przeglądarce (działa na przeglądarkach Chrome, Opera, Edge w komputerze oraz na Kiwi Browser na smartfonie). 
    
 Dodaje do przeglądarki funkcje takie jak
@@ -29,14 +29,14 @@ Rozszerzenie "Wykop X" do przeglądarek Chrome/Edge/Opera/Kiwi/Firefox w Chrome 
 [Chrome Web Store](https://wykopx.pl/x/extension) (premiera rozszerzenia jeszcze przed nami)
 
    
-### Wykop X Style
+# Wykop X Style
 **Wykop X Style** to bardzo rozbudowane style CSS (ponad 15 000 linijek kodu) modyfikujące w znaczący sposób wygląd i działanie strony Wykop. 
 Ten dodatek posiada [ponad 400 różnych opcji](https://wykopx.pl/x/funkcje) naprawienia, zmieniania włączania i wyłączania różnych funkcji na wykopie wyłącznie za pomocą styli CSS! Każdą z tych funkcji można włączyć i wyłączyć w zależności od swoich preferencji.
 
 Dodatek ten działa w przeglądarkach na komputerze (przeglądarki Chrome, Opera, Edge i częściowo na Firefox)   
 oraz na smartfonach z Androidem (przeglądarki Kiwi Browser oraz Firefox).  
    
-### Wykop XS
+# Wykop XS
 **Wykop XS** to skrypt napisany w języku JavaScript, który dodaje dodatkowe funkcje na Wykopie, których nie da się osiągnąć za pomocą styli CSS. 
 Dodatkowe funkcje z Wykop XS włączyć mozna są za pomocą Wykop X Style. 
 Funkcje dodawane przez Wykop XS są oznaczone ikonką ❎
