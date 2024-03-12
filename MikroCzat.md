@@ -48,16 +48,16 @@ Automatycznie pokazuje nowe wpisy na mirko.
 ## Mirko live / 2015
    
 `2015-05-17`  
-Skrypt Mirko live - https://greasyfork.org/en/scripts/9892-mirko-live
-   
-Autor: @kondominium-rosyjsko-niemieckie
-https://wykop.pl/wpis/12687853/dodatek-mirko-live
-https://wykop.pl/link/2552201/dodatek-mirko-live
-
+Skrypt Mirko live - https://greasyfork.org/en/scripts/9892-mirko-live   
+     
+Autor: @kondominium-rosyjsko-niemieckie     
+https://wykop.pl/wpis/12687853/dodatek-mirko-live     
+https://wykop.pl/link/2552201/dodatek-mirko-live     
+     
 ![image](https://github.com/wykopx/WykopX/assets/123825950/9d349355-beb9-4b32-a14a-a48fb5fe1837)
-
----
-
+   
+---   
+   
 ## mirko_czat / 2015
 Autor: [@mirko_czat](https://wykop.pl/ludzie/mirko_chat/wpisy/dodane)
 
