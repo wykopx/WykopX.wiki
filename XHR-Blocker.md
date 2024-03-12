@@ -9,7 +9,7 @@ Funkcja dostępna w:
    
 ```
 - Skrypt Wykop XS v.3.0
-- Skrypt Wykop XS - XHR Blocker
+- Skrypt Wykop XHR Blocker
 ```   
       
 ---
