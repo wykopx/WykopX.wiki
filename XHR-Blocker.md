@@ -41,7 +41,8 @@ WKRÓTCE TAKŻE:
 - zainstalować skrypt **[Wykop XS v.3.0](https://greasyfork.org/en/scripts/458860-wykop-xs)**    
 Strona skryptu: https://greasyfork.org/en/scripts/458860-wykop-xs
 
-(Wykop XS od wersji 3.0 ma domyślnie wbudowaną funkcję XHR Blockera. Wykop XS w wersji 2.xx nie ma tej funkcji)
+Wykop XS od wersji 3.0 ma domyślnie wbudowaną funkcję XHR Blockera. 
+Wykop XS w wersji 2.xx nie ma tej funkcji. Info o wersji [Wykop X 3.0. (beta)](https://github.com/wykopx/WykopX/wiki/.v-3.0-beta)
 
               
 ![image](https://github.com/wykopx/WykopX/assets/123825950/566d6b29-7228-4157-a54c-68e8a58bf381)
