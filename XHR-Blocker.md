@@ -22,13 +22,11 @@ Funkcja dostępna w:
 - wykopowego API z reklamami (https://wykop.pl/api/v3/ads)
    
 Po aktywowaniu **XHR Blocker** wczytywanie Wykopu jest odczuwalnie szybsze    
-- wzrost szybkości ładowania sięgać może nawet do 200-400%    
+- **wzrost szybkości ładowania sięgać może nawet do 200-400%**    
+
 (w zalezności od Twojego komputera, przeglądarki i połączenia internetowego).
    
    
-Jeśli nie wiesz jak zainstalować skrypt zerknij na instrukcję:
-- instalacja skryptów [na komputerze](https://github.com/wykopx/WykopX/wiki/Wykop-XS#jak-zainstalowa%C4%87-wykop-xs) 
-- instalacja skryptów [na smartfonie](https://github.com/wykopx/WykopX/wiki/%E2%96%AA%F0%9F%93%B1-Instalacja-Wykop-X-na-Androidzie)
 
 --- 
   
@@ -49,7 +47,10 @@ Strona skryptu: https://greasyfork.org/en/scripts/458860-wykop-xs
 ![image](https://github.com/wykopx/WykopX/assets/123825950/566d6b29-7228-4157-a54c-68e8a58bf381)
    
    
-   
+Jeśli nie wiesz jak zainstalować skrypt zerknij na instrukcję krok po kroku:
+- instalacja skryptów [na komputerze](https://github.com/wykopx/WykopX/wiki/Wykop-XS#jak-zainstalowa%C4%87-wykop-xs) 
+- instalacja skryptów [na smartfonie](https://github.com/wykopx/WykopX/wiki/%E2%96%AA%F0%9F%93%B1-Instalacja-Wykop-X-na-Androidzie)
+
 
 --- 
    
