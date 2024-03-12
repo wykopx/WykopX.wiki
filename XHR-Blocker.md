@@ -132,7 +132,8 @@ Upewnij się wtedy, że włączona jest opcja
    
 oraz wybrana przez Ciebie opcja w sekcji **❎ XHR Blocker**   
    
-![image](https://github.com/wykopx/WykopX/assets/123825950/f8216b71-8d6c-499e-89e6-9ba75b80e47e)
+![image](https://github.com/wykopx/WykopX/assets/123825950/a8b1806b-027b-4544-980e-4b5896e50ae5)
+
         
 ---
    
@@ -140,7 +141,8 @@ oraz wybrana przez Ciebie opcja w sekcji **❎ XHR Blocker**
      
 Jeśli chcesz widzieć co zablokował XHR Blocker możesz włączyć tryb deweloperski Wykop XS w sekcji "Testowanie"
    
-![image](https://github.com/wykopx/WykopX/assets/123825950/97b649a8-0a45-41d4-90c1-7f7cc2774fff)
+![image](https://github.com/wykopx/WykopX/assets/123825950/7cb0bff2-e177-4b51-a97e-6514ddd7574d)
+
    
 Po włączeniu trybu deweloperskiego wejdź na stronę Wykopu i uruchom DevTools np.:
 - klawiszem **`F12`** lub 
