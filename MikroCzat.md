@@ -30,3 +30,26 @@ MirkoCzat otwarty jako aplikacja:
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/96238746-b5bc-4c95-b422-69f7a82e4971)
 
+
+
+
+
+# Historia czatów na Wykopie
+
+### Mirkoloader
+_2014-06-12_ **Skrypt Mirkoloader** - https://greasyfork.org/en/scripts/2422-mirkoloader
+Automatycznie pokazuje nowe wpisy na mirko.
+    
+### Mirko live
+_2015-05-17_  Skrypt Mirko live - https://greasyfork.org/en/scripts/9892-mirko-live
+Autor: @kondominium-rosyjsko-niemieckie
+https://wykop.pl/wpis/12687853/dodatek-mirko-live
+https://wykop.pl/link/2552201/dodatek-mirko-live
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/9d349355-beb9-4b32-a14a-a48fb5fe1837)
+
+
+### mirko_czat
+Autor: [@mirko_czat](https://wykop.pl/ludzie/mirko_chat/wpisy/dodane)
+
+2018-05-22 Śmierć MirkoCzat https://wykop.pl/wpis/32169851/dwa-tygodnie-temu-veesp-wyrzucil-mirkoczat-z-serwe
