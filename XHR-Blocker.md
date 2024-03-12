@@ -19,7 +19,7 @@ Funkcja dostępna w:
 **XHR Blocker** blokuje requesty XHR (XMLHttpRequest), które podczas wczytywania strony wykop wysyła do:
    
 - zewnętrznych serwerów
-- wykopowego API z reklamami (https://wykop.pl/api/v3/ads)
+- wykopowego API z reklamami (_wykop.pl/api/v3/ads_)
    
 Po aktywowaniu **XHR Blocker** wczytywanie Wykopu jest odczuwalnie szybsze    
 - **wzrost szybkości ładowania sięgać może nawet do 200-400%**    
