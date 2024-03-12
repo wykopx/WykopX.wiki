@@ -27,8 +27,8 @@ Po aktywowaniu **XHR Blocker** wczytywanie Wykopu jest odczuwalnie szybsze
    
    
 Jeśli nie wiesz jak zainstalować skrypt zerknij na instrukcję:
-- instalacja skryptów na komputerze https://github.com/wykopx/WykopX/wiki/Wykop-XS#jak-zainstalowa%C4%87-wykop-xs
-- instalacja skryptów na smartfonie
+- instalacja skryptów [na komputerze](https://github.com/wykopx/WykopX/wiki/Wykop-XS#jak-zainstalowa%C4%87-wykop-xs) 
+- instalacja skryptów [na smartfonie](https://github.com/wykopx/WykopX/wiki/%E2%96%AA%F0%9F%93%B1-Instalacja-Wykop-X-na-Androidzie)
 
 --- 
   
