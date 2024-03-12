@@ -40,8 +40,8 @@ MirkoCzat otwarty jako aplikacja:
 ## Mirkoloader / 2014
    
 `2014-06-12`    
-**Skrypt Mirkoloader** - https://greasyfork.org/en/scripts/2422-mirkoloader
-Automatycznie pokazuje nowe wpisy na mirko.
+**Skrypt Mirkoloader** - https://greasyfork.org/en/scripts/2422-mirkoloader     
+_Automatycznie pokazuje nowe wpisy na mirko._
        
 ---  
     
@@ -50,7 +50,9 @@ Automatycznie pokazuje nowe wpisy na mirko.
 `2015-05-17`  
 Skrypt Mirko live - https://greasyfork.org/en/scripts/9892-mirko-live   
      
-Autor: @kondominium-rosyjsko-niemieckie     
+Autor: @kondominium-rosyjsko-niemieckie   
+_Zamienia zwykłe mirko w czat - wiadomości ładują się automatycznie + dźwięk nowej wiadomości._
+  
 https://wykop.pl/wpis/12687853/dodatek-mirko-live     
 https://wykop.pl/link/2552201/dodatek-mirko-live     
      
