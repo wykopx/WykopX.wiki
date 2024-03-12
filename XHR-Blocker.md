@@ -32,12 +32,12 @@ Po aktywowaniu **XHR Blocker** wczytywanie Wykopu jest odczuwalnie szybsze
 ## Jak włączyć XHR Blocker
       
 Aby skorzystać z XHR Blocker możesz:
-- zainstalować skrypt [Wykop XS - XHR Blocker](https://greasyfork.org/en/scripts/486722-wykop-xs-xhr-blocker)   
-https://greasyfork.org/en/scripts/486722-wykop-xs-xhr-blocker
+- zainstalować skrypt [Wykop XS - XHR Blocker](https://greasyfork.org/en/scripts/486722-wykop-xs-xhr-blocker)      
+Strona skryptu: https://greasyfork.org/en/scripts/486722-wykop-xs-xhr-blocker
 
 WKRÓTCE TAKŻE:
-- zainstalować skrypt **[Wykop XS v.3.0](https://greasyfork.org/en/scripts/458860-wykop-xs)** 
-https://greasyfork.org/en/scripts/458860-wykop-xs
+- zainstalować skrypt **[Wykop XS v.3.0](https://greasyfork.org/en/scripts/458860-wykop-xs)**    
+Strona skryptu: https://greasyfork.org/en/scripts/458860-wykop-xs
 
 (Wykop XS od wersji 3.0 ma domyślnie wbudowaną funkcję XHR Blockera. Wykop XS w wersji 2.xx nie ma tej funkcji)
 
