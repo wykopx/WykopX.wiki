@@ -24,7 +24,7 @@ Funkcja dostępna w:
 Po aktywowaniu **XHR Blocker** wczytywanie Wykopu jest odczuwalnie szybsze    
 - **wzrost szybkości ładowania sięgać może nawet do 200-400%**    
 
-(w zalezności od Twojego komputera, przeglądarki i połączenia internetowego).
+(w zależności od używanej przeglądarki, Twojego połączenia internetowego oraz komputera/smartfona).
    
    
 
