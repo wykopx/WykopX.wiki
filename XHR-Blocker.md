@@ -1,6 +1,7 @@
 # Wykop XS - XHR Blocker
    
-- `XS` do działania tej funkcji konieczny jest skrypt [Wykop XS](https://github.com/wykopx/WykopX/wiki/Wykop-XS) lub osobny skrypt `Wykop XS - XHR Blocker`
+- `XS` ta funkcja dostępna jest w skrypcie [Wykop XS](https://github.com/wykopx/WykopX/wiki/Wykop-XS) 
+- `XHR Blocker` ta funkcja dostępna jest w osobnym skrypcie `Wykop XS - XHR Blocker`
    
     
 **XHR Blocker** pozwala na całkowite zablokowanie żądań, które Wykop próbuje wysłać podczas otwierania strony internetowej.   
@@ -28,7 +29,28 @@ Po aktywowaniu **XHR Blocker** wczytywanie Wykopu jest odczuwalnie szybsze
 (w zalezności od Twojego komputera, przeglądarki i połączenia internetowego).
    
    
----   
+--- 
+  
+   
+## Jak włączyć XHR Blocker
+      
+Aby skorzystać z XHR Blocker możesz:
+- zainstalować skrypt [Wykop XS - XHR Blocker](https://greasyfork.org/en/scripts/486722-wykop-xs-xhr-blocker)   
+https://greasyfork.org/en/scripts/486722-wykop-xs-xhr-blocker
+
+WKRÓTCE TAKŻE:
+- zainstalować skrypt **[Wykop XS v.3.0](https://greasyfork.org/en/scripts/458860-wykop-xs)** 
+https://greasyfork.org/en/scripts/458860-wykop-xs
+
+(Wykop XS od wersji 3.0 ma domyślnie wbudowaną funkcję XHR Blockera. Wykop XS w wersji 2.xx nie ma tej funkcji)
+
+              
+![image](https://github.com/wykopx/WykopX/assets/123825950/566d6b29-7228-4157-a54c-68e8a58bf381)
+   
+   
+   
+
+--- 
    
 ## Czym są requesty XHR na Wykopie?
    
@@ -103,19 +125,7 @@ Jedynym wyjątkiem jest blokowanie żądania do wewnętrznego API wykopu obsług
 `https://wykop.pl/api/v3/ads` 
       
          
----   
-   
-## Jak włączyć XHR Blocker
-      
-Aby skorzystać z XHR Blocker możesz zainstalować userscript: 
-[Wykop XS - XHR Blocker](https://greasyfork.org/en/scripts/486722-wykop-xs-xhr-blocker)   
-           
-![image](https://github.com/wykopx/WykopX/assets/123825950/566d6b29-7228-4157-a54c-68e8a58bf381)
-   
-   
-Jeśli korzystasz z **[Wykop XS](https://greasyfork.org/en/scripts/458860-wykop-xs)** nie instaluj tego skryptu.   
-Wykop XS od wersji 3.0 ma domyślnie wbudowaną funkcję XHR Blockera.
-   
+
 
 ---   
    
