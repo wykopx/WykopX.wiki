@@ -1,4 +1,4 @@
-# Wykop XS - XHR Blocker
+# Wykop XHR Blocker
    
     
 **XHR Blocker** pozwala na całkowite zablokowanie żądań, które Wykop próbuje wysłać podczas otwierania strony internetowej.   
