@@ -1,9 +1,10 @@
 ## Czym jest Wykop XS
 
-**Wykop XS** to skrypt (tzw. userscript) to skrypt, który dodaje kilkadziesiąt nowych funkcji do Wykopu. Może działać niezależnie lub razem ze stylami Wykop X Style oraz rozszerzeniem Wykop X. 
-
-Jeśli używasz Wykop XS samodzielnie część jego funkcji jest wyłączona i do ich włączenia potrzebny jest Wykop X Style, który jednocześnie służy jako panel sterowania do włączania i wyłączania poszczególnych funkcji.
-
+**Wykop XS** to skrypt (tzw. userscript), który dodaje ponad 100 nowych funkcji do Wykopu.    
+Może działać niezależnie lub razem ze stylami Wykop X Style oraz rozszerzeniem Wykop X.   
+   
+Jeśli używasz Wykop XS samodzielnie część jego funkcji jest wyłączona i do ich włączenia potrzebny jest Wykop X Style, który jednocześnie służy jako panel sterowania do włączania, wyłączania i konfigurowania poszczególnych funkcji.
+    
 Poniżej lista niektórych funkcji Wykop XS.     
 Funkcje oznaczone są ❎ - wymagają, aby zainstalowane były jednocześnie Wykop XS oraz Wykop X Style.    
 Funkcje oznaczone `XS` działają niezależnie od tego czy masz również Wykop X Style (jednak w Wykop X Style możesz je **wyłączyć**)   
@@ -14,14 +15,14 @@ Funkcje oznaczone `XS` działają niezależnie od tego czy masz również Wykop 
 ## Najciekawsze funkcje:
 - ❎ **[Mirkowukrywacz](https://github.com/wykopx/WykopX/wiki/Extra#mirkoukrywacz)** - przycisk do ukrywania wpisów/komentarzy/znalezisk
 - ❎ **[Notatkowator](https://github.com/wykopx/WykopX/wiki/Extra#notatkowator)** - pokazywanie we wpisie lub komentarzu notatki, którą zapisaliśmy o użytkowniku
+- ❎ **[Animacja plusowania](https://github.com/wykopx/WykopX/wiki/Extra#animacja-plusowania)** - eksplozja plusów po zaplusowaniu wpisów i komentarzy
+- ❎ **Kategorie z Mirko** - do każdej kategorii w bocznym menu dodaje przycisk "M" przenoszący od razu do Mikrobloga danej kategorii zamiast do Wykopaliska
 - `XS` **[InfiniteScroll](https://github.com/wykopx/WykopX/wiki/Extra#infinitescroll)** - usuwa paginację przy wpisach i znaleziskach z dużą liczbą komentarzy - wszystkie komentarze są na jednej stronie
+- `XS` **[Archiwum X](https://github.com/wykopx/WykopX/wiki/Archiwum-X)** - pokazuje treść usuniętych wpisów, komentarzy i znalezisk
 - `XS` [Wklejanie obrazków CTRL+V](https://github.com/wykopx/WykopX/wiki/X-Wklejanie-obrazkow-ze-schowka) - wklejanie obrazków ze schowka za pomocą skrótu `CTRL` + `V`
 - `XS` Wysyłanie skrótem - wysyłanie edytowanych komentarzy/wpisów skrótem klawiaturowym `CTRL` + `ENTER`
 - `XS` Nazwa konta przy dodawaniu wpisu/komentarza
-- `XS` Informacja o banie 🍌 - wyświetla szczegółową informację o banie na stronie profilu użytkownika
-  
-- ❎ **[Animacja plusowania](https://github.com/wykopx/WykopX/wiki/Extra#animacja-plusowania)** - eksplozja plusów po zaplusowaniu wpisów i komentarzy
-- ❎ **Kategorie z Mirko** - do każdej kategorii w bocznym menu dodaje przycisk "M" przenoszący od razu do Mikrobloga danej kategorii zamiast do Wykopaliska
+- `XS` Informacja o banie 🍌 - wyświetla szczegółową informację za co i na jak długo użytkownik dostał bana   
 - `XS` **Pokaż całość** - automatycznie klika na wszystkie przyciski we wpisach i komentarzach rozwijając ukrytą treść
 - `XS` **Mój Wykop** - przywraca na górną belkę przyciski "Mój Wykop" oraz "Hity" - jak w starym Wykopie
 - `XS` **Liczba obserwowanych** - przy wpisywaniu taga dodaje do wyświetlonych podpowiedzi informację o liczbie obserwujących dany tag osób
@@ -32,25 +33,27 @@ Funkcje oznaczone `XS` działają niezależnie od tego czy masz również Wykop 
 
 Inne funkcje:
 - ❎ wyświetla listy typu [Najnowsze, Aktywne, Gorące] czy [2h, 6h, 12h, 24h] jako przyciski zamiast menu kontekstowego
-- ❎ dodaje ikonę Mikrobloga koło avatara profilowego oraz na dolnej belce mobilnej
-- ❎ dodaje do dolnej belki mobilnej przycisk MW otwierający "Mój Wykop"
-- ❎ dodaje do dolnej belki mobilnej przycisk ✉ otwierający stronę wiadomości prywatnych
-- ❎ dodaje do dolnej belki mobilnej przycisk 👤 otwierający stronę profilu użytkownika
+- ❎ dodaje ikonki `M` Mikrobloga, `MW` Mój Wykop oraz `🌙` zmiany trybu nocnego/dziennego koło avatara profilowego u góry po prawej
+- ❎ na smartfonie dodaje do dolnej belki mobilnej przyciski `MW` Mój Wykop, `✉` wiadomości prywatne, `👤` strona profilu użytkownika
 
 
 ***
 
 ## Konfiguracja
 
-**Wykop XS** nie potrzebuje żadnej konfiguracji.
-Wystarczy go dodać (instrukcja niżej).  
-Nie trzeba nic ustawiać! 
+**Wykop XS** nie potrzebuje żadnej konfiguracji - działa od razu po zainstalowaniu (instrukcja niżej).  
+Nie trzeba nic ustawiać. 
 
-Upewnij się tylko, że Tampermonkey [automatycznie aktualizuje go do nowych wersji](https://github.com/wykopx/WykopX/wiki/Wykop-XS#w%C5%82%C4%85cz-utomatyczne-aktualizacje-skryptu-w-tampermonkey).
+- niektóre funkcje mają kilka opcji do wybrania - możesz je ustawić w panelu ustawień Wykop X Style
+- część funkcji Wykop XS działa tylko razem z Wykop X Style
 
 Włączanie, wyłączanie i zmiana opcji Wykop XS dokonywana jest za pomocą panelu ustawień Wykop X Style - tak samo jak pozostałe kilkaset funkcji.
 
 Ikonka emoji ❎ wyświetlana jest przy opcjach, które **wymagają do poprawnego działania** skryptu _Wykop XS_.
+
+
+Upewnij się że Tampermonkey [automatycznie aktualizuje go do nowych wersji](https://github.com/wykopx/WykopX/wiki/Wykop-XS#w%C5%82%C4%85cz-utomatyczne-aktualizacje-skryptu-w-tampermonkey).
+
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/738e2b99-80cc-4663-8029-31c9935f6f82)  
 
