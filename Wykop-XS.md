@@ -33,8 +33,8 @@ Funkcje oznaczone `XS` działają niezależnie od tego czy masz również Wykop 
 
 Inne funkcje:
 - ❎ wyświetla listy typu [Najnowsze, Aktywne, Gorące] czy [2h, 6h, 12h, 24h] jako przyciski zamiast menu kontekstowego
-- ❎ dodaje ikonki `M` Mikrobloga, `MW` Mój Wykop oraz `🌙` zmiany trybu nocnego/dziennego koło avatara profilowego u góry po prawej
-- ❎ na smartfonie dodaje do dolnej belki mobilnej przyciski `MW` Mój Wykop, `✉` wiadomości prywatne, `👤` strona profilu użytkownika
+- ❎ dodaje ikonki `M` Mikrobloga, `MW` Mój Wykop oraz `🌙` tryb nocny/dzienny koło avatara profilu 
+- ❎ na smartfonie dodaje do dolnej belki przyciski `MW` Mój Wykop, `✉` wiadomości prywatne, `👤` strona profilu użytkownika
 
 
 ***
