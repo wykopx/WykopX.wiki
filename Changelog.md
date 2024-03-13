@@ -1123,7 +1123,7 @@ Jeśli używasz jasnej tapety na belce nawigacyjnej warto włączyć opcje zwię
 ***
 
 # [2.35.0] 
-> 2023-11-06 [[wpis na mirko](https://wykop.pl/wpis/73971451/wykopx)]
+> 2023-11-06 [[wpis na mirko](https://wykop.pl/wpis/73971451/wykopx)] [[opis funkcji](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#liczba-powiadomien-po-przeczytaniu)]
    
 Naprawienie błędu wyświetlania liczby nieprzeczytanych powiadomień, gdy wszystkie są przeczytane:
    
