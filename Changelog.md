@@ -1128,7 +1128,7 @@ Jeśli używasz jasnej tapety na belce nawigacyjnej warto włączyć opcje zwię
 Naprawienie błędu wyświetlania liczby nieprzeczytanych powiadomień, gdy wszystkie są przeczytane:
    
    
-![fixed notif badge](https://github.com/wykopx/WykopX/assets/123825950/607de959-3bf5-4461-b2fb-25f9966783bb)
+![fixed notif badge](https://user-images.githubusercontent.com/123825950/288565527-607de959-3bf5-4461-b2fb-25f9966783bb.gif)
 
 
 
