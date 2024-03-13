@@ -15,10 +15,12 @@ Ciekawe funkcje dodatku Wykop X Style:
      
 * [Czarne loginy/nicki użytkowników](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#czarne-nazwy-uzytkownikow)
    
+* [Ukrywanie liczby](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style#liczba-powiadomien-po-przeczytaniu) po przeczytaniu wszystkich nowych powiadomień
 
-
-Na tej stronie opisanych jest tylko kilka kilka z ponad 500 funkcji dostępnych w dodatku Wykop X Style. 
-
+  
+Na tej stronie opisanych jest tylko kilkaz ponad 500 funkcji dostępnych w dodatku Wykop X Style. 
+   
+   
 ***
 
 
