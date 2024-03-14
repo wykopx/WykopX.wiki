@@ -12,7 +12,7 @@ Jeśli wejdziesz na stronę tagu, który nigdy nie został użyty, wyświetli si
 
 
 - jest około **19 tys. tagów**, obserwowanych przez 1 użytkownika
-- jest ponad **34,5 tys. tagów**, obserwowanych więcej niż 1 użytkownika (min. 2 obserwujących)
+- jest ponad **34,5 tys. tagów**, obserwowanych przez więcej niż 1 użytkownika (min. 2 obserwujących)
 
 - 3883 tagów jest obserwowanych przez ponad 100 użytkowników
 - 977 tagów jest obserwowanych przez ponad 500 użytkowników
