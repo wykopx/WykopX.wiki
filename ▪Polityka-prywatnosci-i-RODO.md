@@ -1,1 +1,0 @@
-▪ Polityka prywatnosci i RODO
