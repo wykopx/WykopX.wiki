@@ -17,11 +17,11 @@ Jeśli wejdziesz na stronę tagu, który nigdy nie został użyty, wyświetli si
 - 3883 tagów jest obserwowanych przez ponad 100 użytkowników
 - 977 tagów jest obserwowanych przez ponad 500 użytkowników
 - 429 tagów ma ponad 1000 obserwujących
-- 233 tagów ma ponad 1500 obserwujących
+- 233 tagi mają ponad 1500 obserwujących
 - 139 tagów ma ponad 2000 obserwujących
 - 66 tagów ma ponad 3000 obserwujących
 - 35 tagów ma ponad 4000 obserwujących
-- 22 tagów ma ponad 5000 obserwujących
+- 22 tagi mają ponad 5000 obserwujących
    
 - tylko **3 tagi mają ponad 8000 obserwujących**
 - istnieje **tylko 1 tag**, który ma **ponad 10 000 obserwujących**
