@@ -8,6 +8,7 @@ Kilka ciekawostek o tagach na Wykopie:
     
     
 - jest **ponad 235 tysięcy tagów**, których **nikt nie obserwuje**, ale które zostały kiedyś użyte     
+    
 _Przykładowo, jeśli wejdziesz na tag [#zwolnij](https://wykop.pl/tag/zwolnij) zobaczysz stronę z wpisami i znaleziskami z tym tagiem.   
 Jeśli wejdziesz na stronę tagu, który nigdy nie został użyty, wyświetli się strona 404 np.: [#bkejsutr](https://wykop.pl/tag/bkejsutr)_
       
