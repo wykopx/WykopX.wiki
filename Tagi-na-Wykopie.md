@@ -1,7 +1,9 @@
 Podstawową funkcjonalnością na Wykopie są tagi, które pozwalają na kategoryzowanie treści.
        
 Obecnie Wykop X pracuje nad ulepszoną wersją prezentacji wszystkich istniejących tagów.
-        
+     
+### Statystyki tagów
+      
 Kilka ciekawostek o tagach na Wykopie:   
    
 - istnieje ponad **53 tys. tagów** z obserwatorami
