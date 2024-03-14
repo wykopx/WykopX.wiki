@@ -23,7 +23,7 @@ Jeśli wejdziesz na stronę tagu, który nigdy nie został użyty, wyświetli si
 - 35 tagów ma ponad 4000 obserwujących
 - 22 tagów ma ponad 5000 obserwujących
    
-- tylko 3 tagi mają ponad 8000 obserwujących
+- tylko **3 tagi mają ponad 8000 obserwujących**
 - istnieje **tylko 1 tag**, który ma **ponad 10 000 obserwujących**
 
 
