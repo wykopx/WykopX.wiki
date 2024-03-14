@@ -4,7 +4,7 @@ Obecnie Wykop X pracuje nad ulepszoną wersją prezentacji wszystkich istniejąc
      
 Kilka ciekawostek o tagach na Wykopie:
 
-- istnieje ponad 53 tys. tagów z obserwatorami
+- istnieje ponad **53 tys. tagów** z obserwatorami
 
 - jest **ponad 235 tysięcy tagów**, których **nikt nie obserwuje**, ale które zostały kiedyś użyte     
 _Przykładowo, jeśli wejdziesz na tag [#zwolnij](https://wykop.pl/tag/zwolnij) zobaczysz stronę z wpisami i znaleziskami z tym tagiem.   
