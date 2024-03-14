@@ -6,6 +6,11 @@ Kilka ciekawostek o tagach na Wykopie:
 
 - jest około 19 000 tagów, obserwowanych przez 1 użytkownika
 - jest ponad 34,5 tys. tagów, obserwowanych przez minimum 2 użytkowników
+   
+- w bazie danych Wykopu jest **ponad 235 tysięcy tagów**, których **nikt nie obserwuje**, ale które zostały kiedyś użyte 
+Przykładowo, jeśli wejdziesz na tag [#zwolnij](https://wykop.pl/tag/zwolnij) zobaczysz stronę z wpisami i znaleziskami z tym tagiem.
+Jeśli wejdziesz na stronę tagu, który nigdy nie został użyty, wyświetli się strona 404 np.: [#bkejsutr](https://wykop.pl/tag/bkejsutr)
+
 
 - 3883 tagów jest obserwowanych przez ponad 100 użytkowników
 - 977 tagów jest obserwowanych przez ponad 500 użytkowników
