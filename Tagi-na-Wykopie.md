@@ -24,6 +24,7 @@ Jeśli wejdziesz na stronę tagu, który nigdy nie został użyty, wyświetli si
 - 22 tagi mają ponad 5000 obserwujących
    
 - tylko **3 tagi mają ponad 8000 obserwujących**
+- nie ma żadnego tagu, który miałby 9000 - 9999 obserwujących
 - istnieje **tylko 1 tag**, który ma **ponad 10 000 obserwujących**
 
 
