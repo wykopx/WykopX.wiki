@@ -9,10 +9,11 @@ Co najważniejsze - Wykop X jest całkowicie darmowy. Możesz korzystać ze wszy
 Utrzymanie serwera na rozwijanie nowych funkcji trochę jednak kosztuje i opłacam to oczywiście z własnych, prywatnych pieniążków. 
 
 Jeśli chcesz się dorzucić i wesprzeć projekt Wykop X - możesz to zrobić 
-wysyłając kilka złotych na [https://buycoffee.to/wykopx](https://buycoffee.to/wykopx)
-    
+wysyłając kilka złotych na    
+[https://buycoffee.to/wykopx](https://buycoffee.to/wykopx)
+      
 Z góry serdecznie dziękuję :)   
-     
+       
 ***  
    
 
