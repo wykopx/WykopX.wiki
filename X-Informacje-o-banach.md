@@ -57,7 +57,7 @@ Jeśli włączona jest funkcja [InfoBox](https://github.com/wykopx/WykopX/wiki/X
     
       
 ### Na stronie profilu zbanowanego użytkownika
-`XS`   
+Skrypt `XS` w wersji 3.0 lub Skrypt `XS Ban Info`    
    
 Na **stronie profilowej zbanowanego użytkownika** pojawia się szczegółowa informacja:   
 - za co użytkownik dostał bana   
@@ -72,4 +72,11 @@ Dodatkowa informacja o błędzie Wykopu źle wyświetlającym czas końca bana z
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/10aa0dd3-a8cf-4a63-83b8-7d21175a9417)
    
-   
+Funkcja ta dostępna jest w skrypcie Wykop XS od wersji 3.0     
+       
+Ta funkcja dostępna jest również w osobnym skrypcie Wykop XS Ban Info   
+https://greasyfork.org/pl/scripts/490495-wykop-xs-informacje-o-banach   
+    
+     
+
+
