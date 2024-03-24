@@ -10,8 +10,9 @@ Skrypt [Wykop XS Ban Info](https://greasyfork.org/pl/scripts/490495-wykop-xs-inf
 https://greasyfork.org/pl/scripts/490495-wykop-xs-informacje-o-banach   
           
     
-![image](https://github.com/wykopx/WykopX/assets/123825950/b57dce67-755c-4628-8cde-015edc593b9e)   
-     
+![image](https://github.com/wykopx/WykopX/assets/123825950/5075a42d-2920-4e7b-86d8-bc0aed613875)
+    
+        
     
 ---
 
