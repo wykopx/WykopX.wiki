@@ -11,8 +11,11 @@ Skrypt [Wykop XS Ban Info](https://greasyfork.org/pl/scripts/490495-wykop-xs-inf
 Skrypt dostępny jest na:   
 https://greasyfork.org/pl/scripts/490495-wykop-xs-informacje-o-banach   
           
-       
-     
+
+Więcej na temat funkcji pokazywania informacji o banach na stronie:    
+https://github.com/wykopx/WykopX/wiki/X-Informacje-o-banach          
+    
+         
 ![image](https://github.com/wykopx/WykopX/assets/123825950/96c4efed-922a-49bc-a23b-20935da86ce0)    
          
         
