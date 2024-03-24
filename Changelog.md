@@ -10,10 +10,9 @@ Skrypt [Wykop XS Ban Info](https://greasyfork.org/pl/scripts/490495-wykop-xs-inf
 https://greasyfork.org/pl/scripts/490495-wykop-xs-informacje-o-banach   
           
     
-![image](https://github.com/wykopx/WykopX/assets/123825950/5075a42d-2920-4e7b-86d8-bc0aed613875)
-    
+![image](https://github.com/wykopx/WykopX/assets/123825950/96c4efed-922a-49bc-a23b-20935da86ce0)    
         
-    
+     
 ---
 
 # [3.0.13] Etykieta 'Autor'
