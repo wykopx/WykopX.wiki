@@ -17,6 +17,10 @@ Pasek po lewej stronie oznaczającego komentarz Autora
 - możliwość ustawienia dowolnego koloru paska komentarzy Autorów
 - ukrycie paska przy komentarzach Autora
       
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/7bdff7ce-da61-48b5-b8d3-21c151df2bd7)
+   
+
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/9a402270-9c6e-4e91-95e2-494aaaa3d41f)
    
