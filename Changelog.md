@@ -9,8 +9,10 @@ Ta strona dostępna jest pod adresem `https://changelog.wykopx.pl`
 [21 marca](https://wykop.pl/wpis/75532503/etykieta-autora) Wykop wprowadził nową funkcję - wyświetlanie etykiety "Autor" przy komentarzach OP-a (czyli autora wpisu lub autora znaleziska).
 
 Wykop X Style umożliwia dostosowanie lub ukrycie tej etykiety.
-
-
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/9a402270-9c6e-4e91-95e2-494aaaa3d41f)
+   
+    
 ![Etykiety autora wpisu i znaleziska](https://github.com/wykopx/WykopX/assets/123825950/807f91e3-26db-48df-b9ef-0dd1ecc49527)
 
 
