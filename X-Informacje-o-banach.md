@@ -3,7 +3,7 @@
 - `X Style` część opisanych tu funkcji wymaga włączonego stylu [Wykop X Style](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style)      
    
 - `XS` część opisanych tu funkcji wymaga włączonego skryptu [Wykop XS](https://github.com/wykopx/WykopX/wiki/Wykop-XS)      
-- `XS Ban Info` część opisanych tu funkcji wymaga włączonego skryptu Wykop XS BanInfo   
+- `XS Ban Info` część opisanych tu funkcji jest dostępna w skrypcie Wykop XS BanInfo   
    
 ---
 Na starym wykopie użytkownicy, którzy dostali bana oraz ci, którzy usunęli konto byli wyróżniani innym kolorem niż pomarańczowy/zielony/bordo.
