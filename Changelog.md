@@ -7,6 +7,8 @@ Ta strona dostępna jest pod adresem `https://changelog.wykopx.pl`
 Nowy skrypt, który może działać równlolegle ze skryptem Wykop XS.
 
 Skrypt [Wykop XS Ban Info](https://greasyfork.org/pl/scripts/490495-wykop-xs-informacje-o-banach) pokazuje informacje o banach na profilach zbanowanych użytkowników.    
+     
+Skrypt dostępny jest na:   
 https://greasyfork.org/pl/scripts/490495-wykop-xs-informacje-o-banach   
           
     
