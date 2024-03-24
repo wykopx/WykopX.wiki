@@ -4,7 +4,7 @@ Ta strona dostępna jest pod adresem `https://changelog.wykopx.pl`
 3.0.13
 
 
-# [3.0.13] Blokowanie powiadomien
+# [3.0.13] Etykieta 'Autor'
 2024-03-24 [wpis na mikroblogu](https://wykop.pl/wpis/75572167/aktualizacja-etykiety-autor-przy-komentarzach-op-a)   
    
 21 marca Wykop wprowadził nową funkcję - wyświetlanie etykiety "Autor" przy komentarzach OP-a (czyli autora wpisu lub autora znaleziska).
