@@ -18,12 +18,14 @@ Pasek po lewej stronie oznaczającego komentarz Autora
 - ukrycie paska przy komentarzach Autora
       
    
+![image](https://github.com/wykopx/WykopX/assets/123825950/9a402270-9c6e-4e91-95e2-494aaaa3d41f)
+
+    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/7bdff7ce-da61-48b5-b8d3-21c151df2bd7)
    
 
-
-![image](https://github.com/wykopx/WykopX/assets/123825950/9a402270-9c6e-4e91-95e2-494aaaa3d41f)
    
+     
     
 ![Etykiety autora wpisu i znaleziska](https://github.com/wykopx/WykopX/assets/123825950/807f91e3-26db-48df-b9ef-0dd1ecc49527)
 
