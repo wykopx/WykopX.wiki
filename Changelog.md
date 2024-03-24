@@ -2,16 +2,17 @@ Ta strona dostępna jest pod adresem `https://changelog.wykopx.pl`
 
 
 ---
-# [XS] Wykop XS Ban Info
+# Wykop XS Ban Info
 
 Nowy skrypt, który może działać równlolegle ze skryptem Wykop XS.
 
 Skrypt Wykop XS Ban Info pokazuje informacje o banach na profilach zbanowanych użytkowników.
 https://greasyfork.org/pl/scripts/490495-wykop-xs-informacje-o-banach
-   
-![image](https://github.com/wykopx/WykopX/assets/123825950/06900b30-d85b-42ac-a35b-43b0db3542b0)
-   
-   
+      
+    
+![image](https://github.com/wykopx/WykopX/assets/123825950/b57dce67-755c-4628-8cde-015edc593b9e)   
+     
+    
 ---
 
 # [3.0.13] Etykieta 'Autor'
