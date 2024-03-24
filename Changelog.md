@@ -2,6 +2,17 @@ Ta strona dostępna jest pod adresem `https://changelog.wykopx.pl`
 
 
 ---
+# [XS] Wykop XS Ban Info
+
+Nowy skrypt, który może działać równlolegle ze skryptem Wykop XS.
+
+Skrypt Wykop XS Ban Info pokazuje informacje o banach na profilach zbanowanych użytkowników.
+https://greasyfork.org/pl/scripts/490495-wykop-xs-informacje-o-banach
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/06900b30-d85b-42ac-a35b-43b0db3542b0)
+   
+   
+---
 
 # [3.0.13] Etykieta 'Autor'
 2024-03-24 [wpis na mikroblogu](https://wykop.pl/wpis/75572167/aktualizacja-etykiety-autor-przy-komentarzach-op-a)   
