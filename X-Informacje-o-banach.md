@@ -76,7 +76,10 @@ Funkcja ta dostępna jest w skrypcie Wykop XS od wersji 3.0
        
 Ta funkcja dostępna jest również w osobnym skrypcie Wykop XS Ban Info   
 https://greasyfork.org/pl/scripts/490495-wykop-xs-informacje-o-banach   
-    
      
-
+        
+![image](https://github.com/wykopx/WykopX/assets/123825950/96c4efed-922a-49bc-a23b-20935da86ce0)    
+         
+        
+      
 
