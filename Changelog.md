@@ -1,6 +1,26 @@
 Ta strona dostępna jest pod adresem `https://changelog.wykopx.pl`
 
 
+3.0.13
+
+
+# [3.0.13] Blokowanie powiadomien
+2024-03-24 [wpis na mikroblogu](https://wykop.pl/wpis/75572167/aktualizacja-etykiety-autor-przy-komentarzach-op-a)   
+   
+21 marca Wykop wprowadził nową funkcję - wyświetlanie etykiety "Autor" przy komentarzach OP-a (czyli autora wpisu lub autora znaleziska).
+
+Wykop X Style umożliwia dostosowanie lub ukrycie tej etykiety.
+
+
+![Etykiety autora wpisu i znaleziska](https://github.com/wykopx/WykopX/assets/123825950/807f91e3-26db-48df-b9ef-0dd1ecc49527)
+
+
+
+
+----
+
+
+
 # [2.50.0] Strona mobilna
 _2024-03-09_    Wersje: `Wykop X Style 3`, `Wykop X Style 2`, `Wykop X Blank 2`
    
