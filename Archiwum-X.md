@@ -7,7 +7,7 @@
 
 ---
    
-### Archiwum X w fazie testów alpha
+### Archiwum X - faza testów (alpha)
 
 Już wkrótce Wykop X będzie udostępniał możliwość sprawdzenia usuniętych treści na Wykopie :)
 
