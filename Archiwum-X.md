@@ -1,5 +1,5 @@
 **Czy wiesz, że...**    ( ͡° ͜ʖ ͡°)    
-_... **ponad 10% wpisów** na Mikroblogu jest usuniętych już kilka godzin po dodaniu?_     
+_... **ponad 10% wpisów** na Mikroblogu jest usuniętych już trzy godzin po dodaniu?_     
 
 
 
