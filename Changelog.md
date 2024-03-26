@@ -12,7 +12,10 @@ Dwie nowe funkcje Wykop X Style pozwalają na wyróżnienie znalezisk linkujący
 - wpisów na Mikroblogu 
 - wykopowych artykułów 
       
-     
+       
+![image](https://github.com/wykopx/WykopX/assets/123825950/b9ac50fb-cc41-4aa9-af1c-d58784eab634)
+      
+    
 ![Link to Entry or Article](https://github.com/wykopx/WykopX/assets/123825950/678875e2-d36d-4918-8fc5-bf9f1431bcd3)
 
   
