@@ -1,5 +1,23 @@
 Ta strona dostępna jest pod adresem `https://changelog.wykopx.pl`
 
+---
+
+# [3.0.15] Znalezisko do wpisu
+2024-03-26 
+
+Większość znalezisk na Wykopie kieruje do zewnętrznych stron np. artykułów, filmów na YouTube, tweetów na 𝕏.    
+Zdarza się jednak, że użytkownicy dodają jako znalezisko **link do wpisu na Mikroblogu** lub link do **osobnego Artykułu** napisanego przez użytkownika jako nowe Znalezisko.   
+   
+Dwie nowe funkcje Wykop X Style pozwalają na wyróżnienie znalezisk linkujących do:   
+- wpisów na Mikroblogu 
+- wykopowych artykułów 
+      
+     
+![Link to Entry or Article](https://github.com/wykopx/WykopX/assets/123825950/678875e2-d36d-4918-8fc5-bf9f1431bcd3)
+
+  
+
+
 
 ---
 # Wykop XS Ban Info
