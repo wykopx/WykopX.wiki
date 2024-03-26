@@ -7,14 +7,14 @@
 
 ---
    
-### Archiwum X - faza testów (alpha)
+# Archiwum X - faza testów (alpha)
 
 Już wkrótce dodatek Wykop X będzie udostępniał możliwość sprawdzenia usuniętych treści na Wykopie :)
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/2b209125-c5ec-485a-bc00-916fa0046ab3)
 
 
-## Funkcje Archiwum X
+# Funkcje Archiwum X
 
 Oto wstępna lista funkcji, jakie planuję dodać w Archiwum X:  
     
@@ -22,7 +22,7 @@ W Archiwum X będzie można sprawdzić:
     
 - usunięte / ocenzurowane przez moderację **znaleziska**
     
-### Usunięte wpisy 
+## Usunięte wpisy 
 
 - treść usuniętego wpisu
 - obrazek, który był dodany
@@ -32,7 +32,7 @@ W Archiwum X będzie można sprawdzić:
 > usunięte konta są anonimizowane w taki sposób: **NadiaFrance** -> **N...e**   
    
    
-### Naruszenia wymoderowane przez moderatorów 
+## Naruszenia wymoderowane przez moderatorów 
    
 Obecnie każdy wpis, komentarz czy znalezisko, które jest usunięte przez moderację jest całkowicie kasowane.
 Dostajesz więc informację, że np. wpis zgłoszony przez Ciebie lub Twój wpis zgłoszony przez kogoś został usunięty,
@@ -42,7 +42,10 @@ https://wykop.pl/ustawienia/naruszenia/zgloszenia
 
 Archiwum X będzie od razu wyświetlać treść usuniętego przez moderację wpisu.
 
-# Usunięte komentarze (w planach)
+![image](https://github.com/wykopx/WykopX/assets/123825950/5c03f8cd-eb85-4db0-ae19-0af1a941d871)
+
+
+## Usunięte komentarze (w planach)
 W późniejszym czasie rozwoju projektu Archiwum X planuję dodać także sprawdzanie usuniętych komentarzy:
 
 - komentarze usunięte przez osobę, która go napisała
@@ -53,10 +56,14 @@ W późniejszym czasie rozwoju projektu Archiwum X planuję dodać także sprawd
 
 - komentarze usunięte przez moderację
 
-### Wpisu użytkownika
-Lista wszystkich wpisów każdego użytkownika, nawet jeśli wpisy te zostały usunięte (przez niego samego lub przez moderację).
+## AKtywność użytkownika
+Lista **wszystkich wpisów każdego użytkownika**, także wpisów usuniętych (przez niego samego lub przez moderację).
 
-### Wyszukiwanie
+   
+--- 
+   
+   
+# Wyszukiwanie
    
 Możliwość łatwego i szybkiego wyszukiwania w istniejących oraz usuniętych wpisach.   
 
@@ -70,4 +77,3 @@ Funkcja ta będzie działać dużo sprawniej niż wyszukiwarka wpisów Wykopu.
 
 
 
-![image](https://github.com/wykopx/WykopX/assets/123825950/5c03f8cd-eb85-4db0-ae19-0af1a941d871)
