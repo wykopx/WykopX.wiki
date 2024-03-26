@@ -1,7 +1,7 @@
 
 
 **Czy wiesz, że...**   ( ͡° ͜ʖ ͡°)    
-> ...ponad 10% wpisów na Mikroblogu jest usuniętych już trzy godzin po dodaniu?  
+> ...ponad 10% wpisów na Mikroblogu jest **usuniętych już 3 godziny po dodaniu**?  
 
 
 
