@@ -55,8 +55,10 @@ W późniejszym czasie rozwoju projektu Archiwum X planuję dodać także sprawd
 > OP może usunąć każdy komentarz zawsze, bez limitu czasowego
 
 - komentarze usunięte przez moderację
-
-## AKtywność użytkownika
+   
+---
+   
+## Aktywność użytkownika
 Lista **wszystkich wpisów każdego użytkownika**, także wpisów usuniętych (przez niego samego lub przez moderację).
 
    
