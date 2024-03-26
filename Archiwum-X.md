@@ -1,10 +1,13 @@
-**Czy wiesz, że...**    ( ͡° ͜ʖ ͡°)    
-_... **ponad 10% wpisów** na Mikroblogu jest usuniętych już trzy godzin po dodaniu?_     
+
+
+**Czy wiesz, że...**   ( ͡° ͜ʖ ͡°)    
+> ...ponad 10% wpisów na Mikroblogu jest usuniętych już trzy godzin po dodaniu?  
 
 
 
 ---
    
+### Archiwum X w fazie testów alpha
 
 Już wkrótce Wykop X będzie udostępniał możliwość sprawdzenia usuniętych treści na Wykopie :)
 
