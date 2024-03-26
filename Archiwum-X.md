@@ -19,25 +19,41 @@ Już wkrótce dodatek Wykop X będzie udostępniał możliwość sprawdzenia usu
 Oto wstępna lista funkcji, jakie planuję dodać w Archiwum X:
 
 W Archiwum X będzie można sprawdzić:
+
 - usunięte / ocenzurowane przez moderację **znaleziska**
 
-- usunięte wpisy 
-(w poźniejszym czasie także komentarze)
+### Usunięte wpisy 
+> w poźniejszym czasie także komentarze
+-- treść usuniętego wpisu
+-- obrazek, który był dodany
+> serwery wykopu nigdy nie usuwają obrazków, nawet po usunięciu wpisu lub komentarza)
+-- nazwę użytkownika, który wpis dodał nawet, jeśli jego konto zostało usunięte 
+> usunięte konta są anonimizowane w taki sposób: NadiaFrance -> N...e
 
-- "naruszenia" wymoderowane przez moderatorów prosto w panelu 
+
+### Naruszenia wymoderowane przez moderatorów 
+
+Obecnie każdy wpis, komentarz czy znalezisko, które jest usunięte przez moderację jest całkowicie kasowane.
+Dostajesz więc informację, że np. wpis zgłoszony przez Ciebie lub Twój wpis zgłoszony przez kogoś został usunięty,
+ale nie ma żadnej informacji co to był za wpis i jaka była jego treść.
+
 https://wykop.pl/ustawienia/naruszenia/zgloszenia
 
-- komentarze usunięte przez autora komentarza   
-(każdy może usunąć swój komentarz przez pierwsze 15 minut)
+Archiwum X będzie od razu wyświetlać treść usuniętego przez moderację wpisu.
+
+# Usunięte komentarze (w planach)
+W późniejszym czasie rozwoju projektu Archiwum X planuję dodać także sprawdzanie usuniętych komentarzy:
+
+- komentarze usunięte przez osobę, która go napisała
+> każdy może usunąć swój komentarz przez pierwsze 15 minut
 
 - komentarze pod wpisem usunięte przez OP-a (autora wpisu)      
-(OP może usunąć każdy komentarz zawsze, bez limitu czasowego)
+> OP może usunąć każdy komentarz zawsze, bez limitu czasowego
+
+- komentarze usunięte przez moderację
 
 
-W panelu "naruszeń" zobaczysz treść wymoderowanego, usuniętego wpisu lub komentarza
-- treść Twojego wpisu/komentarza, który ktoś zgłosił i został usunięty
 
-- treść zgłaszanego przez Ciebie wpisu/komentarza 
 
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/5c03f8cd-eb85-4db0-ae19-0af1a941d871)
