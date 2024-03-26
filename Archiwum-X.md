@@ -14,25 +14,26 @@ Już wkrótce dodatek Wykop X będzie udostępniał możliwość sprawdzenia usu
 ![image](https://github.com/wykopx/WykopX/assets/123825950/2b209125-c5ec-485a-bc00-916fa0046ab3)
 
 
-### Funkcje Archiwum X
+## Funkcje Archiwum X
 
-Oto wstępna lista funkcji, jakie planuję dodać w Archiwum X:
-
-W Archiwum X będzie można sprawdzić:
-
+Oto wstępna lista funkcji, jakie planuję dodać w Archiwum X:  
+    
+W Archiwum X będzie można sprawdzić:  
+    
 - usunięte / ocenzurowane przez moderację **znaleziska**
-
+    
 ### Usunięte wpisy 
-> w poźniejszym czasie także komentarze
--- treść usuniętego wpisu
--- obrazek, który był dodany
+
+- treść usuniętego wpisu
+- obrazek, który był dodany
 > serwery wykopu nigdy nie usuwają obrazków, nawet po usunięciu wpisu lub komentarza)
--- nazwę użytkownika, który wpis dodał nawet, jeśli jego konto zostało usunięte 
-> usunięte konta są anonimizowane w taki sposób: NadiaFrance -> N...e
-
-
+    
+- nazwę użytkownika, który wpis dodał nawet, jeśli jego konto zostało usunięte    
+> usunięte konta są anonimizowane w taki sposób: **NadiaFrance** -> **N...e**   
+   
+   
 ### Naruszenia wymoderowane przez moderatorów 
-
+   
 Obecnie każdy wpis, komentarz czy znalezisko, które jest usunięte przez moderację jest całkowicie kasowane.
 Dostajesz więc informację, że np. wpis zgłoszony przez Ciebie lub Twój wpis zgłoszony przez kogoś został usunięty,
 ale nie ma żadnej informacji co to był za wpis i jaka była jego treść.
@@ -52,7 +53,20 @@ W późniejszym czasie rozwoju projektu Archiwum X planuję dodać także sprawd
 
 - komentarze usunięte przez moderację
 
+### Wpisu użytkownika
+Lista wszystkich wpisów każdego użytkownika, nawet jeśli wpisy te zostały usunięte (przez niego samego lub przez moderację).
 
+### Wyszukiwanie
+   
+Możliwość łatwego i szybkiego wyszukiwania w istniejących oraz usuniętych wpisach.   
+
+Funkcja ta będzie działać dużo sprawniej niż wyszukiwarka wpisów Wykopu.   
+    
+- wyszukiwanie dowolnego słowa
+- wyszukiwanie wpisów dowolnego użytkownika lub kilku użytkowników
+- wyszukiwanie wpisów, w których wybrany użytkownik był @wołany
+- szukanie po jednym #tagu lub dowolnej liczby użytych we wpisie #tagów
+- wyszukiwanie po zawartości wpisu (np. tylko wpisy z dołączoną ankietą albo filmem z YouTube, streamable lub dołączonym Tweetem z 𝕏)
 
 
 
