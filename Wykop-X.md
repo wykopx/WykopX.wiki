@@ -18,8 +18,8 @@ Wykop X - Rozszerzenie do przeglądarek Chrome, Opera, Edge
 
 - [Tymczasowe blokowanie #tagu](https://github.com/wykopx/WykopX/wiki/Wykop-X#tymczasowe-blokowanie-tagu) - zablokuj dowolny #tag na X dni
 - [Tymczasowe obserwowanie #tagu](https://github.com/wykopx/WykopX/wiki/Wykop-X#tymczasowe-obserwowanie-tagu) - obserwuj dowolny #tag przez X dni
-- [Tymczasowe blokowanie @użytkownika](https://github.com/wykopx/WykopX/wiki/Wykop-X#tymczasowe-blokowanie-użytkownika) - zablokuj dowolnego @użytkownika na X dni
-- [Tymczasowe obserwowanie @użytkownika](https://github.com/wykopx/WykopX/wiki/Wykop-X#tymczasowe-obserwowanie-użytkownika) - obserwuj dowolnego @użytkownika na X dni   
+- [Tymczasowe blokowanie @użytkownika](https://github.com/wykopx/WykopX/wiki/Wykop-X#tymczasowe-blokowanie-uzytkownika) - zablokuj dowolnego @użytkownika na X dni
+- [Tymczasowe obserwowanie @użytkownika](https://github.com/wykopx/WykopX/wiki/Wykop-X#tymczasowe-obserwowanie-uzytkownika) - obserwuj dowolnego @użytkownika na X dni   
 
 - [Importowanie/eksportowanie czarnych list](https://github.com/wykopx/WykopX/wiki/Wykop-X#importowanie-i-eksportowanie-list)
 
@@ -268,7 +268,7 @@ Po określonym czasie Wykop X automatycznie usunie ten #tag z Twoich obserwowany
 
    
 
-# Tymczasowe blokowanie użytkownika
+# Tymczasowe blokowanie uzytkownika
 Podobnie jak funkcja "Tymczasowe blokowanie #tagu" możesz także zablokować dowolnego @użytkownika na określony czas np. na kilka dni.
 
 W trakcie trwania tymczasowej blokady:
@@ -281,7 +281,7 @@ W trakcie trwania tymczasowej blokady:
 Wykop X automatycznie odblokuje wybranego @użytkownika po określonym przez Ciebie czasie.
 
 
-# Tymczasowe obserwowanie użytkownika
+# Tymczasowe obserwowanie uzytkownika
 Podobnie jak funkcja "Tymczasowe obserwowanie #tagu" możesz także zaobserwować dowolnego @użytkownika na określony czas np. na kilka dni.
 
 Użytkownik, którego obserwujesz:
