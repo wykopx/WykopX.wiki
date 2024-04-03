@@ -216,7 +216,7 @@ Przykład działania:
 Wykop X gromadzi notatki, które zapisaliśmy przy użytkownikach i wyświetla je w osobnej sekcji jako lista notatek.
 
 
-![image](https://github.com/wykopx/WykopX/assets/123825950/311a5992-ca21-434d-ad8e-de695fb1e9b0)
+![image](https://github.com/wykopx/WykopX/assets/123825950/4e5bd60c-a8e8-4d47-a508-8b3c3b2a960e)
 
 
 UWAGA. Listę notatek wyświetlisz także za pomocą skryptu Wykop XS za pomocą funkcji Notatkowator:
