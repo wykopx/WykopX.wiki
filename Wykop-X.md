@@ -7,12 +7,15 @@ Wykop X - Rozszerzenie do przeglądarek Chrome, Opera, Edge
 - [Analizator wpisów i znalezisk](https://github.com/wykopx/WykopX/wiki/Wykop-X#analizator-wpis%C3%B3w-i-znalezisk) - statystyki plusujących wpis lub wykopujących znalezisko
 - [Mirkowołacz](https://github.com/wykopx/WykopX/wiki/Wykop-X#mirkowo%C5%82acz) - tworzenie listy do wołania użytkowników
 - [Mirkolos](https://github.com/wykopx/WykopX/wiki/Wykop-X#mirkolos) - losowanie wśród plusujących i komentujących
-- [MirkoCzat](https://github.com/wykopx/WykopX/wiki/Wykop-X#mirkoczat) - zamienia Mikroblog w czat a #tagi w pokoje/kanały tematyczne
+- [MikroCzat](https://github.com/wykopx/WykopX/wiki/Wykop-X#mikroczat) - zamienia Mikroblog w czat a #tagi w pokoje/kanały tematyczne
 
 - [WykopCloud](https://github.com/wykopx/WykopX/wiki/Wykop-X#wykop-cloud) - darmowy hosting grafik
 
 - [Jesteś na czarnej liście](https://github.com/wykopx/WykopX/wiki/Wykop-X#autor-wpisu-cie-blokuje) i nie możesz wysłać komentarza
    
+- [Lista notatek](https://github.com/wykopx/WykopX/wiki/Wykop-X#lista-notatek) zapisanych przy użytkownikach
+
+
 - [Tymczasowe blokowanie #tagu](https://github.com/wykopx/WykopX/wiki/Wykop-X#tymczasowe-blokowanie-tagu) - zablokuj dowolny #tag na X dni
 - [Tymczasowe obserwowanie #tagu](https://github.com/wykopx/WykopX/wiki/Wykop-X#tymczasowe-obserwowanie-tagu) - obserwuj dowolny #tag przez X dni
 - [Tymczasowe blokowanie @użytkownika](https://github.com/wykopx/WykopX/wiki/Wykop-X#tymczasowe-blokowanie-użytkownika) - zablokuj dowolnego @użytkownika na X dni
@@ -154,13 +157,13 @@ https://github.com/wykopx/WykopX/wiki/Mirkolos-i-Wykop-Analyzer
 
 ***
 
-# MirkoCzat
+# MikroCzat
 
-MirkoCzat zamienia Wykop w wygodny do prowadzenia rozmów czat znany z takich stron jak Czateria czy Polczat, ale na Wykopie.
+MikroCzat zamienia Wykop w wygodny do prowadzenia rozmów czat znany z takich stron jak Czateria czy Polczat, ale na Wykopie.
 
-Zobacz osobny artykuł dotyczacy MirkoCzata:
+Zobacz osobny artykuł dotyczacy MikroCzata:
 
-https://github.com/wykopx/WykopX/wiki/MirkoCzat
+https://github.com/wykopx/WykopX/wiki/MikroCzat
 
    
 
