@@ -62,7 +62,11 @@ Funkcje dodawane przez Wykop XS są oznaczone ikonką ❎
 
 ***  
    
+# Wykop XHT Blocker
 
+Blokowanie ciasteczek, skryptów, trackerów, pływających ramek i wszelkiego rodzaju zamulaczy, które nie dość, że śledzą każdy Twój ruch na stronie, zbierając o Tobie dane, to w znaczący sposób powodują powolniejsze wczytywanie treści na Wykopie.
+
+https://github.com/wykopx/WykopX/wiki/XHR-Blocker
 
 ***  
 
