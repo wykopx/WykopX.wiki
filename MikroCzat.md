@@ -24,9 +24,11 @@ Jeśli odpisujesz konkretnej osobie, Twoja wiadomość wyśle się jako komentar
 Wiadomości są **odświeżane w czasie rzeczywistym**, więc w jednym miejscu widzisz **całą aktywność** na danym #tagu (kanale/pokoju).
 Zobaczysz wszystkie komentarze pod każdym wpisem! 
 
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/b2db607d-1d99-4b3a-8f34-b8f6b4461caa)
     
    
-   ***
+***
    
    
 # Historia czatów na Wykopie
