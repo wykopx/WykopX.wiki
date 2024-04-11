@@ -24,32 +24,9 @@ Z góry serdecznie dziękuję za każdą złotówkę :)
 
 Możesz też zaobserwować tag dedykowany Wykop X: [**#wykopwnowymstylu**](https://wykop.pl/tag/wykopwnowymstylu) na Wykopie.
         
-
-***  
-
-# Wykop X
-**Wykop X** to rozszerzenie do zainstalowania w przeglądarce (działa na przeglądarkach Chrome, Opera, Edge w komputerze oraz na Kiwi Browser na smartfonie). 
-   
-Dodaje do przeglądarki funkcje takie jak
-- liczba nieprzeczytanych powiadomień na ikonce koło paska adresu
-- menu kontekstowe na stronach wykopu z dziesiątkami funkcji
-- okno popup i panel boczny z dodatkowymi funkcjami takimi jak 
-  - **Analizator wpisów i znalezisk** ze statystykami plusujących
-  - **Mirkowołacz** - tworzy gotowe listy do wołania użytkowników
-  - **Mirkolos** (do losowania użytkowników plusujących/komentujących wpisy)   
-  - importowanie/eksportowanie listy obserwowanych lub blokowanych tagów
-  - sprawdzanie, czy możesz odpowiedzieć we wpisie (czy jesteś zablokowany przez autora)
-- i dużo, dużo więcej...   
+***
 
 
-
-
-Przeczytaj więcej o [rozszerzeniu Wykop X](https://wykopx.pl/x/wykopx)   
-
-Rozszerzenie "Wykop X" do przeglądarek Chrome/Edge/Opera/Kiwi/Firefox w Chrome Web Store będzie dostępne już wkrótce pod tym adresem: 
-[Chrome Web Store](https://wykopx.pl/x/extension) (premiera rozszerzenia jeszcze przed nami)
-
-   
 # Wykop X Style
 **Wykop X Style** to bardzo rozbudowane style CSS (ponad 15 000 linijek kodu) modyfikujące w znaczący sposób wygląd i działanie strony Wykop. 
 Ten dodatek posiada [ponad 500 różnych opcji](https://wykopx.pl/x/funkcje) naprawienia, zmieniania włączania i wyłączania różnych funkcji na wykopie wyłącznie za pomocą styli CSS! Każdą z tych funkcji można włączyć i wyłączyć w zależności od swoich preferencji.
@@ -85,6 +62,36 @@ Funkcje dodawane przez Wykop XS są oznaczone ikonką ❎
 
 ***  
    
+
+
+***  
+
+# Wykop X
+**Wykop X** to rozszerzenie do zainstalowania w przeglądarce (działa na przeglądarkach Chrome, Opera, Edge w komputerze oraz na Kiwi Browser na smartfonie). 
+   
+Dodaje do przeglądarki funkcje takie jak
+- liczba nieprzeczytanych powiadomień na ikonce koło paska adresu
+- menu kontekstowe na stronach wykopu z dziesiątkami funkcji
+- okno popup i panel boczny z dodatkowymi funkcjami takimi jak 
+  - **Analizator wpisów i znalezisk** ze statystykami plusujących
+  - **Mirkowołacz** - tworzy gotowe listy do wołania użytkowników
+  - **Mirkolos** (do losowania użytkowników plusujących/komentujących wpisy)   
+  - importowanie/eksportowanie listy obserwowanych lub blokowanych tagów
+  - sprawdzanie, czy możesz odpowiedzieć we wpisie (czy jesteś zablokowany przez autora)
+- i dużo, dużo więcej...   
+
+
+
+
+Przeczytaj więcej o [rozszerzeniu Wykop X](https://wykopx.pl/x/wykopx)   
+
+Rozszerzenie "Wykop X" do przeglądarek Chrome/Edge/Opera/Kiwi/Firefox w Chrome Web Store będzie dostępne już wkrótce pod tym adresem: 
+[Chrome Web Store](https://wykopx.pl/x/extension) (premiera rozszerzenia jeszcze przed nami)
+
+   
+***  
+
+
 
 # Mikroczat.pl
 **🗯 Mikroczat** to nowa jakość korzystania z Wykopu. Mikroblog zamienia się w czat, #tagi w pokoje tematyczne.    
