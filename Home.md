@@ -11,6 +11,8 @@ Możesz korzystać ze wszystkich funkcji Wykop X bezpłatnie - nie ma żadnej p�
     
 Utrzymanie serwera na rozwijanie nowych funkcji trochę jednak kosztuje i opłacam to oczywiście z własnych środków. 
 
+## Wsparcie finansowe / kawka 💲
+
 Jeśli chcesz się dorzucić i wesprzeć projekt Wykop X - możesz to zrobić wysyłając kilka złotych na:   
    
 [https://buycoffee.to/wykopx](https://buycoffee.to/wykopx)
