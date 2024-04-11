@@ -12,12 +12,23 @@ Niedługo dostępny będzie na stronie:
 
 
 ---
-całkowicie zmienia koncepcję korzystania z Wykopu i Mikrobloga zamieniając #tagi na kanały tematyczne / pokoje czatowe.   
+Mikroczat całkowicie zmienia koncepcję korzystania z Wykopu i Mikrobloga zamieniając #tagi na kanały tematyczne / pokoje czatowe.   
 
 Interfejs okna przypomina i działa jak znane serwisy typu Czateria czy Polczat - wszystkie wiadomości są jednak wysyłane przez Wykop.
 
-Wchodząc do pokoju widzisz wszystkie wiadomości wysłane przez użytkowników, odpisując na kanale ogólnym, dodajesz wpis na tym samym #tagu co inni.
+Wchodząc do pokoju **widzisz wszystkie wiadomości** wysłane przez użytkowników - zarówno wpisy jak i komentarze. 
+Odpisując na kanale ogólnym, dodajesz wpis na tym samym #tagu co inni lub dołączając się do dyskusji pod którymś z wpisów.
+
 Jeśli odpisujesz konkretnej osobie, Twoja wiadomość wyśle się jako komentarz pod wpisem danej osoby lub jako odpowiedź do czyjegoś komentarza.
+
+Wiadomości są **odświeżane w czasie rzeczywistym**, więc w jednym miejscu widzisz **całą aktywność** na danym #tagu (kanale/pokoju).
+Zobaczysz wszystkie komentarze pod każdym wpisem! 
+
+    
+   
+   ***
+   
+   
 # Historia czatów na Wykopie
 
 ## Mirkoloader / 2014
