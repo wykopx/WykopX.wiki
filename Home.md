@@ -6,11 +6,11 @@ Wszystko napisane w wolnym czasie przeze mnie - czyli przez jedną osobę, przez
    
 ***
    
-Projekt Wykop X robi jedna osoba, całkowicie za darmo, w swoim wolnym czasie.
+Rozwijam Wykop X sam poświęcając ogromną ilość czasu (na projektowanie i programowanie nowych funkcji) i trochę mniejszą ilość pieniędzy ;)
+Niemniej jednak póki co płacę za utrzymanie wszystkiego z własnych środków. Jeśli uważasz, że masz ochotę wesprzeć projekt Wykop X, poniżej masz informacje jak możesz to zrobić.
 
-Możesz korzystać ze wszystkich funkcji Wykop X bezpłatnie - nie ma żadnej płatności czy abonamentu za dostęp.
+Pamiętaj, że możesz korzystać ze wszystkich funkcji Wykop X całkowicie za darmo - nie ma żadnej płatności czy abonamentu za dostęp.
     
-Utrzymanie serwera na rozwijanie nowych funkcji trochę jednak kosztuje i opłacam to oczywiście z własnych środków. 
 
 # Wsparcie projektu / postaw mi kawę ☕
 
