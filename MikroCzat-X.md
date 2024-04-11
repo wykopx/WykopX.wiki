@@ -1,5 +1,8 @@
 
-Użytkownicy Wykopu lubią korzystać z Mikrobloga podczas oglądanych na żywo wydarzeń, na przykład posiedzeń parlamentu (#sejm), seriali, streamów czy freakfightowych walk MMA. Wykop X specjalnie na takie okazje udostępnia funkcję MirkoCzat.
+Użytkownicy Wykopu lubią korzystać z Mikrobloga podczas oglądanych na żywo wydarzeń, na przykład posiedzeń parlamentu (#sejm), seriali, streamów czy freakfightowych walk MMA. 
+
+Rozszerzenie Wykop X specjalnie na takie okazje udostępnia funkcję MirkoCzata w postaci bocznego paska zadań. 
+Czat dostępny jest wtedy w wygodny sposób podczas przeglądania dowolnych stron internetowych.
 
 MirkoCzat całkowicie zmienia koncepcję korzystania z Mikrobloga zamieniając #tagi na kanały tematyczne / pokoje czatowe.   
 Interfejs okna przypomina i działa jak znane serwisy typu Czateria czy Polczat - wszystkie wiadomości są jednak wysyłane przez Wykop.
