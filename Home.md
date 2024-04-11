@@ -1,6 +1,7 @@
 Wykop X to zestaw różnego rodzaju aplikacji zmieniających stronę `www.wykop.pl` i dodającą do niej setki nowych udogodnień i funkcji.
  
-Tak, setki - bo różnych opcji, z których możesz skorzystać jest ponad 500. Wszystko zaprojektowane i napisane przez jedną osobę w wolnym czasie. 😀
+Tak, setki - bo różnych opcji, z których możesz skorzystać jest ponad 500. 
+Wszystko zaprojektowane i napisane przez jedną osobę w wolnym czasie. 😀
 
    
 ***
