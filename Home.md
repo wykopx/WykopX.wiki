@@ -142,23 +142,23 @@ wpisujesz QUERY w języku pseudo-SQL i dostajesz takie informacje jakie chcesz.
 
 Interesuje Cię ile wpisów ze słowem "wykop" dodali użytkownicy? 
 
-- `SELECT X FROM wpisy WHERE tresc LIKE %wykop%`
+- `SELECT X FROM wpisy WHERE tresc LIKE %wykop%;`
 
 Chcesz wiedzieć jacy użytkownicy wołali Cię ostatnio na tagu #heheszki?
 
-- `SELECT X FROM wpisy WHERE tresc LIKE %TwojNick% AND tagi LIKE %heheszki%
+- `SELECT X FROM wpisy WHERE tresc LIKE %TwojNick% AND tagi LIKE %heheszki%;`
 
 A ile wpisów zostało dodanych w Walentynki?
 
-- `SELECT X FROM wpisy WHERE data_dodania LIKE "2024-02-14%"
+- `SELECT X FROM wpisy WHERE data_dodania LIKE "2024-02-14%";`
 
 Ile wpisów zostało usuniętych w marcu?
 
-- `SELECT X FROM wpisy WHERE usuniety = 1 AND data_dodania BETWEEN '2023-03-01 00:00:00' AND '2023-04-01 00:00:00';
+- `SELECT X FROM wpisy WHERE usuniety = 1 AND data_dodania BETWEEN '2023-03-01 00:00:00' AND '2023-04-01 00:00:00';`
 
 Chcesz przypomnieć sobie wszystkie Twoje usunięte wpisy?
 
-- `SELECT X FROM wpisy WHERE usuniety = 1 AND autor = "TwojNick";
+- `SELECT X FROM wpisy WHERE usuniety = 1 AND autor = "TwojNick";`
 
 ...i wiele, wiele więcej.
 
