@@ -1,31 +1,36 @@
 **Wykop X** to zestaw kilku aplikacji zmieniających na różne sposoby stronę `www.wykop.pl` i dodającą do niej setki nowych udogodnień i funkcji.
  
-Tak, setki - bo różnych opcji, z których możesz skorzystać jest ponad 500.    
-Wszystko napisane w wolnym czasie przeze mnie - czyli przez jedną osobę, przez jednego Mireczka z wykopu 😀
+Tak, setki - bo różnych opcji, z których możesz skorzystać jest **ponad 500**.    
+Wszystko napisane w wolnym czasie przeze mnie - czyli **przez jedną osobę**, przez jednego Mireczka z wykopu 😀
 
    
 ***
    
 Rozwijam Wykop X sam poświęcając ogromną ilość czasu (na projektowanie i programowanie nowych funkcji) i trochę mniejszą ilość pieniędzy ;)
-Niemniej jednak póki co płacę za utrzymanie wszystkiego z własnych środków. Jeśli uważasz, że masz ochotę wesprzeć projekt Wykop X, poniżej masz informacje jak możesz to zrobić.
+Niemniej jednak póki co **płacę za utrzymanie wszystkiego z własnych środków**. Jeśli uważasz, że masz ochotę **wesprzeć projekt Wykop X**, poniżej masz informacje jak możesz to zrobić.
 
-Pamiętaj, że możesz korzystać ze wszystkich funkcji Wykop X całkowicie za darmo - nie ma żadnej płatności czy abonamentu za dostęp.
+Pamiętaj, że możesz korzystać ze wszystkich funkcji Wykop X **całkowicie za darmo - nie ma żadnej płatności czy abonamentu za dostęp.**
     
 
 # Wsparcie projektu / postaw mi kawę ☕
 
-Jeśli chcesz się dorzucić i wesprzeć projekt Wykop X - możesz to zrobić wysyłając kilka złotych na:   
+Jeśli chcesz się dorzucić i wesprzeć projekt Wykop X - możesz to zrobić.    
+**Wyślij mi kilka złotych na kawę** (i utrzymanie serwerów i aplikacji) przez stronę:   
    
 [https://buycoffee.to/wykopx](https://buycoffee.to/wykopx)
          
-Z góry serdecznie dziękuję za każdą złotówkę :)   
+Z góry serdecznie dziękuję wszystkim Patronom za każdą podarowaną złotówkę :)  
+Jesteście naprawdę super! 
        
+    
 ***  
    
+    
 # #wykopwnowymstylu
 Zachęcam do zaobserwowania mojego autorskiego tagu dedykowanemu projektowi Wykop X:    
-[**#wykopwnowymstylu**](https://wykop.pl/tag/wykopwnowymstylu) na Wykopie.
+[**#wykopwnowymstylu**](https://wykop.pl/tag/wykopwnowymstylu) na Wykopie. Raz na jakiś czas umieszczam tam informacje o nowych funkcjach dostępnych w moich aplikacjach.
         
+     
 ***
 
 
