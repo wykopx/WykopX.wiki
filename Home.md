@@ -133,6 +133,13 @@ https://wykop**x**.pl/wpis/7654321
 Archiwum X pokaże Ci archiwalną, usuniętą treść interesującego Cię wpisu.
 
 
+
+***
+
+# Statystyki Wykopu + Tagi
+
+https://github.com/wykopx/WykopX/wiki/Tagi-na-Wykopie
+
 ***  
    
 # API
