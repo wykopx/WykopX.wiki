@@ -22,7 +22,8 @@ Z góry serdecznie dziękuję za każdą złotówkę :)
 ***  
    
 # #wykopwnowymstylu
-Zachęcam do zaobserwowania mojego autorskiego tagu dedykowanemu projektowi Wykop X: [**#wykopwnowymstylu**](https://wykop.pl/tag/wykopwnowymstylu) na Wykopie.
+Zachęcam do zaobserwowania mojego autorskiego tagu dedykowanemu projektowi Wykop X: 
+[**#wykopwnowymstylu**](https://wykop.pl/tag/wykopwnowymstylu) na Wykopie.
         
 ***
 
