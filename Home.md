@@ -107,7 +107,7 @@ Rozmowy i dyskusje w starej, dobrze znanej boomerom formie czatów, za to z nowy
    
 **Czateria.pl** i **Polczat.pl** mogą się schować 😉
    
-Więcej informacji znajdziesz tutaj: [MirkoCzat](https://github.com/wykopx/WykopX/wiki/MikroCzat)    
+Więcej informacji znajdziesz tutaj: [MikroCzat](https://github.com/wykopx/WykopX/wiki/MikroCzat)    
 
    
    
