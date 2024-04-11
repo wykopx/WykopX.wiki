@@ -80,6 +80,92 @@ Funkcje dodawane przez Wykop XS są oznaczone ikonką ❎
 
 ***  
    
+
+# Mikroczat.pl
+**🗯 Mikroczat** to nowa jakość korzystania z Wykopu. Mikroblog zamienia się w czat, #tagi w pokoje tematyczne.    
+Rozmowy i dyskusje w starej, dobrze znanej boomerom formie czatów, za to z nowymi funkcjami! 
+   
+**Czateria.pl** i **Polczat.pl** mogą się schować 😉
+   
+Więcej informacji znajdziesz tutaj: [MirkoCzat](https://github.com/wykopx/WykopX/wiki/MikroCzat)    
+
+   
+   
+
+
+***  
+   
+
+# Wykop Go
+
+Skrócone adresy do wpisów, znalezisk, komentarzy, stron tagów i profili użytkowników. 
+Możliwość szybkiego wyszukania aktywności konkretnego użytkownika na jednym lub kilku tagach.
+
+
+
+***  
+   
+
+# Archiwum X
+(ten projekt jest w fazie testowej)
+
+
+Archiwum X to kilka różnych usług połączonych jedną wspólną cechą - dostępem do treści usuniętych na Wykopie.
+Moderacja usunęła Twój wpis? Zgłosiłeś wpis innego użytkownika, ale nawet nie pamiętasz co w nim było? 
+A może trafiłeś na stronę 404 bo wpis, który chciałeś przeczytać został już usunięty? Archiwum X może Ci pomóc ;)
+
+- jeśli trafisz na usunięty wpis z błędem 404, wystarczy, że zamienisz adres wpisu dodając "x" np.
+https://wykop.pl/wpis/7654321 zamień na
+https://wykop**x**.pl/wpis/7654321 
+
+Archiwum X pokaże Ci archiwalną, usuniętą treść interesującego Cię wpisu.
+
+
+***  
+   
+# API
+
+(ten projekt jest w fazie testowej)
+
+
+Niedługo uruchomię API z mnóstwem zaawansowanych funkcji, które nie są dostępne w żaden inny sposób. 
+API dostępne będzie na `https://api.wykopx.pl`
+
+
+***  
+
+# SELECT X FROM
+
+(ten projekt jest w fazie testowej)
+
+wpisujesz QUERY w języku pseudo-SQL i dostajesz takie informacje jakie chcesz.
+
+Interesuje Cię ile wpisów ze słowem "wykop" dodali użytkownicy? 
+
+- `SELECT X FROM wpisy WHERE tresc LIKE %wykop%`
+
+Chcesz wiedzieć jacy użytkownicy wołali Cię ostatnio na tagu #heheszki?
+
+- `SELECT X FROM wpisy WHERE tresc LIKE %TwojNick% AND tagi LIKE %heheszki%
+
+A ile wpisów zostało dodanych w Walentynki?
+
+- `SELECT X FROM wpisy WHERE data_dodania LIKE "2024-02-14%"
+
+Ile wpisów zostało usuniętych w marcu?
+
+- `SELECT X FROM wpisy WHERE usuniety = 1 AND data_dodania BETWEEN '2023-03-01 00:00:00' AND '2023-04-01 00:00:00';
+
+Chcesz przypomnieć sobie wszystkie Twoje usunięte wpisy?
+
+- `SELECT X FROM wpisy WHERE usuniety = 1 AND autor = "TwojNick";
+
+...i wiele, wiele więcej.
+
+   
+***  
+
+
   
 Na tej stronie Wiki znajdziesz wszystko czego potrzebujesz czyli:
 - prosty i szybki opis krok po kroku jak to wszystko zainstalować czyli dodać styl, skrypt i rozszerzenia  
