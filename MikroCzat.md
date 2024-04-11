@@ -35,7 +35,7 @@ Zobaczysz wszystkie komentarze pod każdym wpisem!
    
 `2014-06-12`    
 **Skrypt Mirkoloader** - https://greasyfork.org/en/scripts/2422-mirkoloader     
-_Automatycznie pokazuje nowe wpisy na mirko._
+> Automatycznie pokazuje nowe wpisy na mirko.
        
 W 2014 roku powstał skrypt Mikroloader, który w zasadzie robił jedną rzecz - co kilka sekund wczytywał nowe wpisy na stronie Mikroblog/Najnowsze
 
@@ -47,8 +47,10 @@ W 2014 roku powstał skrypt Mikroloader, który w zasadzie robił jedną rzecz -
 `2015-05-17`  
 Skrypt Mirko live - https://greasyfork.org/en/scripts/9892-mirko-live   
      
-Autor: @kondominium-rosyjsko-niemieckie   
-_Zamienia zwykłe mirko w czat - wiadomości ładują się automatycznie + dźwięk nowej wiadomości._
+Rok później pojawił się kolejny skrypt z bardzo podobną funkcjonalnością, ale troche lepszym działaniem oraz możliwością włączenia dźwięku, który powiadamiał o nowej wiadomości.
+
+> Autor: @kondominium-rosyjsko-niemieckie   
+> Zamienia zwykłe mirko w czat - wiadomości ładują się automatycznie + dźwięk nowej wiadomości._
   
 https://wykop.pl/wpis/12687853/dodatek-mirko-live     
 https://wykop.pl/link/2552201/dodatek-mirko-live     
@@ -56,27 +58,33 @@ https://wykop.pl/link/2552201/dodatek-mirko-live
 ![image](https://github.com/wykopx/WykopX/assets/123825950/9d349355-beb9-4b32-a14a-a48fb5fe1837)
    
 
-Rok później pojawił się kolejny skrypt z bardzo podobną funkcjonalnością, ale troche lepszym działaniem oraz możliwością włączenia dźwięku, który powiadamiał o nowej wiadomości.
 
 ---   
    
 ## mirko_czat / 2015
-Autor: [@mirko_czat](https://wykop.pl/ludzie/mirko_chat/wpisy/dodane)
 
 `2015-10-22`    
-Powstaje mirkoczat.pl, beta test podczas AMA z MiriamShaded  [[wpis](https://wykop.pl/wpis/14838643/beta-test-mirko-czat)]   
+> Powstaje mirkoczat.pl, beta test podczas AMA z MiriamShaded  [[wpis](https://wykop.pl/wpis/14838643/beta-test-mirko-czat)]   
    
+Zaledwie kilka miesięcy później, w październiku 2015, opublikowana zostaje wersja beta mirkoczat.pl a dwa miesiące później - oficjalne znalezisko z informacją o otwarciu Mirkoczata.
+      
+
+Autor: [@mirko_czat](https://wykop.pl/ludzie/mirko_chat/wpisy/dodane)
+
 ![image](https://github.com/wykopx/WykopX/assets/123825950/192b39a2-4f74-43d0-bbe2-94a61b61791d)
       
-Zaledwie kilka miesięcy później, w październiku, opublikowana zostaje wersja beta mirkoczat.pl a dwa miesiące później - oficjalne znalezisko z informacją o otwarciu Mirkoczata.
-      
+
 
 `2015-12-18`    
 Oficjalne znalezisko MirkoCzat.pl - czat dla Wykopu      
 https://wykop.pl/link/2915405/mirkoczat-pl-czat-dla-wykopu         
        
    
+
 `2018-05-22` Strona mirkoczat.pl umiera       
+    
+Po trzech latach działania strony mirkoczat.pl - niestety aplikacja zostaje wyłączona przez autora.   
+    
 https://wykop.pl/wpis/32169851/dwa-tygodnie-temu-veesp-wyrzucil-mirkoczat-z-serwe   
         
 ![image](https://github.com/wykopx/WykopX/assets/123825950/72beff92-5ebe-4b1f-a906-dcee2e9abd25)   
