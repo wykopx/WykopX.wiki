@@ -1,18 +1,21 @@
-Wykop X to zestaw trzech narzędzi zmieniających stronę `www.wykop.pl` i dodającą do niej setki nowych udogodnień.   
-Tak, setki - bo różnych funkcji z których możesz skorzystać jest ponad 500.
+Wykop X to zestaw różnego rodzaju aplikacji zmieniających stronę `www.wykop.pl` i dodającą do niej setki nowych udogodnień i funkcji.
+ 
+Tak, setki - bo różnych opcji, z których możesz skorzystać jest ponad 500.
 
    
 ***
    
-Co najważniejsze - Wykop X jest całkowicie darmowy. Możesz korzystać ze wszystkich funkcji Wykop X bez wykupywania jakiegokolwiek dostępu ani abonamentu. 
-    
-Utrzymanie serwera na rozwijanie nowych funkcji trochę jednak kosztuje i opłacam to oczywiście z własnych, prywatnych pieniążków. 
+Projekt Wykop X robi jedna osoba, całkowicie za darmo, w swoim wolnym czasie.
 
-Jeśli chcesz się dorzucić i wesprzeć projekt Wykop X - możesz to zrobić 
-wysyłając kilka złotych na    
+Możesz korzystać ze wszystkich funkcji Wykop X bezpłatnie - nie ma żadnej płatności czy abonamentu za dostęp.
+    
+Utrzymanie serwera na rozwijanie nowych funkcji trochę jednak kosztuje i opłacam to oczywiście z własnych środków. 
+
+Jeśli chcesz się dorzucić i wesprzeć projekt Wykop X - możesz to zrobić wysyłając kilka złotych na:   
+   
 [https://buycoffee.to/wykopx](https://buycoffee.to/wykopx)
-      
-Z góry serdecznie dziękuję :)   
+         
+Z góry serdecznie dziękuję za każdą złotówkę :)   
        
 ***  
    
