@@ -138,6 +138,10 @@ Archiwum X pokaże Ci archiwalną, usuniętą treść interesującego Cię wpisu
 
 # Statystyki Wykopu + Tagi
 
+(ten projekt jest w fazie testowej)
+
+Jedna z nowych usług będzie pokazywała bardzo ciekawe statystyki, między innymi związane z #tagami, które są podstawową funkcjonalnością Wykopu.
+
 https://github.com/wykopx/WykopX/wiki/Tagi-na-Wykopie
 
 ***  
