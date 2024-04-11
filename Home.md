@@ -11,7 +11,7 @@ Możesz korzystać ze wszystkich funkcji Wykop X bezpłatnie - nie ma żadnej p�
     
 Utrzymanie serwera na rozwijanie nowych funkcji trochę jednak kosztuje i opłacam to oczywiście z własnych środków. 
 
-# Wsparcie finansowe projektu / postaw mi kawę ☕
+# Wsparcie projektu / postaw mi kawę ☕
 
 Jeśli chcesz się dorzucić i wesprzeć projekt Wykop X - możesz to zrobić wysyłając kilka złotych na:   
    
