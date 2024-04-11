@@ -23,8 +23,8 @@ Z góry serdecznie dziękuję za każdą złotówkę :)
    
 
 Możesz też zaobserwować tag dedykowany Wykop X: [**#wykopwnowymstylu**](https://wykop.pl/tag/wykopwnowymstylu) na Wykopie.
-     
-   
+        
+
 ***  
 
 # Wykop X
