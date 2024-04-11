@@ -37,6 +37,9 @@ Zobaczysz wszystkie komentarze pod każdym wpisem!
 **Skrypt Mirkoloader** - https://greasyfork.org/en/scripts/2422-mirkoloader     
 _Automatycznie pokazuje nowe wpisy na mirko._
        
+W 2014 roku powstał skrypt Mikroloader, który w zasadzie robił jedną rzecz - co kilka sekund wczytywał nowe wpisy na stronie Mikroblog/Najnowsze
+
+
 ---  
     
 ## Mirko live / 2015
@@ -52,6 +55,9 @@ https://wykop.pl/link/2552201/dodatek-mirko-live
      
 ![image](https://github.com/wykopx/WykopX/assets/123825950/9d349355-beb9-4b32-a14a-a48fb5fe1837)
    
+
+Rok później pojawił się kolejny skrypt z bardzo podobną funkcjonalnością, ale troche lepszym działaniem oraz możliwością włączenia dźwięku, który powiadamiał o nowej wiadomości.
+
 ---   
    
 ## mirko_czat / 2015
@@ -62,7 +68,9 @@ Powstaje mirkoczat.pl, beta test podczas AMA z MiriamShaded  [[wpis](https://wyk
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/192b39a2-4f74-43d0-bbe2-94a61b61791d)
       
+Zaledwie kilka miesięcy później, w październiku, opublikowana zostaje wersja beta mirkoczat.pl a dwa miesiące później - oficjalne znalezisko z informacją o otwarciu Mirkoczata.
       
+
 `2015-12-18`    
 Oficjalne znalezisko MirkoCzat.pl - czat dla Wykopu      
 https://wykop.pl/link/2915405/mirkoczat-pl-czat-dla-wykopu         
