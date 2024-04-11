@@ -1,4 +1,4 @@
-W tym tygodniu więcej info i premiera nowego członka rodziny Wykop X - Mikroczat!
+W tym tygodniu premiera nowego członka rodziny **Wykop X - Mikroczat.pl **
    
 Mikroczat jest już prawie gotowy ( ͡º ͜ʖ͡º)
 
