@@ -140,7 +140,7 @@ Archiwum X pokaże Ci archiwalną, usuniętą treść interesującego Cię wpisu
 
 (ten projekt jest w fazie testowej)
 
-Jedna z nowych usług będzie pokazywała bardzo ciekawe statystyki, między innymi związane z #tagami, które są podstawową funkcjonalnością Wykopu.
+Jedna z nowych usług będzie pokazywała odświeżane w czasie rzeczywistym bardzo ciekawe statystyki, między innymi związane z #tagami, które są podstawową funkcjonalnością Wykopu.
 
 https://github.com/wykopx/WykopX/wiki/Tagi-na-Wykopie
 
