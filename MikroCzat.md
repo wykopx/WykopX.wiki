@@ -1,4 +1,4 @@
-W tym tygodniu premiera nowego członka rodziny Wykop X czyli **Mikroczat.pl**
+W tym tygodniu premiera nowego członka rodziny Wykop X czyli **www.mikroczat.pl**
    
 Mikroczat jest już prawie gotowy ( ͡º ͜ʖ͡º)
 
