@@ -34,6 +34,12 @@ Ten dodatek posiada [ponad 500 różnych opcji](https://wykopx.pl/x/funkcje) nap
 Dodatek ten działa w przeglądarkach na komputerze (przeglądarki Chrome, Opera, Edge i częściowo na Firefox)   
 oraz na smartfonach z Androidem (przeglądarki Kiwi Browser oraz Firefox).  
    
+- Wykop X Style znajdziesz w serwisie [Userstyles.world](https://wykopx.pl/x/userstyles)   
+
+- [💻 Instrukcja instalacji Wykop X na komputerze](https://wykopx.pl/x/pc)
+- [📱 Instrukcja instalacji Wykop X na Androidzie](https://wykopx.pl/x/android)
+   
+   
 # Wykop XS
 **Wykop XS** to skrypt napisany w języku JavaScript, który dodaje dodatkowe funkcje na Wykopie, których nie da się osiągnąć za pomocą styli CSS. 
 Dodatkowe funkcje z Wykop XS włączyć mozna są za pomocą Wykop X Style. 
@@ -50,18 +56,15 @@ Funkcje dodawane przez Wykop XS są oznaczone ikonką ❎
   - automatyczne **rozwijanie długich wpisów**/komentarzy
 
 
-- [💻 Instrukcja instalacji Wykop X na komputerze](https://wykopx.pl/x/pc)
-- [📱 Instrukcja instalacji Wykop X na Androidzie](https://wykopx.pl/x/android)
-- [🟢 Lista funkcji Wykop X](https://wykopx.pl/x/funkcje)
 - [Więcej o Wykop XS](https://wykopx.pl/x/wykopxs)
     
-- Wykop X Style znajdziesz w serwisie [Userstyles.world](https://wykopx.pl/x/userstyles)   
 - Wykop XS (skrypt) znajdziesz w serwisie [Greasyfork.org](https://wykopx.pl/x/greasyfork)   
    
 ![image](https://user-images.githubusercontent.com/123825950/232498238-02c3856d-d9be-417f-8879-8f6d2aaa8c07.png)
 
-***  
    
+***    
+      
 # Wykop XHR Blocker
 
 Blokowanie ciasteczek, skryptów, trackerów, pływających ramek i wszelkiego rodzaju zamulaczy, które nie dość, że śledzą każdy Twój ruch na stronie, zbierając o Tobie dane, to w znaczący sposób powodują powolniejsze wczytywanie treści na Wykopie.
