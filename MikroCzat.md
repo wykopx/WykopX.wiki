@@ -1,8 +1,8 @@
-W tym tygodniu premiera nowego członka rodziny Wykop X czyli **www.mikroczat.pl**
+W tym tygodniu premiera nowego członka rodziny Wykop X czyli **mikroczat.pl**
    
-Mikroczat jest już prawie gotowy ( ͡º ͜ʖ͡º)
+Od kilku dni robię nową apliakcję webową i MikroCzat jest już prawie gotowy ( ͡º ͜ʖ͡º)
 
-   
+Niedługo dostępny będzie na stronie:   
 **https://mikroczat.pl/**
 
    
