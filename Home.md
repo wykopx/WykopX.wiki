@@ -168,7 +168,7 @@ Ile wpisów zostało usuniętych w marcu?
 
 - `SELECT X FROM wpisy WHERE usuniety = 1 AND data_dodania BETWEEN '2023-03-01 00:00:00' AND '2023-04-01 00:00:00';`
 
-Chcesz przypomnieć sobie wszystkie Twoje usunięte wpisy?
+Chcesz przypomnieć sobie wszystkie Twoje wpisy, które usunęła moderacja?
 
 - `SELECT X FROM wpisy WHERE usuniety = 1 AND autor = "TwojNick";`
 
