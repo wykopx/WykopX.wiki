@@ -105,6 +105,20 @@ https://github.com/wykopx/WykopX/wiki/%E2%80%90Polityka-Prywatnosci-i-RODO#mikro
 
 
 ***
+
+# W planach
+
+Mikroczat ruszył 12 kwietnia 2024 roku. Obecnie jest w fazie testów beta - podstawowa funkcjonalność.
+
+Poniżej lista niektórych funkcji, które mam w planach. Jeśli masz jakiś ciekawy pomysł, co nowego przydałoby się na Mikro**czacie** daj znać - napisz na kanale [#wykopwnowymstylu](https://mikroczat.pl/chat/wykopwnowymstylu) lub [#mikroczat](https://mikroczat.pl/chat/mikroczat)
+
+
+### Lista planowanych funkcji:
+
+- zamiana emotikonek na emoji z Gadu-gadu na przykład:  :-)  zamienione na 
+
+
+***
    
    
 # Historia czatów na Wykopie
