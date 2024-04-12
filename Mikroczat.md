@@ -66,7 +66,7 @@ Masz teraz dwie możliwości:
 
 - `userKeep`
 Token `userKeep` zaloguje Cię na stałe. 
-Jeśli użyjesz tokenu `userKeep` zostaniesz wylogowany z mikro**czata** dopiero gdy klikniesz przycisk "Wyloguj"
+Jeśli użyjesz tokenu `userKeep` zostaniesz wylogowany z mikro**czatu** dopiero gdy klikniesz przycisk "Wyloguj"
 
 
 - `token`
@@ -92,13 +92,13 @@ Mikro**czat** nie umożliwia nikomu na włamanie lub przejęcie Twojego konta.
 Nie ma możliwości, aby jakiekolwiek dane na Twój temat wyciekły lub zostały przejęte - dane dotyczące logowania na Twoje konto zapisane są wyłącznie w Twojej przeglądarce.
 
 Dzięki temu Twoje konto na Wykopie jest całkowicie bezpieczne, bo komunikacja między Tobą a Wykopem następuje bezpośrednio. 
-Cały kod aplikacji mikro**czata** dostępny jest też publicznie - każdy może przeanalizować i upewnić się, że Twoje dane są bezpieczne. 
-Otwarcie kodu mikro**czata**pozwala na zapewnienie 100% bezpieczeństwa podczas jego korzystania.
+Cały kod aplikacji mikro**czatu** dostępny jest też publicznie - każdy może przeanalizować i upewnić się, że Twoje dane są bezpieczne. 
+Otwarcie kodu mikro**czatu**pozwala na zapewnienie 100% bezpieczeństwa podczas jego korzystania.
 
-Korzystając z mikro**czata** zgadzasz się na postanowienia Polityki prywatności opisane w dokumencie    
+Korzystając z mikro**czatu** zgadzasz się na postanowienia Polityki prywatności opisane w dokumencie    
 [Polityka Prywatnosci i RODO](https://github.com/wykopx/WykopX/wiki/%E2%80%90Polityka-Prywatnosci-i-RODO).
 
-Jeśli martwisz się bezpieczeństwem swoich danych podczas korzystania z Mikro**czata** przeczytaj szczegółowe informacje tutaj:   
+Jeśli martwisz się bezpieczeństwem swoich danych podczas korzystania z Mikro**czatu** przeczytaj szczegółowe informacje tutaj:   
 https://github.com/wykopx/WykopX/wiki/%E2%80%90Polityka-Prywatnosci-i-RODO#mikroczat
 
 
@@ -115,9 +115,10 @@ Poniżej lista niektórych funkcji, które mam w planach. Jeśli masz jakiś cie
 
 ### Lista planowanych funkcji:
 
-- zamiana emotikonek na emoji z Gadu-gadu na przykład:  :-)  zamienione na 
+- możliwość plusowania wiadomości prosto z okna czatu
+- zamiana emotikonek na emotki z Gadu-Gadu na przykład:  :( :-< :-P :p :) !! ??  zamienione na 
 ![gg](https://github.com/wykopx/WykopX/assets/123825950/a132012e-08db-4580-af57-c2f64f3d9471)
-
+- zamiana domyślnych systemowych emoji na emotki z Gadu-Gadu na przykład ☹😡😛😕🙂❗❓ ![gg](https://github.com/wykopx/WykopX/assets/123825950/a132012e-08db-4580-af57-c2f64f3d9471)
 
 
 ***
@@ -165,7 +166,7 @@ https://wykop.pl/link/2552201/dodatek-mirko-live
 `2015-10-22`    
 > Powstaje mirkoczat.pl, beta test podczas AMA z MiriamShaded  [[wpis](https://wykop.pl/wpis/14838643/beta-test-mirko-czat)]   
    
-Zaledwie kilka miesięcy później, w październiku 2015, opublikowana zostaje wersja beta mirkoczat.pl a dwa miesiące później - oficjalne znalezisko z informacją o otwarciu Mirkoczata.
+Zaledwie kilka miesięcy później, w październiku 2015, opublikowana zostaje wersja beta mirkoczat.pl a dwa miesiące później - oficjalne znalezisko z informacją o otwarciu Mirkoczatu.
       
 
 Autor: [@mirko_czat](https://wykop.pl/ludzie/mirko_chat/wpisy/dodane)
