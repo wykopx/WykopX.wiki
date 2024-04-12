@@ -34,7 +34,9 @@ Obecnie są 2 sposoby logowania na mikro**czat**.
 Wybierz ten, który odpowiada Ci najbardziej
    
    
-### 1. Przycisk MikroCzat na belce
+## 1. Przycisk MikroCzat na belce
+
+Jest to najprostszy najwygodniejszy sposób logowania.
 
 - Zainstaluj dodatek [Wykop XS Mikroczat](https://greasyfork.org/en/scripts/489949-wykop-xs-mikroczat) w Tampermonkey/Violentmonkey 
 
@@ -42,17 +44,15 @@ https://greasyfork.org/en/scripts/489949-wykop-xs-mikroczat
 
 - Na stronie Wykopu pojawi się nowy przycisk (Mikro**czat**) umożliwiający natychmiastowe zalogowanie na stronie mikroczat.pl
 
+Kliknięcie w przycisk otworzy mikro**czat** w nowej karcie   
+Kliknięcie **prawym przyciskiem myszy** otworzy mikro**czat** w nowym, minimalistycznym oknie bez dodatkowych przycisków
+
 ![image](https://github.com/wykopx/WykopX/assets/123825950/4dae2e19-5afc-43e3-b828-80fe63a6cd51)
-   
-   
-- kliknięcie w przycisk otworzy mikro**czat** w nowej karcie
-
-- kliknięcie **prawym przyciskiem myszy** otworzy mikro**czat** w nowym, minimalistycznym oknie bez dodatkowych przycisków
 
 
-### Logowanie tokenem
+## 2. Logowanie tokenem
    
-2. Możesz wejść na stronę https://mikroczat.pl/ i podać swój wykopowy token logowania, który Wykop przydziela Tobie raz na 24 godziny.
+Możesz wejść na stronę https://mikroczat.pl/ i podać swój wykopowy token logowania, który Wykop przydziela Tobie raz na 24 godziny.
 
 
 - Wejdź na Wykop
