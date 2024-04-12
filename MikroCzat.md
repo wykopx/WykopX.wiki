@@ -1,9 +1,7 @@
-W tym tygodniu premiera nowego członka rodziny Wykop X czyli **mikroczat.pl**
+W tym tygodniu premiera nowego członka rodziny Wykop X czyli **mikro**czat**.pl**
    
-Od kilku dni robię nową apliakcję webową i MikroCzat jest już prawie gotowy ( ͡º ͜ʖ͡º)
 
-Niedługo dostępny będzie na stronie:   
-**https://mikroczat.pl/**
+Wejdź na mikro**czat**: **https://mikroczat.pl/**
 
    
 
@@ -11,7 +9,7 @@ Niedługo dostępny będzie na stronie:
 
 
 
----
+# Czym jest mikro**czat**
 Mikroczat całkowicie zmienia koncepcję korzystania z Wykopu i Mikrobloga zamieniając #tagi na kanały tematyczne / pokoje czatowe.   
 
 Interfejs okna przypomina i działa jak znane serwisy typu Czateria czy Polczat - wszystkie wiadomości są jednak wysyłane przez Wykop.
