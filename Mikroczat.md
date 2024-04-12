@@ -117,9 +117,22 @@ Poniżej lista niektórych funkcji, które mam w planach. Jeśli masz jakiś cie
 
 - możliwość plusowania wiadomości prosto z okna czatu
 - wysyłanie wiadomości prywatnych tak jak to ma miejsce na zwykłych czatach
+- karty z pokojami w jednym oknie Mikro**czatu** (obecnie można otworzyć kilka pokoi, ale każdy w osobnym oknie lub karcie przeglądarki)
+
 - zamiana emotikonek na emotki z Gadu-Gadu na przykład:  :( :-< :-P :p :) !! ??  zamienione na 
 ![gg](https://github.com/wykopx/WykopX/assets/123825950/a132012e-08db-4580-af57-c2f64f3d9471)
+
 - zamiana domyślnych systemowych emoji na emotki z Gadu-Gadu na przykład ☹😡😛😕🙂❗❓ ![gg](https://github.com/wykopx/WykopX/assets/123825950/a132012e-08db-4580-af57-c2f64f3d9471)
+
+- okno z możliwością zmiany ustawień, włączania / wyłączania funkcji
+
+- skórki kolorystyczne (oprócz trybów nocny/dzienny)
+
+- przycisk do przełączania skórek i trybu nocnego 
+(obecnie tryb nocny / dzienny na mikroczacie jest synchronizowany z włączonym trybem na Wykopie, jeśli weszło się na mikroczat przez przycisk `Mikroczat` 
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/2d2faf58-6ba0-4913-851d-b08249c80fbe)
+
 
 
 ***
