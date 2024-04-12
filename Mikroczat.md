@@ -34,7 +34,7 @@ Obecnie są 2 sposoby logowania na mikro**czat**.
 Wybierz ten, który odpowiada Ci najbardziej
    
    
-## 1. Przycisk MikroCzat na belce
+## 1. Przycisk Mikroczat na belce
 
 Jest to najprostszy najwygodniejszy sposób logowania.
 
