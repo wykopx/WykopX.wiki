@@ -81,7 +81,8 @@ Dzięki temu Twoje konto na Wykopie jest całkowicie bezpieczne, bo komunikacja 
 Cały kod aplikacji mikro**czata** dostępny jest też publicznie - każdy może przeanalizować i upewnić się, że Twoje dane są bezpieczne. 
 Otwarcie kodu mikro**czata**pozwala na zapewnienie 100% bezpieczeństwa podczas jego korzystania.
 
-Korzystając z mikro**czata** zgadzasz się na postanowienia Polityki prywatności opisane w dokumencie [Polityka Prywatnosci i RODO](https://github.com/wykopx/WykopX/wiki/%E2%80%90Polityka-Prywatnosci-i-RODO).
+Korzystając z mikro**czata** zgadzasz się na postanowienia Polityki prywatności opisane w dokumencie    
+[Polityka Prywatnosci i RODO](https://github.com/wykopx/WykopX/wiki/%E2%80%90Polityka-Prywatnosci-i-RODO).
 
 Jeśli martwisz się bezpieczeństwem swoich danych podczas korzystania z Mikro**czata** przeczytaj szczegółowe informacje tutaj:   
 https://github.com/wykopx/WykopX/wiki/%E2%80%90Polityka-Prywatnosci-i-RODO#mikroczat
