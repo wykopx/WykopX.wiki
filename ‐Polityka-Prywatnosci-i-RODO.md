@@ -97,6 +97,7 @@ Tak. Twoje dane są całkowicie i w 100% bezpieczne.
 ### Domagam się usunięcia moich danych. Gdzie mogę wysłać taką prośbę?
 
 Żadna z aplikacji rodziny Wykop X nie zapisuje jakichkolwiek danych osobowych nigdzie poza Twoją przeglądarką.
+Nie mogę usunąć z serwera Wykop X informacji o Tobie, ponieważ ich tam nie ma :)
 
 
 
