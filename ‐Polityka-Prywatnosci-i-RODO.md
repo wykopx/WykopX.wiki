@@ -73,26 +73,26 @@ Potencjalnie token może zostać wykorzystany w nieporządany sposób, jeśli do
 RODO obowiązuje w sytuacjach, kiedy Twoje dane są przetwarzane, gromadzone i/lub zapisywane przez administratora Twoich danych.
 Ponieważ żadne dane osobowe, czyli takie, które pozwalają na jednoznaczne zidentyfikowanie użytkownika, nie są przez Wykop X / Mikro**czat** zapisywane, ja jako autor tych aplikacji nie jestem Administratorem Twoich danych osobowych.
    
-Pamiętaj, że inna poltyka prywatności i zasady RODO dotyczą samego serwisu Wykop.pl
+Pamiętaj, że inna polityka prywatności i zasady RODO dotyczą samego serwisu Wykop.pl oraz dodatkowych aplikacji, których nie jestem autorem.
+O tym jak przetwarzane są Twoje dane przez inne firmy/osoby przeczytasz na odpowiednich stronach każdej z tych aplikacji.
    
-Informacje o nich znajdziesz na poniższych stronach należących do poszczególnych aplikacji:
    
-**Wykop.pl**
-https://wykop.pl/przetwarzanie-danych-osobowych
-
-**Rozszerzenie Stylus**    
-Stylus nie gromadzi żadnych danych swoich użytkowników  
-https://github.com/openstyles/stylus/blob/master/privacy-policy.md   
-
-**Rozszerzenie Tampermonkey**    
-https://www.tampermonkey.net/privacy.php  
-
-**Rozszerzenie ViolentMonkey**   
-Violentmonkey nie gromadzi żadnych danych swoich użytkowników   
-https://violentmonkey.github.io/privacy/  
-     
---- 
+Polityka prywatności **Wykop.pl**    
+https://wykop.pl/przetwarzanie-danych-osobowych    
    
+**Rozszerzenie Stylus**       
+Stylus nie gromadzi żadnych danych swoich użytkowników    
+https://github.com/openstyles/stylus/blob/master/privacy-policy.md     
+    
+**Rozszerzenie Tampermonkey**       
+https://www.tampermonkey.net/privacy.php    
+   
+**Rozszerzenie ViolentMonkey**       
+Violentmonkey nie gromadzi żadnych danych swoich użytkowników      
+https://violentmonkey.github.io/privacy/     
+       
+---  
+    
 ### Czy moje dane są bezpieczne jeśli korzystam z Wykop X / Wykop X Style / Wykop XS / Mikroczata?
     
 Tak. Twoje dane są całkowicie i w 100% bezpieczne.
