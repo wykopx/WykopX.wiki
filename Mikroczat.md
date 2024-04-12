@@ -26,6 +26,65 @@ Zobaczysz wszystkie komentarze pod każdym wpisem!
 ![image](https://github.com/wykopx/WykopX/assets/123825950/b2db607d-1d99-4b3a-8f34-b8f6b4461caa)
     
    
+
+# Bezpieczeństwo
+
+Bardzo poważnie traktuję kwestię bezpieczeństwa, dlatego mikro**czat** jako aplikacja nie prosi Ciebie o dostęp do Twojego konta, nie zapisuje Twoich haseł ani w żaden sposób nie zapisuje Twoich danych. Co więcej - mikro**czat** nie jest oparty o żadną bazę danych. Aplikacja wczytuje się po otwarciu strony internetowej i nie są przesyłąne ani zapisywane na serwer ŻADNE informacje, a w szczególności żadne informacje o Twoim koncie. 
+
+Mikro**czat** nie pobiera, nie zapisuje ani nie ma dostępu do Twojego hasła ani konta.
+Mikro**czat** nie umożliwia nikomu na włamanie lub przejęcie Twojego konta.
+Nie ma możliwości, aby jakiekolwiek dane na Twój temat wyciekły lub zostały przejęte - dane dotyczące logowania na Twoje konto zapisane są wyłącznie w Twojej przeglądarce.
+
+Dzięki temu Twoje konto na Wykopie jest całkowicie bezpieczne, bo komunikacja między Tobą a Wykopem następuje bezpośrednio. 
+Cały kod aplikacji mikro**czata** dostępny jest też publicznie - każdy może przeanalizować i upewnić się, że Twoje dane są bezpieczne. 
+Otwarcie kodu mikro**czata**pozwala na zapewnienie 100% bezpieczeństwa podczas jego korzystania.
+
+Korzystając z mikro**czata** zgadzasz się na postanowienia Polityki prywatności opisane w dokumencie [Polityka Prywatnosci i RODO](https://github.com/wykopx/WykopX/wiki/%E2%80%90Polityka-Prywatnosci-i-RODO).
+
+# Pierwsze logowanie 
+
+Obecnie są 3 sposoby logowania na mikro**czat**. Wybierz ten, który odpowiada Ci najbardziej
+
+### 1. Przycisk MikroCzat na belce
+
+- Zainstaluj dodatek [Wykop XS Mikroczat](https://greasyfork.org/en/scripts/489949-wykop-xs-mikroczat) w Tampermonkey/Violentmonkey 
+
+https://greasyfork.org/en/scripts/489949-wykop-xs-mikroczat
+
+- Na stronie Wykopu pojawi się nowy przycisk umożliwiający automatyczne zalogowanie na mikro**czat*
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/4dae2e19-5afc-43e3-b828-80fe63a6cd51)
+
+
+- Normalne kliknięcie w przycisk otworzy mikro**czat** w nowej karcie
+
+- Kliknięcie prawym przyciskiem otworzy mikro**czat** w nowym, minimalistycznym oknie bez dodatkowych przycisków.
+
+
+### Logowanie tokenem
+2. Możesz wejść na stronę https://mikroczat.pl/ i podać swój wykopowy token logowania, który Wykop przydziela Tobie raz na 24 godziny.
+
+- Wejdź na Wykop
+- Otwórz panel narzędzi deweloperskich klawiszem `F12` lub skrótem klawiaturowym `CTRL` + `SHIFT` + `C`
+- Przejdź na zakładkę "Aplikacje"
+
+Masz teraz dwie możliwości:
+
+- `userKeep`
+Token `userKeep` zaloguje Cię na stałe. 
+Jeśli użyjesz tokenu `userKeep` zostaniesz wylogowany z mikro**czata** dopiero gdy klikniesz przycisk "Wyloguj"
+
+
+- `token`
+Po użyciu tego tokena zalogujesz się na maksymalnie 24 godziny. 
+Następnego dnia Wykop odświeży Twój osobisty token i mikro**czat** wyloguje cię z Twojego konta.
+
+
+
+
+
+
+
 ***
    
    
