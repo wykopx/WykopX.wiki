@@ -116,6 +116,7 @@ Poniżej lista niektórych funkcji, które mam w planach. Jeśli masz jakiś cie
 ### Lista planowanych funkcji:
 
 - możliwość plusowania wiadomości prosto z okna czatu
+- wysyłanie wiadomości prywatnych tak jak to ma miejsce na zwykłych czatach
 - zamiana emotikonek na emotki z Gadu-Gadu na przykład:  :( :-< :-P :p :) !! ??  zamienione na 
 ![gg](https://github.com/wykopx/WykopX/assets/123825950/a132012e-08db-4580-af57-c2f64f3d9471)
 - zamiana domyślnych systemowych emoji na emotki z Gadu-Gadu na przykład ☹😡😛😕🙂❗❓ ![gg](https://github.com/wykopx/WykopX/assets/123825950/a132012e-08db-4580-af57-c2f64f3d9471)
