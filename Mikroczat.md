@@ -34,10 +34,15 @@ Wybierz ten, który odpowiada Ci najbardziej
 ## 1. Przycisk Mikroczat na belce
 
 Jest to najprostszy najwygodniejszy sposób logowania.
-
-- Zainstaluj dodatek [Wykop XS Mikroczat](https://greasyfork.org/en/scripts/489949-wykop-xs-mikroczat) w Tampermonkey/Violentmonkey 
-
+   
+- Zainstaluj rozszerzenie [Tampermonkey](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) albo [Violentmonkey](https://chromewebstore.google.com/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag) albo [dowolne inne](https://chromewebstore.google.com/search/userscript?itemTypes=EXTENSION&minimalRating=2) obsługujące skrypty userscript
+   
+- Zainstaluj dodatek [Wykop XS Mikroczat](https://greasyfork.org/en/scripts/489949-wykop-xs-mikroczat) ze strony:
 https://greasyfork.org/en/scripts/489949-wykop-xs-mikroczat
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/6f8da37c-3954-48d2-9e9b-98571b063116)
+
+- Wejdź na https://www.wykop.pl
 
 - Na stronie Wykopu pojawi się nowy przycisk (Mikro**czat**) umożliwiający natychmiastowe zalogowanie na stronie mikroczat.pl
 
