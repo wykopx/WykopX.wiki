@@ -100,6 +100,10 @@ Tak. Twoje dane są całkowicie i w 100% bezpieczne.
 Nie mogę usunąć z serwera Wykop X informacji o Tobie, ponieważ ich tam nie ma :)
 
 
+Masz dodatkowe pytania związane z bezpieczeństwem i polityką prywatności?
+Napisz na wykopx@gmail.com lub na tagu: 
+#wykopwnowymstylu
+https://go.wykopx.pl/#wykopwnowymstylu
 
 
 
