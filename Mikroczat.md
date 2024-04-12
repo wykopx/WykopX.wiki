@@ -27,7 +27,7 @@ Zobaczysz wszystkie komentarze pod każdym wpisem!
 
 # Pierwsze logowanie 
 
-Obecnie są 2 sposoby logowania na mikro**czat**.    
+Obecnie dostępne są 2 sposoby logowania na mikro**czat**.    
 Wybierz ten, który odpowiada Ci najbardziej
    
    
