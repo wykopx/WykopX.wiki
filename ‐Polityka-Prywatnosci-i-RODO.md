@@ -65,5 +65,41 @@ Nie mam więc nawet możliwości sprawdzenia ile osób korzysta z mikro**czata**
 Potencjalnie token może zostać wykorzystany w nieporządany sposób, jeśli dostanie się w niepowołane ręce. Ktoś, posiadający dostęp do Twojego tokenu może wykonywać w Twoim imieniu dowolną akcję m.in. dodawać i usuwać wpisy/komentarze/znaleziska. To bardzo ważne, żeby nie pozwalać na dostęp do tokenu podejrzanym aplikacjom.
 
 
+# Pytania i odpowiedzi
+
+### Co z RODO?
+
+RODO obowiązuje w sytuacjach, kiedy Twoje dane są przetwarzane, gromadzone i/lub zapisywane przez administratora Twoich danych.
+Ponieważ żadne dane osobowe, czyli takie, które pozwalają na jednoznaczne zidentyfikowanie użytkownika, nie są przez Wykop X / Mikro**czat** zapisywane, ja jako autor tych aplikacji nie jestem Administratorem Twoich danych osobowych.
+
+Pamiętaj, że inna poltyka prywatności i zasady RODO dotyczą samego serwisu Wykop.pl
+
+Informacje o nich znajdziesz na poniższych stronach należących do poszczególnych aplikacji:
+
+**Wykop.pl**
+https://wykop.pl/przetwarzanie-danych-osobowych
+
+**Rozszerzenie Stylus**
+Stylus nie gromadzi żadnych danych swoich użytkowników
+https://github.com/openstyles/stylus/blob/master/privacy-policy.md
+
+**Rozszerzenie Tampermonkey**
+https://www.tampermonkey.net/privacy.php
+
+**Rozszerzenie ViolentMonkey**
+Violentmonkey nie gromadzi żadnych danych swoich użytkowników
+https://violentmonkey.github.io/privacy/
+
+### Czy moje dane są bezpieczne jeśli korzystam z Wykop X / Wykop X Style / Wykop XS / Mikroczata?
+
+Tak. Twoje dane są całkowicie i w 100% bezpieczne.
+
+### Domagam się usunięcia moich danych. Gdzie mogę wysłać taką prośbę?
+
+Żadna z aplikacji rodziny Wykop X nie zapisuje jakichkolwiek danych osobowych nigdzie poza Twoją przeglądarką.
+
+
+
+
 
 
