@@ -116,9 +116,16 @@ Poniżej lista niektórych funkcji, które mam w planach. Jeśli masz jakiś cie
 ### Lista planowanych funkcji:
 
 - zamiana emotikonek na emoji z Gadu-gadu na przykład:  :-)  zamienione na 
+![gg](https://github.com/wykopx/WykopX/assets/123825950/a132012e-08db-4580-af57-c2f64f3d9471)
+
 
 
 ***
+
+
+
+
+
    
    
 # Historia czatów na Wykopie
