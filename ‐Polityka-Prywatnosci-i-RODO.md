@@ -52,10 +52,12 @@ Mikro**czat** wykorzystuje `token` lub `refreshToken` aby zapewnić maksymalne b
 Mikro**czat** 
 - pobiera z API Wykopu publicznie dostępne dane dotyczące wpisów i komentarzy (w oknie wiadomości czata), tagów (przy otwieraniu kanału czata) oraz użytkowników (na liście użytkowników kanału)
 
-- wysyła poprzez bezpieczne połączenie z API Wykopu wiadomości w formie nowego wpisu lub nowego komentarza, gdy Ty jako użytkowik korzystasz z funkcji "Wyślij nową wiadomość".
+- wysyła poprzez bezpieczne połączenie z API Wykopu wiadomości w formie nowego wpisu lub nowego komentarza, tylko wtedy, gdy Ty - jako użytkowik Mikro**czata** - korzystasz z funkcji "Wyślij nową wiadomość". Mikro**czat** wysyła wtedy wyłącznie treść wpisanej przez Ciebie wiadomości, nie dołączając do niej żadnych dodatkowych informacji innych niż `token` niezbędny do autoryzacji dodawania nowego wpisu/komentarza.
 
-Ja, jako twórca Mikroczata oraz skryptu "Wykop XS Mikroczat" nie mam dostępu do absolutnie żadnej informacji o Tobie.
-W zasadzie na ten moment, nie wiem nawet ile osób korzysta z mikro**czata**, oraz nie wiem kto z niego korzysta - ponieważ te informacje również nie są nigdzie zapisywane.
+Ja, jako twórca Mikroczata oraz skryptu "Wykop XS Mikroczat" nie mam dostępu do absolutnie żadnej informacji o Tobie - nie wiem jakie ani ile wiadomości wysyłasz. Nie wiem z jakiego kanału korzystasz.
+
+W zasadzie na ten moment - Mikro**czat** w wersji beta nie zapisuje żadnych danych o użytkownikach, także danych statystycznych. 
+Nie mam więc nawet możliwości sprawdzenia ile osób korzysta z mikro**czata**, oraz nie wiem kto z niego korzysta - ponieważ te informacje również nie są nigdzie zapisywane.
 
 
 ### UWAGA 
