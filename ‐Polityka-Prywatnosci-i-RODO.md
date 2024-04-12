@@ -103,10 +103,9 @@ Tak. Twoje dane są całkowicie i w 100% bezpieczne.
    
 Na ten moment żadna z aplikacji nie gromadzi nawet anonimowych danych statystycznych, chociaż jest to w planach.
 
-Informacja na ten temat pojawi się tutaj oraz na tagu #wykopwnowymstylu na Wykopie.
+Informacja na ten temat pojawi się tutaj oraz na tagu #wykopwnowymstylu na Wykopie. Nie planuję zbierać żadnych danych osobowych ani informacji, które pozwalałyby zidentyfikować któregokolwiek użytkownika.
    
-
-
+Planowane jest zbieranie informacji o liczbie wejść na aplikację Mikroczat.pl w celach statystycznych.
    
 ---
 
