@@ -1,7 +1,4 @@
-W tym tygodniu premiera nowego członka rodziny Wykop X czyli **mikro**czat**.pl**
-   
-
-Wejdź na mikro**czat**: **https://mikroczat.pl/**
+Mikro**czat**: **https://mikroczat.pl/**
 
    
 
