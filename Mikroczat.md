@@ -27,19 +27,6 @@ Zobaczysz wszystkie komentarze pod każdym wpisem!
     
    
 
-# Bezpieczeństwo
-
-Bardzo poważnie traktuję kwestię bezpieczeństwa, dlatego mikro**czat** jako aplikacja nie prosi Ciebie o dostęp do Twojego konta, nie zapisuje Twoich haseł ani w żaden sposób nie zapisuje Twoich danych. Co więcej - mikro**czat** nie jest oparty o żadną bazę danych. Aplikacja wczytuje się po otwarciu strony internetowej i nie są przesyłąne ani zapisywane na serwer ŻADNE informacje, a w szczególności żadne informacje o Twoim koncie. 
-
-Mikro**czat** nie pobiera, nie zapisuje ani nie ma dostępu do Twojego hasła ani konta.
-Mikro**czat** nie umożliwia nikomu na włamanie lub przejęcie Twojego konta.
-Nie ma możliwości, aby jakiekolwiek dane na Twój temat wyciekły lub zostały przejęte - dane dotyczące logowania na Twoje konto zapisane są wyłącznie w Twojej przeglądarce.
-
-Dzięki temu Twoje konto na Wykopie jest całkowicie bezpieczne, bo komunikacja między Tobą a Wykopem następuje bezpośrednio. 
-Cały kod aplikacji mikro**czata** dostępny jest też publicznie - każdy może przeanalizować i upewnić się, że Twoje dane są bezpieczne. 
-Otwarcie kodu mikro**czata**pozwala na zapewnienie 100% bezpieczeństwa podczas jego korzystania.
-
-Korzystając z mikro**czata** zgadzasz się na postanowienia Polityki prywatności opisane w dokumencie [Polityka Prywatnosci i RODO](https://github.com/wykopx/WykopX/wiki/%E2%80%90Polityka-Prywatnosci-i-RODO).
 
 # Pierwsze logowanie 
 
@@ -80,7 +67,24 @@ Po użyciu tego tokena zalogujesz się na maksymalnie 24 godziny.
 Następnego dnia Wykop odświeży Twój osobisty token i mikro**czat** wyloguje cię z Twojego konta.
 
 
+---
 
+# Bezpieczeństwo
+
+Bardzo poważnie traktuję kwestię bezpieczeństwa, dlatego mikro**czat** jako aplikacja nie prosi Ciebie o dostęp do Twojego konta, nie zapisuje Twoich haseł ani w żaden sposób nie zapisuje Twoich danych. Co więcej - mikro**czat** nie jest oparty o żadną bazę danych. Aplikacja wczytuje się po otwarciu strony internetowej i nie są przesyłąne ani zapisywane na serwer ŻADNE informacje, a w szczególności żadne informacje o Twoim koncie. 
+
+Mikro**czat** nie pobiera, nie zapisuje ani nie ma dostępu do Twojego hasła ani konta.
+Mikro**czat** nie umożliwia nikomu na włamanie lub przejęcie Twojego konta.
+Nie ma możliwości, aby jakiekolwiek dane na Twój temat wyciekły lub zostały przejęte - dane dotyczące logowania na Twoje konto zapisane są wyłącznie w Twojej przeglądarce.
+
+Dzięki temu Twoje konto na Wykopie jest całkowicie bezpieczne, bo komunikacja między Tobą a Wykopem następuje bezpośrednio. 
+Cały kod aplikacji mikro**czata** dostępny jest też publicznie - każdy może przeanalizować i upewnić się, że Twoje dane są bezpieczne. 
+Otwarcie kodu mikro**czata**pozwala na zapewnienie 100% bezpieczeństwa podczas jego korzystania.
+
+Korzystając z mikro**czata** zgadzasz się na postanowienia Polityki prywatności opisane w dokumencie [Polityka Prywatnosci i RODO](https://github.com/wykopx/WykopX/wiki/%E2%80%90Polityka-Prywatnosci-i-RODO).
+
+Jeśli martwisz się bezpieczeństwem swoich danych podczas korzystania z Mikro**czata** przeczytaj szczegółowe informacje tutaj:   
+https://github.com/wykopx/WykopX/wiki/%E2%80%90Polityka-Prywatnosci-i-RODO#mikroczat
 
 
 
