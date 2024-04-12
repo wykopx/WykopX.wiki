@@ -30,30 +30,40 @@ Zobaczysz wszystkie komentarze pod każdym wpisem!
 
 # Pierwsze logowanie 
 
-Obecnie są 3 sposoby logowania na mikro**czat**. Wybierz ten, który odpowiada Ci najbardziej
-
+Obecnie są 2 sposoby logowania na mikro**czat**.    
+Wybierz ten, który odpowiada Ci najbardziej
+   
+   
 ### 1. Przycisk MikroCzat na belce
 
 - Zainstaluj dodatek [Wykop XS Mikroczat](https://greasyfork.org/en/scripts/489949-wykop-xs-mikroczat) w Tampermonkey/Violentmonkey 
 
 https://greasyfork.org/en/scripts/489949-wykop-xs-mikroczat
 
-- Na stronie Wykopu pojawi się nowy przycisk umożliwiający automatyczne zalogowanie na mikro**czat*
+- Na stronie Wykopu pojawi się nowy przycisk (Mikro**czat**) umożliwiający natychmiastowe zalogowanie na stronie mikroczat.pl
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/4dae2e19-5afc-43e3-b828-80fe63a6cd51)
+   
+   
+- kliknięcie w przycisk otworzy mikro**czat** w nowej karcie
 
-
-- Normalne kliknięcie w przycisk otworzy mikro**czat** w nowej karcie
-
-- Kliknięcie prawym przyciskiem otworzy mikro**czat** w nowym, minimalistycznym oknie bez dodatkowych przycisków.
+- kliknięcie **prawym przyciskiem myszy** otworzy mikro**czat** w nowym, minimalistycznym oknie bez dodatkowych przycisków
 
 
 ### Logowanie tokenem
+   
 2. Możesz wejść na stronę https://mikroczat.pl/ i podać swój wykopowy token logowania, który Wykop przydziela Tobie raz na 24 godziny.
+
 
 - Wejdź na Wykop
 - Otwórz panel narzędzi deweloperskich klawiszem `F12` lub skrótem klawiaturowym `CTRL` + `SHIFT` + `C`
-- Przejdź na zakładkę "Aplikacje"
+- Przejdź na zakładkę `Aplikacja`
+- w panelu po lewej w sekcji `Pamięć` wybierz `Pamięć lokalna` i znajdź na liście `https://wykop.pl`
+- w głównym okienku pojawi się lista kilku wartości. Nas interesują tylko `token` (do logowania na 24h) oraz `userKeep` (do logowania na dłużej)
+
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/7d1b8896-f174-4666-9cdb-cf25c61a89fe)
+
 
 Masz teraz dwie możliwości:
 
@@ -66,6 +76,13 @@ Jeśli użyjesz tokenu `userKeep` zostaniesz wylogowany z mikro**czata** dopiero
 Po użyciu tego tokena zalogujesz się na maksymalnie 24 godziny. 
 Następnego dnia Wykop odświeży Twój osobisty token i mikro**czat** wyloguje cię z Twojego konta.
 
+Skopiuj wartość jednego z wybranych tokenów i wklej go na stronie https://mikroczat.pl/ w oknie logowania:
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/10c0165c-76dc-4b49-a162-841d154dd511)
+
+
+Po zamknięciu okna zostaniesz automatycznie zalogowany na Mikro**czat** swoim kontem z Wykopu.
+   
 
 ---
 
