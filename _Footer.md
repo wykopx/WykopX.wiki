@@ -28,8 +28,6 @@ LEGENDA - co oznaczają różne ikonki przy opcjach Wykop X?
 🔷 - dotyczą stron "Mirko" - mikrobloga z wpisami użytkowników (tagi, kategorie, obserwowane tagi, profile)   
 🔹 - dotyczą wpisów z mikrobloga   
    
-🐁 - dotyczą tylko działania myszką (np. najechanie myszką na element, kliknięcie jednym z przycisków myszy)   
-   
 ✴️ - dotyczą powiadomień (z #tagów, @wołań oraz wiadomości prywatnych)   
    
 🔴 - dotyczą użytkowników bordo    
@@ -42,8 +40,8 @@ LEGENDA - co oznaczają różne ikonki przy opcjach Wykop X?
    
 ✔ - ta funkcja naprawia irytujący błąd Wykopu   
 ☰ - dotyczą layoutu, justowania wyrównywania elementów i tekstu   
-🌞 - działają tylko dla tryby dziennego    
-🌘 - działają tylko dla trybu nocnego    
+🌞 - opcje dla trybu dziennego    
+🌘 - opcje dla trybu nocnego    
    
 Ukrywanie/blokowanie/czarnolistowanie:   
 🚫 - ukrywanie wybranych elementów na stronie   
@@ -52,5 +50,6 @@ Ukrywanie/blokowanie/czarnolistowanie:
 🚭 - ukrywanie znalezisk/wpisów w kontekście użytych #tagów   
 📵 - ukrywanie znalezisk w kontekście domeny/adresu www do którego linkuje znalezisko   
 ⛔ - ukrywanie reklam (AdBlock)   
-   
+      
+🐁 - dotyczą tylko działania myszką (np. najechanie myszką na element, kliknięcie jednym z przycisków myszy)   
    
