@@ -27,7 +27,10 @@ Zobaczysz wszystkie komentarze pod każdym wpisem!
 
 - Obsługa animowanych avatarów 
 Wykop pozwala na wgranie animowanego GIF-a jako avatar profilu, jednak ani na stronie internetowej, ani w aplikacjach nie wyświetla animacji.
-Mikro**czat** przy nazwie każdego użytkownika pokazuje avatary z animacją
+Mikro**czat** przy nazwie każdego użytkownika pokazuje avatary z animacją. 
+
+Przykład:
+![animowany-avatar-paputka](https://github.com/wykopx/WykopX/assets/123825950/70272be9-db62-4985-bbfb-8545b782a178)
 
 
 # Pierwsze logowanie 
