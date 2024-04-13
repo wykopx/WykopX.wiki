@@ -1,7 +1,21 @@
 **Wykop X** to zestaw kilku aplikacji zmieniających na różne sposoby stronę `www.wykop.pl` i dodającą do niej setki nowych udogodnień i funkcji.
  
 Tak, setki - bo różnych opcji, z których możesz skorzystać jest **ponad 500**.    
-Wszystko napisane w wolnym czasie przeze mnie - czyli **przez jedną osobę**, przez jednego Mireczka z wykopu 😀
+Wszystko napisane w wolnym czasie przeze mnie - czyli **przez jednego Mireczka z wykopu** 😀
+
+Aplikacje Wykop X:
+- style Wykop X Style
+- skrypt Wykop XS
+- Mikro**czat** (https://mikroczat.pl)
+- Wykop GO (go.wykopx.pl)
+- API.wykopx.pl
+- skrypt XHR Blocker
+- skrypt Ban Info
+
+W fazie przygotowania:
+- Archiwum X
+- SELECT X FROM
+- rozszerzenie do przeglądarki WykopX
 
    
 ***
