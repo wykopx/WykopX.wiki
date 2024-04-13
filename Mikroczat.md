@@ -25,7 +25,8 @@ Zobaczysz wszystkie komentarze pod każdym wpisem!
    
 # Kilka ciekawych funkcji
 
-- Obsługa animowanych avatarów 
+- Obsługa animowanych avatarów    
+   
 Wykop pozwala na wgranie animowanego GIF-a jako avatar profilu, jednak ani na stronie internetowej, ani w aplikacjach nie wyświetla animacji.
 Mikro**czat** przy nazwie każdego użytkownika pokazuje avatary z animacją. 
     
