@@ -155,7 +155,7 @@ Poniżej lista niektórych funkcji, które mam w planach. Jeśli masz jakiś cie
 
 ***
 
-# Mikroczat Changelog
+# Changelog
 
 Lista zmian na Mikro**czacie**
 
