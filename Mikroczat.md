@@ -6,7 +6,7 @@ Mikro**czat**: **https://mikroczat.pl/**
 
 
 
-# Czym jest mikro**czat**
+# Czym jest Mikro**czat**
 Mikroczat całkowicie zmienia koncepcję korzystania z Wykopu i Mikrobloga zamieniając #tagi na kanały tematyczne / pokoje czatowe.   
 
 Interfejs okna przypomina i działa jak znane serwisy typu Czateria czy Polczat - wszystkie wiadomości są jednak wysyłane przez Wykop.
@@ -23,6 +23,11 @@ Zobaczysz wszystkie komentarze pod każdym wpisem!
 ![image](https://github.com/wykopx/WykopX/assets/123825950/b2db607d-1d99-4b3a-8f34-b8f6b4461caa)
     
    
+# Kilka ciekawych funkcji
+
+- Obsługa animowanych avatarów 
+Wykop pozwala na wgranie animowanego GIF-a jako avatar profilu, jednak ani na stronie internetowej, ani w aplikacjach nie wyświetla animacji.
+Mikro**czat** przy nazwie każdego użytkownika pokazuje avatary z animacją
 
 
 # Pierwsze logowanie 
@@ -142,11 +147,37 @@ Poniżej lista niektórych funkcji, które mam w planach. Jeśli masz jakiś cie
 
 ***
 
+# Mikroczat Changelog
 
+Lista zmian na Mikro**czacie**
+
+
+### 2024-04-13 
+
+Zmiany:
+
+- usunięcie automatycznie dodawanego tagu kanału podczas odpisywania komuś na wiadomość
+![image](https://github.com/wykopx/WykopX/assets/123825950/e5bbb4c6-76be-4e95-8532-0721ddfd427a)
+
+- dodanie dźwięku podczas zalogowania oraz wylogowania z Mikro**czatu** 
+- dodanie dźwięku podczas wysyłania wiadomości
+
+
+
+### 2024-04-12 Otwarcie mikroczat.pl
+
+Pierwsze publiczne zaprezentowanie mikroczat.pl [[wpis na mikroblogu](https://wykop.pl/wpis/75836211/mikroczat-o-20-00)]   
+Pierwsze otwarcie #nocnejzmiany na Mikro**czacie** [[wpis na tagu #nocnazmiana](https://wykop.pl/wpis/75841379/mikroczat-0-00-minela-polnoc)]
 
 
 
    
+
+
+
+
+
+---
    
 # Historia czatów na Wykopie
 
