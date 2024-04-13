@@ -15,6 +15,7 @@ Aplikacje Wykop X:
 W fazie przygotowania:
 - Archiwum X
 - SELECT X FROM
+- Statystyki Wykopu
 - rozszerzenie do przeglądarki WykopX
 
    
