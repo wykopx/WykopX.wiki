@@ -13,14 +13,14 @@ Style:
 
 LEGENDA - co oznaczają różne ikonki przy opcjach Wykop X?
 
-📱 - ta funkcja działa także na smartfonie (wersja mobilna strony)
+⭐ - ta funkcja jest nowa, została dodana niedawno, w jednej z najnowszych aktualizacji   
+🗯 - ta funkcja jest kompatybilna z Mikro**czatem** - działa nie tylko na Wykopie, ale także na stronie [https://mikroczat.pl]( Mikro**czat**.pl)
 
   
 ❎ - ta funkcja do działania wymaga zainstalowanego [skryptu Wykop XS](https://github.com/wykopx/WykopX/wiki/Wykop-XS)   
 🆗 - ta funkcja Wykop X Style jest dostępna również w [rozszerzeniu do przeglądarki: Wykop X](https://github.com/wykopx/WykopX/wiki/Wykop-X)     
-🗯 - ta funkcja jest kompatybilna z Mikro**czatem** - działa nie tylko na Wykopie, ale także na stronie [https://mikroczat.pl]( Mikro**czat**.pl)
+📱 - ta funkcja działa także na smartfonie (wersja mobilna strony)
 
-⭐ - ta funkcja jest nowa, została dodana niedawno, w jednej z najnowszych aktualizacji   
    
 🔶 - funkcje dotyczące strony głównej, wykopaliska i kategorii (strony ze znaleziskami)   
 🔸 - dotyczą strony otwartego znaleziska   
