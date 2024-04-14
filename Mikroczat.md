@@ -161,62 +161,69 @@ Lista zmian na Mikro**czacie**
 
 ### 2024-04-14 
    
-Zmiany:   
+Zmiany:      
+          
+**Statystyki:**
    
-
-
-
 - dodanie liczby odsłon Mikro**czatu**
 Liczba pokazująca liczbę wszystkich odsłon mikroczatu od dnia 14 kwietnia 2024 roku od godziny 1:00 w nocy.
-
+    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/892fbde9-42cf-4778-a6c0-808bedf51735)
-
+    
+**Nowe funkcje:**
+   
 - kliknięcie prawym przyciskiem na nazwę użytkownika w wiadomości lub na liście użytkowników:
   - kopiuje nazwę użytkownika do schowka
   - wstawia @użytkownika jako treść w edytorze nowej wiadomości
-
+    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/cfae156a-93d9-48c7-b79a-0862c260a9c1)
-   
-   
-
+      
+      
+**Okno dialogowe wyboru kanałów:**
+    
 - Dodanie nowych kanałów:
   - #związki
   - #heheszki
   - #wojna
   - #f1
   - #famemma
-
-Wprowadzenie mniejszych przycisków dla pozostałych kanałów:
-
+    
+- Wprowadzenie mniejszych przycisków dla pozostałych kanałów bez miniaturek
+    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/41bbd8a9-aae2-4cb3-9f3f-85ec3c19a7d2)
-
-Aktualizacja streamów live YouTube dla kanałów:
-- #nocnazmiana https://www.youtube.com/watch?v=aKQDjCIYQis - 24Hours - Relaxing Sleep Music
-- #wojna https://www.youtube.com/watch?v=MOhF6V_nJKg - wiadomości o wojnie Irak/Izrael na stacji NBC
-- #kosmos https://www.youtube.com/watch?v=xRPjKQtRXR8 - transmisja z ISS
-- #tvrepublika https://www.youtube.com/watch?v=dzntyCTgJMQ - stream z kanału TV Republika
-
-
-![image](https://github.com/wykopx/WykopX/assets/123825950/7b25a48d-50e5-4368-8b45-0d0faf24313b)
-
    
-Poprawki
+**Zmiany na kanałach:**
+
+- Aktualizacja streamów live YouTube dla kanałów:
+  - #nocnazmiana https://www.youtube.com/watch?v=aKQDjCIYQis - 24Hours - Relaxing Sleep Music
+  - #wojna https://www.youtube.com/watch?v=MOhF6V_nJKg - wiadomości o wojnie Irak/Izrael na stacji NBC
+  - #kosmos https://www.youtube.com/watch?v=xRPjKQtRXR8 - transmisja z ISS
+  - #tvrepublika https://www.youtube.com/watch?v=dzntyCTgJMQ - stream z kanału TV Republika
+  
+     
+![image](https://github.com/wykopx/WykopX/assets/123825950/7b25a48d-50e5-4368-8b45-0d0faf24313b)
+     
+      
+**Poprawki:**   
+   
 - wygląd wołanych @użytkowników w wiadomościach
 - wygląd awatarów profilowych
 - dopasowanie wielkości fontu czasu wysłania wiadomości
-
-
-### 2024-04-13 
-
-Zmiany:
-
+   
+   
+### 2024-04-13    
+    
+Poprawki:     
+         
 - usunięcie automatycznie dodawanego tagu kanału podczas odpisywania komuś na wiadomość
 ![image](https://github.com/wykopx/WykopX/assets/123825950/e5bbb4c6-76be-4e95-8532-0721ddfd427a)
-
+      
+**Nowe funkcje:**   
+      
 - dodanie dźwięku podczas zalogowania oraz wylogowania z Mikro**czatu** 
 - dodanie dźwięku podczas wysyłania wiadomości
-
-
+  
+    
 
 ### 2024-04-12 Otwarcie mikroczat.pl
 
