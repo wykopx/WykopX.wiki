@@ -163,8 +163,8 @@ Lista zmian na Mikro**czacie**
 
 Zmiany:
 - kliknięcie prawym przyciskiem na nazwę użytkownika w wiadomości lub na liście użytkowników:
-- - kopiuje nazwę użytkownika do schowka
-- - wstawia @użytkownika jako treść w edytorze nowej wiadomości
+  - kopiuje nazwę użytkownika do schowka
+  - wstawia @użytkownika jako treść w edytorze nowej wiadomości
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/cfae156a-93d9-48c7-b79a-0862c260a9c1)
    
