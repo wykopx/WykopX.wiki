@@ -139,7 +139,7 @@ Nie ma możliwości, aby jakiekolwiek dane na Twój temat wyciekły lub zostały
 
 Dzięki temu Twoje konto na Wykopie jest całkowicie bezpieczne - komunikacja między Tobą a Wykopem następuje bezpośrednio z Twojej przeglądarki internetowej od razu na serwery Wykopu, a serwer, na którym jest Mikro**czat** w ogóle nie bierze w tym udziału.
 
-Mikro**czat** jest aplikacją działającą w 100% po stronie klienta tzn. w Twojej przeglądarce. Mikro**czat** nie ma typowej dla innych aplikacji części backendowej działającej na osobnym serwerze, ponieważ - ze względów bezpieczeństwa - nie przetwarza na serwerze (ani w bazie danych) ŻADNYCH INFORMACJI, które przesyła między sobą Twoja przeglądarka i serwer Wykopu.
+Mikro**czat** jest aplikacją działającą w 100% po stronie klienta tzn. w Twojej przeglądarce. Mikro**czat** nie ma typowej dla innych aplikacji części backendowej działającej na osobnym serwerze, ponieważ - ze względów bezpieczeństwa - nie przetwarza na serwerze (ani w bazie danych) ŻADNYCH INFORMACJI, które przesyłają między sobą Twoja przeglądarka i serwer Wykopu.
 
 Cały kod aplikacji mikro**czatu** dostępny jest też publicznie - każdy może przeanalizować i upewnić się, że Twoje dane są bezpieczne. 
 Otwarcie kodu mikro**czatu**pozwala na zapewnienie 100% bezpieczeństwa podczas jego korzystania.
