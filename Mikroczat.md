@@ -25,7 +25,7 @@ Zobaczysz wszystkie komentarze pod każdym wpisem!
    
 # Kilka ciekawych funkcji
 
-- Obsługa animowanych avatarów    
+- **Obsługa animowanych avatarów **   
    
 Wykop pozwala na wgranie animowanego GIF-a jako avatar profilu, jednak ani na stronie internetowej, ani w aplikacjach nie wyświetla animacji.
 Mikro**czat** przy nazwie każdego użytkownika pokazuje avatary z animacją. 
@@ -33,9 +33,32 @@ Mikro**czat** przy nazwie każdego użytkownika pokazuje avatary z animacją.
 Przykład - animowany avatar @paputka na liście użytkowników:   
        
 ![animowany-avatar-paputka](https://github.com/wykopx/WykopX/assets/123825950/70272be9-db62-4985-bbfb-8545b782a178)
+      
+       
+- **kliknięcie prawym przyciskiem na nazwę użytkownika** (np. w wiadomości lub na liście osób w pokoju)
+  - kopiuje nazwę użytkownika do schowka
+  - wstawia nazwę @Użytkownika jako treść w edytorze nowej wiadomości
    
+
+- nie musisz podawać w treści wiadomości #tagu pokoju, w którym jesteś. Zostanie on dodany na końcu Twojej wiadomości automatycznie
+
+
+- jeśli w treści wiadomości dodasz wołanie oznaczając któregoś z użytkowników będących w pokoju, Twoja wiadomość wyśle się jako odpowiedź do jego najnowszej wiadomości na kanale (na wykopie doda się komentarz pod wpisem, a nie nowy wpis)
+
+- jeśli odpowiadasz komuś wołając go @NazwąUżytkownika, ale chcesz, żeby został on zawołany w nowym wpisie, a nie w komentarzu-odpowiedzi pod innym, istniejącym już wpisem dodaj **na początku wiadomości(!)** flagę `-n` albo `-w` (jak **N**owy **w**pis). 
+Alternatywnie możesz użyć też dowolnego z przełączników z tej listy -n --n -N --N -w --W /n /N /W /W +n +N +w +W
+       
+Pamiętaj, żeby przełącznik wpisać na samym początku wiadomości, przed właściwą treścią.
     
-   
+Przykład treści wiadomości:
+    
+![image](https://github.com/wykopx/WykopX/assets/123825950/e9ac05c5-2798-4e29-b485-f4d4f07e1835)
+
+
+
+
+
+
 ---
    
 # Pierwsze logowanie 
@@ -179,6 +202,13 @@ Liczba pokazująca liczbę wszystkich odsłon mikroczatu od dnia 14 kwietnia 202
 ![image](https://github.com/wykopx/WykopX/assets/123825950/cfae156a-93d9-48c7-b79a-0862c260a9c1)
       
       
+- Flaga --n tworzenia nowej dyskusji
+Jeśli odpowiadasz komuś wołając go @NazwaUzytkownika, ale chcesz, żeby został on zawołany w nowym wpisie, a nie w komentarzu-odpowiedzi pod innym, istniejącym już wpisem, dodaj **na początku wiadomości(!)** flagę `-n` albo `-w` (jak **N**owy **w**pis). 
+Alternatywnie możesz użyć też dowolnego z przełączników z tej listy -n --n -N --N -w --W /n /N /W /W +n +N +w +W
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/cc0e8f30-95b6-44fa-b9e9-a20e170a2c30)
+
+
 **Okno dialogowe wyboru kanałów:**
     
 - Dodanie nowych kanałów:
