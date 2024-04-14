@@ -25,7 +25,7 @@ Zobaczysz wszystkie komentarze pod każdym wpisem!
    
 # Kilka ciekawych funkcji
 
-- **Obsługa animowanych avatarów **   
+- **Obsługa animowanych avatarów**   
    
 Wykop pozwala na wgranie animowanego GIF-a jako avatar profilu, jednak ani na stronie internetowej, ani w aplikacjach nie wyświetla animacji.
 Mikro**czat** przy nazwie każdego użytkownika pokazuje avatary z animacją. 
@@ -44,7 +44,7 @@ Przykład - animowany avatar @paputka na liście użytkowników:
    
       
 - nie musisz podawać w treści wiadomości żadnego #tagu   
-Mikro**czat* zajmuje się odpowiednim oznaczeniem wszystkich wiadomości.   
+Mikro**czat** zajmuje się odpowiednim oznaczeniem wszystkich wiadomości.   
 #tag kanału na którym jesteś zostanie dodany na końcu Twojej wiadomości automatycznie
 
 
