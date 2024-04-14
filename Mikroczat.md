@@ -187,7 +187,7 @@ Wprowadzenie mniejszych przycisków dla pozostałych kanałów:
 ![image](https://github.com/wykopx/WykopX/assets/123825950/41bbd8a9-aae2-4cb3-9f3f-85ec3c19a7d2)
 
 Aktualizacja streamów live YouTube dla kanałów:
-- #nocnazmiana https://www.youtube.com/watch?v=aKQDjCIYQis - 24Hours - Relaxing Sleep Music - Soft Rain sleep - Deep Sleeping Music
+- #nocnazmiana https://www.youtube.com/watch?v=aKQDjCIYQis - 24Hours - Relaxing Sleep Music
 - #wojna https://www.youtube.com/watch?v=MOhF6V_nJKg - wiadomości o wojnie Irak/Izrael na stacji NBC
 - #kosmos https://www.youtube.com/watch?v=xRPjKQtRXR8 - transmisja z ISS
 - #tvrepublika https://www.youtube.com/watch?v=dzntyCTgJMQ - stream z kanału TV Republika
