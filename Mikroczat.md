@@ -163,9 +163,7 @@ Lista zmian na Mikro**czacie**
    
 Zmiany:   
    
-- kliknięcie prawym przyciskiem na nazwę użytkownika w wiadomości lub na liście użytkowników:
-  - kopiuje nazwę użytkownika do schowka
-  - wstawia @użytkownika jako treść w edytorze nowej wiadomości
+
 
 
 - dodanie liczby odsłon Mikro**czatu**
@@ -173,7 +171,13 @@ Liczba pokazująca liczbę wszystkich odsłon mikroczatu od dnia 14 kwietnia 202
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/892fbde9-42cf-4778-a6c0-808bedf51735)
 
+- kliknięcie prawym przyciskiem na nazwę użytkownika w wiadomości lub na liście użytkowników:
+  - kopiuje nazwę użytkownika do schowka
+  - wstawia @użytkownika jako treść w edytorze nowej wiadomości
 
+![image](https://github.com/wykopx/WykopX/assets/123825950/cfae156a-93d9-48c7-b79a-0862c260a9c1)
+   
+   
 
 - Dodanie nowych kanałów:
   - #związki
@@ -192,6 +196,7 @@ Aktualizacja streamów live YouTube dla kanałów:
 - #kosmos https://www.youtube.com/watch?v=xRPjKQtRXR8 - transmisja z ISS
 - #tvrepublika https://www.youtube.com/watch?v=dzntyCTgJMQ - stream z kanału TV Republika
 
+
 ![image](https://github.com/wykopx/WykopX/assets/123825950/7b25a48d-50e5-4368-8b45-0d0faf24313b)
 
    
@@ -200,9 +205,7 @@ Poprawki
 - wygląd awatarów profilowych
 - dopasowanie wielkości fontu czasu wysłania wiadomości
 
-![image](https://github.com/wykopx/WykopX/assets/123825950/cfae156a-93d9-48c7-b79a-0862c260a9c1)
-   
-   
+
 ### 2024-04-13 
 
 Zmiany:
