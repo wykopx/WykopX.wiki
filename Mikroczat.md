@@ -281,7 +281,7 @@ Pierwsze otwarcie #nocnejzmiany na Mikro**czacie** [[wpis na tagu #nocnazmiana](
 
 ---
    
-# Historia czatów na Wykopie
+# Historia czatow na Wykopie
 
 ## Mirkoloader / 2014
    
