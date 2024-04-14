@@ -38,9 +38,14 @@ Przykład - animowany avatar @paputka na liście użytkowników:
 - **kliknięcie prawym przyciskiem na nazwę użytkownika** (np. w wiadomości lub na liście osób w pokoju)
   - kopiuje nazwę użytkownika do schowka
   - wstawia nazwę @Użytkownika jako treść w edytorze nowej wiadomości
+      
    
-
-- nie musisz podawać w treści wiadomości #tagu pokoju, w którym jesteś. Zostanie on dodany na końcu Twojej wiadomości automatycznie
+![image](https://github.com/wykopx/WykopX/assets/123825950/cfae156a-93d9-48c7-b79a-0862c260a9c1)
+   
+      
+- nie musisz podawać w treści wiadomości żadnego #tagu   
+Mikro**czat* zajmuje się odpowiednim oznaczeniem wszystkich wiadomości.   
+#tag kanału na którym jesteś zostanie dodany na końcu Twojej wiadomości automatycznie
 
 
 - jeśli w treści wiadomości dodasz wołanie oznaczając któregoś z użytkowników będących w pokoju, Twoja wiadomość wyśle się jako odpowiedź do jego najnowszej wiadomości na kanale (na wykopie doda się komentarz pod wpisem, a nie nowy wpis)
