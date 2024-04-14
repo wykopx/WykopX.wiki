@@ -187,10 +187,13 @@ Liczba pokazująca liczbę wszystkich odsłon mikroczatu od dnia 14 kwietnia 202
   - #wojna
   - #f1
   - #famemma
+  - #wykop
+  - #mikroczat
     
 - Wprowadzenie mniejszych przycisków dla pozostałych kanałów bez miniaturek
     
-![image](https://github.com/wykopx/WykopX/assets/123825950/41bbd8a9-aae2-4cb3-9f3f-85ec3c19a7d2)
+![image](https://github.com/wykopx/WykopX/assets/123825950/8f41d7ab-c6c4-43c2-8c42-623f9d65dc42)
+
    
 **Zmiany na kanałach:**
 
