@@ -82,23 +82,23 @@ Możesz wejść na stronę https://mikroczat.pl/ i podać swój wykopowy token l
 
 Masz teraz dwie możliwości:
 
-- `userKeep`
-Token `userKeep` zaloguje Cię na stałe. 
+- `userKeep`   
+Token `userKeep` zaloguje Cię na stałe.    
 Jeśli użyjesz tokenu `userKeep` zostaniesz wylogowany z mikro**czatu** dopiero gdy klikniesz przycisk "Wyloguj"
-
-
-- `token`
-Po użyciu tego tokena zalogujesz się na maksymalnie 24 godziny. 
-Następnego dnia Wykop odświeży Twój osobisty token i mikro**czat** wyloguje cię z Twojego konta.
-
-Skopiuj wartość jednego z wybranych tokenów i wklej go na stronie https://mikroczat.pl/ w oknie logowania:
-
-![image](https://github.com/wykopx/WykopX/assets/123825950/10c0165c-76dc-4b49-a162-841d154dd511)
-
-
-Po zamknięciu okna zostaniesz automatycznie zalogowany na Mikro**czat** swoim kontem z Wykopu.
    
-
+   
+- `token`   
+Po użyciu tego tokena zalogujesz się na maksymalnie 24 godziny.    
+Następnego dnia Wykop odświeży Twój osobisty token i mikro**czat** wyloguje cię z Twojego konta.  
+    
+Skopiuj wartość jednego z wybranych tokenów i wklej go na stronie https://mikroczat.pl/ w oknie logowania:  
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/10c0165c-76dc-4b49-a162-841d154dd511)   
+  
+    
+Po zamknięciu okna zostaniesz automatycznie zalogowany na Mikro**czat** swoim kontem z Wykopu.
+      
+    
 ---
 
 # Bezpieczeństwo
