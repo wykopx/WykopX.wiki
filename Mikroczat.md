@@ -159,7 +159,16 @@ Poniżej lista niektórych funkcji, które mam w planach. Jeśli masz jakiś cie
 
 Lista zmian na Mikro**czacie**
 
+### 2024-04-14 
 
+Zmiany:
+- kliknięcie prawym przyciskiem na nazwę użytkownika w wiadomości lub na liście użytkowników:
+- - kopiuje nazwę użytkownika do schowka
+- - wstawia @użytkownika jako treść w edytorze nowej wiadomości
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/cfae156a-93d9-48c7-b79a-0862c260a9c1)
+   
+   
 ### 2024-04-13 
 
 Zmiany:
