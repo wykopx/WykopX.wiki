@@ -129,7 +129,7 @@ Po zamknięciu okna zostaniesz automatycznie zalogowany na Mikro**czat** swoim k
     
 ---
 
-# Bezpieczeństwo
+# Bezpieczenstwo
 
 Bardzo poważnie traktuję kwestię bezpieczeństwa, dlatego mikro**czat** jako aplikacja nie prosi Ciebie o dostęp do Twojego konta, nie zapisuje Twoich haseł ani w żaden sposób nie zapisuje Twoich danych. Co więcej - mikro**czat** nie jest oparty o żadną bazę danych. Aplikacja wczytuje się po otwarciu strony internetowej i nie są przesyłane ani zapisywane na serwer ŻADNE informacje, a w szczególności żadne informacje o Twoim koncie. 
 
