@@ -1,6 +1,15 @@
 Mikro**czat**: **https://mikroczat.pl/**
 
    
+# Spis treści
+- Czym jest Mikroczat
+- Kilka ciekawych funkcji
+- Pierwsze logowanie 
+- Wersja mobilna (w przygotowaniu)
+- Bezpieczeństwo, polityka prywatności i RODO
+- Lista pomysłów i planowanych funkcji
+- Changelog
+- Historia czatow na Wykopie od 2014 roku
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/b5011eb0-702a-4194-ad92-5e53bd303cea)
 
@@ -18,6 +27,8 @@ Jeśli odpisujesz konkretnej osobie, Twoja wiadomość wyśle się jako komentar
 
 Wiadomości są **odświeżane w czasie rzeczywistym**, więc w jednym miejscu widzisz **całą aktywność** na danym #tagu (kanale/pokoju).
 Zobaczysz wszystkie komentarze pod każdym wpisem! 
+
+Mikroczat w wersji testowej `beta` został uruchomiony 13 kwietnia 2024 roku.
 
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/b2db607d-1d99-4b3a-8f34-b8f6b4461caa)
