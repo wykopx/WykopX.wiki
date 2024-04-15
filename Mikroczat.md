@@ -2,14 +2,14 @@ Mikro**czat**: **https://mikroczat.pl/**
 
    
 # Spis treści
-- Czym jest Mikroczat
-- Kilka ciekawych funkcji
-- Pierwsze logowanie 
-- Wersja mobilna (w przygotowaniu)
-- Bezpieczeństwo, polityka prywatności i RODO
-- Lista pomysłów i planowanych funkcji
-- Changelog
-- Historia czatow na Wykopie od 2014 roku
+- [Czym jest Mikroczat](https://github.com/wykopx/WykopX/wiki/Mikroczat#czym-jest-mikroczat)
+- [Kilka ciekawych funkcji](https://github.com/wykopx/WykopX/wiki/Mikroczat#kilka-ciekawych-funkcji)
+- [Pierwsze logowanie](https://github.com/wykopx/WykopX/wiki/Mikroczat#pierwsze-logowanie)
+- [Wersja mobilna](https://github.com/wykopx/WykopX/wiki/Mikroczat#wersja-mobilna) (w przygotowaniu)
+- [Bezpieczeństwo, polityka prywatności i RODO](https://github.com/wykopx/WykopX/wiki/Mikroczat#bezpieczenstwo)
+- [Lista pomysłów i planowanych funkcji](https://github.com/wykopx/WykopX/wiki/Mikroczat#w-planach)
+- [Changelog](https://github.com/wykopx/WykopX/wiki/Mikroczat#changelog)
+- [Historia czatow na Wykopie od 2014 roku](https://github.com/wykopx/WykopX/wiki/Mikroczat#historia-czatow-na-wykopie)
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/b5011eb0-702a-4194-ad92-5e53bd303cea)
 
