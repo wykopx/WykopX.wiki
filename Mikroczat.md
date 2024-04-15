@@ -11,11 +11,13 @@ Mikro**czat**: **https://mikroczat.pl/**
 - [Lista pomysłów i planowanych funkcji](https://github.com/wykopx/WykopX/wiki/Mikroczat#w-planach)
 - [Changelog](https://github.com/wykopx/WykopX/wiki/Mikroczat#changelog)
 - [Historia czatow na Wykopie od 2014 roku](https://github.com/wykopx/WykopX/wiki/Mikroczat#historia-czatow-na-wykopie)
-
+    
+    
+  
 ![image](https://github.com/wykopx/WykopX/assets/123825950/b5011eb0-702a-4194-ad92-5e53bd303cea)
-
-
-
+   
+   
+   
 # Czym jest Mikro**czat**
 Mikroczat całkowicie zmienia koncepcję korzystania z Wykopu i Mikrobloga zamieniając #tagi na kanały tematyczne / pokoje czatowe.   
 
