@@ -2,9 +2,10 @@ Mikro**czat**: **https://mikroczat.pl/**
 
    
 # Spis treści
+- [Jak się zalogować](https://github.com/wykopx/WykopX/wiki/Mikroczat#pierwsze-logowanie)
+  
 - [Czym jest Mikroczat](https://github.com/wykopx/WykopX/wiki/Mikroczat#czym-jest-mikroczat)
 - [Kilka ciekawych funkcji](https://github.com/wykopx/WykopX/wiki/Mikroczat#kilka-ciekawych-funkcji)
-- [Pierwsze logowanie](https://github.com/wykopx/WykopX/wiki/Mikroczat#pierwsze-logowanie)
 - [Wersja mobilna](https://github.com/wykopx/WykopX/wiki/Mikroczat#wersja-mobilna) (w przygotowaniu)
 - [Bezpieczeństwo, polityka prywatności i RODO](https://github.com/wykopx/WykopX/wiki/Mikroczat#bezpieczenstwo)
 - [Lista pomysłów i planowanych funkcji](https://github.com/wykopx/WykopX/wiki/Mikroczat#w-planach)
