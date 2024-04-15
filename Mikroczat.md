@@ -126,7 +126,27 @@ Skopiuj wartość jednego z wybranych tokenów i wklej go na stronie https://mik
     
 Po zamknięciu okna zostaniesz automatycznie zalogowany na Mikro**czat** swoim kontem z Wykopu.
       
-    
+  
+
+---
+
+# Wersja mobilna
+
+**Mikroczat powstał kilka dni temu i niestety jeszcze nie jest dostępna wersja mobilna działająca na smartfonach**
+  
+Samo zrobienie interfejsu mobilnego jest proste, natomiast ważna jest kwestia bezpieczeństwa i logowania. 
+
+Mikroczat nie przechowuje i nie będzie przechowywał żadnych informacji dotyczących logowania, haseł czy tokenów użytkowników (byłoby to potencjalnie niebezpieczne oraz komplikowało kwestie RODO i przechowywania danych osobowych), pracuję obecnie nad jak najprostrzym dla użytkownika, ale też maksymalnie bezpiecznym rozwiązaniem.
+
+Przykładowo Mikroczat mógłby zapisywać na serwerze Twój token logowania i przypisać do niego unikalny kod autoryzacyjny np. `9AF36`, który wystarczyłoby podać w telefonie, po czym następowałoby automatyczne zalogowanie Twoimi danymi. Łatwo i szybko.
+
+To rozwiązanie jest proste i skuteczne ma jednak 3 duże wady:
+- stałbym się w tym momencie administratorem Twoich danych osobowych i zgodnie z dyrektywami Unii Europejskiej zaczęłyby na mnie ciążyć ogromna odpowiedzialność i [obowiązki](https://gdpr.pl/baza-wiedzy/akty-prawne/interaktywny-tekst-gdpr/artykul-24-obowiazki-administratora)
+- potencjalnie mógłbym wykorzystać Twój token niezgodnie z prawem i uzyskać dostęp do Twojego konta (a tego nie chcesz ani Ty, ani ja)
+- ktoś, kto włamałby się na serwer Mikroczatu mógłby uzyskać dostęp do danych osobowych użytkowników
+
+Tak więc cierpliwości. Wersja mobilna mikroczatu jest w fazie przygotowań.
+
 ---
 
 # Bezpieczenstwo
