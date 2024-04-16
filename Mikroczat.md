@@ -216,6 +216,10 @@ Poniżej lista niektórych funkcji, które mam w planach. Jeśli masz jakiś cie
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/2d2faf58-6ba0-4913-851d-b08249c80fbe)
 
+- lista notatek zapisanych przy użytkownikach
+
+- lista użytkowników, którzy dodali cię na czarną listę (zablokowali)
+
 
 
 ***
