@@ -242,6 +242,12 @@ Nowe funkcje:
   - wiadomość z oficjalnej aplikacji "Wykop" na Androida
   - wiadomość z oficjalnej aplikacji "Wykop" na iPhonie/iOS
   - wiadomość z aplikacji "Wypiek"
+
+- nowy obrazek dla kanału #sejm (SEJMFLIX) 
+    
+![image](https://github.com/wykopx/WykopX/assets/123825950/4055d349-9d8d-4cf7-a60c-a46e82be5597)
+
+    
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/0dfacda7-de39-4634-ae54-343bdfbbef93)
 
