@@ -252,7 +252,7 @@ Nowe funkcje:
   - ikonka dzwonka `🕭` pojawia się w tytule karty  gdy pojawią się nowe wiadomości, a karta jest w tle
   - liczba nowych wiadomości np. `(1)` na kanale, który otwarty jest na karcie w tle
   - jeśli ktoś Cię woła pojawi się inna ikonka dzwonka `🔔`
-  - jeśli ktoś Cię woła pojawi się w nawiasie liczba wiadomości, w których jest wołanie Twojego nicku np. 🔔 (2/8)
+  - jeśli ktoś Cię woła pojawi się w nawiasie liczba wiadomości, w których jest wołanie Twojego nicku np. `🔔 (2/8)`
 
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/c2999cae-aaef-488e-9527-8ec715d1cf23)
