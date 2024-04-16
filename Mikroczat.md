@@ -248,7 +248,7 @@ Nowe funkcje:
    
 - przełączanie układu YouTube/Spotify
    - tymczasowo wyłączona playlista Spotify
-   - przy przełączeniu YouTube na większą przestrzeń po lewej lub ukryciu, lista osób na kanale zajmuje całą wysokość strony
+   - lista osób na kanale zajmuje automatycznie całą wysokość strony, gdy przełączymy wyświetlanie YouTube z górnego prawego rogu
    - poprawki przy przełączaniu układu Spotify i wyświetlania tapety kanału
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/7c49a65f-9524-437b-bb4f-d77f9cb812ed)
