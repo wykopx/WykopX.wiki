@@ -256,7 +256,7 @@ Poprawki:
    - poprawienie przełączania układu Spotify i wyświetlania tapety kanału
    - poprawki kopiowania nazwy użytkownika klikając prawym przyciskiem myszy
    Nie otwiera się menu kontekstowe przeglądarki, a kursor ustawia się automatycznie w polu pisania wiadomości po wklejonej nazwie użytkownika
-
+   - zmiana wielkości czcionki w wiadomościach
    
 ### 2024-04-15 
    
