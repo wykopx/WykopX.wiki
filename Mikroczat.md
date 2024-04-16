@@ -88,7 +88,7 @@ Wybierz ten, który odpowiada Ci najbardziej
    
 ## 1. Przycisk Mikroczat na belce
 
-Jest to najprostszy najwygodniejszy sposób logowania.
+Jest to najprostszy i najwygodniejszy sposób logowania.
    
 - Zainstaluj rozszerzenie [Tampermonkey](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) albo [Violentmonkey](https://chromewebstore.google.com/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag) albo [dowolne inne](https://chromewebstore.google.com/search/userscript?itemTypes=EXTENSION&minimalRating=2) obsługujące skrypty userscript
    
