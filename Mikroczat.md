@@ -249,11 +249,13 @@ Nowe funkcje:
 - przełączanie układu YouTube/Spotify
    - tymczasowo wyłączona playlista Spotify
    - lista osób na kanale zajmuje automatycznie całą dostępną wysokość, gdy zmienimy domyślny układ wyświetlania YouTube w górnym prawym rogu
-   - poprawki przy przełączaniu układu Spotify i wyświetlania tapety kanału
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/7c49a65f-9524-437b-bb4f-d77f9cb812ed)
 
-
+Poprawki:
+   - poprawienie przełączania układu Spotify i wyświetlania tapety kanału
+   - poprawki kopiowania nazwy użytkownika klikając prawym przyciskiem myszy
+   Nie otwiera się menu kontekstowe przeglądarki, a kursor ustawia się automatycznie w polu pisania wiadomości po wklejonej nazwie użytkownika
 
    
 ### 2024-04-15 
