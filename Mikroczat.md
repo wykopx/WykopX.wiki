@@ -228,6 +228,29 @@ Poniżej lista niektórych funkcji, które mam w planach. Jeśli masz jakiś cie
 
 Lista zmian na Mikro**czacie**
 
+
+### 2024-04-16 
+
+Nowe funkcje:
+
+- pokazywanie porad dotyczących korzystania z Mikroczatu
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/34c7b847-52e8-436d-9539-32b2d7a36622)
+   
+   
+   
+### 2024-04-15 
+   
+Nowe funkcje:
+   
+- uznaczenie gorących kanałów w trakcie trwających eventów i transmisji wydarzeń live na YouTubie
+    
+![image](https://github.com/wykopx/WykopX/assets/123825950/6d42bf42-7db8-492a-8483-e1ad60ce3187)
+      
+   
+   
+
+
 ### 2024-04-14 
    
 Zmiany:      
