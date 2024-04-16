@@ -250,7 +250,7 @@ Nowe funkcje:
       
 - liczba nieprzeczytanych, nowych wiadomości
   - ikonka dzwonka `🕭` pojawia się w tytule karty  gdy pojawią się nowe wiadomości, a karta jest w tle
-  - liczba nowych wiadomości np. `(1)` na kanale, który otwarty jest na karcie w tle
+  - liczba nowych wiadomości np. `🕭 (1)` na kanale, który otwarty jest na karcie w tle
   - jeśli ktoś Cię woła pojawi się inna ikonka dzwonka `🔔`
   - jeśli ktoś Cię woła pojawi się w nawiasie liczba wiadomości, w których jest wołanie Twojego nicku np. `🔔 (2/8)`
 
