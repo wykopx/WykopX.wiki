@@ -242,13 +242,17 @@ Nowe funkcje:
 ### 2024-04-15 
    
 Nowe funkcje:
-   
+     
 - uznaczenie gorących kanałów w trakcie trwających eventów i transmisji wydarzeń live na YouTubie
-    
-![image](https://github.com/wykopx/WykopX/assets/123825950/6d42bf42-7db8-492a-8483-e1ad60ce3187)
       
+![image](https://github.com/wykopx/WykopX/assets/123825950/6d42bf42-7db8-492a-8483-e1ad60ce3187)
+         
+      
+- liczba nowych wiadomości na kanale, który otwarty jest na karcie w tle
    
-   
+![image](https://github.com/wykopx/WykopX/assets/123825950/c2999cae-aaef-488e-9527-8ec715d1cf23)
+      
+      
 
 
 ### 2024-04-14 
