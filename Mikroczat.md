@@ -237,6 +237,14 @@ Nowe funkcje:
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/34c7b847-52e8-436d-9539-32b2d7a36622)
    
+- dodatkowe oznaczenia z jakiej aplikacji została wysłana wiadomość
+  na przykładzie poniżej:   
+  - wiadomość z oficjalnej aplikacji "Wykop" na Androida
+  - wiadomość z oficjalnej aplikacji "Wykop" na iPhonie/iOS
+  - wiadomość z aplikacji "Wypiek"
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/0dfacda7-de39-4634-ae54-343bdfbbef93)
+
    
    
 ### 2024-04-15 
