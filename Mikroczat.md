@@ -207,6 +207,9 @@ Poniżej lista niektórych funkcji, które mam w planach. Jeśli masz jakiś cie
 
 - zamiana domyślnych systemowych emoji na emotki z Gadu-Gadu na przykład ☹😡😛😕🙂❗❓ ![gg](https://github.com/wykopx/WykopX/assets/123825950/a132012e-08db-4580-af57-c2f64f3d9471)
 
+- #losowymirekczat - czyli losowanie randomowego Mirka/Mirabelki tak jak w umarłym projekcie:
+https://wykop.pl/link/7000301/pogadaj-z-losowym-mirkiem-0-0 https://losowyczat.pl/
+
 - okno z możliwością zmiany ustawień, włączania / wyłączania funkcji
 
 - skórki kolorystyczne (oprócz trybów nocny/dzienny)
