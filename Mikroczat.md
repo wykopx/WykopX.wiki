@@ -241,6 +241,14 @@ Dodanie obsługi `Zalgo Text`
     
 ![image](https://github.com/wykopx/WykopX/assets/123825950/2899f43c-357e-4bd1-95c8-989968a049de)
 
+Pokazywanie statystyk dotyczących pokoju, w którym jesteśmy
+- pokazywana liczba osób online
+- liczba rozpoczętych dyskusji 
+- liczba wszystkich wiadomości 
+- łączna liczba plusów jakie zostały dodane do wszystkich wczytanych wiadomości
+- czas ostatniej załadowanej wiadomości
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/5d4ac184-046a-4f19-9f95-9542ab9d9a5e)
 
 
 
