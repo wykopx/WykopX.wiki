@@ -234,6 +234,16 @@ https://losowyczat.pl/
 Lista zmian na Mikro**czacie**
 
 
+
+### 2024-04-20
+
+Dodanie obsługi `Zalgo Text`
+    
+![image](https://github.com/wykopx/WykopX/assets/123825950/2899f43c-357e-4bd1-95c8-989968a049de)
+
+
+
+
 ### 2024-04-16 
 
 Nowe funkcje:
