@@ -34,7 +34,6 @@ Zobaczysz wszystkie komentarze pod każdym wpisem!
 Mikroczat w wersji testowej `beta` został uruchomiony 13 kwietnia 2024 roku.
 
 
-![image](https://github.com/wykopx/WykopX/assets/123825950/b2db607d-1d99-4b3a-8f34-b8f6b4461caa)
     
    
 # Kilka ciekawych funkcji
