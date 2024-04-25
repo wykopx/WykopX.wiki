@@ -109,7 +109,7 @@ Kliknięcie **prawym przyciskiem myszy** otworzy mikro**czat** w nowym, minimali
 ## 2. Logowanie tokenem
    
 Możesz wejść na stronę https://mikroczat.pl/ i podać swój wykopowy token logowania, który Wykop przydziela Tobie raz na 24 godziny.
-
+Nie jet to trudne, a zrobić to wystarczy tylko jeden raz.
 
 - Wejdź na Wykop
 - Otwórz panel narzędzi deweloperskich klawiszem `F12` lub skrótem klawiaturowym `CTRL` + `SHIFT` + `C`
@@ -124,14 +124,14 @@ Możesz wejść na stronę https://mikroczat.pl/ i podać swój wykopowy token l
 Masz teraz dwie możliwości:
 
 - `userKeep`   
-Token `userKeep` zaloguje Cię na stałe.    
-Jeśli użyjesz tokenu `userKeep` zostaniesz wylogowany z mikro**czatu** dopiero gdy klikniesz przycisk "Wyloguj"
-   
+Użyj krótszego tokenu `userKeep` jeśli chcesz być zalogowany na stałe. Nie będzie potem już trzeba wklejać tokenu - Mikroczat będzie automatycznie odświeżał go przy kolejnych odwiedzinach. Zawsze możesz wylogować się z Mikroczatu klikając przycisk "Wyloguj". Wtedy Twój token jest usuwany z pamięci przeglądarki.
+       
    
 - `token`   
 Po użyciu tego tokena zalogujesz się na maksymalnie 24 godziny.    
-Następnego dnia Wykop odświeży Twój osobisty token i mikro**czat** wyloguje cię z Twojego konta.  
+Następnego dnia Wykop odświeży Twój osobisty token i mikro**czat** wyloguje cię z Twojego konta.  Jeśli będziesz chciał zalogować się na Mikroczat ponownie, będzie trzeba podać nowy, odświeżony token.
     
+
 Skopiuj wartość jednego z wybranych tokenów i wklej go na stronie https://mikroczat.pl/ w oknie logowania:  
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/10c0165c-76dc-4b49-a162-841d154dd511)   
@@ -140,6 +140,8 @@ Skopiuj wartość jednego z wybranych tokenów i wklej go na stronie https://mik
 Po zamknięciu okna zostaniesz automatycznie zalogowany na Mikro**czat** swoim kontem z Wykopu.
       
   
+UWAGA. Mikroczat w żadnym przypadku nie zapisuje ani nie przesyła na swój serwer twoich tokenów, ponieważ są to dane wrażliwe.
+Tokeny są zapisane bezpiecznie tylko w Twojej przeglądarce (lokalnie na Twoim komputerze) i nikt, oprócz Ciebie, nie ma do nich dostępu.
 
 ---
 
