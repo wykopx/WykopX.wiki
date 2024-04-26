@@ -8,7 +8,7 @@ Wszystkie poniższe funkcje wymagają do działania zainstalowanego skryptu [Wyk
 ***
 
 
-# Przejdź na #tag
+# Przejdz na #tag
 
 **Edytuj nagłówek tagu, aby przejść na inny** 
 - znana ze starego wykopu funkcja pozwalająca na przejście na dowolny tag po wpisaniu go w belkę wyświetloną na stronach #tagów
