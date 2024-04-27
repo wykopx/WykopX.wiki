@@ -48,14 +48,23 @@ Przykład - animowany avatar @paputka na liście użytkowników:
 ![animowany-avatar-paputka](https://github.com/wykopx/WykopX/assets/123825950/70272be9-db62-4985-bbfb-8545b782a178)
       
        
-- **kliknięcie prawym przyciskiem na nazwę użytkownika** (np. w wiadomości lub na liście osób w pokoju)
-  - kopiuje nazwę użytkownika do schowka
-  - wstawia nazwę @Użytkownika jako treść w edytorze nowej wiadomości
-      
+### Odpowiadanie w dyskusjach
+- dwukrotne kliknięcie w dowolną wiadomość włącza tryb dyskusji
+  - znikają z okna czatu wszystkie wiadomości spoza wybranej dyskusji
+  - automatycznie włącza się tryb odpowiedzi na wybraną dyskusję (dodasz komentarz, a nie nowy wpis)
+  - każda dyskusja ma unikalny kolor generowany na podstawie id wpisu rozpoczynającego dyskusję
    
-![image](https://github.com/wykopx/WykopX/assets/123825950/cfae156a-93d9-48c7-b79a-0862c260a9c1)
+![image](https://github.com/wykopx/WykopX/assets/123825950/9b33108b-6b7e-4335-9812-d5d335eceaf4)
    
+   
+- **kliknięcie prawym przyciskiem na nazwę użytkownika** w dowolnej wiadomości
+  - ustawia tryb odpowiadania na dyskusję (dodasz komentarz, a nie nowy wpis)
+  - wstawia nazwę @Użytkownika jako treść w edytorze nowej wiadomości (zawołasz go)
+        
+     
+![image](https://github.com/wykopx/WykopX/assets/123825950/b77d3f22-4865-49cf-81d7-5e904c78e58e)
       
+         
 - nie musisz podawać w treści wiadomości żadnego #tagu   
 Mikro**czat** zajmuje się odpowiednim oznaczeniem wszystkich wiadomości.   
 #tag kanału na którym jesteś zostanie dodany na końcu Twojej wiadomości automatycznie
