@@ -122,13 +122,15 @@ Rozszerzenie "Wykop X" do przeglądarek Chrome/Edge/Opera/Kiwi/Firefox w Chrome 
 
 
 
-# Mikroczat.pl
-**🗯 Mikroczat** to nowa jakość korzystania z Wykopu. Mikroblog zamienia się w czat, #tagi w pokoje tematyczne.    
+# mikroczat.pl
+**🗯 Mikroczat** to nowy sposób korzystania z Wykopu i mikrobloga. Mikroblog zamienia się w czat, #tagi w pokoje tematyczne.    
 Rozmowy i dyskusje w starej, dobrze znanej boomerom formie czatów, za to z nowymi funkcjami! 
+
+Wchodzisz na **🗯 Mikroczat** i widzisz wszystkie dyskusje, jakie odbywają się na mirko w danym pokoju.
    
 **Czateria.pl** i **Polczat.pl** mogą się schować 😉
    
-Więcej informacji znajdziesz tutaj: [MikroCzat](https://github.com/wykopx/WykopX/wiki/MikroCzat)    
+Więcej informacji znajdziesz tutaj: [Mikroczat](https://github.com/wykopx/WykopX/wiki/MikroCzat)    
 
    
    
