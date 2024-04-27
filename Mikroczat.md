@@ -120,11 +120,11 @@ Nie jet to trudne, a zrobić to wystarczy tylko jeden raz.
 - w głównym okienku pojawi się lista kilku wartości. Nas interesują tylko `userKeep` (do logowania na dłużej) lub `token` (do logowania na 24h) oraz 
    
    
-W Chrome/Edge/Opera:
+W Chrome/Edge/Opera:   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/7d542580-82b0-4b27-9ff1-8d31603f29a3)
     
    
-W Firefoxie:    
+W Firefoxie:      
 ![image](https://github.com/wykopx/WykopX/assets/123825950/bf859cce-2399-4860-80a9-8e487f92857c)
    
    
