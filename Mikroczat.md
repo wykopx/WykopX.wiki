@@ -105,22 +105,29 @@ Kliknięcie **prawym przyciskiem myszy** otworzy mikro**czat** w nowym, minimali
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/4dae2e19-5afc-43e3-b828-80fe63a6cd51)
 
+   
 
 ## 2. Logowanie tokenem
    
-Możesz wejść na stronę https://mikroczat.pl/ i podać swój wykopowy token logowania, który Wykop przydziela Tobie raz na 24 godziny.
+Możesz wejść na stronę https://mikroczat.pl/ i podać swój wykopowy token logowania.
 Nie jet to trudne, a zrobić to wystarczy tylko jeden raz.
 
 - Wejdź na Wykop
 - Otwórz panel narzędzi deweloperskich klawiszem `F12` lub skrótem klawiaturowym `CTRL` + `SHIFT` + `C`
-- Przejdź na zakładkę `Aplikacja`
-- w panelu po lewej w sekcji `Pamięć` wybierz `Pamięć lokalna` i znajdź na liście `https://wykop.pl`
-- w głównym okienku pojawi się lista kilku wartości. Nas interesują tylko `token` (do logowania na 24h) oraz `userKeep` (do logowania na dłużej)
-
-
-![image](https://github.com/wykopx/WykopX/assets/123825950/7d1b8896-f174-4666-9cdb-cf25c61a89fe)
-
-
+- Przejdź na zakładkę `Aplikacja` (W Firefoxie `Dane`)
+- w panelu po lewej w sekcji `Pamięć` wybierz `Pamięć lokalna` (w Firefoxie `Lokalna pamięć`
+- znajdź na liście `https://wykop.pl`
+- w głównym okienku pojawi się lista kilku wartości. Nas interesują tylko `userKeep` (do logowania na dłużej) lub `token` (do logowania na 24h) oraz 
+   
+   
+W Chrome/Edge/Opera:
+![image](https://github.com/wykopx/WykopX/assets/123825950/7d542580-82b0-4b27-9ff1-8d31603f29a3)
+    
+   
+W Firefoxie:    
+![image](https://github.com/wykopx/WykopX/assets/123825950/bf859cce-2399-4860-80a9-8e487f92857c)
+   
+   
 Masz teraz dwie możliwości:
 
 - `userKeep`   
