@@ -5,7 +5,7 @@ Mikro**czat**: **https://mikroczat.pl/**
 - [Jak się zalogować](https://github.com/wykopx/WykopX/wiki/Mikroczat#pierwsze-logowanie)
   
 - [Czym jest Mikroczat](https://github.com/wykopx/WykopX/wiki/Mikroczat#czym-jest-mikroczat)
-- [Kilka ciekawych funkcji](https://github.com/wykopx/WykopX/wiki/Mikroczat#kilka-ciekawych-funkcji)
+- [Podstawy obsługi mikroczatu](https://github.com/wykopx/WykopX/wiki/Mikroczat#podstawy-obslugi)
 - [Wersja mobilna](https://github.com/wykopx/WykopX/wiki/Mikroczat#wersja-mobilna) (w przygotowaniu)
 - [Bezpieczeństwo, polityka prywatności i RODO](https://github.com/wykopx/WykopX/wiki/Mikroczat#bezpieczenstwo)
 - [Lista pomysłów i planowanych funkcji](https://github.com/wykopx/WykopX/wiki/Mikroczat#w-planach)
@@ -36,7 +36,7 @@ Mikroczat w wersji testowej `beta` został uruchomiony 13 kwietnia 2024 roku.
 
     
    
-# Kilka ciekawych funkcji
+# PODSTAWY OBSLUGI
 
 - **Obsługa animowanych avatarów**   
    
