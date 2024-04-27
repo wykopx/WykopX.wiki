@@ -38,16 +38,7 @@ Mikroczat w wersji testowej `beta` został uruchomiony 13 kwietnia 2024 roku.
    
 # PODSTAWY OBSLUGI
 
-- **Obsługa animowanych avatarów**   
-   
-Wykop pozwala na wgranie animowanego GIF-a jako avatar profilu, jednak ani na stronie internetowej, ani w aplikacjach nie wyświetla animacji.
-Mikro**czat** przy nazwie każdego użytkownika pokazuje avatary z animacją. 
-    
-Przykład - animowany avatar @paputka na liście użytkowników:   
-       
-![animowany-avatar-paputka](https://github.com/wykopx/WykopX/assets/123825950/70272be9-db62-4985-bbfb-8545b782a178)
-      
-       
+
 ### Odpowiadanie w dyskusjach
 
 - **TRYB ODPOWIADANIA NA DYSKUSJĘ**
@@ -176,6 +167,22 @@ Tokeny są zapisane bezpiecznie tylko w Twojej przeglądarce (lokalnie na Twoim 
 
 ---
 
+
+### Inne
+
+- **Obsługa animowanych avatarów**   
+   
+Wykop pozwala na wgranie animowanego GIF-a jako avatar profilu, jednak ani na stronie internetowej, ani w aplikacjach nie wyświetla animacji.
+Mikro**czat** przy nazwie każdego użytkownika pokazuje avatary z animacją. 
+    
+Przykład - animowany avatar @paputka na liście użytkowników:   
+       
+![animowany-avatar-paputka](https://github.com/wykopx/WykopX/assets/123825950/70272be9-db62-4985-bbfb-8545b782a178)
+      
+       
+
+
+---
 # Wersja mobilna
 
 **Mikroczat powstał kilka dni temu i niestety jeszcze nie jest dostępna wersja mobilna działająca na smartfonach**
