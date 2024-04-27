@@ -49,18 +49,30 @@ Przykład - animowany avatar @paputka na liście użytkowników:
       
        
 ### Odpowiadanie w dyskusjach
-- dwukrotne kliknięcie w dowolną wiadomość włącza tryb dyskusji
-  - znikają z okna czatu wszystkie wiadomości spoza wybranej dyskusji
-  - automatycznie włącza się tryb odpowiedzi na wybraną dyskusję (dodasz komentarz, a nie nowy wpis)
+
+- **TRYB ODPOWIADANIA NA DYSKUSJĘ**
+  - jeśli odpowiadasz na dyskusję, pojawi się po lewej stronie kolorowy numer ID danej dyskusji   
   - każda dyskusja ma unikalny kolor generowany na podstawie id wpisu rozpoczynającego dyskusję
+![image](https://github.com/wykopx/WykopX/assets/123825950/2cfb47a1-f349-4102-a382-24c5e77d4b9e)
+  - twoja wiadomość zostanie wysłana jako komentarz, a nie jako nowy wpis
+   
+- **kliknięcie prawym przyciskiem na nazwę użytkownika** w dowolnej wiadomości
+  - ustawia tryb odpowiadania na dyskusję
+  - wstawia nazwę @Użytkownika jako treść w edytorze nowej wiadomości 
+  - użytkownik zostanie zawołany do Twojej wiadomości
+  - użytkownik dostanie powiadomienie dźwiękowe o Twojej wiadomości
+  - Twoja wiadomość wyświetli mu się wyróżniona kolorystycznie    
+   
+   
+- **TRYB DYSKUSJI**
+  - uruchom **tryb dyskusji** klikając dwukrotnie na dowolną wiadomość
+  - w trybie dyskusji znikają z wszystkie wiadomości spoza wybranej dyskusji
+  - automatycznie włącza się tryb odpowiedzi na wybraną dyskusję (dodasz komentarz, a nie nowy wpis)
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/9b33108b-6b7e-4335-9812-d5d335eceaf4)
    
    
-- **kliknięcie prawym przyciskiem na nazwę użytkownika** w dowolnej wiadomości
-  - ustawia tryb odpowiadania na dyskusję (dodasz komentarz, a nie nowy wpis)
-  - wstawia nazwę @Użytkownika jako treść w edytorze nowej wiadomości (zawołasz go)
-        
+
      
 ![image](https://github.com/wykopx/WykopX/assets/123825950/b77d3f22-4865-49cf-81d7-5e904c78e58e)
       
