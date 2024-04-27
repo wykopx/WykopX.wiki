@@ -68,22 +68,25 @@ Mikroczat w wersji testowej `beta` został uruchomiony 13 kwietnia 2024 roku.
      
    
    
-     
-      
          
 - nie musisz podawać w treści wiadomości żadnego #tagu   
 Mikro**czat** zajmuje się odpowiednim oznaczeniem wszystkich wiadomości.   
 #tag kanału na którym jesteś zostanie dodany na końcu Twojej wiadomości automatycznie
 
 
-- jeśli w treści wiadomości dodasz wołanie oznaczając któregoś z użytkowników będących w pokoju, Twoja wiadomość wyśle się jako odpowiedź do jego najnowszej wiadomości na kanale (na wykopie doda się komentarz pod wpisem, a nie nowy wpis)
+- jeśli w treści wiadomości dodasz wołanie oznaczając któregoś z użytkowników będących w pokoju, Twoja wiadomość wyśle się jako odpowiedź do **jego najnowszej wiadomości** na kanale (na wykopie doda się komentarz pod wpisem, a nie nowy wpis)
 
-- jeśli odpowiadasz komuś wołając go @NazwąUżytkownika, ale chcesz, żeby został on zawołany w nowym wpisie, a nie w komentarzu-odpowiedzi pod innym, istniejącym już wpisem dodaj **na początku wiadomości(!)** flagę `-n` albo `-w` (jak **N**owy **w**pis). 
-Alternatywnie możesz użyć też dowolnego z przełączników z tej listy -n --n -N --N -w --W /n /N /W /W +n +N +w +W
+
+### PRZELACZNIKI
+
+Jeśli wołasz kogoś wpisując w wiadomości @NazwęUżytkownika, ale chcesz, żeby został on zawołany **w nowym wpisie**, a nie w komentarzu jako odpowiedzi pod innym, istniejącym już wpisem dodaj **na początku wiadomości(!)** flagę `-N`  (jak **N**owa dyskusja). 
+
+Alternatywnie możesz użyć też dowolnego z przełączników z tej listy   
+`-n` `--n` `-N` `--N` `/n` `/N` `+n` `+N`
        
-Pamiętaj, żeby przełącznik wpisać na samym początku wiadomości, przed właściwą treścią.
+Pamiętaj, żeby przełącznik wpisać na samym początku wiadomości, przed właściwą treścią i nazwą wołanego użytkownika
     
-Przykład treści wiadomości:
+Przykład użycia przełącznika `-N`:
     
 ![image](https://github.com/wykopx/WykopX/assets/123825950/e9ac05c5-2798-4e29-b485-f4d4f07e1835)
 
