@@ -62,19 +62,19 @@ Przykład - animowany avatar @paputka na liście użytkowników:
   - użytkownik zostanie zawołany do Twojej wiadomości
   - użytkownik dostanie powiadomienie dźwiękowe o Twojej wiadomości
   - Twoja wiadomość wyświetli mu się wyróżniona kolorystycznie    
-   
-   
+![image](https://github.com/wykopx/WykopX/assets/123825950/b77d3f22-4865-49cf-81d7-5e904c78e58e)
+      
+      
 - **TRYB DYSKUSJI**
   - uruchom **tryb dyskusji** klikając dwukrotnie na dowolną wiadomość
   - w trybie dyskusji znikają z wszystkie wiadomości spoza wybranej dyskusji
   - automatycznie włącza się tryb odpowiedzi na wybraną dyskusję (dodasz komentarz, a nie nowy wpis)
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/9b33108b-6b7e-4335-9812-d5d335eceaf4)
-   
-   
-
      
-![image](https://github.com/wykopx/WykopX/assets/123825950/b77d3f22-4865-49cf-81d7-5e904c78e58e)
+   
+   
+     
       
          
 - nie musisz podawać w treści wiadomości żadnego #tagu   
