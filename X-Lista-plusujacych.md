@@ -41,7 +41,8 @@ Wybierz jedno z polecanych rozszerzeń:
 
 ## Więcej informacji o skrypcie
 Znalezisko na Wykopie:   
-- https://wykop.pl/link/7427401/lista-plusujacych-i-przycisk-ulubione
+- https://wykop.pl/link/7427401/lista-plusujacych-i-przycisk-ulubione   
+   
 Wpis na mikroblogu:   
 - https://wykop.pl/wpis/76030067/hej-dodalem-kilka-rzeczy-do-wczorajszego-skryptu-d
 
