@@ -38,7 +38,7 @@ Wybierz jedno z polecanych rozszerzeń:
 Po zainstalowaniu rozszerzenia wejdź na stronę skryptu:    
 https://greasyfork.org/pl/scripts/489949-listy-plusujacych-i-przycisk-ulubione
     
-i kliknij na zielony przycisk "Zainstaluj"
+i kliknij na zielony przycisk "Zainstaluj skrypt"
     
 ![image](https://github.com/wykopx/WykopX/assets/123825950/97495757-2c40-40c4-a52d-4ca11b944826)
     
