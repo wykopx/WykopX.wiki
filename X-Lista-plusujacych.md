@@ -32,8 +32,8 @@ Skrypt działa na przeglądarkach: Chrome, Edge, Opera, Firefox
     
 Aby zainstalować skrypty takie jak ten musisz mieć w przeglądarce rozszerzenie, które je uruchamia   
 Wybierz jedno z polecanych rozszerzeń:   
-- Tampermonkey: dla przeglądarek: [Google Chrome](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) | [Mozilla Firefox](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/) | [Edge](https://microsoftedge.microsoft.com/addons/detail/iikmkjmpaadaobahmlepeloendndfphd) | [Opera](https://addons.opera.com/en/extensions/details/tampermonkey-beta/) | [Safari (Mac)](https://apps.apple.com/us/app/tampermonkey/id1482490089)
-- Violentmonkey: dla przeglądarek: [Google Chrome](https://chromewebstore.google.com/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag) | [Mozilla Firefox](https://addons.mozilla.org/en-US/firefox/addon/violentmonkey/) | [Edge](https://microsoftedge.microsoft.com/addons/detail/violentmonkey/eeagobfjdenkkddmbclomhiblgggliao)
+- Tampermonkey - dla przeglądarek: [Google Chrome](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) | [Mozilla Firefox](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/) | [Edge](https://microsoftedge.microsoft.com/addons/detail/iikmkjmpaadaobahmlepeloendndfphd) | [Opera](https://addons.opera.com/en/extensions/details/tampermonkey-beta/) | [Safari (Mac)](https://apps.apple.com/us/app/tampermonkey/id1482490089)
+- Violentmonkey - dla przeglądarek: [Google Chrome](https://chromewebstore.google.com/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag) | [Mozilla Firefox](https://addons.mozilla.org/en-US/firefox/addon/violentmonkey/) | [Edge](https://microsoftedge.microsoft.com/addons/detail/violentmonkey/eeagobfjdenkkddmbclomhiblgggliao)
     
 Po zainstalowaniu rozszerzenia wejdź na stronę skryptu:    
 https://greasyfork.org/pl/scripts/489949-listy-plusujacych-i-przycisk-ulubione
