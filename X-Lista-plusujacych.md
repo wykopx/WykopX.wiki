@@ -85,9 +85,10 @@ Do wyboru możliwość osobnego włączenia/wyłączenia wyświetlania koloru zi
 ## Konfiguracja opcji listy plusujacych
 
    
-Listę plusujących dodaną przez skrypt możesz dodatkowo skonfigurować korzystając z Wykop X Style 3
-Jak zainstalować Wykop X Style:
-
+Listę plusujących dodaną przez skrypt możesz dodatkowo skonfigurować    
+korzystając z dodatku Wykop X Style 3
+   
+      
 Wykop X Style:   
 https://userstyles.world/style/8174/wykop-x-style-2     
     
