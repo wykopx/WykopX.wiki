@@ -1,10 +1,42 @@
 # Lista plusujących
 
+- Skrypt `Listy plusujących`
 - `X Style` te funkcja dostępne są w [Wykop X Style](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style)     
    
 ---
 
-Zaawansowane dostosowanie listy plusujących
+## JAK ZOBACZYC LISTE PLUSUJACYCH
+
+25 kwietnia 2024 Wykop usunął spod wpisów i komentarzy listę plusujących oraz przycisk "Ulubione"    
+zastępując je nowym przyciskiem "Udostępnij" z opcjami "Umieść na FB" oraz "Umieść na X".
+
+Aby przywrócić listę plusujących oraz musisz zainstalować skrypt:   
+https://greasyfork.org/pl/scripts/489949-listy-plusujacych-i-przycisk-ulubione
+
+Funkcje skryptu:
+- przywraca listę plusujących
+- przywraca przycisk "Ulubione"
+- ukrywa przycisk "Udostępnij na Fb/na X"
+- dodaje przycisk "Czat" automatycznie logujący na wykopowy Mikroczat
+- pokazuje animowane avatary profilowe (GIF)
+- naprawia błąd nieznikającej ikonki liczby powiadomień, gdy wszystkie powiadomienia są przeczytane
+
+Skrypt działa na przeglądarkach: Chrome, Edge, Opera, Firefox
+
+### Więcej informacji o skrypcie
+Znalezisko na Wykopie:   
+- https://wykop.pl/link/7427401/lista-plusujacych-i-przycisk-ulubione
+Wpis na mikroblogu:   
+- https://wykop.pl/wpis/76030067/hej-dodalem-kilka-rzeczy-do-wczorajszego-skryptu-d
+
+
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/f095f611-d2bc-4e3d-b58e-70992ef809be)
+
+
+### Dodatkowe funkcje skryptu:
+
+Dostosowanie listy plusujących
 
 - włączenie wyświetlania nazw użytkowników w odpowiadających im kolorach
 Do wyboru możliwość osobnego włączenia/wyłączenia wyświetlania koloru zielonek/bordo/pomarańczek
