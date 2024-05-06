@@ -52,7 +52,7 @@ Znalezisko na Wykopie:
 - https://wykop.pl/link/7427401/lista-plusujacych-i-przycisk-ulubione   
    
 Wpis na mikroblogu:   
-- https://wykop.pl/wpis/76030067/hej-dodalem-kilka-rzeczy-do-wczorajszego-skryptu-d
+- https://wykop.pl/wpis/76030067/lista-plusujacych-i-przycisk-ulubione
 
 
 
