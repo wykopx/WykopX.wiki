@@ -85,6 +85,20 @@ Do wyboru możliwość osobnego włączenia/wyłączenia wyświetlania koloru zi
 ## Konfiguracja opcji listy plusujacych
 
    
-![image](https://github.com/wykopx/WykopX/assets/123825950/6b4119a1-bd1f-4b7b-9876-951152264605)
+Listę plusujących dodaną przez skrypt możesz dodatkowo skonfigurować korzystając z Wykop X Style 3
+
+Możesz zmienić między innymi:
+- wyświetlanie kolorów nicków pomarańczek/bordo/zielonek
+- wyświetlanie w kolorzeni nicków rózowych/niebieskich
+- wyświetlać w kolorze plusy od kont administracji wykopu
+- zmienić kolejnosć sortowania listy (np. użytkownicy bordo jako pierwsi lub konta, które czarnolistujesz jako ostatnie)
+- wyświetlanie zbanowanych użytkowników w kolorze żółtym z ikonką banana 🍌
+- wyświetlić ikonki przy użytkownikach, których obserwujesz
+- zmienić wielkość czcionki listy plusujących
+- zmienić domyślny separator na dowolny inny na przykład na przecinek
+...i wiele, wiele więcej.
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/d004bfd0-d41d-4700-a4a0-c5074348c9f6)
+
 
    
