@@ -23,7 +23,23 @@ Funkcje skryptu:
 
 Skrypt działa na przeglądarkach: Chrome, Edge, Opera, Firefox
 
-### Więcej informacji o skrypcie
+***
+💲 Dobrowolne postawienie kawki dla projektu Wykop X: [https://buycoffee.to/wykopx](https://buycoffee.to/wykopx)    
+***   
+
+### Jak przywrócić listę plusujących na wykopie na mirko
+
+
+Aby zainstalować skrypty takie jak ten musisz mieć w przeglądarce rozszerzenie, które je uruchamia   
+Wybierz jedno z polecanych rozszerzeń:
+- Tampermonkey: dla przeglądarek: [Google Chrome](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) | [Mozilla Firefox](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/) | [Edge](https://microsoftedge.microsoft.com/addons/detail/iikmkjmpaadaobahmlepeloendndfphd) | [Opera](https://addons.opera.com/en/extensions/details/tampermonkey-beta/) | [Safari (Mac)](https://apps.apple.com/us/app/tampermonkey/id1482490089)
+- Violentmonkey: dla przeglądarek: [Google Chrome](https://chromewebstore.google.com/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag) | [Mozilla Firefox](https://addons.mozilla.org/en-US/firefox/addon/violentmonkey/) | [Edge](https://microsoftedge.microsoft.com/addons/detail/violentmonkey/eeagobfjdenkkddmbclomhiblgggliao)
+
+---
+
+
+
+## Więcej informacji o skrypcie
 Znalezisko na Wykopie:   
 - https://wykop.pl/link/7427401/lista-plusujacych-i-przycisk-ulubione
 Wpis na mikroblogu:   
@@ -34,7 +50,7 @@ Wpis na mikroblogu:
 ![image](https://github.com/wykopx/WykopX/assets/123825950/f095f611-d2bc-4e3d-b58e-70992ef809be)
 
 
-### Dodatkowe funkcje skryptu:
+## Dodatkowe funkcje skryptu
 
 Dostosowanie listy plusujących
 
