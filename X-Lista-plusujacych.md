@@ -28,13 +28,21 @@ Skrypt działa na przeglądarkach: Chrome, Edge, Opera, Firefox
 ***   
 
 ### Jak przywrócić listę plusujących na wykopie na mirko
-
-
+    
+    
 Aby zainstalować skrypty takie jak ten musisz mieć w przeglądarce rozszerzenie, które je uruchamia   
-Wybierz jedno z polecanych rozszerzeń:
+Wybierz jedno z polecanych rozszerzeń:   
 - Tampermonkey: dla przeglądarek: [Google Chrome](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) | [Mozilla Firefox](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/) | [Edge](https://microsoftedge.microsoft.com/addons/detail/iikmkjmpaadaobahmlepeloendndfphd) | [Opera](https://addons.opera.com/en/extensions/details/tampermonkey-beta/) | [Safari (Mac)](https://apps.apple.com/us/app/tampermonkey/id1482490089)
 - Violentmonkey: dla przeglądarek: [Google Chrome](https://chromewebstore.google.com/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag) | [Mozilla Firefox](https://addons.mozilla.org/en-US/firefox/addon/violentmonkey/) | [Edge](https://microsoftedge.microsoft.com/addons/detail/violentmonkey/eeagobfjdenkkddmbclomhiblgggliao)
-
+    
+Po zainstalowaniu rozszerzenia wejdź na stronę skryptu:    
+https://greasyfork.org/pl/scripts/489949-listy-plusujacych-i-przycisk-ulubione
+    
+i kliknij na zielony przycisk "Zainstaluj"
+    
+![image](https://github.com/wykopx/WykopX/assets/123825950/97495757-2c40-40c4-a52d-4ca11b944826)
+    
+    
 ---
 
 
