@@ -86,6 +86,13 @@ Do wyboru możliwość osobnego włączenia/wyłączenia wyświetlania koloru zi
 
    
 Listę plusujących dodaną przez skrypt możesz dodatkowo skonfigurować korzystając z Wykop X Style 3
+Jak zainstalować Wykop X Style:
+
+Wykop X Style:   
+https://userstyles.world/style/8174/wykop-x-style-2     
+    
+Jak zainstalować Wykop X Style:   
+https://github.com/wykopx/WykopX/wiki/%E2%96%AA%F0%9F%92%BB-Instalacja-Wykop-X-na-komputerze
 
 Możesz zmienić między innymi:
 - wyświetlanie kolorów nicków pomarańczek/bordo/zielonek
