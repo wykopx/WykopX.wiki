@@ -1,4 +1,4 @@
-Mikro**czat**: **https://mikroczat.pl/**
+Wejdź na wykopowy Mikro**czat**: **https://mikroczat.pl/**
 
    
 # Spis treści
