@@ -10,7 +10,7 @@
 25 kwietnia 2024 Wykop usunął spod wpisów i komentarzy listę plusujących oraz przycisk "Ulubione"    
 zastępując je nowym przyciskiem "Udostępnij" z opcjami "Umieść na FB" oraz "Umieść na X".
 
-Aby przywrócić listę plusujących oraz musisz zainstalować skrypt:   
+Aby przywrócić `listę plusujących` oraz przycisk `Ulubione` zainstaluj skrypt:   
 https://greasyfork.org/pl/scripts/489949-listy-plusujacych-i-przycisk-ulubione
 
 Funkcje skryptu:
