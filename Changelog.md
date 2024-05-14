@@ -28,8 +28,8 @@ Wykop XS 3
    
    
 ---
-# [3.0.44] WYKOP X STYLE 3.0 i XS 3.0 ❗
-2024-05-12 
+# WYKOP X STYLE 3.0 i XS 3.0 ❗
+[3.0.44]  2024-05-12 
 
 NOWA WERSJA WYKOP X STYLE 3.0
 - około 200 nowych funkcji, nad którymi pracowałem od grudnia
