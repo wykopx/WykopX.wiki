@@ -31,6 +31,18 @@ Wykop XS 3
 # [3.0.44] Wykop X 3.0
 2024-05-12 
 
+NOWA WERSJA WYKOP X STYLE 3.0
+- około 200 nowych funkcji, nad którymi pracowałem od grudnia
+- ulepszone i rozbudowane istniejące funkcje
+- integracja z mikroczat.pl oraz Archiwum X z usuniętymi wpisami
+
+NOWA WERSJA WYKOP XS 3.0
+- optymalizacja kodu w skrypcie Wykop XS
+- kilkadziesiąt nowych, zaawansowanych funkcji
+- dodane funkcje ze osobnych skryptów Wykop XS: XHR Blocker, BanInfo, Lista plusujących
+- całkowite pozbycie się biblioteki jQuery i przepisanie kodu na Vanilla JavaScript
+
+
 W końcu został publikowany Wykop X Style 3.0 oraz Wykop XS 3.0. Pożegnaliśmy się z wersją 2, która nie będzie już rozwijana, ale nadal dostępna jest na githubie. Zarówno style Wykop X Style 2 oraz Wykop X Style 2 Blank, a także skrypt Wykop XS 2 znajdziesz tutaj:  
    
 https://github.com/wykopx/WykopX
