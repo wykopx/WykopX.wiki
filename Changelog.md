@@ -2,7 +2,7 @@ Ta strona dostępna jest pod adresem `https://changelog.wykopx.pl`
 
 
 
-# [3.0.45] Wykop XS
+# [3.0.51] Wykop X Style + XS
 
 [3.0.51]    
 Wykop X Style 3   
