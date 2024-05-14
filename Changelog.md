@@ -6,7 +6,7 @@ Ta strona dostępna jest pod adresem `https://changelog.wykopx.pl`
 
 [3.0.51]    
 Wykop X Style 3   
-- naprawienie błędnego wyświetlania animowanych gifów dołączoych do wpisów i komentarzy   
+- naprawienie błędnego wyświetlania animowanych gifów dołączoych do wpisów i komentarzy. Animowany gif wyświetlany był pod spodem statycznego obrazka, przez co nie było widać animacji.   
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/01f8db22-a9b8-41c8-b206-39393f2669d6)
    
