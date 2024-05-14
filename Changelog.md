@@ -1,6 +1,42 @@
 Ta strona dostępna jest pod adresem `https://changelog.wykopx.pl`
 
+
+
+# [3.0.45] Wykop XS
+
+[3.0.51]    
+Wykop X Style 3   
+- naprawienie błędnego wyświetlania animowanych gifów dołączoych do wpisów i komentarzy   
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/01f8db22-a9b8-41c8-b206-39393f2669d6)
+   
+   
+Wykop XS 3    
+- naprawienie błędu na Firefoxie, który nie obsługuje [Navigation API > window.navigation ](https://developer.mozilla.org/en-US/docs/Web/API/Window/navigation)   
+   
+[3.0.50] Wykop XS    
+- usprawnienie kodu wczytywania ustawień i naprawienie pod kątem starych Chrome 109 i Firefoxa 115   
+- wszystkie skrypty Wykop XS (XHR Blocker, Lista plusujących, Ban info) mają domyślnie włączone blokowanie reklam. Można je wyłączyć za pomocą Wykop X Style.
+- naprawienie błędu eksplozji plusów gdy nie ma zainstalowanego Wykop X Style (eksplozje są wtedy wyłączone)
+- naprawienie błędu wyswietlania banera promocyjnego Wykop XS nawet gdy Wykop XS jest zainstalowany
+- wszystkie skrypty Wykop XS (XHR Blocker, Lista plusujących, Ban info) ukrywają teraz baner promocyjny Wykop XS
+- wyświetlanie najnowszego wpisu dmoyślnie wyłączone bez zainstalowania Wykop X Style
+- naprawienie banera promocyjnego Wykop X Style który wyświetlał sie w jasnym kolorze przy trybie nocnym wykopu
+   
+[3.0.45] Wykop XS 
+- naprawienie klikania tagów środkowym oraz lewym przyciskiem myszy      
+   
+   
 ---
+# [3.0.44] Wykop X 3.0
+2024-05-12 
+
+W końcu został publikowany Wykop X Style 3.0 oraz Wykop XS 3.0. Pożegnaliśmy się z wersją 2, która nie będzie już rozwijana, ale nadal dostępna jest na githubie. Zarówno style Wykop X Style 2 oraz Wykop X Style 2 Blank, a także skrypt Wykop XS 2 znajdziesz tutaj:  
+   
+https://github.com/wykopx/WykopX
+   
+Po wybraniu pliku, kliknij na przycisk `Raw`. Jeśli masz zainstalowanego Stylusa/ViolentMonkey/TamperMonkey - rozszerzenie powinno od razu zaproponować instalację starej wersji stylu/skryptu.
+   
 
 # [3.0.15] Znalezisko do wpisu
 2024-03-26 
