@@ -17,7 +17,7 @@ Wykop XS z włączoną funkcją BlockDetector wykrywa, którzy użytkownicy blok
 ![image](https://github.com/wykopx/WykopX/assets/123825950/eafd525d-c99e-439d-bcf3-80330895c6d9)
    
    
-4. Przycisk Wysyłania przypomina przycisk zablokowany, wraz z komunikatem:
+4. Przycisk Wysyłania przypomina przycisk zablokowany, wraz z komunikatem `Wysyłanie zablokowane`      
 (tak naprawdę przycisk nie jest zablokowany i dalej po kliknięciu Wykop spróbuje wysłać wpisany komentarz)
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/9c81f632-cfb1-4eec-9e7b-ecb23257bbea)
