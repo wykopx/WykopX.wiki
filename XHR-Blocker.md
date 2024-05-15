@@ -37,13 +37,10 @@ Aby skorzystać z XHR Blocker możesz:
 - zainstalować skrypt [Wykop XS - XHR Blocker](https://greasyfork.org/en/scripts/486722-wykop-xs-xhr-blocker)      
 Strona skryptu: https://greasyfork.org/en/scripts/486722-wykop-xs-xhr-blocker
 
-WKRÓTCE TAKŻE:
+lub:
 - zainstalować skrypt **[Wykop XS v.3.0](https://greasyfork.org/en/scripts/458860-wykop-xs)**    
 Strona skryptu: https://greasyfork.org/en/scripts/458860-wykop-xs
 
-Wykop XS w wersji 2.xx nie ma tej funkcji, będzie ona dostępna od wersji 3.0 już niedługo! 
-
-Informacja o wersji [Wykop X 3.0. (beta) tutaj](https://github.com/wykopx/WykopX/wiki/.v-3.0-beta)    
 
               
 ![image](https://github.com/wykopx/WykopX/assets/123825950/566d6b29-7228-4157-a54c-68e8a58bf381)
