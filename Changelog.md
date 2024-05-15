@@ -4,8 +4,27 @@ Ta strona dostępna jest pod adresem `https://changelog.wykopx.pl`
 
 # [3.0.51]
 
-[3.0.51]    
+[3.0.51] Numeracja komentarzy
+
 Wykop X Style 3   
+Nowa funkcja:
+- numerowanie wpisów na mikroblogu
+- numerowanie komentarzy pod wpisem i w znalezisku
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/8788cdaa-4b18-4258-9c47-819d326f5db1)
+   
+Przykładowa numeracja komentarzy i podkomentarzy w znalezisku:   
+![image](https://github.com/wykopx/WykopX/assets/123825950/caa5cd15-c10c-4ace-b1dc-776c4c488bee)   
+   
+Przykład numeracji wpisów na mikroblogu:      
+![image](https://github.com/wykopx/WykopX/assets/123825950/ee78c79f-cd43-4d58-857c-2f2dce174a64)
+   
+Przykład numeracji komentarzy pod wpisem:   
+![image](https://github.com/wykopx/WykopX/assets/123825950/05b0635a-240c-46ec-8083-2c44b7244142)
+
+   
+
+Poprawki:
 - naprawienie błędnego wyświetlania animowanych gifów dołączoych do wpisów i komentarzy. Animowany gif wyświetlany był pod spodem statycznego obrazka, przez co nie było widać animacji.   
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/01f8db22-a9b8-41c8-b206-39393f2669d6)
