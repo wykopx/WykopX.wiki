@@ -1,4 +1,4 @@
-Wykop XS z włączoną funkcją BlockDetector wykrywa, którzy użytkownicy blokują Cię i dodaje informację, gdy nie możesz odpowiedzieć pod wpisem, gdy autor ma Ciebie na czarnej liście.
+`Wykop XS` z włączoną funkcją `BlockDetector` wykrywa, którzy użytkownicy blokują Cię i dodaje informację, gdy nie możesz odpowiedzieć pod wpisem, gdy autor ma Ciebie na czarnej liście.
 
 
 1. Przy avatarze użytkownika pojawia się czerwony wykrzyknik   
