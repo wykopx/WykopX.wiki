@@ -1,4 +1,29 @@
 Wykop XS z włączoną funkcją BlockDetector wykrywa, którzy użytkownicy blokują Cię i dodaje informację, gdy nie możesz odpowiedzieć pod wpisem, gdy autor ma Ciebie na czarnej liście.
 
+
+1. Przy avatarze użytkownika pojawia się czerwony wykrzyknik   
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/54cfa1b5-cdd1-4349-a8c6-fb673f06df1a)
+     
+  
+2. Po najechaniu kursorem na wpis, pojawia się informacja o tym, że użytkownik ma Ciebie na czarnej liście
+      
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/29509225-2c02-4bd9-aa4a-763930b25cdf)
+      
+   
+3. W polu wpisywania komentarza pojawia się opis, że nie możesz odpowiedzieć w tym wpisie
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/eafd525d-c99e-439d-bcf3-80330895c6d9)
+   
+   
+4. Przycisk Wysyłania przypomina przycisk zablokowany, wraz z komunikatem:
+(tak naprawdę przycisk nie jest zablokowany i dalej po kliknięciu Wykop spróbuje wysłać wpisany komentarz)
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/9c81f632-cfb1-4eec-9e7b-ecb23257bbea)
+     
+
+   
+
 ![image](https://github.com/wykopx/WykopX/assets/123825950/b73bf0d8-a375-477e-a67d-69d202ec3282)
 
