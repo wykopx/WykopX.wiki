@@ -374,6 +374,44 @@ Zawsze kiedy otworzysz kanał w adresie url z minusem na końcu, będą to wiado
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/a693ef05-a57f-40e5-806f-55515758aa8e)
    
+
+
+## Kanały specjalne mikroblog+
+
+Dodanie trzech kanałów specjalnych
+
+### mikroblog+
+
+- mikroblog+ | https://mikroczat.pl/mikroblog+
+
+Mikroblog+ wyświetla wszystkie najnowsze wpisy i komentarze z mikrobloga. Nowe wiadomości pojawiają się tutaj w zasadzie co kilka, kilkanaście lub kilkadziesiąt sekund.
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/ae4e2058-7c9c-455f-8f00-3f380dd59d72)
+
+### mikroblog-
+- mikroblog+ | https://mikroczat.pl/mikroblog-
+Na tym kanale wyświetlają się wszystkie **najnowsze wpisy z komentarzami oprócz wpisów, które nie zawierają żadnego tagu**.
+
+### MikroblogX / nocnazmiana
+- Mikroblog X | https://mikroczat.pl/x
+Na tym kanale wyświetlają się wszystkie **najnowsze wpisy bez żadnego tagu**, oczywiście wraz z komentarzami.
+
+### #nocnazmiana
+
+Zmienione działanie pokoju #nocnazmiana. 
+   
+https://mikroczat.pl/nocazmiana   
+   
+Do tej pory wyświetlał po prostu wpisy z tagiem #nocnazmiana, co było oczywiście bez sensu, bo przecież na nocnej się nie taguje. Dlatego też teraz kanał #nocnazmiana:   
+- działa tylko w godzinach od północy do 6 rano   
+   
+i wyświetla wyłącznie wpisy:    
+- napisane między północą a 6 rano (także z dni poprzednich)  
+- wpisy bez żadnego tagu  
+- wpisy z tagiem #nocnazmiana   
+   
+
+
 ### 2024-04-20
 
 Dodanie obsługi `Zalgo Text`
