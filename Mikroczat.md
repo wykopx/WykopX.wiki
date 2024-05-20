@@ -171,18 +171,8 @@ Tokeny są zapisane bezpiecznie tylko w Twojej przeglądarce (lokalnie na Twoim 
 ---
 
 
-### Inne
 
-- **Obsługa animowanych avatarów**   
-   
-Wykop pozwala na wgranie animowanego GIF-a jako avatar profilu, jednak ani na stronie internetowej, ani w aplikacjach nie wyświetla animacji.
-Mikro**czat** przy nazwie każdego użytkownika pokazuje avatary z animacją. 
-    
-Przykład - animowany avatar @paputka na liście użytkowników:   
-       
-![animowany-avatar-paputka](https://github.com/wykopx/WykopX/assets/123825950/70272be9-db62-4985-bbfb-8545b782a178)
-      
-       
+
 
 
 ---
@@ -568,6 +558,18 @@ Poprawki:
 - dodanie dźwięku podczas zalogowania oraz wylogowania z Mikro**czatu** 
 - dodanie dźwięku podczas wysyłania wiadomości
   
+
+## Animowane awatary profilowe   
+   
+Wykop pozwala na wgranie animowanego GIF-a jako avatar profilu, jednak ani na stronie internetowej, ani w aplikacjach nie wyświetla animacji.
+Mikro**czat** przy nazwie każdego użytkownika pokazuje avatary z animacją. 
+    
+Przykład - animowany avatar @paputka na liście użytkowników:   
+       
+![animowany-avatar-paputka](https://github.com/wykopx/WykopX/assets/123825950/70272be9-db62-4985-bbfb-8545b782a178)
+      
+       
+
     
 
 ### 2024-04-12 Otwarcie mikroczat.pl
