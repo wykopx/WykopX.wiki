@@ -340,6 +340,40 @@ Kwestie bezpieczeństwa szczegółowo opisane są w sekcji:
 - [Bezpieczeństwo, polityka prywatności i RODO](https://github.com/wykopx/WykopX/wiki/Mikroczat#bezpieczenstwo)
 
 
+### Kanały łączone (bucket/kategorie)
+- niektóre kanały np. #sejm #kosmos #kanalzero itp. (z zółtą zakładką i plusem w prawym górnym rogu) wykorzystują teraz funkcję "Kategorii" na wykopie. Dzięki temu kanał pobiera informacje nie tylko z jednego tagu, który otwieramy, ale kilku tagów, tematycznie powiązanych z tagiem głównym, a wejście na dowolny tag z listy spowoduje pobranie tych samych wiadomości.   
+    
+Na przykład:
+kanał łączony #kanalzero pobiera wszystkie aktualnie dyskusje z kategorii o id `d4e3418548399bd0d1e5`, w której są umieszczone tagi:    
+- #kanalzero, #stanowski oraz #krzysztofstanowski   
+    
+kanał łączony #sejm (kategoria id: `95bdaf2a585b1358ec69`) to połączenie tagów 
+- #sejm, #sejmflix oraz #komisjasledcza
+  
+kanał łączony #astronomia (kategoria id: `54fb5bae8a3f17db45b8) to połączenie tagów:
+- #astronomia, #kosmos, #mirkokosmos, #wszechswiat, #kosmosboners
+
+ 
+![image](https://github.com/wykopx/WykopX/assets/123825950/760f422c-3534-4a77-8f72-ada27fb1b255)
+
+Jeśli chcesz otworzyć kanał z wyłącznie danego tagu, dodaj minus `-` na końcu adresu URL, wtedy pobrane zostaną wiadomości wyłącznie z danego tagu, bez tagów połączonych w kategorię, np.:
+
+https://mikroczat.pl/sejm -> kanał łączony z tagów #sejm, #sejmflix, #komisjasledcza
+https://mikroczat.pl/sejm- -> kanał z wiadomości z tagu #sejm
+
+Zawsze kiedy otworzysz kanał w adresie url z minusem na końcu, będą to wiadomości wyłącznie z tego wybranego tagu.
+
+
+ 
+### Oznaczenia kanałów
+   
+- dodanie oznaczeń dla kanałów, które mają włączoną funkcję wykrywania filmików YouTube (ikonka youtube w dolnym lewym rogu)
+- dodanie oznaczeń kanałów łączonych (żółta zakładka z plusem w prawy górnym rogu)
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/1995dc0f-25b7-4481-9e34-6b5d1331fd82)
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/a693ef05-a57f-40e5-806f-55515758aa8e)
+   
 ### 2024-04-20
 
 Dodanie obsługi `Zalgo Text`
