@@ -293,7 +293,21 @@ Na przykład: `https://youtube.com/shorts/2QFRd-vHwfs`
 Od teraz shorty także działają, zarówno dołączone do wiadomości jak i z adresów wklejonych w treści wiadomości 
 
 ### 2024-05-19
+- obsługa przycisku "Cofnij" na smarfonach
+Gdy otwarty jest widok dyskusji, wciśnięcie przycisku "Cofnij" lub użycie gestu "Cofnij" wyłączy widok dyskusji pokazując widok wszystkich wiadomości na kanale
 
+- zmiany wyświetlania w widoku mobilnym na smartfonach
+
+- wykrywanie otwarcia wirtualnej klawiatury na smartfonie - klawiatura pokazuje się nad uruchomionym filmikiem YouTube dzięki czemu pisanie wiadomości na czacie jest wygodniejsze
+
+- przyciski zamykające oraz ukrywające odtwarzacz YouTube działające zaróno na komputarze jak i na smartfonie
+   
+Przycisk zamykania całkowicie wyłacza odtwarzacz przerywając aktualnie odtwarzany filmik   
+Przycisk ukrywania chowa odtwarzacz, jest nadal jest włączony (słychać dźwięk odtwarzanego filmu)   
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/f06a8f72-45d3-4fdd-ac41-e479d242bfe2)
+   
+   
 - usunięcie biblioteki Split Grid.JS dodającej zmianę szerokości i wysokości elementów siatki
 Niestety SplitGridJS nie radzi sobie z layoutem budowanym na @media-queries
 Nie polecam: https://split.js.org/#/split-grid
