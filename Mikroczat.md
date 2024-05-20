@@ -340,35 +340,35 @@ Kwestie bezpieczeństwa szczegółowo opisane są w sekcji:
 - [Bezpieczeństwo, polityka prywatności i RODO](https://github.com/wykopx/WykopX/wiki/Mikroczat#bezpieczenstwo)
 
 
-### Kanały łączone (bucket/kategorie)
-- niektóre kanały np. #sejm #kosmos #kanalzero itp. (z zółtą zakładką i plusem w prawym górnym rogu) wykorzystują teraz funkcję "Kategorii" na wykopie. Dzięki temu kanał pobiera informacje nie tylko z jednego tagu, który otwieramy, ale kilku tagów, tematycznie powiązanych z tagiem głównym, a wejście na dowolny tag z listy spowoduje pobranie tych samych wiadomości.   
+### Pokoje łączone (bucket/kategorie)
+- niektóre pokoje np. #sejm #kosmos #kanalzero itp. (z zółtą zakładką i plusem w prawym górnym rogu) wykorzystują teraz funkcję "Kategorii" na wykopie. Dzięki temu pokój pobiera informacje nie tylko z jednego tagu, który otwieramy, ale kilku tagów, tematycznie powiązanych z tagiem głównym, a wejście na dowolny tag z listy spowoduje pobranie tych samych wiadomości.   
     
 Na przykład:
-kanał łączony #kanalzero pobiera wszystkie aktualnie dyskusje z kategorii o id `d4e3418548399bd0d1e5`, w której są umieszczone tagi:    
+pokój łączony #kanalzero pobiera wszystkie aktualnie dyskusje z kategorii o id `d4e3418548399bd0d1e5`, w której są umieszczone tagi:    
 - #kanalzero, #stanowski oraz #krzysztofstanowski   
     
-kanał łączony #sejm (kategoria id: `95bdaf2a585b1358ec69`) to połączenie tagów 
+pokój łączony #sejm (kategoria id: `95bdaf2a585b1358ec69`) to połączenie tagów 
 - #sejm, #sejmflix oraz #komisjasledcza
   
-kanał łączony #astronomia (kategoria id: `54fb5bae8a3f17db45b8) to połączenie tagów:
+pokój łączony #astronomia (kategoria id: `54fb5bae8a3f17db45b8) to połączenie tagów:
 - #astronomia, #kosmos, #mirkokosmos, #wszechswiat, #kosmosboners
 
  
 ![image](https://github.com/wykopx/WykopX/assets/123825950/760f422c-3534-4a77-8f72-ada27fb1b255)
 
-Jeśli chcesz otworzyć kanał z wyłącznie danego tagu, dodaj minus `-` na końcu adresu URL, wtedy pobrane zostaną wiadomości wyłącznie z danego tagu, bez tagów połączonych w kategorię, np.:
+Jeśli chcesz otworzyć pokój z wyłącznie danego tagu, dodaj minus `-` na końcu adresu URL, wtedy pobrane zostaną wiadomości wyłącznie z danego tagu, bez tagów połączonych w kategorię, np.:
 
-https://mikroczat.pl/sejm -> kanał łączony z tagów #sejm, #sejmflix, #komisjasledcza
-https://mikroczat.pl/sejm- -> kanał z wiadomości z tagu #sejm
+https://mikroczat.pl/sejm -> pokój łączony z tagów #sejm, #sejmflix, #komisjasledcza
+https://mikroczat.pl/sejm- -> pokój z wiadomości z tagu #sejm
 
-Zawsze kiedy otworzysz kanał w adresie url z minusem na końcu, będą to wiadomości wyłącznie z tego wybranego tagu.
+Zawsze kiedy otworzysz pokój w adresie url z minusem na końcu, będą to wiadomości wyłącznie z tego wybranego tagu.
 
 
  
-### Oznaczenia kanałów
+### Oznaczenia pokoi
    
-- dodanie oznaczeń dla kanałów, które mają włączoną funkcję wykrywania filmików YouTube (ikonka youtube w dolnym lewym rogu)
-- dodanie oznaczeń kanałów łączonych (żółta zakładka z plusem w prawy górnym rogu)
+- dodanie oznaczeń dla pokoi , które mają włączoną funkcję wykrywania filmików YouTube (ikonka youtube w dolnym lewym rogu)
+- dodanie oznaczeń pokoi łączonych (żółta zakładka z plusem w prawy górnym rogu)
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/1995dc0f-25b7-4481-9e34-6b5d1331fd82)
    
@@ -376,9 +376,9 @@ Zawsze kiedy otworzysz kanał w adresie url z minusem na końcu, będą to wiado
    
 
 
-## Kanały specjalne mikroblog+
+## Pokoje specjalne mikroblog+
 
-Dodanie trzech kanałów specjalnych
+Dodanie trzech pokoi specjalnych
 
 ### mikroblog+
 
@@ -390,11 +390,11 @@ Mikroblog+ wyświetla wszystkie najnowsze wpisy i komentarze z mikrobloga. Nowe 
 
 ### mikroblog-
 - mikroblog+ | https://mikroczat.pl/mikroblog-
-Na tym kanale wyświetlają się wszystkie **najnowsze wpisy z komentarzami oprócz wpisów, które nie zawierają żadnego tagu**.
+W tym pokoju wyświetlają się wszystkie **najnowsze wpisy z komentarzami oprócz wpisów, które nie zawierają żadnego tagu**.
 
 ### Mikroblog X
 - Mikroblog X | https://mikroczat.pl/x
-Na tym kanale wyświetlają się wszystkie **najnowsze wpisy bez żadnego tagu**, oczywiście wraz z komentarzami.
+W tym pokoju wyświetlają się wszystkie **najnowsze wpisy bez żadnego tagu**, oczywiście wraz z komentarzami.
 
 ### #nocnazmiana
 
@@ -402,7 +402,7 @@ Zmienione działanie pokoju #nocnazmiana.
    
 https://mikroczat.pl/nocazmiana   
    
-Do tej pory wyświetlał po prostu wpisy z tagiem #nocnazmiana, co było oczywiście bez sensu, bo przecież na nocnej się nie taguje. Dlatego też teraz kanał #nocnazmiana:   
+Do tej pory wyświetlał po prostu wpisy z tagiem #nocnazmiana, co było oczywiście bez sensu, bo przecież na nocnej się nie taguje. Dlatego też teraz pokój #nocnazmiana:   
 - działa tylko w godzinach od północy do 6 rano   
    
 i wyświetla wyłącznie wpisy:    
