@@ -392,7 +392,7 @@ Mikroblog+ wyświetla wszystkie najnowsze wpisy i komentarze z mikrobloga. Nowe 
 - mikroblog+ | https://mikroczat.pl/mikroblog-
 Na tym kanale wyświetlają się wszystkie **najnowsze wpisy z komentarzami oprócz wpisów, które nie zawierają żadnego tagu**.
 
-### MikroblogX / nocnazmiana
+### Mikroblog X
 - Mikroblog X | https://mikroczat.pl/x
 Na tym kanale wyświetlają się wszystkie **najnowsze wpisy bez żadnego tagu**, oczywiście wraz z komentarzami.
 
