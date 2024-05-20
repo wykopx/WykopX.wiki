@@ -277,7 +277,7 @@ Do tej pory mikroczat dodawał przycisk odtwarzania tylko dla filmików youtube 
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/76fa3a27-ae6a-4b4a-94b6-15f032538f78)   
      
-Od teraz także jeśli ktoś wrzucił po prostu adres youtube'a będzie można od razu odtworzyć dany filmik   
+Jeśli ktoś wrzucił po prostu adres youtube'a w treści, można go teraz od razu odtworzyć
       
 ![image](https://github.com/wykopx/WykopX/assets/123825950/ae455e4e-49f8-4d90-b35e-125ae62d1790)
    
