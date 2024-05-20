@@ -310,6 +310,13 @@ Nie polecam: https://split.js.org/#/split-grid
 - całkowita przebudowa layoutu grid mikroczata pod kątem dalszego rozwoju i możliwości dostosowywania wyglądu
 
 
+### 2024-05-07
+
+Przy wejściu na dyskusję, chcąc odpisać komuś na jego wiadomość, Mikroczat sprawdza, czy autor dyskusji nie dodał Cię na czarną listę i czy możesz odpisać. Jeśli nie pojawi się odpowiedni komunikat, informujący że jesteś na czarnej liście. 
+
+Dodatkowo Mikroczat zapisuje w pamięci Twojej przeglądarki osoby, które cię blokują, więc po jakimś czasie możesz wyświetlić listę użytkowników, którzy Cię zablokowali.
+
+
 ### 2024-04 > 2024-05
 
 Sporo róznych zmian i dodanie nowych funkcji na mikroczacie ;)
