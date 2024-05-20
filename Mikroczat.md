@@ -188,10 +188,7 @@ Przykład - animowany avatar @paputka na liście użytkowników:
 ---
 # Wersja mobilna
 
-**Mikroczat powstał kilka dni temu i niestety jeszcze nie jest dostępna wersja mobilna działająca na smartfonach**
   
-Samo zrobienie interfejsu mobilnego jest proste, natomiast ważna jest kwestia bezpieczeństwa i logowania. 
-
 Mikroczat nie przechowuje i nie będzie przechowywał żadnych informacji dotyczących logowania, haseł czy tokenów użytkowników (byłoby to potencjalnie niebezpieczne oraz komplikowało kwestie RODO i przechowywania danych osobowych), pracuję obecnie nad jak najprostrzym dla użytkownika, ale też maksymalnie bezpiecznym rozwiązaniem.
 
 Przykładowo Mikroczat mógłby zapisywać na serwerze Twój token logowania i przypisać do niego unikalny kod autoryzacyjny np. `9AF36`, który wystarczyłoby podać w telefonie, po czym następowałoby automatyczne zalogowanie Twoimi danymi. Łatwo i szybko.
@@ -275,6 +272,58 @@ https://losowyczat.pl/
 
 Lista zmian na Mikro**czacie**
 
+### 2024-05-20
+
+- poprawienie algorytmu wykrywającego linki, adresy URL w treści wiadomości na mikroczacie
+Do tej pory mikroczat nie radził sobie z różnymi linkami np. zawierającymi "@" takie jak adresy na TikTok'u
+
+- wykrywanie w treści wiadomości adresów URL z YouTube do filmików i tworzenie przycisku odtwarzającego filmik na ich podstawie   
+Do tej pory mikroczat dodawał przycisk odtwarzania tylko dla filmików youtube dołączonych do wiadomości za pomocą "Wklej adres do filmu lub zdjęcia"   
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/76fa3a27-ae6a-4b4a-94b6-15f032538f78)   
+     
+Od teraz także jeśli ktoś wrzucił po prostu adres youtube'a będzie można od razu odtworzyć dany filmik   
+      
+![image](https://github.com/wykopx/WykopX/assets/123825950/ae455e4e-49f8-4d90-b35e-125ae62d1790)
+   
+
+- obsługa youtubowych shortów   
+Mikroczat odtwarzał wszystkie filmiki z YouTube ale niepoprawnie rozpoznawał shorty, których nie można było odtworzyć.   
+Na przykład: `https://youtube.com/shorts/2QFRd-vHwfs`   
+Od teraz shorty także działają, zarówno dołączone do wiadomości jak i z adresów wklejonych w treści wiadomości 
+
+### 2024-05-19
+
+- usunięcie biblioteki Split Grid.JS dodającej zmianę szerokości i wysokości elementów siatki
+Niestety SplitGridJS nie radzi sobie z layoutem budowanym na @media-queries
+Nie polecam: https://split.js.org/#/split-grid
+
+- całkowita przebudowa layoutu grid mikroczata pod kątem dalszego rozwoju i możliwości dostosowywania wyglądu
+
+
+### 2024-04 > 2024-05
+
+Sporo róznych zmian i dodanie nowych funkcji na mikroczacie ;)
+
+Między innymi
+- **mobilna wersja mikroczat.pl** o którą dopominało się sporo użytkowników
+- łatwe logowanie na smartfonach za pomocą kodu QR skanowanego z wersji desktopowej
+
+1. Zaloguj się na mikroczat.pl na komputerze lub tablecie 
+2. Kliknij na ikonkę pokazującą kod QR:
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/b3796a67-4d67-4326-bde3-87e8881aa3ae)
+
+
+3. Na smartfonie otwórz dowolną przeglądarkę i wybierz opcję skanowania kodu QR
+4. Automatycznie otworzy się mikroczat zalogowany na Twoje konto. 
+
+Logowanie kodem QR jest bezpieczne i nie stwarza żadnego zagrożenia. Pamiętaj jednak, aby nikt postronny nie miał dostępu do kodu QR, który generuje Mikroczat.
+
+Mikroczat nie zapisuje na swoim serwerze żadnych danych do logowania na Twoje konto (tokenów, haseł itp).   
+
+Kwestie bezpieczeństwa szczegółowo opisane są w sekcji:   
+- [Bezpieczeństwo, polityka prywatności i RODO](https://github.com/wykopx/WykopX/wiki/Mikroczat#bezpieczenstwo)
 
 
 ### 2024-04-20
