@@ -105,6 +105,9 @@ Wybierz ten, który odpowiada Ci najbardziej
    
 ## 1. Logowanie przez Wykop
 
+
+### Zainstaluj skrypt
+
 Jest to najprostszy i najwygodniejszy sposób logowania.
    
 - Zainstaluj rozszerzenie [Tampermonkey](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) albo [Violentmonkey](https://chromewebstore.google.com/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag) albo [dowolne inne](https://chromewebstore.google.com/search/userscript?itemTypes=EXTENSION&minimalRating=2) obsługujące skrypty userscript
@@ -118,12 +121,13 @@ https://greasyfork.org/en/scripts/489949-wykop-xs-mikroczat
 
 - Na stronie Wykopu pojawi się nowy przycisk (**Czat**) umożliwiający natychmiastowe zalogowanie na stronie mikroczat.pl
 
+### Przycisk Czat na belce
 Kliknięcie w przycisk otworzy mikro**czat** w nowej karcie   
 Kliknięcie **prawym przyciskiem myszy** otworzy mikro**czat** w nowym, minimalistycznym oknie bez dodatkowych przycisków
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/9f9e6e40-3403-4ff1-a790-609797e1a918)
 
-### 
+### Logowanie SHIFT + klik #tagu
    
 Możesz też zalogować się na mikroczat klikając na dowolny tag we wpisie czy znalezisku, wciskając przycisk `SHIFT`.   
 Zostaniesz automatycznie zalogowany swoim kontem wykopowym na kanale wybranego tagu.
