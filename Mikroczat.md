@@ -116,13 +116,20 @@ https://greasyfork.org/en/scripts/489949-wykop-xs-mikroczat
 
 - Wejdź na https://www.wykop.pl
 
-- Na stronie Wykopu pojawi się nowy przycisk (Mikro**czat**) umożliwiający natychmiastowe zalogowanie na stronie mikroczat.pl
+- Na stronie Wykopu pojawi się nowy przycisk (**Czat**) umożliwiający natychmiastowe zalogowanie na stronie mikroczat.pl
 
 Kliknięcie w przycisk otworzy mikro**czat** w nowej karcie   
 Kliknięcie **prawym przyciskiem myszy** otworzy mikro**czat** w nowym, minimalistycznym oknie bez dodatkowych przycisków
 
-![image](https://github.com/wykopx/WykopX/assets/123825950/4dae2e19-5afc-43e3-b828-80fe63a6cd51)
+![image](https://github.com/wykopx/WykopX/assets/123825950/9f9e6e40-3403-4ff1-a790-609797e1a918)
 
+### 
+   
+Możesz też zalogować się na mikroczat klikając na dowolny tag we wpisie czy znalezisku, wciskając przycisk `SHIFT`.   
+Zostaniesz automatycznie zalogowany swoim kontem wykopowym na kanale wybranego tagu.
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/1a8b33fc-4869-4328-b612-e7bbf40ea37b)
+ 
    
 
 ## 2. Logowanie tokenem
