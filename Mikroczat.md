@@ -268,6 +268,16 @@ https://losowyczat.pl/
 
 Lista zmian na Mikro**czacie**
 
+### 2024-05-21
+
+- w pokoju #nocnazmiana między północą a 6 tano nie jest już dodawany automatycznie tag #nocnazmiana.
+Jest to jedyny pokój, na którym nie jest dodawany #tag pokoju, na którym jesteśmy. 
+
+W pozostałych pokojach #tag dodawany jest do wiadomości (tylko nowej dyskusji) jeśli nie został zawarty w treści wiadomości.
+
+- poprawki w pokojach mikroblog+, mikroblog-, mikroblogX
+
+
 ### 2024-05-20
 
 - poprawienie algorytmu wykrywającego linki, adresy URL w treści wiadomości na mikroczacie
