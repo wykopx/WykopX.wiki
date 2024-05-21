@@ -103,7 +103,7 @@ Obecnie dostępne są 2 sposoby logowania na mikro**czat**.
 Wybierz ten, który odpowiada Ci najbardziej
    
    
-## 1. Przycisk Mikroczat na belce
+## 1. Logowanie przez Wykop
 
 Jest to najprostszy i najwygodniejszy sposób logowania.
    
