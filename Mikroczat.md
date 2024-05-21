@@ -277,6 +277,13 @@ W pozostałych pokojach #tag dodawany jest do wiadomości (tylko nowej dyskusji)
 
 - poprawki w pokojach mikroblog+, mikroblog-, mikroblogX
 
+### Obrazki w wiadomościach
+- kliknięcie obrazka otwiera go w trybie poglądu wewnątrz mikroczatu
+
+- podwójne kliknięcie obrazka otwiera go w nowym oknie, którego rozmiary dostosowane są do szerokości i wysokości samego obrazka
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/aa093414-ecc0-49f1-8e7e-d81d6405ccef)
+
 
 ### 2024-05-20
 
