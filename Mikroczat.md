@@ -284,7 +284,7 @@ https://github.com/wykopx/WykopX/assets/123825950/3c998594-9848-42f5-af35-7cffad
 
 ### 2024-05-21
 
-- w pokoju #nocnazmiana między północą a 6 tano nie jest już dodawany automatycznie tag #nocnazmiana.
+- w pokoju #nocnazmiana między północą a 6 rano nie jest już dodawany automatycznie tag #nocnazmiana.
 Jest to jedyny pokój, na którym nie jest dodawany #tag pokoju, na którym jesteśmy. 
 
 W pozostałych pokojach #tag dodawany jest do wiadomości (tylko nowej dyskusji) jeśli nie został zawarty w treści wiadomości.
