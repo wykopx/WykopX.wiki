@@ -272,6 +272,12 @@ Lista zmian na Mikro**czacie**
 
 - wprowadzenie możliwości przełączania się pomiędzy transmisjami live na YouTube
 Jeśli kanał przypisany do pokoju transmituje na żywo więcej niż jedną transmisję live, pojawiają się przyciski pozwalające na przełączanie pomiędzy tymi transmisjami:
+    
+![image](https://github.com/wykopx/WykopX/assets/123825950/b7abe3e5-da0a-4fb4-b366-19c9051e8c2b)
+   
+
+https://github.com/wykopx/WykopX/assets/123825950/3c998594-9848-42f5-af35-7cffad16012b
+
 
 
 
