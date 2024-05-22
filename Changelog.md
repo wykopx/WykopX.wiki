@@ -1,7 +1,9 @@
 Ta strona dostępna jest pod adresem `https://changelog.wykopx.pl`
-
-
-
+   
+Changelog Mikroczatu (mikroczat.pl) dostępny jest tutaj:      
+https://github.com/wykopx/WykopX/wiki/Mikroczat#changelog   
+   
+   
 # [3.0.51]
 
 [3.0.51] Numeracja komentarzy
