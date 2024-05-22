@@ -270,6 +270,14 @@ Lista zmian na Mikro**czacie**
 
 ### 2024-05-21
 
+- wprowadzenie możliwości przełączania się pomiędzy transmisjami live na YouTube
+Jeśli kanał przypisany do pokoju transmituje na żywo więcej niż jedną transmisję live, pojawiają się przyciski pozwalające na przełączanie pomiędzy tymi transmisjami:
+
+
+
+
+### 2024-05-21
+
 - w pokoju #nocnazmiana między północą a 6 tano nie jest już dodawany automatycznie tag #nocnazmiana.
 Jest to jedyny pokój, na którym nie jest dodawany #tag pokoju, na którym jesteśmy. 
 
