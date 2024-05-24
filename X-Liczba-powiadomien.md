@@ -17,7 +17,9 @@ Od listopada 2023 na Wykopie istnieje błąd przez który nie znika liczba nowyc
 - `Wykop XS - Lista plusujących` funkcja domyślnie włączona w skrypcie [Wykop XS - Lista plusujących](https://greasyfork.org/en/scripts/489949-wykop-xs-lista-plusuj%C4%85cych-animowane-awatary-mikroczat)         
 
    
-Po zastosowaniu Wykop X Style lub Wykop XS w momencie kliknięcia w ostatnie nieprzeczytane powiadomienie, liczba znika a sama ikonka 🔔 dzwoneczka (powiadomienia o wołaniach) lub ikonka # tagu (powiadomienia z obserwowanych tagów) przestaje być aktywna, pokazując, że nie ma nowych, nieprzeczytanych powiadomień:
+Wybierz dowolny z powyższych dodatków - styl lub skrypt, aby naprawić irytujące zachowanie wykopu.   
+   
+Po włączeniu tej funkcji w momencie gdy klikniesz na ostatnie nieprzeczytane powiadomienie, liczba powiadomień znika a sama ikonka 🔔 dzwoneczka (powiadomienia o wołaniach) lub ikonka # tagu (powiadomienia z obserwowanych tagów) przestaje być aktywna, pokazując, że nie ma nowych, nieprzeczytanych powiadomień:
 
 
    
