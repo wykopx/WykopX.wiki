@@ -6,7 +6,7 @@ https://github.com/wykopx/WykopX/wiki/Mikroczat#changelog
 
 
 # [3.0.52]
-[3.0.52]  2024-05-12 
+> 2024-05-12 
 
 
 **Nowy styl - naprawianie liczby powiadomień** 
