@@ -5,6 +5,28 @@ https://github.com/wykopx/WykopX/wiki/Mikroczat#changelog
 
 
 
+# Info o zmianach na wykopie
+
+Od kilku dni (22-24.05) Wykop mąci i wprowadza spore zmiany w kodzie strony.   
+Między innymi:   
+- usunięto listę wykopujących i zakopujących przenosząc ją do osobnego okienka po kliknięciu
+- przez prawie cały dzień (24.05) nie działał ranking, wszyscy użytkownicy (w tym bordo) byli pomarańczowi
+
+Przy okazji zmian, zmieniono strukturę kodu, przez co kilka elementów w Wykop X Style przestało działać. Informowaliśmy, że takie zdarzenia mogą mieć miejsce przy sporych zmianach na wykopie i o ile rzadko one występują, w tym tygodniu właśnie takie nastąpiło.   
+   
+### Aktualne problemy
+### Wykop X Style
+- wyświetlanie obrazka profilowego i loginu jest niepoprawne (odstęp pomiędzy)
+- zniknęło wyświetlanie różowych i niebieskich pasków   
+![image](https://github.com/wykopx/WykopX/assets/123825950/de32c638-88c1-4b1f-96f7-cd242bb731b4)
+   
+### Wykop XS
+- lista obserwowanych tagów w bocznym sidebarze nie wyświetla się poprawnie  
+      
+![image](https://github.com/wykopx/WykopX/assets/123825950/53c995ad-1a1a-4480-8d05-4423d98aa6cf)
+   
+   
+
 # [3.0.52]
 > 2024-05-12 
 
