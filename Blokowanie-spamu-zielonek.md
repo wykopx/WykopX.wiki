@@ -42,8 +42,7 @@ Te same funkcje dostępne są w mniejszym stylu skupionym wyłącznie na blokowa
 `Wykop X Style - zielonki`   
 https://userstyles.world/style/8177/wykop-x-style-zielonki   
    
-![image](https://github.com/wykopx/WykopX/assets/123825950/37e9b2b7-ecb7-46c4-bd32-b1b2bb2391df)
-
+![image](https://github.com/wykopx/WykopX/assets/123825950/cd1ec8f9-1909-4e73-a74b-ebd166c3133f)
 
    
 ---   
