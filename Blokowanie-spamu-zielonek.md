@@ -22,13 +22,33 @@ Na Wykopie zdarzają się najczęsciej:
       
 Użytkownicy Wykopu od lat proszą, aby nowe konta miały **przynajmniej kilkudniowy okres karencji**, w którym nie mogłyby dodawać nowych wpisów (spamując odnośnikami) i/lub wpisów, które zawierają obrazki, GIF-y lub filmiki. Wpisy zielonek mogłyby na przykład przez pierwsze kilka dni **zawierać wyłącznie tekst**. Niestety Wykop przez wiele lat nadal nie zdecydował się na takie rozwiązanie.
       
+   
+---
+   
+
+# Wykop X Style
 Wykop X Style udostępnia funkcję **"AntyRumun"** oraz **"AntySpam"**, dzięki którym można zablokować wyświetlanie wpisów zielonek w zależności od tego co zawierają. 
-       
-  
+https://userstyles.world/style/8174/wykop-x-style-3
+          
+     
 ![image](https://github.com/wykopx/WykopX/assets/123825950/58467f17-4434-4e60-8857-c99eaf682841)
 ![image](https://github.com/wykopx/WykopX/assets/123825950/79d1b0a0-a5fc-4269-b1c6-e3195e408cf7)
+   
+        
+--- 
+   
+#  Wykop X Style - zielonki
+Te same funkcje dostępne są w mniejszym stylu skupionym wyłącznie na blokowaniu spamu zielonek:
+`Wykop X Style - zielonki`
+https://userstyles.world/style/8177/wykop-x-style-zielonki
 
-      
+![image](https://github.com/wykopx/WykopX/assets/123825950/2636617e-e5e2-456f-9d89-a32f61eaa0e4)
+
+
+   
+---   
+   
+   
   
    
 Można całkowicie zablokować i ukryć wyświetlanie na Mikroblogu:
