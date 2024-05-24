@@ -11,14 +11,12 @@ https://github.com/wykopx/WykopX/wiki/Mikroczat#changelog
 
 **Nowy styl - naprawianie liczby powiadomień** 
 Pojawił się nowy styl z funkcją naprawiania błędu liczby powiadomień, gdy wszystkie powiadomienia są przeczytane**     
-`Info` https://github.com/wykopx/WykopX/wiki/X-Liczba-powiadomien   
 `Styl` https://userstyles.world/style/8178/wykop-x-style-ikonki-powiadomien
       
 Ma on tę samą funkcję naprawiania liczby powiadomień, która dodana jest od grudnia 2023 r. w Wykop X Style.   
 Jeśli nie chcesz korzystać z rozbudowanego stylu Wykop X Style, a zalezy Ci tylko na naprawieniu tego konkretnego błędu wykopu - ten styl jest dla Ciebie.   
       
-Szczegóły na:   
-https://github.com/wykopx/WykopX/wiki/X-Liczba-powiadomien
+`Szczegóły`  https://github.com/wykopx/WykopX/wiki/X-Liczba-powiadomien
 
       
 ![image](https://github.com/wykopx/WykopX/assets/123825950/6750df4c-6719-48d9-ae74-cef70a037eb2)   
@@ -29,15 +27,13 @@ https://github.com/wykopx/WykopX/wiki/X-Liczba-powiadomien
       
 **Nowy styl z funkcjami wyłącznie blokowania zielonek**     
       
-`Info` https://github.com/wykopx/WykopX/wiki/X-Blokowanie-spamu-zielonek   
 `Styl` https://userstyles.world/style/8177/wykop-x-style-zielonki   
    
 Ma on te same funkcje blokowania aktywności nowych (zielonych) kont, które istnieją w Wykop X Style od kilku miesięcy.   
 Jeśli nie chcesz korzystać z rozbudowanego stylu Wykop X Style, a zależy Ci na przykład tylko na zablokowaniu pustych wpisów zielonek (wpisów, z samym tagiem) - ten styl jest dla Ciebie.
       
      
-Szczegóły na:   
-https://github.com/wykopx/WykopX/wiki/X-Blokowanie-spamu-zielonek   
+`Szczegóły`  https://github.com/wykopx/WykopX/wiki/X-Blokowanie-spamu-zielonek   
    
     
 ![image](https://github.com/wykopx/WykopX/assets/123825950/4666349a-1f89-4a2e-bd0a-6cbc792ddd2b)
