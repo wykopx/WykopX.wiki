@@ -1,5 +1,8 @@
 
 
+https://userstyles.world/style/8177/wykop-x-style-zielonki
+
+
 
 **AntyRumun - blokowanie/ukrywanie wpisów Zielonek** [[wpis na Mikroblogu](https://wykop.pl/wpis/73298939/funkcja-antyrumun-https-github-com-wykopx-wykopx-w)]
 
