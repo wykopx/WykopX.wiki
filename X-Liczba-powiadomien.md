@@ -8,7 +8,7 @@ Od listopada 2023 na Wykopie istnieje błąd przez który nie znika liczba nowyc
 
 > 2023-11-06 [[wpis na mirko](https://wykop.pl/wpis/73971451/wykopx)]
 
-- `X Style` funkcja dostępna w [Wykop X Style](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style)      
+- `X Style` funkcja domyślnie włączona w stylu [Wykop X Style](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style)      
 - `Wykop X Style - ikonki powiadomień` funkcja domyślnie włączona w stylu [Wykop X Style - ikonki powiadomień](https://userstyles.world/style/8178/wykop-x-style-ikonki-powiadomie)          
 
 
