@@ -1,32 +1,36 @@
+> 2023-10-18 [[wpis na mirko](https://wykop.pl/wpis/73298939/wykopx)]
 
+Style dostępne dla rozszerzenia Stylus:   
+- `Wykop X Style` - te funkcja są dostępne w stylu  [Wykop X Style](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style)      
+- `Wykop X Style - zielonki` - te funkcja są dostępne w stylu [Wykop X Style - zielonki](https://userstyles.world/style/8177/wykop-x-style-zielonki)    
 
-https://userstyles.world/style/8177/wykop-x-style-zielonki
-
-
-
-**AntyRumun - blokowanie/ukrywanie wpisów Zielonek** [[wpis na Mikroblogu](https://wykop.pl/wpis/73298939/funkcja-antyrumun-https-github-com-wykopx-wykopx-w)]
-
-Wykop nie radzi sobie z nowymi kontami (zielonkami). Założenie konta trwa dosłownie chwilę i każdy, od razu po założeniu nowego konta, może spamować na mikroblogu wpisami które łamią regulamin. Mogą również dodawać nowe znaleziska, które zazwyczaj nie lądują na głównej, ale utrudniają korzystanie z Wykopaliska.
+---
    
-Na Wykopie zdarzają się najczęsciej:
-
+![zielonki](https://github.com/wykopx/WykopX/assets/123825950/7f7bd18a-5f6a-48a1-8b31-b9ecbe957e42)
+   
+   
+Wykop nie radzi sobie z nowymi kontami (zielonkami).    
+Założenie konta trwa dosłownie chwilę i każdy, od razu po założeniu nowego konta, może spamować na mikroblogu wpisami które łamią regulamin. Mogą również dodawać nowe znaleziska, które zazwyczaj nie lądują na głównej, ale utrudniają korzystanie z Wykopaliska.   
+      
+Na Wykopie zdarzają się najczęsciej:   
+   
 - wpisy zawierające "kontrowersyjne" zdjęcia, gify i filmiki (trolling, tzw. "**Rumun**")
-
+   
 - wpisy i znaleziska z odnośnikami do discordów - w trakcie trwania wydarzeń typu #famemma czy #patostreamy (spam)
-   
+      
 - znaleziska do podejrzanych stron
-   
+      
 Użytkownicy Wykopu od lat proszą, aby nowe konta miały **przynajmniej kilkudniowy okres karencji**, w którym nie mogłyby dodawać nowych wpisów (spamując odnośnikami) i/lub wpisów, które zawierają obrazki, GIF-y lub filmiki. Wpisy zielonek mogłyby na przykład przez pierwsze kilka dni **zawierać wyłącznie tekst**. Niestety Wykop przez wiele lat nadal nie zdecydował się na takie rozwiązanie.
-   
+      
 Wykop X Style udostępnia funkcję **"AntyRumun"** oraz **"AntySpam"**, dzięki którym można zablokować wyświetlanie wpisów zielonek w zależności od tego co zawierają. 
-   
-
+       
+  
 ![image](https://github.com/wykopx/WykopX/assets/123825950/58467f17-4434-4e60-8857-c99eaf682841)
 ![image](https://github.com/wykopx/WykopX/assets/123825950/79d1b0a0-a5fc-4269-b1c6-e3195e408cf7)
 
-
-
-
+      
+  
+   
 Można całkowicie zablokować i ukryć wyświetlanie na Mikroblogu:
 - znaleziska i wpisy zawierające **linki do Discordów**
 - wpisów zielonek zawierające **dołączone zdjęcie/GIF-a**
