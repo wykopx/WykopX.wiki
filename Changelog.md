@@ -7,7 +7,8 @@ https://github.com/wykopx/WykopX/wiki/Mikroczat#changelog
 
 # Info o zmianach na wykopie
 
-Od kilku dni (22-24.05) Wykop mąci i wprowadza spore zmiany w kodzie strony.   
+Od kilku dni (22-24.05) Wykop wprowadza spore zmiany na stronie internetowej.   
+
 Między innymi:   
 - usunięto listę wykopujących i zakopujących przenosząc ją do osobnego okienka po kliknięciu
 - przez prawie cały dzień (24.05) nie działał ranking, wszyscy użytkownicy (w tym bordo) byli pomarańczowi
