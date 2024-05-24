@@ -41,10 +41,9 @@ https://userstyles.world/style/8174/wykop-x-style-3
 Te same funkcje dostępne są w mniejszym stylu skupionym wyłącznie na blokowaniu spamu zielonek:   
 `Wykop X Style - zielonki`   
 https://userstyles.world/style/8177/wykop-x-style-zielonki   
-   
-![image](https://github.com/wykopx/WykopX/assets/123825950/cd1ec8f9-1909-4e73-a74b-ebd166c3133f)
-
-   
+     
+![image](https://github.com/wykopx/WykopX/assets/123825950/d827b2a5-63f0-4096-b786-17e3eba4509b)
+      
 ---   
    
    
