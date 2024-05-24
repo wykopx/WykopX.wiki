@@ -14,11 +14,11 @@ https://github.com/wykopx/WykopX/wiki/Mikroczat#changelog
 `Styl` https://userstyles.world/style/8178/wykop-x-style-ikonki-powiadomien
       
 --- 
-   
-- Nowy styl z funkcjami wyłącznie blokowania zielonek:
-   
-`Info` https://github.com/wykopx/WykopX/wiki/X-Blokowanie-spamu-zielonek
-`Styl` https://userstyles.world/style/8177/wykop-x-style-zielonki
+      
+- Nowy styl z funkcjami wyłącznie blokowania zielonek:   
+      
+`Info` https://github.com/wykopx/WykopX/wiki/X-Blokowanie-spamu-zielonek   
+`Styl` https://userstyles.world/style/8177/wykop-x-style-zielonki   
 
    
 - Możliwość ukrycia baneru Wykop XS
