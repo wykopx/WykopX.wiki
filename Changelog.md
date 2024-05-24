@@ -20,13 +20,16 @@ Przy okazji zmian, zmieniono strukturę kodu, przez co kilka elementów w Wykop 
 - wyświetlanie obrazka profilowego i loginu jest niepoprawne (odstęp pomiędzy)
 - zniknęło wyświetlanie różowych i niebieskich pasków   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/de32c638-88c1-4b1f-96f7-cd242bb731b4)
-   
-### Wykop XS
-- lista obserwowanych tagów w bocznym sidebarze nie wyświetla się poprawnie  
       
-![image](https://github.com/wykopx/WykopX/assets/123825950/53c995ad-1a1a-4480-8d05-4423d98aa6cf)
-   
-   
+### Wykop XS    
+- lista obserwowanych tagów w bocznym sidebarze nie wyświetla się poprawnie    
+         
+![image](https://github.com/wykopx/WykopX/assets/123825950/53c995ad-1a1a-4480-8d05-4423d98aa6cf)   
+      
+### Wykop XS, Wykop XS - Lista plusujących   
+- ikonka gwiazdki `⭐` przy dodawaniu do ulubionych nie wyświetla się poprawnie   
+![image](https://github.com/wykopx/WykopX/assets/123825950/6dca2fa3-5489-46c6-9d7a-6fc84bf946b3)    
+
 
 # [3.0.52]
 > 2024-05-12 
