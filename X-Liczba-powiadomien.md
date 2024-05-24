@@ -20,7 +20,7 @@ Skrypty:
    
 Wybierz dowolny z powyższych dodatków - styl lub skrypt, aby naprawić irytujące zachowanie wykopu.   
    
-Po włączeniu tej funkcji w momencie gdy klikniesz na ostatnie nieprzeczytane powiadomienie, liczba powiadomień znika a sama ikonka 🔔 dzwoneczka (powiadomienia o wołaniach) lub ikonka # tagu (powiadomienia z obserwowanych tagów) przestaje być aktywna, pokazując, że nie ma nowych, nieprzeczytanych powiadomień:
+Po włączeniu tej funkcji w momencie gdy klikniesz na ostatnie nieprzeczytane powiadomienie, liczba powiadomień znika a sama ikonka 🔔 dzwoneczka lub ikonka **#** tagu przestaje być aktywna, pokazując, że nie ma nowych, nieprzeczytanych powiadomień:
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/7cda631a-4967-403d-a45f-9b11fc54bc8b)
    
