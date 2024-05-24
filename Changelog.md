@@ -9,24 +9,25 @@ https://github.com/wykopx/WykopX/wiki/Mikroczat#changelog
 [3.0.52]  2024-05-12 
 
 
-- Nowy styl z funkcją naprawiania błędu liczby powiadomień, gdy wszystkie powiadomienia są przeczytane:   
+**Nowy styl z funkcją naprawiania błędu liczby powiadomień, gdy wszystkie powiadomienia są przeczytane**     
 `Info` https://github.com/wykopx/WykopX/wiki/X-Liczba-powiadomien   
 `Styl` https://userstyles.world/style/8178/wykop-x-style-ikonki-powiadomien
       
 --- 
       
-- Nowy styl z funkcjami wyłącznie blokowania zielonek:   
+**Nowy styl z funkcjami wyłącznie blokowania zielonek**     
       
 `Info` https://github.com/wykopx/WykopX/wiki/X-Blokowanie-spamu-zielonek   
 `Styl` https://userstyles.world/style/8177/wykop-x-style-zielonki   
 
-   
-- Możliwość ukrycia baneru Wykop XS
-Wykop X Style dodaje baner informacyjny o Wykop XS.
-Jeśli używamy któegokolwiek ze skryptów Wykop XS (np. Wykop XS 3.0, XS Ban Info, XS Lista plusujących)    
+--- 
+
+**Możliwość ukrycia baneru Wykop XS**   
+Wykop X Style dodaje baner informacyjny o Wykop XS.   
+Jeśli używamy któregokolwiek ze skryptów Wykop XS (np. Wykop XS 3.0, XS Ban Info, XS Lista plusujących)    
 https://greasyfork.org/en/users/1016629-wykop-xs   
-ten baner znika.    
-       
+ten baner znika.      
+        
 ![image](https://github.com/wykopx/WykopX/assets/123825950/357809a7-b027-4812-b266-6cb15ef5d3b7)   
           
 
