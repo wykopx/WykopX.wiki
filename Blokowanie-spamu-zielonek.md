@@ -27,7 +27,7 @@ Użytkownicy Wykopu od lat proszą, aby nowe konta miały **przynajmniej kilkudn
    
 
 # Wykop X Style    
-Wykop X Style udostępnia funkcję **"AntyRumun"** oraz **"AntySpam"**, dzięki którym można zablokować wyświetlanie wpisów zielonek w zależności od tego co zawierają.    
+`Wykop X Style` udostępnia funkcję **"AntyRumun"** oraz **"AntySpam"**, dzięki którym można zablokować wyświetlanie wpisów zielonek w zależności od tego co zawierają.    
 https://userstyles.world/style/8174/wykop-x-style-3   
              
         
