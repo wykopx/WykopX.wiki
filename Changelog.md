@@ -43,14 +43,12 @@ Jeśli nie chcesz korzystać z rozbudowanego stylu Wykop X Style, a zależy Ci n
 
 **Możliwość ukrycia baneru Wykop XS**   
 Wykop X Style dodaje baner informacyjny o Wykop XS.   
-Jeśli używamy któregokolwiek ze skryptów Wykop XS (np. Wykop XS 3.0, XS Ban Info, XS Lista plusujących)    
-https://greasyfork.org/en/users/1016629-wykop-xs   
-ten baner znika.      
-        
+Jeśli używamy któregokolwiek ze skryptów Wykop XS - np. `Wykop XS 3`, `XS Ban Info`, `XS Lista plusujących` (https://greasyfork.org/en/users/1016629-wykop-xs) ten baner znika.       
+            
 ![image](https://github.com/wykopx/WykopX/assets/123825950/357809a7-b027-4812-b266-6cb15ef5d3b7)   
-          
+            
 
-Jeśli nie mamy zamiaru korzystać z żadego skryptu Wykop XS, można wyłączyć ten baner, za pomocą funkcji:   
+Jeśli nie chcesz zamiaru korzystać z żadego skryptu Wykop XS, możesz wyłączyć ten baner, za pomocą funkcji:   
 `🚫 Ukryj baner informacyj­ny o skrypcie Wykop XS`   
       
 ![image](https://github.com/wykopx/WykopX/assets/123825950/22f026cb-225d-4ac5-8472-3163f652a15a)
