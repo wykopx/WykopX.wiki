@@ -25,7 +25,13 @@ Przy okazji zmian, zmieniono strukturę kodu, przez co kilka elementów w Wykop 
 - lista obserwowanych tagów w bocznym sidebarze nie wyświetla się poprawnie    
          
 ![image](https://github.com/wykopx/WykopX/assets/123825950/53c995ad-1a1a-4480-8d05-4423d98aa6cf)   
-      
+        
+- liczba i procent zakopów przy diagramie nie wyświetla się poprawnie
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/6a8f19a5-4be6-4e8e-87cf-8a8f7f3209ec)
+   
+   
+ 
 ### Wykop XS, Wykop XS - Lista plusujących   
 - ikonka gwiazdki `⭐` przy dodawaniu do ulubionych nie wyświetla się poprawnie   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/6dca2fa3-5489-46c6-9d7a-6fc84bf946b3)    
