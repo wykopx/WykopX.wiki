@@ -56,7 +56,14 @@ Jeśli użytkownik ma włączoną funkcję Block Detector, a Wykop XS wykryje, �
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/d17bfb91-0cfb-4070-ac37-fe920e29ae55)
    
-    
+   
+- Możliwość ukrycia przycisku `18+` w edytorze nowego wpisu/komentarza
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/bf4ed021-d25b-4176-85df-de92e1812e5b)
+
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/e4bb41d0-0da6-4366-819c-059d814942a1)
+
    
 # [3.0.52]
 > 2024-05-12 
