@@ -34,3 +34,34 @@ Przykład działania
 
 
 
+## Jak włączyć
+
+### Wykop X Style / Wykop X Style Blank
+
+Funkcja ta dostępna jest w sekcji:
+- `🉑 POWIADOMIE­NIA` i podsekcji 
+  - `🉑 IKONKI POWIADOMIE­Ń NA BELCE`
+   
+Funkcja nazywa się:   
+`✔ Napraw błąd nieznikają­cych ikonek z liczbą gdy brak nieprzeczy­tanych powiadomie­ń`
+   
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/432354c1-f19f-4e96-919a-63e866f73508)
+   
+W `Wykop X Style` ta funkcja jest domyślnie włączona.
+   
+W `Wykop X Style Blank` ta funkcja jest domyślnie **włączona**.
+
+
+### Wykop XS
+
+Ta funkcja dostęna jest również w każdym skrypcie z rodziny Wykop XS:
+- https://greasyfork.org/en/users/1016629-wykop-x
+    
+    
+Po zainstalowaniu dowolnego skryptu nic nie musisz robić, ikonki powiadomień będą automatycznie naprawione.
+      
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/44dfe8bd-fa8f-462c-87b8-801e0bf20674)
+   
+
