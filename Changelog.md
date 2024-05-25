@@ -38,8 +38,25 @@ Przy okazji zmian, zmieniono strukturę kodu, przez co kilka elementów w Wykop 
 
 
 
-# [3.0.52]
-> 2024-05-12 
+# [3.0.54] Użytkownik z banem
+> 2024-05-25 Wykop X Style + Wykop XS
+   
+Nowe funkcje:   
+- Wykrywanie, czy użytkownik ma aktywnego bana na wykopie
+- Możliwość pokazania informacji w oknie edytora, o tym, że w trakcie bana nie można dodawać treści
+   
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/c094a60b-4c55-4fa7-ab26-eef1f9b298d0)
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/d305be9d-ebf9-45dd-8dc6-d58dec64fbff)
+   
+   
+- po wykryciu, że użytkownik ma bana, wyłączana jest funkcja Block Detector
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/d17bfb91-0cfb-4070-ac37-fe920e29ae55)
+   
+    
+   
 # [3.0.52]
 > 2024-05-12 
 
