@@ -55,13 +55,16 @@ W `Wykop X Style Blank` ta funkcja jest domyślnie **włączona**.
 
 ### Wykop XS
 
-Ta funkcja dostęna jest również w każdym skrypcie z rodziny Wykop XS:
+Ta funkcja dostęna jest również w skryptach z rodziny Wykop XS:
 - https://greasyfork.org/en/users/1016629-wykop-x
     
-    
-Po zainstalowaniu dowolnego skryptu nic nie musisz robić, ikonki powiadomień będą automatycznie naprawione.
-      
-   
-![image](https://github.com/wykopx/WykopX/assets/123825950/44dfe8bd-fa8f-462c-87b8-801e0bf20674)
+- `Wykop XS`    
+- `Wykop XS - Ban Info` 
+- `Wykop XS - Lista plusujących` 
+
+Po zainstalowaniu dowolnegoz tych skryptów nic nie musisz robić, ikonki powiadomień będą automatycznie naprawione.
+         
+     
+![image](https://github.com/wykopx/WykopX/assets/123825950/98542d5f-6787-4e21-aceb-4d3d9aaee28b)
    
 
