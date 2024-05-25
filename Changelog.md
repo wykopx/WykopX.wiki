@@ -42,10 +42,10 @@ Przy okazji zmian, zmieniono strukturę kodu, przez co kilka elementów w Wykop 
 > 2024-05-25 Wykop X Style + Wykop XS
    
 Nowe funkcje:   
-- Wykrywanie, czy użytkownik ma aktywnego bana na wykopie
-- Możliwość pokazania informacji w oknie edytora, o tym, że w trakcie bana nie można dodawać treści
-   
-   
+- wykrywanie, czy użytkownik ma aktywnego bana na wykopie
+- możliwość pokazania informacji w oknie edytora, o tym, że w trakcie bana nie można dodawać treści
+      
+     
 ![image](https://github.com/wykopx/WykopX/assets/123825950/c094a60b-4c55-4fa7-ab26-eef1f9b298d0)
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/d305be9d-ebf9-45dd-8dc6-d58dec64fbff)
@@ -57,24 +57,33 @@ Jeśli użytkownik ma włączoną funkcję Block Detector, a Wykop XS wykryje, �
 ![image](https://github.com/wykopx/WykopX/assets/123825950/d17bfb91-0cfb-4070-ac37-fe920e29ae55)
    
    
-- Możliwość ukrycia przycisku `18+` w edytorze nowego wpisu/komentarza
-
+- możliwość ukrycia przycisku `18+` w edytorze nowego wpisu/komentarza   
+   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/bf4ed021-d25b-4176-85df-de92e1812e5b)
-
-
+   
+   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/e4bb41d0-0da6-4366-819c-059d814942a1)
-
+   
+   
+---
+   
    
 # [3.0.52]
 > 2024-05-12 
 
 
 **Nowy styl - naprawianie liczby powiadomień** 
-Pojawił się nowy styl z funkcją naprawiania błędu liczby powiadomień, gdy wszystkie powiadomienia są przeczytane**     
+
+Ponieważ kilka razy w tygodniu użytkownicy Wykopu narzekają na błąd z powiadomieniami, postanowiliśmy stworzyć nowy, osobny styl, którego jedyną funkcję jest naprawienie właśnie tego błędu.
+
+**Nowy styl `Wykop X Style - Ikonki powiadomień` z funkcją naprawiania błędu liczby powiadomień, gdy wszystkie powiadomienia są przeczytane**     
 `Styl` https://userstyles.world/style/8178/wykop-x-style-ikonki-powiadomien
       
-Ma on tę samą funkcję naprawiania liczby powiadomień, która dodana jest od grudnia 2023 r. w Wykop X Style.   
-Jeśli nie chcesz korzystać z rozbudowanego stylu Wykop X Style, a zalezy Ci tylko na naprawieniu tego konkretnego błędu wykopu - ten styl jest dla Ciebie.   
+Ta funkcja istnieje w Wykop X Style już od grudnia 2023 r., natomiast jest ona także dostępna w każdym ze skryptów "Wykop XS". 
+Jeśli korzystasz z Wykop X Style / Wykop X Style Blank lub dowolnego skryptu Wykop XS, nie musisz instalować tego stylu.   
+   
+   
+Natomiast jeśli zależy Ci tylko na naprawieniu tego konkretnego błędu wykopu - ten styl jest dla Ciebie.   
       
 `Szczegóły`  https://github.com/wykopx/WykopX/wiki/X-Liczba-powiadomien
 
