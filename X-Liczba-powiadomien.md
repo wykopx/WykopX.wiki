@@ -1,30 +1,32 @@
 ---
-Od listopada 2023 na Wykopie istnieje błąd przez który nie znika liczba nowych, nieprzeczytanych powiadomień, nawet po ich przeczytaniu. Wykop X w prosty sposób pozwala na szybkie naprawienie tego błędu.
+Od listopada 2023 na Wykopie istnieje błąd przez który nie znika liczba nowych, nieprzeczytanych powiadomień, nawet po ich przeczytaniu. Wykop X w prosty sposób pozwala na szybkie naprawienie tego błędu. 
 
     
-
 
 # Liczba powiadomien po przeczytaniu
 
 > 2023-11-06 [[wpis na mirko](https://wykop.pl/wpis/73971451/wykopx)]
 
 Style dostępne dla rozszerzenia Stylus:   
-- `Wykop X Style` funkcja domyślnie włączona w stylu [Wykop X Style](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style)      
-- `Wykop X Style - ikonki powiadomień` funkcja domyślnie włączona w stylu [Wykop X Style - ikonki powiadomień](https://userstyles.world/style/8178/wykop-x-style-ikonki-powiadomie)          
+- `Wykop X Style` funkcja domyślnie **włączona** w stylu [Wykop X Style](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style)      
+- `Wykop X Style Blank` funkcja domyślnie wyłączona w stylu [Wykop X Style Blank](https://userstyles.world/style/8419/wykop-x-style-3-blank)      
+- `Wykop X Style - ikonki powiadomień` funkcja domyślnie **włączona** w stylu [Wykop X Style - ikonki powiadomień](https://userstyles.world/style/8178/wykop-x-style-ikonki-powiadomie)          
 
 Skrypty:   
-- `Wykop XS` funkcja domyślnie włączona w skrypcie [Wykop XS](https://greasyfork.org/en/scripts/458860-wykop-xs-3-0)          
-- `Wykop XS - Ban Info` funkcja domyślnie włączona w skrypcie [Wykop XS - Ban Info](https://greasyfork.org/en/scripts/490495-wykop-xs-ban-info-informacje-o-banach)          
-- `Wykop XS - Lista plusujących` funkcja domyślnie włączona w skrypcie [Wykop XS - Lista plusujących](https://greasyfork.org/en/scripts/489949-wykop-xs-lista-plusuj%C4%85cych-animowane-awatary-mikroczat)         
+- `Wykop XS` funkcja domyślnie **włączona** w skrypcie [Wykop XS](https://greasyfork.org/en/scripts/458860-wykop-xs-3-0)          
+- `Wykop XS - Ban Info` funkcja domyślnie **włączona** w skrypcie [Wykop XS - Ban Info](https://greasyfork.org/en/scripts/490495-wykop-xs-ban-info-informacje-o-banach)          
+- `Wykop XS - Lista plusujących` funkcja domyślnie **włączona** w skrypcie [Wykop XS - Lista plusujących](https://greasyfork.org/en/scripts/489949-wykop-xs-lista-plusuj%C4%85cych-animowane-awatary-mikroczat)         
 
    
-Wybierz dowolny z powyższych dodatków - styl lub skrypt, aby naprawić irytujące zachowanie wykopu.   
+Wybierz dowolny z powyższych dodatków - styl lub skrypt, aby naprawić irytujące zachowanie wykopu nieznikającej liczby powiadomień.   
+      
+Po włączeniu tej funkcji w momencie gdy klikniesz na ostatnie nieprzeczytane powiadomienie:   
+- liczba powiadomień znika   
+- ikonka `🔔` dzwoneczka lub ikonka `#` tagu przestaje być aktywna, pokazując, że nie ma nowych, nieprzeczytanych powiadomień:   
    
-Po włączeniu tej funkcji w momencie gdy klikniesz na ostatnie nieprzeczytane powiadomienie, liczba powiadomień znika a sama ikonka `🔔` dzwoneczka lub ikonka `#` tagu przestaje być aktywna, pokazując, że nie ma nowych, nieprzeczytanych powiadomień:
-
 ![image](https://github.com/wykopx/WykopX/assets/123825950/7cda631a-4967-403d-a45f-9b11fc54bc8b)
-   
-   
+      
+     
 Przykład działania   
    
    
