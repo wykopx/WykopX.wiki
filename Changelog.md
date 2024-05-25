@@ -51,7 +51,8 @@ Nowe funkcje:
 ![image](https://github.com/wykopx/WykopX/assets/123825950/d305be9d-ebf9-45dd-8dc6-d58dec64fbff)
    
    
-- po wykryciu, że użytkownik ma bana, wyłączana jest funkcja Block Detector
+- po wykryciu, że użytkownik ma bana, wyłączana jest wewnętrznie funkcja Block Detector.    
+Jeśli użytkownik ma włączoną funkcję Block Detector, a Wykop XS wykryje, że użytkownik ma bana, nie będzie dokonywane sprawdzanie, którzy użytkownicy mają Cię na czarnej liście. Wynika to z ograniczenia API wykopu dla zbanowanych kont.
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/d17bfb91-0cfb-4070-ac37-fe920e29ae55)
    
