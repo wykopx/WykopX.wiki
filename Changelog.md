@@ -37,6 +37,9 @@ Przy okazji zmian, zmieniono strukturę kodu, przez co kilka elementów w Wykop 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/6dca2fa3-5489-46c6-9d7a-6fc84bf946b3)    
 
 
+
+# [3.0.52]
+> 2024-05-12 
 # [3.0.52]
 > 2024-05-12 
 
