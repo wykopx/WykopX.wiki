@@ -38,6 +38,28 @@ Przy okazji zmian, zmieniono strukturę kodu, przez co kilka elementów w Wykop 
 
 
 
+
+
+---
+# [3.0.57] AMA
+> 2024-05-26
+   
+Korzystając z dzisiejszego AMA dodana została nowa funkcja - wykrywania znalezisk AMA:
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/c0aecc02-aadb-4021-a1fd-cd178c36b909)
+   
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/d809714d-8ada-4236-84ce-30d76af97f07)
+   
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/f15a88bb-7359-48cb-9ff7-8d591e8004d4)
+   
+   
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/5743cd2d-d9c0-4aee-beb8-0bc47260f7f7)
+   
+---
+
 # [3.0.54] Użytkownik z banem
 > 2024-05-25 Wykop X Style + Wykop XS
    
@@ -66,7 +88,7 @@ Jeśli użytkownik ma włączoną funkcję Block Detector, a Wykop XS wykryje, �
    
    
 ---
-   
+
    
 # [3.0.52]
 > 2024-05-12 
