@@ -186,7 +186,7 @@ Wykop XS 3
 - naprawienie błędu eksplozji plusów gdy nie ma zainstalowanego Wykop X Style (eksplozje są wtedy wyłączone)
 - naprawienie błędu wyswietlania banera promocyjnego Wykop XS nawet gdy Wykop XS jest zainstalowany
 - wszystkie skrypty Wykop XS (XHR Blocker, Lista plusujących, Ban info) ukrywają teraz baner promocyjny Wykop XS
-- wyświetlanie najnowszego wpisu dmoyślnie wyłączone bez zainstalowania Wykop X Style
+- wyświetlanie najnowszego wpisu domyślnie wyłączone bez zainstalowania Wykop X Style
 - naprawienie banera promocyjnego Wykop X Style który wyświetlał sie w jasnym kolorze przy trybie nocnym wykopu
    
 [3.0.45] Wykop XS 
