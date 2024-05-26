@@ -61,8 +61,10 @@ Korzystając z dzisiejszego AMA dodana została nowa funkcja - wykrywania znalez
 # [3.0.54] Użytkownik z banem
 > 2024-05-25 Wykop X Style + Wykop XS
    
-Nowe funkcje:   
+Nowe funkcje, działające tylko, gdy użytkownik ma bana
 - wykrywanie, czy użytkownik ma aktywnego bana na wykopie
+- ukrywanie przycisków plusowania 
+- ukrycie przycisku `Odpowiedz` pod wpisami i/lub znaleziskami
 - możliwość pokazania informacji w oknie edytora, o tym, że w trakcie bana nie można dodawać treści
       
      
