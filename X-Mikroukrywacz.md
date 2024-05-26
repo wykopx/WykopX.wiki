@@ -17,4 +17,12 @@ https://greasyfork.org/en/scripts/458860-wykop-xs-3-0
 
 
 Lista ukrytych elementów dostępna jest w menu:
+   
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/afd8f66c-acc9-4800-a1a9-8ad0afcadb37)
+
+      
+     
+![image](https://github.com/wykopx/WykopX/assets/123825950/610a5684-9484-4245-aa08-2ff04b6e0ce5)
+
 
