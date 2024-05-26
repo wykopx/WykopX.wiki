@@ -20,13 +20,14 @@ https://greasyfork.org/en/scripts/458860-wykop-xs
 
 
 
-Lista ukrytych elementów dostępna jest w menu:
-   
+### Lista ukrytych elementów 
+
+Lista wpisów, komentarzy i znalezisk, które zostały przez Ciebie ukryte dostępna jest w menu:
+      
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/afd8f66c-acc9-4800-a1a9-8ad0afcadb37)
 
       
      
-![image](https://github.com/wykopx/WykopX/assets/123825950/610a5684-9484-4245-aa08-2ff04b6e0ce5)
-
+![image](https://github.com/wykopx/WykopX/assets/123825950/f065ecf0-32e0-4025-b8dc-1d3ac2ab83f3)
 
