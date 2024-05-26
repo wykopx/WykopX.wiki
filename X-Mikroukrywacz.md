@@ -10,8 +10,12 @@ Funkcja skryptu [Wykop XS](https://greasyfork.org/en/scripts/458860-wykop-xs-3-0
 
 https://greasyfork.org/en/scripts/458860-wykop-xs
 
+### Ukrywanie znalezisk:
 
+![image](https://github.com/wykopx/WykopX/assets/123825950/40869d8c-de7d-4a89-bc5f-b41e52550807)
 
+### Ukrywanie wpisów i komentarzy: 
+   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/7d975c04-fe99-4fff-844a-ea1f740e5283)
 
 
