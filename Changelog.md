@@ -48,9 +48,7 @@ Korzystając z dzisiejszego AMA dodana została nowa funkcja - wykrywania znalez
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/c0aecc02-aadb-4021-a1fd-cd178c36b909)
    
-   
-![image](https://github.com/wykopx/WykopX/assets/123825950/d809714d-8ada-4236-84ce-30d76af97f07)
-   
+      
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/f15a88bb-7359-48cb-9ff7-8d591e8004d4)
    
