@@ -66,8 +66,10 @@ Nowe funkcje:
 - możliwość pokazania informacji w oknie edytora, o tym, że w trakcie bana nie można dodawać treści
       
      
-![image](https://github.com/wykopx/WykopX/assets/123825950/c094a60b-4c55-4fa7-ab26-eef1f9b298d0)
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/04af5271-79b5-4d76-98cf-627c59f86986)
    
+      
 ![image](https://github.com/wykopx/WykopX/assets/123825950/d305be9d-ebf9-45dd-8dc6-d58dec64fbff)
    
    
