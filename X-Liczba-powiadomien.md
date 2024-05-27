@@ -20,6 +20,10 @@ Skrypty:
    
 Wybierz dowolny z powyższych dodatków - styl lub skrypt, aby naprawić irytujące zachowanie wykopu nieznikającej liczby powiadomień.   
       
+---
+   
+### Jak naprawić liczbę powiadomień
+
 Po włączeniu tej funkcji w momencie gdy klikniesz na ostatnie nieprzeczytane powiadomienie:   
 - liczba powiadomień znika   
 - ikonka `🔔` dzwoneczka lub ikonka `#` tagu przestaje być aktywna, pokazując, że nie ma nowych, nieprzeczytanych powiadomień:   
