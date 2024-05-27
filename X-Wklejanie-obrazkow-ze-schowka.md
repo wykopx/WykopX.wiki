@@ -6,8 +6,8 @@
    
 ---
     
-## UWAGA: od kwietnia 2024 Wykop wprowadził w końcu funkcję wklejania zdjęć skrótem CTRL+V, o którą przez wiele miesięcy prosili użytkownicy.
-Dlatego też niżej opisana funkcja Wykop XS jest wyłączona, ponieważ gryzie się z domyślnym działaniem Wykopu. Gdy tylko dostosuję Wykop XS tak, aby działała bez problemów, zostanie znów udostępniona i włączona.   
+## UWAGA 
+### Od kwietnia 2024 Wykop wprowadził w końcu funkcję wklejania zdjęć skrótem CTRL+V, o którą przez wiele miesięcy prosili użytkownicy. Dlatego też niżej opisana funkcja Wykop XS jest wyłączona, ponieważ gryzie się z domyślnym działaniem Wykopu. Gdy tylko dostosuję Wykop XS tak, aby działała bez problemów, zostanie znów udostępniona i włączona.   
     
 ---
 
