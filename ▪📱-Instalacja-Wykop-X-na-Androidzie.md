@@ -1,5 +1,11 @@
 Jedyną przeglądarką na Androidzie, która od razu po zainstalowaniu obsługuje rozszerzenia dla Google Chrome jest **Kiwi Browser**
 
+---
+EDIT (maj 2024):
+obecnie obsługa dodatków jest dostępna na Androidzie także w przeglądarkach Firefox oraz Edge Canary. 
+Niedługo ta instrukcja zostanie zaktualizowana wraz z odpowiednimi informacjami jak to zrobić na tych przeglądarkach.
+---
+   
 Po przejściu przez poniższe kroki nie musisz nawet z tej przeglądarki korzystać! 
 Możesz nadal jako domyślnej używać tej samej przeglądarki co dotychczas - wystarczy, że **Kiwi** będzie zainstalowana na telefonie.
 
