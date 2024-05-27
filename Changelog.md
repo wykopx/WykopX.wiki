@@ -16,6 +16,13 @@ Między innymi:
 Przy okazji zmian, zmieniono strukturę kodu, przez co kilka elementów w Wykop X Style przestało działać. Informowaliśmy, że takie zdarzenia mogą mieć miejsce przy sporych zmianach na wykopie i o ile rzadko one występują, w tym tygodniu właśnie takie nastąpiło.   
    
 ### Aktualne problemy
+
+W poniedziełek 27 maja
+- dawno przeczytane powiadomienia z zeszłego tygodnia pojawiły się jako znowu nieprzeczytane
+- przychodzą powiadomienia z #tagów, których nie obserwujesz (a nawet z #tagów, który NIKT nie obserwuje)
+![image](https://github.com/wykopx/WykopX/assets/123825950/78e635be-42b4-4fac-b60d-4926e802ab7d)
+
+
 ### Wykop X Style
 - wyświetlanie obrazka profilowego i loginu jest niepoprawne (odstęp pomiędzy)
 - zniknęło wyświetlanie różowych i niebieskich pasków   
