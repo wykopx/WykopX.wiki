@@ -22,7 +22,7 @@ W Archiwum X będzie można sprawdzić:
     
 - usunięte / ocenzurowane przez moderację **znaleziska**
     
-## Usunięte wpisy 
+## Usuniete wpisy i komentarze
 
 - treść usuniętego wpisu
 - obrazek, który był dodany
