@@ -16,11 +16,7 @@ Już wkrótce dodatek Wykop X będzie udostępniał możliwość sprawdzenia usu
 
 # Funkcje Archiwum X
 
-Oto wstępna lista funkcji, jakie planuję dodać w Archiwum X:  
-    
-W Archiwum X będzie można sprawdzić:  
-    
-- usunięte / ocenzurowane przez moderację **znaleziska**
+
     
 ## Usuniete wpisy i komentarze
 
