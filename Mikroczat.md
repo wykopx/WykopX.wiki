@@ -214,7 +214,8 @@ Chrome, Opera, Firefox, Vivaldi, Maxthon lub Edge
 3. `Na telefonie` Kliknij ikonkę kodu QR (w przeglądarce Edge jest to ikonka aparatu)   
 Ikonkę znajdziesz na ekranie startowym lub w pasku adresu podczas otwierania nowej karty.
 
-Chrome | Edge | Firefox | Opera | Brave 
+Chrome | Edge | Firefox | Opera | Brave    
+   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/772e31ef-9320-4b20-b403-6ac3b4e56536) 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/cd85c631-0a0c-4760-8319-7172161f602e) 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/cee917e4-e69f-4955-8cfd-674820c1a1ec) 
