@@ -200,24 +200,26 @@ Po wejściu na www.mikroczat.pl `na komputerze` zobaczysz ikonkę telefonu
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/9fd5b9b0-c7da-4155-94b1-89237da0d2b6)
 
-1. `Na komputerze:` **kliknij w ikonkę telefonu** 📱
+1. `Na komputerze` **kliknij w ikonkę telefonu** 📱
 
 Mikroczat pokaże Ci kod QR, który automatycznie zaloguje Cię Twoim kontem na Mikroczacie.   
       
 ![image](https://github.com/wykopx/WykopX/assets/123825950/e2cc61ce-e475-497c-a8c3-5c0aa744cfd5)
    
    
-2. `Na telefonie:` otwórz dowolną przeglądarkę mobilną:
-Chrome, Opera, Firefox, Vivaldi, Maxthon lub Edge
+2. `Na telefonie` otwórz dowolną przeglądarkę mobilną:   
+Chrome, Opera, Firefox, Vivaldi, Maxthon lub Edge   
+   
+   
+3. `Na telefonie` Kliknij ikonkę kodu QR (w przeglądarce Edge jest to ikonka aparatu)   
+Ikonkę znajdziesz na ekranie startowym lub w pasku adresu podczas otwierania nowej karty.
 
+4. `Na telefonie` Zeskanuj kod QR i pozwól przeglądarce na otwarcie Mikroczatu
 
-3. `Na telefonie:` Na ekranie startowym lub w pasku adresu podczas otwierania nowej karty kliknij ikonkę kodu QR (w Edge jest to ikonka aparatu)
-
-4. `Na telefonie:` Zeskanuj kod QR i pozwól przeglądarce na otwarcie Mikroczatu
-
-Gotowe. Od teraz za każdym razem gdy wejdziesz na www.mikroczat.pl będziesz zalogowany swoim kontem.
-
-
+Gotowe.    
+Od teraz za każdym razem gdy wejdziesz na www.mikroczat.pl będziesz zalogowany swoim kontem.
+   
+   
 ---
 
 # Bezpieczenstwo
