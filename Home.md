@@ -214,11 +214,11 @@ Chcesz przypomnieć sobie wszystkie Twoje wpisy, które usunęła moderacja?
 
 - `SELECT X FROM wpisy WHERE usuniety = 1 AND autor = "TwojNick";`
 
-- Chcesz wiedzieć ile tagów obserwowanych jest przez 10 lub więcej osób?
+Chcesz wiedzieć ile tagów obserwowanych jest przez 10 lub więcej osób?
 
 - `SELECT COUNT(*) FROM tagi WHERE obserwujacych >= 10`
 
-- Jakie tagi na wykopie obserwowane są przez ponad 1000 użytkowników? 
+Jakie tagi na wykopie obserwowane są przez ponad 1000 użytkowników? 
 
 - `SELECT nazwa_tagu FROM tagi WHERE obserwujacych >= 1000`
 
