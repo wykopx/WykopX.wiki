@@ -232,7 +232,7 @@ Jakie tagi na wykopie obserwowane są przez ponad 1000 użytkowników?
   
 Na tej stronie Wiki znajdziesz wszystko czego potrzebujesz czyli:
 - prosty i szybki opis krok po kroku jak to wszystko zainstalować czyli dodać styl, skrypt i rozszerzenia  
-_(brzmi skomplikowanie, ale to naprawdę bardzo proste!_
+_(brzmi skomplikowanie, ale to naprawdę bardzo proste!)_
 
 - informacje o wszystkich opcjach działania Wykop X i tego jak może on ułatwić Ci korzystanie z wykopu
 każda z opcji jest opisana i zilustrowana grafiką lub filmikiem demonstrującym jej działanie
