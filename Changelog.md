@@ -46,7 +46,27 @@ W poniedziełek 27 maja
 
 
 
+---
+# [3.0.58] Logo Wykop
+> 2024-05-31
 
+Denerwowało mnie już dłużczy czas to logo na belce nawigacyjnej z końcówką ".pl" więc od dzisiaj można je ustawić na sam "Wykop".   
+Poprawiłem także wygląd logo "wykopx".
+   
+Oryginalne logo Wykop.pl:   
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/b9029cfc-ea04-468a-b155-6f7f1b28d19a)
+   
+   
+Logo "wykop":
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/8901c3e7-7088-4183-bc05-9dc1b0b67e0d)   
+   
+Logo "wykopx"   
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/6a881fe3-033b-4a57-bf09-4038be4322aa)   
+   
+   
 
 ---
 # [3.0.57] AMA
