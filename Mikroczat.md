@@ -222,11 +222,15 @@ Mikroczat pokaże Ci kod QR, który automatycznie zaloguje Cię Twoim kontem na 
 Chrome, Opera, Firefox, Vivaldi, Maxthon lub Edge   
    
    
-3. `Na telefonie` Kliknij ikonkę kodu QR (w przeglądarce Edge jest to ikonka aparatu)   
-Ikonkę znajdziesz na ekranie startowym lub w pasku adresu podczas otwierania nowej karty.
-
-Chrome | Firefox    
-      
+3. `Na telefonie` **Kliknij przycisk skanowania kodów QR**   
+- w przeglądarce Edge jest to **ikonka aparatu**
+- w pozostałych przeglądarkach **ikonka przypomina kod QR**
+- przycisk ten znajdziesz na ekranie startowym lub w pasku adresu podczas otwierania nowej karty
+    
+Poniżej przedstawione jest umieszczenie tego przycisku na poszczególnych przeglądarkach:   
+   
+Chrome | Firefox     
+       
 ![image](https://github.com/wykopx/WykopX/assets/123825950/772e31ef-9320-4b20-b403-6ac3b4e56536) 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/cee917e4-e69f-4955-8cfd-674820c1a1ec) 
    
