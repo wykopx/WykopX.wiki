@@ -16,9 +16,13 @@ Funkcje oznaczone `XS` działają niezależnie od tego czy masz również Wykop 
 - `XS` **[BlockDetector](https://github.com/wykopx/WykopX/wiki/X-BlockDetector)** - wykrywa kto ma Ciebie na czarnej liście
 - `XS` **[Mikroukrywacz + Krawężnik](https://github.com/wykopx/WykopX/wiki/X-Mikroukrywacz)** - przycisk do ukrywania i zwijania wpisów/komentarzy/znalezisk
 - `XS` **[Notatkowator](https://github.com/wykopx/WykopX/wiki/X-Notatkowator)** - pokazywanie we wpisie lub komentarzu notatki, którą zapisaliśmy o użytkowniku
+- `XS` **[Infobox](https://github.com/wykopx/WykopX/wiki/X-InfoBox)** - pokazuje przy nickach informacje takie jak rok założenia konta, liczbę aktywności, zamienia #fałszyweróżowepaski na niebieskich, oznacza znanych trolli
+- `XS` **[Naprawia liczbę powiadomień](https://github.com/wykopx/WykopX/wiki/X-Liczba-powiadomien)** - naprawia irytujący błąd nieznikającej liczby powiadomień po przeczytaniu wszystkich
+- `XS` **[Powiadomienia na karcie](https://github.com/wykopx/WykopX/wiki/X-Karta-Wykopu)** - dodaje liczbę powiadomień w tytule karty Wykopu
+- `XS` **[Lista plusujących](https://github.com/wykopx/WykopX/wiki/X-Lista-plusujacych)** - przywraca usuniętą Listę plusujących wpis/komentarz
+- `XS` **[Mikroczat](https://github.com/wykopx/WykopX/wiki/Mikroczat)** - dodaje przycisk do logowania na wykopowy Mikroczat
 - `XS` **[Animacja plusowania](https://github.com/wykopx/WykopX/wiki/X-Plusowanie)** - eksplozja plusów po zaplusowaniu wpisów i komentarzy
 - `XS` **[Plusy aktualizowane na żywo](https://github.com/wykopx/WykopX/wiki/X-Plusowanie)** - liczba plusów i wykopów jest automatycznie odświeżana
-
 - `XS` **[Edytuj tag](https://github.com/wykopx/WykopX/wiki/Extra#przejdz-na-tag)** - wygodne przechodzenie pomiędzy tagami edytująch ich nazwę
 - `XS` **[InfiniteScroll](https://github.com/wykopx/WykopX/wiki/X-InfiniteScroll)** - usuwa paginację przy wpisach i znaleziskach z dużą liczbą komentarzy - wszystkie komentarze są na jednej stronie
 - `XS` **[Archiwum X](https://github.com/wykopx/WykopX/wiki/Archiwum-X)** - pokazuje treść usuniętych wpisów, komentarzy i znalezisk
