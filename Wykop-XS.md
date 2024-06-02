@@ -88,7 +88,7 @@ Dostępne na wszystkie przeglądarki internetowe na komputerach.
     
 ### Na smartfonach   
    
-Jeśli chcesz zainstalować skrypt na telefonie - musisz skorzystać z przeglądarki, która obsługuje rozszerzenia.   
+Jeśli chcesz zainstalować skrypt na telefonie - musisz skorzystać z przeglądarki, która obsługuje rozszerzenia. Obecnie jest to możliwe na 3 przeglądarkach, Kiwi Browser, Firefox, Edge Canary.   
    
 ### Kiwi Browser, Firefox
 Rozszerzenia Tampermonkey oraz ViolentMonkey działają bez problemu na:
