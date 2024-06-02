@@ -15,23 +15,34 @@ Wejdź na wykopowy Mikro**czat**: **https://mikroczat.pl/**
     
     
   
-![image](https://github.com/wykopx/WykopX/assets/123825950/b5011eb0-702a-4194-ad92-5e53bd303cea)
+![image](https://github.com/wykopx/WykopX/assets/123825950/de17120e-f1af-4769-9c6c-36625ced99a6)
    
    
    
 # Czym jest Mikro**czat**
-Mikroczat całkowicie zmienia koncepcję korzystania z Wykopu i Mikrobloga zamieniając #tagi na kanały tematyczne / pokoje czatowe.   
+Mikroczat całkowicie zmienia koncepcję korzystania z Wykopu i Mikrobloga zamieniając #tagi na **kanały tematyczne**, umożliwiając łatwiejsze pisanie wiadomości prywatnych, a także unikalna **możliwość tworzenia prywatnych pokoi** do rozmów **pomiędzy wieloma użytkownikami**.   
 
-Interfejs okna przypomina i działa jak znane serwisy typu Czateria czy Polczat - wszystkie wiadomości są jednak wysyłane przez Wykop.
+Interfejs okna przypomina i działa jak znane serwisy typu Czateria czy Polczat - wszystkie wiadomości są wysyłane w 100% przez serwery Wykopu
 
-Wchodząc do pokoju **widzisz wszystkie wiadomości** wysłane przez użytkowników - zarówno wpisy jak i komentarze. 
+Wchodząc na kanał tematyczny **widzisz wszystkie wiadomości** wysłane przez użytkowników - zarówno wpisy jak i komentarze. 
 Odpisując na kanale ogólnym, dodajesz wpis na tym samym #tagu co inni lub dołączając się do dyskusji pod którymś z wpisów.
 
-Jeśli odpisujesz konkretnej osobie, Twoja wiadomość wyśle się jako komentarz pod wpisem danej osoby lub jako odpowiedź do czyjegoś komentarza.
+Jeśli odpisujesz konkretnej osobie, Twoja wiadomość wyśle się jako komentarz pod wpisem danej osoby czyli jako odpowiedź do czyjegoś komentarza.
 
-Wiadomości są **odświeżane w czasie rzeczywistym**, więc w jednym miejscu widzisz **całą aktywność** na danym #tagu (kanale/pokoju).
+Wiadomości są **odświeżane w czasie rzeczywistym**, więc w jednym miejscu widzisz **całą aktywność** na danym #tagu (kanale tematycznym).
 Zobaczysz wszystkie komentarze pod każdym wpisem! 
 
+Otwórz okno rozmowy z dowolnym użytkownikiem i rozmawiaj z nim wysyłając sobie prywatne wiadomości.
+
+Załóż własny prywatny pokój na Mikroczacie i zaproś do niego innych użytkowników. 
+Do pokoju dołączyć może maksymalnie 10 osób. 
+Wiadomości wysłane w pokoju trafiają prywatnie do wszystkich użytkowników. Gdy ktoś odpisze, wszyscy użytkownicy zobaczą tę wiadomość.
+Do pokoju można wejść wyłącznie przez Mikroczat (na komputerze, tablecie lub telefonie).
+
+Jeśli dodasz do pokoju użytkownika, który nie korzystał jeszcze z Mikroczatu, dostanie on odpowiedni link, który pozwoli mu dołączyć do konwersacji.
+   
+--- 
+   
 Mikroczat w wersji testowej `beta` został uruchomiony 13 kwietnia 2024 roku.
 
 
