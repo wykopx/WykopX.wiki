@@ -13,22 +13,22 @@ Funkcje oznaczone `XS` działają niezależnie od tego czy masz również Wykop 
 ***
 
 ## Najciekawsze funkcje:
-- ❎ **[Mirkowukrywacz](https://github.com/wykopx/WykopX/wiki/Extra#mirkoukrywacz)** - przycisk do ukrywania wpisów/komentarzy/znalezisk
-- ❎ **[Notatkowator](https://github.com/wykopx/WykopX/wiki/Extra#notatkowator)** - pokazywanie we wpisie lub komentarzu notatki, którą zapisaliśmy o użytkowniku
-- ❎ **[Animacja plusowania](https://github.com/wykopx/WykopX/wiki/Extra#animacja-plusowania)** - eksplozja plusów po zaplusowaniu wpisów i komentarzy
+- ❎ **[Mikroukrywacz + Krawężnik](https://github.com/wykopx/WykopX/wiki/X-Mikroukrywacz)** - przycisk do ukrywania i zwijania wpisów/komentarzy/znalezisk
+- ❎ **[Notatkowator](https://github.com/wykopx/WykopX/wiki/X-Notatkowator)** - pokazywanie we wpisie lub komentarzu notatki, którą zapisaliśmy o użytkowniku
+- ❎ **[Animacja plusowania](https://github.com/wykopx/WykopX/wiki/X-Plusowanie)** - eksplozja plusów po zaplusowaniu wpisów i komentarzy
+- ❎ **[Plusy aktualizowane na żywo](https://github.com/wykopx/WykopX/wiki/X-Plusowanie)** - liczba plusów i wykopów jest automatycznie odświeżana
 - ❎ **Kategorie z Mirko** - do każdej kategorii w bocznym menu dodaje przycisk "M" przenoszący od razu do Mikrobloga danej kategorii zamiast do Wykopaliska
-- `XS` **[InfiniteScroll](https://github.com/wykopx/WykopX/wiki/Extra#infinitescroll)** - usuwa paginację przy wpisach i znaleziskach z dużą liczbą komentarzy - wszystkie komentarze są na jednej stronie
+- `XS` **[InfiniteScroll](https://github.com/wykopx/WykopX/wiki/X-InfiniteScroll)** - usuwa paginację przy wpisach i znaleziskach z dużą liczbą komentarzy - wszystkie komentarze są na jednej stronie
 - `XS` **[Archiwum X](https://github.com/wykopx/WykopX/wiki/Archiwum-X)** - pokazuje treść usuniętych wpisów, komentarzy i znalezisk
 - `XS` [Wklejanie obrazków CTRL+V](https://github.com/wykopx/WykopX/wiki/X-Wklejanie-obrazkow-ze-schowka) - wklejanie obrazków ze schowka za pomocą skrótu `CTRL` + `V`
 - `XS` Wysyłanie skrótem - wysyłanie edytowanych komentarzy/wpisów skrótem klawiaturowym `CTRL` + `ENTER`
 - `XS` Nazwa konta przy dodawaniu wpisu/komentarza
-- `XS` Informacja o banie 🍌 - wyświetla szczegółową informację za co i na jak długo użytkownik dostał bana   
+- `XS`, `XS BanInfo` **[Informacja o banie 🍌](https://github.com/wykopx/WykopX/wiki/X-Informacje-o-banach)** - wyświetla szczegółową informację za co i na jak długo użytkownik dostał bana   
 - `XS` **Pokaż całość** - automatycznie klika na wszystkie przyciski we wpisach i komentarzach rozwijając ukrytą treść
 - `XS` **Mój Wykop** - przywraca na górną belkę przyciski "Mój Wykop" oraz "Hity" - jak w starym Wykopie
-- `XS` **Liczba obserwowanych** - przy wpisywaniu taga dodaje do wyświetlonych podpowiedzi informację o liczbie obserwujących dany tag osób
-- `XS` **Liczba powiadomień** - pokazuje przy ikonkach powiadomień liczbę nieprzeczytanych powiadomień
 - `XS` **Przycisk "+ dodaj znalezisko"** - dodaje "+" do przycisku "Znaleziska", który przenosi na dodawanie nowego znaleziska lub artykułu
 - `XS` **[Przycisk "+ dodaj wpis"](https://github.com/wykopx/WykopX/wiki/Extra#aktywacja-edytora)** - dodaje "+" do przycisku "Mikroblog" - który przenosi od razu na dodawanie nowego wpisu na Mirko
+
 - `XS` **[Przekierowania URL](https://github.com/wykopx/WykopX/wiki/Extra#przekierowania-url)** - pozwalają na szybkie wyszukiwanie @użytkowników i ich wpisów na #tagach
 
 Inne funkcje:
