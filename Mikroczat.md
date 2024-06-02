@@ -24,16 +24,20 @@ Mikroczat całkowicie zmienia koncepcję korzystania z Wykopu i Mikrobloga zamie
 
 Interfejs okna przypomina i działa jak znane serwisy typu Czateria czy Polczat - wszystkie wiadomości są wysyłane w 100% przez serwery Wykopu
 
+### Kanały tematyczne
 Wchodząc na kanał tematyczny **widzisz wszystkie wiadomości** wysłane przez użytkowników - zarówno wpisy jak i komentarze. 
 Odpisując na kanale ogólnym, dodajesz wpis na tym samym #tagu co inni lub dołączając się do dyskusji pod którymś z wpisów.
-
-Jeśli odpisujesz konkretnej osobie, Twoja wiadomość wyśle się jako komentarz pod wpisem danej osoby czyli jako odpowiedź do czyjegoś komentarza.
 
 Wiadomości są **odświeżane w czasie rzeczywistym**, więc w jednym miejscu widzisz **całą aktywność** na danym #tagu (kanale tematycznym).
 Zobaczysz wszystkie komentarze pod każdym wpisem! 
 
+### Dyskusje
+Jeśli odpisujesz konkretnej osobie, Twoja wiadomość wyśle się jako komentarz pod wpisem danej osoby czyli jako odpowiedź do czyjegoś komentarza.
+
+### Rozmowy prywatne
 Otwórz okno rozmowy z dowolnym użytkownikiem i rozmawiaj z nim wysyłając sobie prywatne wiadomości.
 
+### Prywatne pokoje z wieloma użytkownikami
 Załóż własny prywatny pokój na Mikroczacie i zaproś do niego innych użytkowników. 
 Do pokoju dołączyć może maksymalnie 10 osób. 
 Wiadomości wysłane w pokoju trafiają prywatnie do wszystkich użytkowników. Gdy ktoś odpisze, wszyscy użytkownicy zobaczą tę wiadomość.
