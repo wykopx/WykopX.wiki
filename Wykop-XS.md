@@ -19,8 +19,8 @@ Funkcje oznaczone `XS` działają niezależnie od tego czy masz również Wykop 
 - `XS` **[Infobox](https://github.com/wykopx/WykopX/wiki/X-InfoBox)** - pokazuje przy nickach informacje takie jak rok założenia konta, liczbę aktywności, zamienia #fałszyweróżowepaski na niebieskich, oznacza znanych trolli
 - `XS` **[Naprawia liczbę powiadomień](https://github.com/wykopx/WykopX/wiki/X-Liczba-powiadomien)** - naprawia irytujący błąd nieznikającej liczby powiadomień po przeczytaniu wszystkich
 - `XS` **[Powiadomienia na karcie](https://github.com/wykopx/WykopX/wiki/X-Karta-Wykopu)** - dodaje liczbę powiadomień w tytule karty Wykopu
-- `XS` **[Lista plusujących](https://github.com/wykopx/WykopX/wiki/X-Lista-plusujacych)** - przywraca usuniętą Listę plusujących wpis/komentarz
-- `XS` **[Mikroczat](https://github.com/wykopx/WykopX/wiki/Mikroczat)** - dodaje przycisk do logowania na wykopowy Mikroczat
+- `XS`, `XS Lista plusujących` **[Lista plusujących](https://github.com/wykopx/WykopX/wiki/X-Lista-plusujacych)** - przywraca usuniętą Listę plusujących wpis/komentarz
+- `XS`, `XS Mikroczat` **[Mikroczat](https://github.com/wykopx/WykopX/wiki/Mikroczat)** - dodaje przycisk do logowania na wykopowy Mikroczat
 - `XS` **[Animacja plusowania](https://github.com/wykopx/WykopX/wiki/X-Plusowanie)** - eksplozja plusów po zaplusowaniu wpisów i komentarzy
 - `XS` **[Plusy aktualizowane na żywo](https://github.com/wykopx/WykopX/wiki/X-Plusowanie)** - liczba plusów i wykopów jest automatycznie odświeżana
 - `XS` **[Edytuj tag](https://github.com/wykopx/WykopX/wiki/Extra#przejdz-na-tag)** - wygodne przechodzenie pomiędzy tagami edytująch ich nazwę
@@ -35,7 +35,7 @@ Funkcje oznaczone `XS` działają niezależnie od tego czy masz również Wykop 
 - `XS` **Przycisk "+ dodaj znalezisko"** - dodaje "+" do przycisku "Znaleziska", który przenosi na dodawanie nowego znaleziska lub artykułu
 - `XS` **[Przycisk "+ dodaj wpis"](https://github.com/wykopx/WykopX/wiki/Extra#aktywacja-edytora)** - dodaje "+" do przycisku "Mikroblog" - który przenosi od razu na dodawanie nowego wpisu na Mirko 
 - `XS` **[Limity znaków](https://github.com/wykopx/WykopX/wiki/Extra#limity-znak%C3%B3w)** - pokazuje limity znaków w polach edycji i usuwa ogranieczenie limitu podczas wklejania tekstu
-
+- `XS`, `XS XHR Blocker` **[XHR Blocker](https://github.com/wykopx/WykopX/wiki/XHR-Blocker)** - blokuje śledzące / szpiegujące skrypty dołączane przez Wykop, zwiększa szybkość przechodzenia między stronami
 
 - `XS` **[Przekierowania URL](https://github.com/wykopx/WykopX/wiki/Extra#przekierowania-url)** - pozwalają na szybkie wyszukiwanie @użytkowników i ich wpisów na #tagach
 
