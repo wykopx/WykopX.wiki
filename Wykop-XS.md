@@ -61,7 +61,7 @@ Upewnij się że Tampermonkey [automatycznie aktualizuje go do nowych wersji](ht
 
 ***
 
-## Jak zainstalować Wykop XS
+## Jak zainstalowac Wykop XS
   
 Aby zainstalować skrypt **Wykop XS** musisz mieć w przeglądarce rozszerzenie, które interpretuje takie skrypty i osadza je na stronie wykop.pl.
 
