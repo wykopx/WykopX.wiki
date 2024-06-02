@@ -86,7 +86,7 @@ Zainstaluj jeden z nich.
 
 Dostępne na wszystkie przeglądarki internetowe na komputerach, a także na Androidzie (w przeglądarce [Kiwi Browser](https://github.com/wykopx/WykopX/wiki/%E2%96%AA%F0%9F%93%B1-Instalacja-Wykop-X-na-Androidzie)) oraz Firefox Nightly.
  
-Po zainstalowaniu rozszerzenia Tampermonkey (lub Violentmonkey) dodaj skrypt Wykop XS:
+Po zainstalowaniu rozszerzenia Tampermonkey (lub Violentmonkey) czas na dodanie skryptu.
 
 
 ***
@@ -95,6 +95,15 @@ Po zainstalowaniu rozszerzenia Tampermonkey (lub Violentmonkey) dodaj skrypt Wyk
 
 1. Wejdź na stronę skryptu Wykop XS na [greasyfork.org](https://greasyfork.org/pl/scripts/458860-wykop-dla-wykop-pl) 
 https://greasyfork.org/pl/scripts/458860-wykop-dla-wykop-pl
+
+Jeśli chcesz zainstalować jeden z mini-skryptów Wykop XS, wybierz odpowiedni skrypt, z którego chcesz skorzystać.
+Jeśli instalujesz Wykop XS nie musisz dodawać mini-skryptów, ponieważ Wykop XS posiada wszystkie funkcje zawarte w pozostałych mini skryptach. Są one stworzone dla osób, które nie chcą instalować głównego skryptu Wykop XS.
+
+- `Wykop XS - Lista plusujących, animowane awatary, przycisk ulubione:` https://greasyfork.org/pl/scripts/489949-wykop-xs-lista-plusujacych
+- `Wykop XS - XHR Blocker:` https://greasyfork.org/pl/scripts/486722-wykop-xs-xhr-blocker
+- `Wykop XS - Logowanie na Mikroczat:` https://greasyfork.org/pl/scripts/489949-wykop-xs-mikroczat
+- `Wykop XS - BanInfo:` https://greasyfork.org/pl/scripts/490495-wykop-xs-ban-info
+
 
 2. Kliknij na przycisk  
 
