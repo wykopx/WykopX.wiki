@@ -82,9 +82,9 @@ Dwa z najbardziej znanych i popularnych to
 [Opera](https://chrome.google.com/webstore/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag?hl=pl&opera),  
 [Firefox](https://addons.mozilla.org/en-US/firefox/addon/violentmonkey/)  
    
-Zainstaluj jeden z nich.  
+Zainstaluj jedno z tych rozszerzeń, aby móc włączać skrypty.  
    
-Dostępne na wszystkie przeglądarki internetowe na komputerach.
+
     
 ### Na smartfonach   
    
