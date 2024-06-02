@@ -196,7 +196,7 @@ Stosowany jest protokół HTTPS co oznacza, że przesyłane dane pomiędzy Twoj�
 # Logowanie na telefonie
 
 Od połowy maja Mikroczat dostępny jest już także na urządzeniach mobilnych.    
-Wygląd kanału z dyskusjami dostosowany jest do ekranów smartfonów, a odtwarzacz YouTube na kanałach ze streamami specjalnie dostosowany, aby wygodnie było z nich korzystać także na telefonach.    
+Wygląd kanału z dyskusjami zoptymalizowany jest pod kątem wyświetlania na ekranie smartfona, a odtwarzacz YouTube na kanałach ze streamami specjalnie dostosowany, aby wygodnie było z nich korzystać także na telefonach.    
    
 Logowanie na telefonie jest bardzo proste i szybkie - nie wymagane jest podawanie żadnych haseł, tokenów ani żadnych innych danych.   
 Jest również całkowicie bezpieczne i żadne Twoje wrażliwe dane nie są zagrożone. Więcej informacji w części [Bezpieczeństwo](https://github.com/wykopx/WykopX/wiki/Mikroczat#bezpieczenstwo)
