@@ -61,7 +61,7 @@ Upewnij się że Tampermonkey [automatycznie aktualizuje go do nowych wersji](ht
 
 ***
 
-## Jak zainstalowac Wykop XS
+# Jak zainstalowac Wykop XS
   
 Aby zainstalować skrypt **Wykop XS** musisz mieć w przeglądarce rozszerzenie, które interpretuje takie skrypty i osadza je na stronie wykop.pl.
 
@@ -88,19 +88,23 @@ Dostępne na wszystkie przeglądarki internetowe na komputerach.
     
 ### Na smartfonach   
    
-Jeśli chcesz zainstalować skrypt na telefonie - musisz skorzystać z przeglądarki, która obsługuje rozszerzenia. Obecnie jest to możliwe na 3 przeglądarkach, Kiwi Browser, Firefox, Edge Canary.   
+Jeśli chcesz zainstalować skrypt na telefonie - musisz skorzystać z przeglądarki, która obsługuje rozszerzenia. 
+Obecnie jest to możliwe na 3 mobilnych przeglądarkach: Kiwi Browser, Firefox, Edge Canary.   
    
 ### Kiwi Browser, Firefox
-Rozszerzenia Tampermonkey oraz ViolentMonkey działają bez problemu na:
-- przeglądarka mobilna [Kiwi Browser](https://github.com/wykopx/WykopX/wiki/%E2%96%AA%F0%9F%93%B1-Instalacja-Wykop-X-na-Androidzie)
-- przeglądarka mobilna [Firefox Nightly](https://play.google.com/store/apps/details?id=org.mozilla.fenix)
+Rozszerzenia Tampermonkey oraz ViolentMonkey działają bez problemu
+   
+- przeglądarka mobilna [Kiwi Browser](https://github.com/wykopx/WykopX/wiki/%E2%96%AA%F0%9F%93%B1-Instalacja-Wykop-X-na-Androidzie)   
+- przeglądarka mobilna [Firefox Nightly](https://play.google.com/store/apps/details?id=org.mozilla.fenix)   
+   
 
-### Edge
+### Edge   
 Od niedawna rozszerzenia obsługuje też na smartfonach przeglądarka Edge (w wersji Canary)   
-
+   
 - przeglądarka mobilna [Edge Canary](https://play.google.com/store/apps/details?id=com.microsoft.emmx.canary&hl=en_CA)
-
-Na mobilnej aplikacji Edge Canary rozszerzenia Tampermonkey i ViolentMonkey nie działają poprawnie.   
+   
+UWAGA! W mobilnej aplikacji Edge Canary rozszerzenia **Tampermonkey i ViolentMonkey nie działają** poprawnie.    
+  
 Natomiast bezproblemowo działa rozszerzenie   
 [Ace Script for Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/ace-script-for-microsoft-/jollcmlmongdaenbbcffkenckdflhafn)
    
@@ -118,7 +122,7 @@ Extension ID tego rozszerzenia, które trzeba podać to:
 
 ***
 
-## Dodawanie skryptu Wykop XS
+# Dodawanie skryptu Wykop XS
 
 Po zainstalowaniu rozszerzenia obsługującego skrypty czas na dodanie skryptu.
 
