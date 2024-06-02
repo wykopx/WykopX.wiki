@@ -92,7 +92,7 @@ Jeśli chcesz zainstalować skrypt na telefonie - musisz skorzystać z przegląd
    
 ### Kiwi Browser, Firefox
 Rozszerzenia Tampermonkey oraz ViolentMonkey działają bez problemu na:
-- przeglądarka mobilna [Kiwi Browser](https://github.com/wykopx/WykopX/wiki/%E2%96%AA%F0%9F%93%B1-Instalacja-Wykop-X-na-Androidzie))
+- przeglądarka mobilna [Kiwi Browser](https://github.com/wykopx/WykopX/wiki/%E2%96%AA%F0%9F%93%B1-Instalacja-Wykop-X-na-Androidzie)
 - przeglądarka mobilna [Firefox Nightly](https://play.google.com/store/apps/details?id=org.mozilla.fenix)
 
 ### Edge
@@ -104,9 +104,9 @@ Na mobilnej aplikacji Edge Canary rozszerzenia Tampermonkey i ViolentMonkey nie 
 Natomiast bezproblemowo działa rozszerzenie   
 [Ace Script for Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/ace-script-for-microsoft-/jollcmlmongdaenbbcffkenckdflhafn)
    
-ID tego rozszerzenia to:   
+Extension ID tego rozszerzenia, które trzeba podać to:   
    
-`jollcmlmongdaenbbcffkenckdflhafn`
+    jollcmlmongdaenbbcffkenckdflhafn
       
     
 ![image](https://github.com/wykopx/WykopX/assets/123825950/2aa27e84-6bc2-4079-8851-0bc4c80a2cc5)
