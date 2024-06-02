@@ -124,20 +124,29 @@ Extension ID tego rozszerzenia, które trzeba podać to:
 
 # Dodawanie skryptu Wykop XS
 
-Po zainstalowaniu rozszerzenia obsługującego skrypty czas na dodanie skryptu.
+Po dodaniu w przeglądarce rozszerzenia obsługującego skrypty czas na dodanie samego skryptu.
 
-1. Wejdź na stronę skryptu Wykop XS na [greasyfork.org](https://greasyfork.org/pl/scripts/458860-wykop-dla-wykop-pl) 
-https://greasyfork.org/pl/scripts/458860-wykop-dla-wykop-pl
+1. Wejdź na stronę skryptu [Wykop XS](https://greasyfork.org/pl/scripts/458860-wykop-xs) na [greasyfork.org](https://greasyfork.org/pl/scripts/458860-wykop-xs) 
+https://greasyfork.org/pl/scripts/458860-wykop-xs
 
-Jeśli chcesz zainstalować jeden z mini-skryptów Wykop XS, wybierz odpowiedni skrypt, z którego chcesz skorzystać.
-Jeśli instalujesz Wykop XS nie musisz dodawać mini-skryptów, ponieważ Wykop XS posiada wszystkie funkcje zawarte w pozostałych mini skryptach. Są one stworzone dla osób, które nie chcą instalować głównego skryptu Wykop XS.
-
+### Mini-skrypty Wykop XS
+Jeśli nie chcesz instalować głównego skryptu Wykop XS, a chcesz skorzystać z konkretnych funkcji, możesz wybrać zamiast niego jeden z mini-skryptów Wykop XS, wybierz odpowiedni skrypt, z którego chcesz skorzystać poniżej.   
+   
+Jeśli dodasz jednak Wykop XS nie musisz dodawać mini-skryptów, ponieważ Wykop XS posiada wszystkie funkcje zawarte w pozostałych mini skryptach.    
+Są one stworzone dla osób, które nie chcą instalować głównego skryptu Wykop XS.   
+    
 - `Wykop XS - Lista plusujących, animowane awatary, przycisk ulubione:` https://greasyfork.org/pl/scripts/489949-wykop-xs-lista-plusujacych
-- `Wykop XS - XHR Blocker:` https://greasyfork.org/pl/scripts/486722-wykop-xs-xhr-blocker
 - `Wykop XS - Logowanie na Mikroczat:` https://greasyfork.org/pl/scripts/489949-wykop-xs-mikroczat
 - `Wykop XS - BanInfo:` https://greasyfork.org/pl/scripts/490495-wykop-xs-ban-info
-
-
+- `Wykop XS - XHR Blocker:` https://greasyfork.org/pl/scripts/486722-wykop-xs-xhr-blocker
+     
+   
+`UWAGA`
+Każdy ze skryptów Wykop XS ma wbudowane i domyślnie włączone funkcje:
+- naprawiania nieznikającej ikonki z liczbą powiadomień po przeczytaniu wszystkich powiadomień
+- blokowania wszystkich reklam na wykopie
+   
+       
 2. Kliknij na przycisk  
 
 [![image](https://user-images.githubusercontent.com/123825950/217402986-4ca7a8e4-e07e-4910-9604-31aab4a33f98.png)](https://greasyfork.org/scripts/458860-wykop-xs/code/Wykop%20XS.user.js)
