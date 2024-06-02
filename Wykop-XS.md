@@ -81,17 +81,46 @@ Dwa z najbardziej znanych i popularnych to
 [Edge](https://chrome.google.com/webstore/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag?hl=pl&edge),   
 [Opera](https://chrome.google.com/webstore/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag?hl=pl&opera),  
 [Firefox](https://addons.mozilla.org/en-US/firefox/addon/violentmonkey/)  
-
+   
 Zainstaluj jeden z nich.  
+   
+Dostępne na wszystkie przeglądarki internetowe na komputerach.
+    
+### Na smartfonach   
+   
+Jeśli chcesz zainstalować skrypt na telefonie - musisz skorzystać z przeglądarki, która obsługuje rozszerzenia.   
+   
+### Kiwi Browser, Firefox
+Rozszerzenia Tampermonkey oraz ViolentMonkey działają bez problemu na:
+- przeglądarka mobilna [Kiwi Browser](https://github.com/wykopx/WykopX/wiki/%E2%96%AA%F0%9F%93%B1-Instalacja-Wykop-X-na-Androidzie))
+- przeglądarka mobilna [Firefox Nightly](https://play.google.com/store/apps/details?id=org.mozilla.fenix)
 
-Dostępne na wszystkie przeglądarki internetowe na komputerach, a także na Androidzie (w przeglądarce [Kiwi Browser](https://github.com/wykopx/WykopX/wiki/%E2%96%AA%F0%9F%93%B1-Instalacja-Wykop-X-na-Androidzie)) oraz Firefox Nightly.
- 
-Po zainstalowaniu rozszerzenia Tampermonkey (lub Violentmonkey) czas na dodanie skryptu.
+### Edge
+Od niedawna rozszerzenia obsługuje też na smartfonach przeglądarka Edge (w wersji Canary)   
+
+- przeglądarka mobilna [Edge Canary](https://play.google.com/store/apps/details?id=com.microsoft.emmx.canary&hl=en_CA)
+
+Na mobilnej aplikacji Edge Canary rozszerzenia Tampermonkey i ViolentMonkey nie działają poprawnie.   
+Natomiast bezproblemowo działa rozszerzenie   
+[Ace Script for Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/ace-script-for-microsoft-/jollcmlmongdaenbbcffkenckdflhafn)
+   
+ID tego rozszerzenia to:   
+   
+    `jollcmlmongdaenbbcffkenckdflhafn`  
+      
+    
+![image](https://github.com/wykopx/WykopX/assets/123825950/2aa27e84-6bc2-4079-8851-0bc4c80a2cc5)
+
+
+
+
 
 
 ***
 
 ## Dodawanie skryptu Wykop XS
+
+Po zainstalowaniu rozszerzenia obsługującego skrypty czas na dodanie skryptu.
 
 1. Wejdź na stronę skryptu Wykop XS na [greasyfork.org](https://greasyfork.org/pl/scripts/458860-wykop-dla-wykop-pl) 
 https://greasyfork.org/pl/scripts/458860-wykop-dla-wykop-pl
