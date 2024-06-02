@@ -142,9 +142,9 @@ Zostaniesz automatycznie zalogowany swoim kontem wykopowym na kanale wybranego t
 Możesz wejść na stronę https://mikroczat.pl/ i podać swój wykopowy token logowania.
 Nie jet to trudne, a zrobić to wystarczy tylko jeden raz.
 
-- Wejdź na Wykop
-- Otwórz panel narzędzi deweloperskich klawiszem `F12` lub skrótem klawiaturowym `CTRL` + `SHIFT` + `C`
-- Przejdź na zakładkę `Aplikacja` (W Firefoxie `Dane`)
+- wejdź na Wykop
+- otwórz panel narzędzi deweloperskich klawiszem `F12` lub skrótem klawiaturowym `CTRL` + `SHIFT` + `C`
+- przejdź na zakładkę `Aplikacja` (w Firefoxie na zakładkę `Dane`)
 - w panelu po lewej w sekcji `Pamięć` wybierz `Pamięć lokalna` (w Firefoxie `Lokalna pamięć`
 - znajdź na liście `https://wykop.pl`
 - w głównym okienku pojawi się lista kilku wartości. Nas interesują tylko `userKeep` (do logowania na dłużej) lub `token` (do logowania na 24h) oraz 
