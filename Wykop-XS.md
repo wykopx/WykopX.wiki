@@ -14,19 +14,19 @@ Funkcje oznaczone `XS` działają niezależnie od tego czy masz również Wykop 
 
 ## Najciekawsze funkcje:
 - `XS` **[BlockDetector](https://github.com/wykopx/WykopX/wiki/X-BlockDetector)** - wykrywa kto ma Ciebie na czarnej liście
-- `XS` **[Mikroukrywacz + Krawężnik](https://github.com/wykopx/WykopX/wiki/X-Mikroukrywacz)** - przycisk do ukrywania i zwijania wpisów/komentarzy/znalezisk
-- `XS` **[Notatkowator](https://github.com/wykopx/WykopX/wiki/X-Notatkowator)** - pokazywanie we wpisie lub komentarzu notatki, którą zapisaliśmy o użytkowniku
-- `XS` **[Infobox](https://github.com/wykopx/WykopX/wiki/X-InfoBox)** - pokazuje przy nickach informacje takie jak rok założenia konta, liczbę aktywności, zamienia #fałszyweróżowepaski na niebieskich, oznacza znanych trolli
+- `❎` **[Mikroukrywacz + Krawężnik](https://github.com/wykopx/WykopX/wiki/X-Mikroukrywacz)** - przycisk do ukrywania i zwijania wpisów/komentarzy/znalezisk
+- `❎` **[Notatkowator](https://github.com/wykopx/WykopX/wiki/X-Notatkowator)** - pokazywanie we wpisie lub komentarzu notatki, którą zapisaliśmy o użytkowniku
+- `❎` **[Infobox](https://github.com/wykopx/WykopX/wiki/X-InfoBox)** - pokazuje przy nickach informacje takie jak rok założenia konta, liczbę aktywności, zamienia #fałszyweróżowepaski na niebieskich, oznacza znanych trolli
 - `XS` **[Naprawia liczbę powiadomień](https://github.com/wykopx/WykopX/wiki/X-Liczba-powiadomien)** - naprawia irytujący błąd nieznikającej liczby powiadomień po przeczytaniu wszystkich
 - `XS` **[Powiadomienia na karcie](https://github.com/wykopx/WykopX/wiki/X-Karta-Wykopu)** - dodaje liczbę powiadomień w tytule karty Wykopu
 - `XS`, `XS Lista plusujących` **[Lista plusujących](https://github.com/wykopx/WykopX/wiki/X-Lista-plusujacych)** - przywraca usuniętą Listę plusujących wpis/komentarz
 - `XS`, `XS Mikroczat` **[Mikroczat](https://github.com/wykopx/WykopX/wiki/Mikroczat)** - dodaje przycisk do logowania na wykopowy Mikroczat
-- `XS` **[Animacja plusowania](https://github.com/wykopx/WykopX/wiki/X-Plusowanie)** - eksplozja plusów po zaplusowaniu wpisów i komentarzy
-- `XS` **[Plusy aktualizowane na żywo](https://github.com/wykopx/WykopX/wiki/X-Plusowanie)** - liczba plusów i wykopów jest automatycznie odświeżana
+- `❎` **[Animacja plusowania](https://github.com/wykopx/WykopX/wiki/X-Plusowanie)** - eksplozja plusów po zaplusowaniu wpisów i komentarzy
+- `❎` **[Plusy aktualizowane na żywo](https://github.com/wykopx/WykopX/wiki/X-Plusowanie)** - liczba plusów i wykopów jest automatycznie odświeżana
 - `XS` **[Edytuj tag](https://github.com/wykopx/WykopX/wiki/Extra#przejdz-na-tag)** - wygodne przechodzenie pomiędzy tagami edytująch ich nazwę
 - `XS` **[InfiniteScroll](https://github.com/wykopx/WykopX/wiki/X-InfiniteScroll)** - usuwa paginację przy wpisach i znaleziskach z dużą liczbą komentarzy - wszystkie komentarze są na jednej stronie
 - `XS` **[Archiwum X](https://github.com/wykopx/WykopX/wiki/Archiwum-X)** - pokazuje treść usuniętych wpisów, komentarzy i znalezisk
-- `XS` [Wklejanie obrazków CTRL+V](https://github.com/wykopx/WykopX/wiki/X-Wklejanie-obrazkow-ze-schowka) - wklejanie obrazków ze schowka za pomocą skrótu `CTRL` + `V`
+- `❎` [Wklejanie obrazków CTRL+V](https://github.com/wykopx/WykopX/wiki/X-Wklejanie-obrazkow-ze-schowka) - wklejanie obrazków ze schowka za pomocą skrótu `CTRL` + `V`
 - `XS` Wysyłanie skrótem - wysyłanie edytowanych komentarzy/wpisów skrótem klawiaturowym `CTRL` + `ENTER`
 - `XS` Nazwa konta przy dodawaniu wpisu/komentarza
 - `XS`, `XS BanInfo` **[Informacja o banie 🍌](https://github.com/wykopx/WykopX/wiki/X-Informacje-o-banach)** - wyświetla szczegółową informację za co i na jak długo użytkownik dostał bana   
@@ -39,10 +39,6 @@ Funkcje oznaczone `XS` działają niezależnie od tego czy masz również Wykop 
 
 - `XS` **[Przekierowania URL](https://github.com/wykopx/WykopX/wiki/Extra#przekierowania-url)** - pozwalają na szybkie wyszukiwanie @użytkowników i ich wpisów na #tagach
 
-Inne funkcje:
-- ❎ wyświetla listy typu [Najnowsze, Aktywne, Gorące] czy [2h, 6h, 12h, 24h] jako przyciski zamiast menu kontekstowego
-- ❎ dodaje ikonki `M` Mikrobloga, `MW` Mój Wykop oraz `🌙` tryb nocny/dzienny koło avatara profilu 
-- ❎ na smartfonie dodaje do dolnej belki przyciski `MW` Mój Wykop, `✉` wiadomości prywatne, `👤` strona profilu użytkownika
 
 
 ***
