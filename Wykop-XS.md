@@ -106,7 +106,7 @@ Natomiast bezproblemowo działa rozszerzenie
    
 ID tego rozszerzenia to:   
    
-    `jollcmlmongdaenbbcffkenckdflhafn`  
+`jollcmlmongdaenbbcffkenckdflhafn`
       
     
 ![image](https://github.com/wykopx/WykopX/assets/123825950/2aa27e84-6bc2-4079-8851-0bc4c80a2cc5)
