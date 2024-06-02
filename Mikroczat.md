@@ -207,11 +207,11 @@ Poniższy proces logowania na telefonie wystarczy wykonać tylko jeden raz.
 
 ### Jak zalogować się na Mikroczat na telefonie
 
-Po wejściu na www.mikroczat.pl `na komputerze` zobaczysz ikonkę telefonu
 
+1. Otwórz `Na komputerze` stronę www.mikroczat.pl i **kliknij w ikonkę telefonu** 📱 
+   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/9fd5b9b0-c7da-4155-94b1-89237da0d2b6)
 
-1. `Na komputerze` **kliknij w ikonkę telefonu** 📱
 
 Mikroczat pokaże Ci kod QR, który automatycznie zaloguje Cię Twoim kontem na Mikroczacie.   
       
