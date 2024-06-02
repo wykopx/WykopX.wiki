@@ -33,6 +33,7 @@ Zobaczysz wszystkie komentarze pod każdym wpisem!
 
 ### Dyskusje
 Jeśli odpisujesz konkretnej osobie, Twoja wiadomość wyśle się jako komentarz pod wpisem danej osoby czyli jako odpowiedź do czyjegoś komentarza.
+Możesz włączyć **widok dyskusji**, aby skupić się na jednym konkretnym wątku na kanale tematycznym.
 
 ### Rozmowy prywatne
 Otwórz okno rozmowy z dowolnym użytkownikiem i rozmawiaj z nim wysyłając sobie prywatne wiadomości.
