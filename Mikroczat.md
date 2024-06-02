@@ -153,6 +153,7 @@ Nie jet to trudne, a zrobić to wystarczy tylko jeden raz.
 W  przeglądarkach Chrome / Edge / Opera:   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/7d542580-82b0-4b27-9ff1-8d31603f29a3)
     
+---   
    
 W przeglądarce Firefox:      
 ![image](https://github.com/wykopx/WykopX/assets/123825950/bf859cce-2399-4860-80a9-8e487f92857c)
@@ -233,10 +234,14 @@ Chrome | Firefox
        
 ![image](https://github.com/wykopx/WykopX/assets/123825950/772e31ef-9320-4b20-b403-6ac3b4e56536) 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/cee917e4-e69f-4955-8cfd-674820c1a1ec) 
+    
+---   
    
 Opera | Brave       
 ![image](https://github.com/wykopx/WykopX/assets/123825950/eaeaf2fc-6bcc-4cdf-b2a2-129cea2da28b) 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/249636d8-aed6-4c6c-8fb2-96a0c45860e1)
+    
+---   
    
 Edge   
 ![image](https://github.com/wykopx/WykopX/assets/123825950/cd85c631-0a0c-4760-8319-7172161f602e) 
