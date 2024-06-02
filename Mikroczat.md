@@ -161,12 +161,19 @@ W przeglądarce Firefox:
 Masz teraz dwie możliwości:
 
 - `userKeep`   
-Użyj krótszego tokenu `userKeep` jeśli chcesz być zalogowany na stałe. Nie będzie potem już trzeba wklejać tokenu - Mikroczat będzie automatycznie odświeżał go przy kolejnych odwiedzinach. Zawsze możesz wylogować się z Mikroczatu klikając przycisk "Wyloguj". Wtedy Twój token jest usuwany z pamięci przeglądarki.
+Użyj krótszego tokenu `userKeep` jeśli chcesz być zalogowany na stałe.    
+Nie będzie potem już trzeba wklejać nowego tokenu - Mikroczat będzie automatycznie odświeżał go przy kolejnych odwiedzinach.   
+   
+Zostaniesz zalogowany "na stałe" to znaczy, że nie będzie trzeba logować się ponownie po 24 godzinach.       
+Oczywiście nadal w dowolnej chwili możesz **wylogować się** z Mikroczatu klikając przycisk "Wyloguj".    
+Wtedy Twój token logowania "na stałe" jest usuwany z pamięci przeglądarki.
        
    
-- `token`   
-Po użyciu tego tokena zalogujesz się na maksymalnie 24 godziny.    
-Następnego dnia Wykop odświeży Twój osobisty token i mikro**czat** wyloguje cię z Twojego konta.  Jeśli będziesz chciał zalogować się na Mikroczat ponownie, będzie trzeba podać nowy, odświeżony token.
+- `token`  jednodniowy 
+
+Po użyciu jednodniowego tokena zalogujesz się na maksymalnie 24 godziny.    
+Następnego dnia Wykop odświeży Twój osobisty token i mikro**czat** wyloguje cię z Twojego konta.     
+Jeśli będziesz chciał zalogować się na Mikroczat ponownie, będzie trzeba podać nowy, odświeżony token.   
     
 
 Skopiuj wartość jednego z wybranych tokenów i wklej go na stronie https://mikroczat.pl/ w oknie logowania:  
@@ -177,11 +184,15 @@ Skopiuj wartość jednego z wybranych tokenów i wklej go na stronie https://mik
 Po zamknięciu okna zostaniesz automatycznie zalogowany na Mikro**czat** swoim kontem z Wykopu.
       
   
-UWAGA. Mikroczat w żadnym przypadku nie zapisuje ani nie przesyła na swój serwer twoich tokenów, ponieważ są to dane wrażliwe.
+**UWAGA**   
+Mikroczat w żadnym przypadku nie zapisuje ani nie przesyła na swój serwer twoich tokenów logowania, ponieważ są to dane wrażliwe.   
 Tokeny są zapisane bezpiecznie tylko w Twojej przeglądarce (lokalnie na Twoim komputerze) i nikt, oprócz Ciebie, nie ma do nich dostępu.
 
----
-
+Używane są one do uwierzytelniania w komunikacji bezpośrednio pomiędzy Twoją przeglądarką, a serwerem Wykopu, bez żadnych pośredników.   
+Stosowany jest protokół HTTPS co oznacza, że przesyłane dane pomiędzy Twoją przeglądarką, a serwerem Wykopu są zabezpieczone, szyfrowane i nikt nie może ich podejrzeć.
+       
+---   
+   
 # Logowanie na telefonie
 
 Od połowy maja Mikroczat dostępny jest już także na urządzeniach mobilnych.    
