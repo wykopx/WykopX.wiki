@@ -41,12 +41,17 @@ lub:
 - zainstalować skrypt **[Wykop XS v.3.0](https://greasyfork.org/en/scripts/458860-wykop-xs)**    
 Strona skryptu: https://greasyfork.org/en/scripts/458860-wykop-xs
 
-
-              
+    
+---
+             
 ![image](https://github.com/wykopx/WykopX/assets/123825950/566d6b29-7228-4157-a54c-68e8a58bf381)
+
+### INSTRUKCJA INSTALACJI SKRYPTU ZNAJDUJE SIĘ TUTAJ   
+
+https://github.com/wykopx/WykopX/wiki/Wykop-XS#jak-zainstalowac-wykop-xs
+
       
-      
-Jeśli nie wiesz jak zainstalować skrypt zerknij na instrukcję krok po kroku:
+Dodatkowe instrukcje krok po kroku:
 - instalacja skryptów [na komputerze](https://github.com/wykopx/WykopX/wiki/Wykop-XS#jak-zainstalowa%C4%87-wykop-xs) 
 - instalacja skryptów [na smartfonie](https://github.com/wykopx/WykopX/wiki/%E2%96%AA%F0%9F%93%B1-Instalacja-Wykop-X-na-Androidzie)
 
