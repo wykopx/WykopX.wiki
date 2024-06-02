@@ -251,7 +251,7 @@ Edge
 
 
 
-4. `Na telefonie` Zeskanuj kod QR i pozwól przeglądarce na otwarcie Mikroczatu
+4. `Na telefonie` Zeskanuj kod QR z ekranu komputera i pozwól przeglądarce na otwarcie Mikroczatu
 
 Gotowe.    
 Od teraz za każdym razem gdy wejdziesz na www.mikroczat.pl będziesz zalogowany swoim kontem.
