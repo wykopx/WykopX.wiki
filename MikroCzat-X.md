@@ -1,7 +1,7 @@
 
 Użytkownicy Wykopu lubią korzystać z Mikrobloga podczas oglądanych na żywo wydarzeń, na przykład posiedzeń parlamentu (#sejm), seriali, streamów czy freakfightowych walk MMA. 
 
-Rozszerzenie Wykop X specjalnie na takie okazje udostępnia funkcję MikroczatX w postaci bocznego paska zadań. 
+Mikroczat dostępny jest także w rozszerzeniu Wykop X w postaci bocznego paska zadań. 
 Czat dostępny jest wtedy w wygodny sposób podczas przeglądania dowolnych stron internetowych.
 
 Przeczytaj więcej o [Mikroczat.pl](https://github.com/wykopx/WykopX/wiki/MikroCzat) 
