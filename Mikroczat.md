@@ -136,15 +136,24 @@ https://greasyfork.org/en/scripts/489949-wykop-xs-mikroczat
 
 - Wejdź na https://www.wykop.pl
 
-- Na stronie Wykopu pojawi się nowy przycisk (**Czat**) umożliwiający natychmiastowe zalogowanie na stronie mikroczat.pl
+- Na stronie Wykopu pojawi się nowy przycisk (**Czat**) w belce nawigacyjnej oraz w menu kategorii po lewej stronie. 
+ - przycisk automatycznie zaloguje Cię Twoim aktywnym kontem wykopowym na mikro**czacie**
+ - kliknięcie w przycisk otworzy mikro**czat** w nowej karcie      
+ - kliknięcie PPM (**prawym przyciskiem myszy**_ otworzy mikro**czat** w nowym, minimalistycznym oknie bez dodatkowych przycisków   
+
 
 ### Przycisk Czat na belce   
-   
-Kliknięcie w przycisk otworzy mikro**czat** w nowej karcie      
-Kliknięcie **prawym przyciskiem myszy** otworzy mikro**czat** w nowym, minimalistycznym oknie bez dodatkowych przycisków   
-   
+     
 ![image](https://github.com/wykopx/WykopX/assets/123825950/9f9e6e40-3403-4ff1-a790-609797e1a918)
+   
+   
     
+### Przycisk Czat w menu po lewej
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/833886f8-9747-4bc5-a19e-da62f1cfa282)
+
+      
+
 ### Logowanie SHIFT + klik #tagu  
       
 Możesz też zalogować się na mikroczat klikając na dowolny tag we wpisie czy znalezisku, wciskając przycisk `SHIFT`.      
