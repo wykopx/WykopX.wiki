@@ -48,6 +48,29 @@ W poniedziełek 27 maja
 
 
 ---
+# [3.0.59] Ban Info i Mikroczat
+> 2024-06-06
+
+
+**Wykop XS - Mikroczat**   
+   
+Nowy przycisk `Czat` w menu kategorii po lewej stronie, pozwalający w łatwy sposób zalogować się na mikroczat także na smartfonie
+      
+![image](https://github.com/wykopx/WykopX/assets/123825950/833886f8-9747-4bc5-a19e-da62f1cfa282)
+   
+      
+---
+   
+**Wykop XS - Ban Info**
+Poprawki w skrypcie Wykop XS - Ban Info 
+- poprawienie wykrywania banów permanentnych
+- poprawka przy wyświetlaniu statusu konta w trakcie usuwania
+- inne drobne poprawki
+
+      
+
+
+---
 # [3.0.58] Logo Wykop
 > 2024-05-31
 
