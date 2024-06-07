@@ -46,6 +46,28 @@ W poniedziałek 27 maja
 ![image](https://github.com/wykopx/WykopX/assets/123825950/6dca2fa3-5489-46c6-9d7a-6fc84bf946b3)    
 
 
+---
+# [3.0.60] Hity na głównej
+> 2024-06-06
+
+Całkowicie od nowa stworzone manipulowanie hitami na głównej
+- preset z 11 predefiniowanymi ustawieniami, w tym:
+ - wygląd Hitów z Wykopu w roku 2023 (5 miniaturek w jednym rzędzie)
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/91a8f1b2-6ea0-4480-a472-a34a183f9a82)
+
+Dodatkowe opcje konfiguracji miniaturek 
+- wyświetlanie miniaturek jako kafelki (w kilku rzędach) i w jednym rzędzie
+- włączenie / wyłączenie możliwości scrollowania miniaturek w jednym rzędzie
+- możliwość ustawienia ile miniaturek ma się wyświetlać (domyślnie Wykop wyświetla 12 miniaturek hitów)
+- możliwość zmiany wysokości (we wszystkich układach) oraz szerokości (w trybie układu poziomego ze scrollowaniem)
+- możliwość wyłączenia obrazków w miniaturkach
+- możliwość ukrycia przycisku `PRZEJDŹ DO HITÓW`
+- możliwość całkowitego ukrycia Hitów wykopu na stronie głównej
+
+![image](https://github.com/wykopx/WykopX/assets/123825950/c5d153ef-e5ce-41fe-9246-663986dfdab9)
+
+
 
 ---
 # [3.0.59] Ban Info i Mikroczat
