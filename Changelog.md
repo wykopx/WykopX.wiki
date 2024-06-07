@@ -48,8 +48,15 @@ W poniedziałek 27 maja
 
 ---
 # [3.0.60] Hity na głównej
-> 2024-06-06
-
+> 2024-06-07
+   
+Z tą wersją sporo domyślnych opcji, które były do tej pory włączone zostają wyłączone przez wzglą na sugestie użytkowników.   
+Część najbardziej podstawowych opcji (np. kolory tagów we wpisach i komentarzach) nadal będzie włączona.    
+     
+Wersja Wykop X Style Blank z wyłączonymi wszystkimi opcjami pozostaje oczywiście nadal dostępna.
+   
+   
+Hity na głównej
 Całkowicie od nowa stworzone manipulowanie hitami na głównej
 - preset z 11 predefiniowanymi ustawieniami, w tym:
  - wygląd Hitów z Wykopu w roku 2023 (5 miniaturek w jednym rzędzie)
