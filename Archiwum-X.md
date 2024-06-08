@@ -18,15 +18,19 @@ Już wkrótce dodatek Wykop X będzie udostępniał możliwość sprawdzenia usu
 
 
     
-## Usuniete wpisy i komentarze
+## Usuniete wpisy
 
 - treść usuniętego wpisu
-- obrazek, który był dodany
-> serwery wykopu nigdy nie usuwają obrazków, nawet po usunięciu wpisu lub komentarza)
-    
+- obrazek, który był dodany   
 - nazwę użytkownika, który wpis dodał nawet, jeśli jego konto zostało usunięte    
 > usunięte konta są anonimizowane w taki sposób: **NadiaFrance** -> **N...e**   
    
+
+Aby zobaczyć treść usuniętego wpisu zamień w adresie URL 
+`wykop.pl` na `wykopx.pl` 
+(czyli po prostu dodaj `x` przed `.pl`)
+
+
    
 ## Naruszenia wymoderowane przez moderatorów 
    
