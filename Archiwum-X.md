@@ -24,11 +24,11 @@ Już wkrótce dodatek Wykop X będzie udostępniał możliwość sprawdzenia usu
 - obrazek, który był dodany   
 - nazwę użytkownika, który wpis dodał nawet, jeśli jego konto zostało usunięte    
 > usunięte konta są anonimizowane w taki sposób: **NadiaFrance** -> **N...e**   
+      
    
-
-Aby zobaczyć treść usuniętego wpisu zamień w adresie URL 
-`wykop.pl` na `wykopx.pl` 
-(czyli po prostu dodaj `x` przed `.pl`)
+Aby zobaczyć treść usuniętego wpisu zamień w adresie URL    
+`wykop.pl` na `wykopx.pl`    
+(czyli po prostu dodaj literę `x` przed `.pl`)   
 
 
    
