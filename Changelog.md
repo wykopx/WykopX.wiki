@@ -56,7 +56,7 @@ Komentarze usunięte (przez autora komentarza, autora wpisu lub przez moderację
 ![image](https://github.com/wykopx/WykopX/assets/123825950/e17c746f-49d3-4d59-abe0-90a8001832be)
    
 Po włączeniu nowej funkcji:   
-`📛 Tekst 'Komentarz usunięty' po najechaniu na niego kursorem nadal wyszarzony`   
+`❌ Tekst 'Komentarz usunięty' po najechaniu na niego kursorem nadal wyszarzony`   
    
 informacja o tym, że ten komentarz został usunięty jest dużo lepiej widoczna   
       
