@@ -51,15 +51,15 @@ W poniedziałek 27 maja
 # [3.0.66] Usunięte komentarze
 > 2024-06-10
 
-Komentarze usunięte (przez autora komentarza, autora wpisu lub przez moderację) są wyszarzone tylko gdy nie ma nad nimi kursora myszy. Po najechaniu kursorem tekst "Komentarz usunięty" jest kolorystycznie identyczny z treścią normalnego, nieusuniętego wpisu.
-   
+Komentarze usunięte (przez autora komentarza, autora wpisu lub przez moderację) są wyszarzone tylko gdy nie ma nad nimi kursora myszy. Po najechaniu kursorem tekst "Komentarz usunięty" jest kolorystycznie identyczny z treścią normalnego, nieusuniętego wpisu.   
+     
 ![image](https://github.com/wykopx/WykopX/assets/123825950/e17c746f-49d3-4d59-abe0-90a8001832be)
    
-Po włączeniu nowej funkcji 
-`📛 Tekst 'Komentarz usunięty' po najechaniu na niego kursorem nadal wyszarzony`
-
-informacja o tym, że ten komentarz został usunięty jest dużo lepiej widoczna
+Po włączeniu nowej funkcji:   
+`📛 Tekst 'Komentarz usunięty' po najechaniu na niego kursorem nadal wyszarzony`   
    
+informacja o tym, że ten komentarz został usunięty jest dużo lepiej widoczna   
+      
 ![image](https://github.com/wykopx/WykopX/assets/123825950/6d65f471-6332-445a-a800-41469ae65d57)
    
    
