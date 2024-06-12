@@ -39,13 +39,33 @@ Możesz włączyć **widok dyskusji**, aby skupić się na jednym konkretnym wą
 Otwórz okno rozmowy z dowolnym użytkownikiem i rozmawiaj z nim wysyłając sobie prywatne wiadomości.
 
 ### Prywatne pokoje z wieloma uzytkownikami
-Załóż własny prywatny pokój na Mikroczacie i zaproś do niego innych użytkowników. 
-Do pokoju dołączyć może maksymalnie 10 osób. 
-Wiadomości wysłane w pokoju trafiają prywatnie do wszystkich użytkowników. Gdy ktoś odpisze, wszyscy użytkownicy zobaczą tę wiadomość.
-Do pokoju można wejść wyłącznie przez Mikroczat (na komputerze, tablecie lub telefonie).
 
-Jeśli dodasz do pokoju użytkownika, który nie korzystał jeszcze z Mikroczatu, dostanie on odpowiedni link, który pozwoli mu dołączyć do konwersacji.
-   
+UWAGA: Pokoje prywatne dostępne są na mikroczacie od kilku dni i są na razie w fazie testowej :)
+
+
+Prywatne pokoje pozwalają na rozmowę prywatną 
+pomiędzy kilkoma użytkownikami Wykopu
+
+Załóż własny prywatny pokój i zaproś do niego inne osoby. 
+
+Każda wysłana wiadomość trafia do wszystkich osób w pokoju
+
+Prywatne pokoje grupowe to unikalna funkcja, 
+dostępna 𝘁𝘆𝗹𝗸𝗼 𝗱𝗹𝗮 𝘂𝘇𝘆𝘁𝗸𝗼𝘄𝗻𝗶𝗸𝗼𝘄 𝗠𝗶𝗸𝗿𝗼𝗰𝘇𝗮𝘁𝘂.
+Pokoje prywatne nie są dostępne na stronie Wykopu, 
+ani w aplikacjach Wykop czy 🥐 Wypiek
+
+Gdy zaprosisz osobę, dostanie ona link z adresem URL do tego pokoju
+
+Mikroczat nie przechowuje, nie gromadzi i nie ma dostępu do
+wysyłanych wiadomości. Są one całkowicie prywatne, a komunikacja
+odbywa się bezpośrednio pomiędzy Tobą, a serwerami Wykopu.
+
+Wysłane wiadomości 
+- są **widoczne tylko dla użytkowników dodanych do pokoju**
+- nie są widoczne publicznie dla innych internautów, 
+- nie pokazują się na żadnej publicznej stronie Wykopu
+
 --- 
    
 Mikroczat w wersji testowej `beta` został uruchomiony 13 kwietnia 2024 roku.
