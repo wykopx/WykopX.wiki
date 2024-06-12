@@ -38,7 +38,7 @@ Możesz włączyć **widok dyskusji**, aby skupić się na jednym konkretnym wą
 ### Rozmowy prywatne
 Otwórz okno rozmowy z dowolnym użytkownikiem i rozmawiaj z nim wysyłając sobie prywatne wiadomości.
 
-### Prywatne pokoje z wieloma użytkownikami
+### Prywatne pokoje z wieloma uzytkownikami
 Załóż własny prywatny pokój na Mikroczacie i zaproś do niego innych użytkowników. 
 Do pokoju dołączyć może maksymalnie 10 osób. 
 Wiadomości wysłane w pokoju trafiają prywatnie do wszystkich użytkowników. Gdy ktoś odpisze, wszyscy użytkownicy zobaczą tę wiadomość.
