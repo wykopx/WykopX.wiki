@@ -14,12 +14,16 @@ Wejdź na wykopowy Mikro**czat**: **https://mikroczat.pl/**
 - [Historia czatow na Wykopie od 2014 roku](https://github.com/wykopx/WykopX/wiki/Mikroczat#historia-czatow-na-wykopie)
     
     
-  
-![image](https://github.com/wykopx/WykopX/assets/123825950/de17120e-f1af-4769-9c6c-36625ced99a6)
+     
    
-   
+---
+     
    
 # Czym jest Mikro**czat**
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/de17120e-f1af-4769-9c6c-36625ced99a6)
+   
+
 Mikroczat całkowicie zmienia koncepcję korzystania z Wykopu i Mikrobloga zamieniając #tagi na **kanały tematyczne**, umożliwiając łatwiejsze pisanie wiadomości prywatnych, a także unikalna **możliwość tworzenia prywatnych pokoi** do rozmów **pomiędzy wieloma użytkownikami**.   
 
 Interfejs okna przypomina i działa jak znane serwisy typu Czateria czy Polczat - wszystkie wiadomości są wysyłane w 100% przez serwery Wykopu
