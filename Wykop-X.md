@@ -4,7 +4,7 @@ Wykop X - Rozszerzenie do przeglądarek Chrome, Opera, Edge
 
 - [Menu kontekstowe przeglądarki](https://github.com/wykopx/WykopX/wiki/Wykop-X#menu-kontekstowe)
 - [Wykop X Notifier](https://github.com/wykopx/WykopX/wiki/Wykop-X#notifier) - ikona rozszerzenia z powiadomieniami
-- [Analizator wpisów i znalezisk](https://github.com/wykopx/WykopX/wiki/Wykop-X#analizator-wpis%C3%B3w-i-znalezisk) - statystyki plusujących wpis lub wykopujących znalezisko
+- [Analizator wpisów i znalezisk](https://github.com/wykopx/WykopX/wiki/Wykop-X#analizator-wpisow-i-znalezisk) - statystyki plusujących wpis lub wykopujących znalezisko
 - [Mirkowołacz](https://github.com/wykopx/WykopX/wiki/Wykop-X#mirkowo%C5%82acz) - tworzenie listy do wołania użytkowników
 - [Mirkolos](https://github.com/wykopx/WykopX/wiki/Wykop-X#mirkolos) - losowanie wśród plusujących i komentujących
 - [MikroCzat](https://github.com/wykopx/WykopX/wiki/Wykop-X#mikroczat) - zamienia Mikroblog w czat a #tagi w pokoje/kanały tematyczne
@@ -110,14 +110,15 @@ pojawia się dymek ze szczegółowymi informacjami dotyczacymi powiadomień:
 ![image](https://github.com/wykopx/WykopX/assets/123825950/bd5d443f-dae9-4ac6-84fe-c94008ff87bd)   
 
 
-# Analizator wpisów i znalezisk
-Na mikroblogu generuje statystyki osób, które plusowały lub komentowały dowolny wpis.
+# Analizator wpisow i znalezisk
+Na mikroblogu generuje statystyki osób, które plusowały lub komentowały dowolny wpis.   
+
 Na stronie głównej i w wykopalisku generuje statystyki osób, które wykopywały, zakopywały lub komentowały znalezisko.
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/0d3cbc43-e06c-4b08-92c4-e2d1416abe18)
 
 
-Co więcej możesz przeanalizować nie tylko wpis, ale także sam komentarz i sprawdzić jak wyglądają statystyki wyłącznie dla tego komentarza.
+Możesz przeanalizować nie tylko wpis, ale także sam komentarz i sprawdzić jak wyglądają statystyki wyłącznie dla tego komentarza.
 
 Chcesz przeanalizować więcej wpisów?
 Do analizatora możesz dodać **dowolną** liczbę wpisów, znalezisk i/lub komentarzy.
