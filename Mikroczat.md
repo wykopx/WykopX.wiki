@@ -355,8 +355,8 @@ Poniżej lista niektórych funkcji, które mam w planach. Jeśli masz jakiś cie
 
 ### Lista planowanych funkcji:
 
-- wysyłanie wiadomości prywatnych tak jak to ma miejsce na zwykłych czatach
-- karty z pokojami w jednym oknie Mikro**czatu** (obecnie można otworzyć kilka pokoi, ale każdy w osobnym oknie lub karcie przeglądarki)
+
+- karty z pokojami w jednym oknie Mikro**czatu** (obecnie można otworzyć kilka pokoi, ale każdy w osobnym oknie / karcie przeglądarki)
 
 - zamiana emotikonek na emotki z Gadu-Gadu na przykład:  :( :-< :-P :p :) !! ??  zamienione na 
 ![gg](https://github.com/wykopx/WykopX/assets/123825950/a132012e-08db-4580-af57-c2f64f3d9471)
