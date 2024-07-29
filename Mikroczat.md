@@ -7,7 +7,6 @@ Wejdź na wykopowy Mikro**czat**: **https://mikroczat.pl/**
 ---  
 - [Czym jest Mikroczat](https://github.com/wykopx/WykopX/wiki/Mikroczat#czym-jest-mikroczat)
 - [Podstawy obsługi mikroczatu](https://github.com/wykopx/WykopX/wiki/Mikroczat#podstawy-obslugi)
-- [Wersja mobilna](https://github.com/wykopx/WykopX/wiki/Mikroczat#wersja-mobilna)
 - [Bezpieczeństwo, polityka prywatności i RODO](https://github.com/wykopx/WykopX/wiki/Mikroczat#bezpieczenstwo)
 - [Lista pomysłów i planowanych funkcji](https://github.com/wykopx/WykopX/wiki/Mikroczat#w-planach)
 - [Changelog](https://github.com/wykopx/WykopX/wiki/Mikroczat#changelog)
