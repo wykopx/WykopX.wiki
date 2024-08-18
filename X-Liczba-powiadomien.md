@@ -1,5 +1,8 @@
 ---
 Od listopada 2023 na Wykopie istnieje błąd przez który nie znika liczba nowych, nieprzeczytanych powiadomień, nawet po ich przeczytaniu. Wykop X w prosty sposób pozwala na szybkie naprawienie tego błędu. 
+   
+![image](https://github.com/user-attachments/assets/0e5862d9-cdf1-4464-a771-cf2cae6ca6bf)
+
 
     
 
