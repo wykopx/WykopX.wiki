@@ -5,7 +5,7 @@ Podstawową funkcjonalnością na Wykopie są #tagi, które pozwalają na katego
       
 Kilka ciekawostek o tagach na Wykopie:   
    
-- istnieje ponad **50 tys. tagów** z obserwatorami
+- istnieje ponad **60 tys. tagów** z obserwatorami
 
 - istnieje 668 tagów autorskich
     
