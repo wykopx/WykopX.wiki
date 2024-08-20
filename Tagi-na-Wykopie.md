@@ -2,7 +2,7 @@ Podstawową funkcjonalnością na Wykopie są tagi, które pozwalają na kategor
        
 Obecnie Wykop X pracuje nad ulepszoną wersją prezentacji wszystkich istniejących tagów.
      
-### Statystyki tagów
+# Statystyki tagów
       
 Kilka ciekawostek o tagach na Wykopie:   
    
