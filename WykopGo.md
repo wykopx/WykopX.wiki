@@ -29,7 +29,7 @@ https://github.com/wykopx/WykopX/wiki/Archiwum-X
 | szybkie przechodzenie na tagi	|  https://wykopx.pl/#ciekawostki	|  
 |  szybkie przechodzenie na profile użytkowników	|  https://wykopx.pl/@NadiaFrance	| 
    
-➖  
+---
 
 ## Wyszukiwanie   
 
@@ -38,7 +38,7 @@ https://github.com/wykopx/WykopX/wiki/Archiwum-X
 | wyszukiwanie aktywności użytkownika na tagu | https://wykopx.pl/@NadiaFrance/#ciekawostki |
 | wyszukiwanie aktywności użytkownika na kilku tagach | https://wykopx.pl/@NadiaFrance/#ciekawostki,francja |
    
-➖   
+---
 
 ## Skracanie URL   
 
@@ -52,8 +52,7 @@ https://github.com/wykopx/WykopX/wiki/Archiwum-X
 
 
 
-___
-
+---
 
    
 ##  Szybkie linki do profili @uzytkownikow i stron #tagow.
