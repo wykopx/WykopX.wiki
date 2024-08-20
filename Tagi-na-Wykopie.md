@@ -30,27 +30,25 @@ Jeśli wejdziesz na stronę tagu, który nigdy nie został użyty, wyświetli si
       
 | Ponad x obserwujących tag                | Liczba tagów |
 |------------------------------------------|---------------|
-| 100+ obserwujących                        | 4009          |
-| 500+ obserwujących                        | 1011           |
-| 1000+ obserwujących                        | 444           |
-| 1500+ obserwujących                        | 240           |
-| 2000+ obserwujących                        | 146           |
-| 3000+ obserwujących                        | 89          |
-| 4000+ obserwujących                        | 64           |
-| 5000+ obserwujących                        | 51          |
-| 6000+ obserwujących                        | 35          |
-| 7000+ obserwujących                        | 25          |
-| 8000+ obserwujących                        | 20          |
-| 9000+ obserwujących                        | 16          |
-| 10000+ obserwujących                        | 15          |
-| 11000+ obserwujących                        | 13          |
-| 12000+ obserwujących                        | 11          |
-| 13000+ obserwujących                        | 10          |
-| 14000+ obserwujących                        | 9          |
-| 20000+ obserwujących                        | 8          |
 | 40000+ obserwujących                        | 4          |
-
-
+| 20000+ obserwujących                        | 8          |
+| 14000+ obserwujących                        | 9          |
+| 13000+ obserwujących                        | 10          |
+| 12000+ obserwujących                        | 11          |
+| 11000+ obserwujących                        | 13          |
+| 10000+ obserwujących                        | 15          |
+| 9000+ obserwujących                        | 16          |
+| 8000+ obserwujących                        | 20          |
+| 7000+ obserwujących                        | 25          |
+| 6000+ obserwujących                        | 35          |
+| 5000+ obserwujących                        | 51          |
+| 4000+ obserwujących                        | 64           |
+| 3000+ obserwujących                        | 89          |
+| 2000+ obserwujących                        | 146           |
+| 1500+ obserwujących                        | 240           |
+| 1000+ obserwujących                        | 444           |
+| 500+ obserwujących                        | 1011           |
+| 100+ obserwujących                        | 4009          |
 
 
 # Najpopularniejsze tagi
