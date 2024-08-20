@@ -44,12 +44,7 @@ Poniżej tabela z najpopularniejszymi tagami na wykopie, obserwowanymi przez pon
 
 
 
-[comment]: # (
-
-https://www.tablesgenerator.com/markdown_tables 
-SELECT name as "tag", followers as "obserwujących" FROM "tags" WHERE "followers" > '1000'  ORDER BY "followers" DESC
-
-)
+[comment]: # (https://www.tablesgenerator.com/markdown_tables SELECT name as "tag", followers as "obserwujących" FROM "tags" WHERE "followers" > '1000'  ORDER BY "followers" DESC )
 
 
 
