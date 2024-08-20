@@ -5,7 +5,7 @@
    
 `Wykop Go` pozwala na kilka trików ułatwiających korzystanie z Wykopu:
    
-# Archiwum X   
+## Archiwum X   
    
 Jeśli trafisz na usunięty wpis, wystarczy w adresie URL zmienić domenę `wykop.pl` na `wykopx.pl`.   
 Zobaczysz wtedy **wersję archiwalną usuniętego z wykopu wpisu**.
