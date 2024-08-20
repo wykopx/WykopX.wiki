@@ -26,6 +26,7 @@ Jeśli wejdziesz na stronę tagu, który nigdy nie został użyty, wyświetli si
 
 # Statystyki tagów
 
+`Dane z dnia: 2024-08-20`
       
 | Ponad x obserwujących tag                | Liczba tagów |
 |------------------------------------------|---------------|
@@ -56,6 +57,7 @@ Jeśli wejdziesz na stronę tagu, który nigdy nie został użyty, wyświetli si
 
 Poniżej tabela z najpopularniejszymi tagami na wykopie, obserwowanymi przez ponad 1000 użytkowników.
 
+`Dane z dnia: 2024-08-20`
 
 
 [comment]: # (https://www.tablesgenerator.com/markdown_tables SELECT name as "tag", followers as "obserwujących" FROM "tags" WHERE "followers" > '1000'  ORDER BY "followers" DESC )
