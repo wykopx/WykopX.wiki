@@ -523,12 +523,18 @@ Poniżej tabela z najpopularniejszymi tagami na wykopie, obserwowanymi przez pon
 
 # Tagi autorskie
 
-Tagi autorskie to tagi przypisane do jednego lub kilku użytkowników, którzy stają się właścicielami danego tagu. Istnieje ponad 668 tagów autorskich, w tym tylko jeden posiada ponad 10 000 obserwujących i jest to tag #unknownews użytkownika @imlmpe
+`Dane z dnia: 2024-08-20`
+
+
+Tagi autorskie to tagi przypisane do jednego lub kilku użytkowników, którzy stają się właścicielami danego tagu.   
+Istnieje **ponad 668 tagów autorskich**, w tym tylko jeden posiada ponad 10 000 obserwujących i jest to tag **#unknownews** użytkownika **@imlmpe**
 
 
 [comment]: # (https://www.tablesgenerator.com/markdown_tables SELECT name as "tag autorski", followers as "obserwujących", author_username as "właściciel tagu" FROM "tags" WHERE "author_username" IS NOT NULL AND followers > 99 ORDER BY "followers" DESC )
-
-
+   
+   
+Poniżej tabela z listą 440 tagów autorskich, których obserwuje minimum 100 osób.
+   
 | tag autorski                     | obserwujących | właściciel tagu                   |
 |----------------------------------|---------------|-----------------------------------|
 | unknownews                       | 10627         | imlmpe                            |
