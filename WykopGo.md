@@ -11,7 +11,7 @@ Jeśli trafisz na usunięty wpis, wystarczy w adresie URL zmienić domenę `wyko
 Zobaczysz wtedy **wersję archiwalną usuniętego z wykopu wpisu**.
    
 |  [Archiwum X](https://github.com/wykopx/WykopX/wiki/Archiwum-X) | Adres usuniętego wpisu | Wpis archiwalny |  
-|---|---|
+|---|---|---|
 | Pokaż treść usuniętego wpisu	|  https://wykop.pl/wpis/77771499/przyklad-usunietego-wpisu | https://wykopx.pl/wpis/77771499/przyklad-usunietego-wpisu	|  
 
 Więcej o działaniu Archiwum X znajdziesz tutaj:    
