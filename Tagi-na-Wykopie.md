@@ -46,9 +46,10 @@ Jeśli wejdziesz na stronę tagu, który nigdy nie został użyty, wyświetli si
 | 3000+ obserwujących                        | 89          |
 | 2000+ obserwujących                        | 146           |
 | 1500+ obserwujących                        | 240           |
-| 1000+ obserwujących                        | 444           |
+| **[1000+ obserwujących](#najpopularniejsze-tagi)**                        | **444**           |
 | 500+ obserwujących                        | 1011           |
 | 100+ obserwujących                        | 4009          |
+| 50+ obserwujących                        | 6448          |
 
 
 # Najpopularniejsze tagi
