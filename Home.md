@@ -145,8 +145,9 @@ Więcej informacji znajdziesz tutaj: [Mikroczat](https://github.com/wykopx/Wykop
 Skrócone adresy do wpisów, znalezisk, komentarzy, stron tagów i profili użytkowników. 
 Możliwość szybkiego wyszukania aktywności konkretnego użytkownika na jednym lub kilku tagach.
 
-
-
+O tym jak skorzystać z adresów www Wykop Go poczytasz tutaj: https://github.com/wykopx/WykopX/wiki/WykopGo
+   
+   
 ***  
    
 
