@@ -81,8 +81,7 @@ Wpisz w przeglądarce adres `go.wykopx.pl/` i dodaj po nim nazwę tagu - możesz
    
    
 Oba adresy:
-**https://wykopx.pl/heheszki** oraz    
-**https://wykopx.pl/#heheszki**  
+**https://wykopx.pl/heheszki** oraz  **https://wykopx.pl/#heheszki**  
 przeniosą Cię natychmiastowo na mikroblog - na stronę tagu #heheszki:
 
 `www.wykop.pl/tag/heheszki`   
