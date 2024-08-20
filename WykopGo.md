@@ -123,19 +123,19 @@ Przenosi on bezpośrednio do linkowanego komentarza pod znaleziskiem.
 ### Przykłady skróconych adresów
    
 Wpis:   
-https://wykopx.pl/.8rSMq   
+https://go.wykopx.pl/.8rSMq   
    
 Komentarz pod wpisem:   
-https://wykopx.pl/.8rR9Q.Umiee   
+https://go.wykopx.pl/.8rR9Q.Umiee   
    
 Znalezisko:   
-https://wykopx.pl/!jyAC   
+https://go.wykopx.pl/!jyAC   
    
 Komentarz w znalezisku:   
-https://wykopx.pl/!jyAC.Dq9vH   
+https://go.wykopx.pl/!jyAC.Dq9vH   
    
 Podkomentarz w znalezisku   
-https://wykopx.pl/!jyAC.Dq9vH.DqBKQ   
+https://go.wykopx.pl/!jyAC.Dq9vH.DqBKQ   
    
    
 
