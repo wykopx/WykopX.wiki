@@ -5,11 +5,17 @@
    
 `Wykop Go` pozwala na kilka trików ułatwiających korzystanie z Wykopu:
    
-### Archiwum X
-|  [Archiwum X](https://github.com/wykopx/WykopX/wiki/Archiwum-X) |  Przykład |  
+### Archiwum X   
+   
+Jeśli trafisz na usunięty wpis, wystarczy w adresie URL zmienić domenę `wykop.pl` na `wykopx.pl`.   
+Zobaczysz wtedy **wersję archiwalną usuniętego z wykopu wpisu**.
+   
+|  [Archiwum X](https://github.com/wykopx/WykopX/wiki/Archiwum-X) | Adres usuniętego wpisu | Wpis archiwalny |  
 |---|---|
 | Pokaż treść usuniętego wpisu	|  https://wykopx.pl/wpis/12345	|  
-   
+
+Więcej o działaniu Archiwum X znajdziesz tutaj:    
+https://github.com/wykopx/WykopX/wiki/Archiwum-X   
 
 ### Tagi i użytkownicy
 |  [Szybkie linki](https://github.com/wykopx/WykopX/wiki/WykopGo#szybkie-linki-do-profili-uxytkownikow-i-stron-tagow) |  Przykład |  
