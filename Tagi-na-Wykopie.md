@@ -519,7 +519,7 @@ Poniżej tabela z najpopularniejszymi tagami na wykopie, obserwowanymi przez pon
 | biznes                                   | 1003          |
    
 
-(*) Podczas zakładania konta na Wykopie, w ostatnim kroku Wykop pokazuje listę 40 wybranych tagów, z których trzeba wybrać minimum 3 tagi do zaobserwowania.
+(*) Podczas zakładania konta na Wykopie, w drugim kroku, Wykop pokazuje listę 40 wybranych tagów, z których trzeba wybrać minimum 3 tagi do zaobserwowania.
 Tagi te oznaczone są w tabeli znakiem ✔
 
 ![image](https://github.com/user-attachments/assets/d57c477f-cda5-4398-bc36-10a0840bd2ad)
