@@ -5,7 +5,7 @@
    
 `Wykop Go` pozwala na kilka trików ułatwiających korzystanie z Wykopu:
    
-### Archiwum X   
+# Archiwum X   
    
 Jeśli trafisz na usunięty wpis, wystarczy w adresie URL zmienić domenę `wykop.pl` na `wykopx.pl`.   
 Zobaczysz wtedy **wersję archiwalną usuniętego z wykopu wpisu**.
@@ -22,7 +22,7 @@ https://github.com/wykopx/WykopX/wiki/Archiwum-X
     
    
 
-### Tagi i użytkownicy
+## Tagi i użytkownicy
 |  [Szybkie linki](https://github.com/wykopx/WykopX/wiki/WykopGo#szybkie-linki-do-profili-uxytkownikow-i-stron-tagow) |  Przykład |  
 |---|---|
 | szybkie przechodzenie na tagi	|  https://wykopx.pl/ciekawostki	|  
@@ -31,7 +31,7 @@ https://github.com/wykopx/WykopX/wiki/Archiwum-X
    
 ➖  
 
-### Wyszukiwanie   
+## Wyszukiwanie   
 
 |  [Szybkie wyszukiwanie](https://github.com/wykopx/WykopX/wiki/WykopGo#Wyszukiwanie-aktywnosci-uzytkownika) |  Przykład |  
 |---|---|
@@ -40,7 +40,7 @@ https://github.com/wykopx/WykopX/wiki/Archiwum-X
    
 ➖   
 
-### Skracanie URL   
+## Skracanie URL   
 
 | [Skracanie adresów URL](https://github.com/wykopx/WykopX/wiki/WykopGo#skracacz-linkow-wykop-go) (kody GXC) | Skrócony adres |
 |---|---|
@@ -75,7 +75,7 @@ przeniesie Cię natychmiastowo na profil użytkownika
 ---
    
    
-### Strony #tagów
+## Strony #tagów
 Wpisz w przeglądarce adres `go.wykopx.pl/` i dodaj po nim nazwę tagu - możesz poprzedzić ją znakiem hash `#` ale nie jest to konieczne:
   - `wykopx.pl/heheszki`
   - `wykopx.pl/#heheszki`
@@ -107,9 +107,9 @@ https://wykopx.pl/@NadiaFrance/#francja,paryz
 ---
 
     
-# Skracacz linkow Wykop Go!
+## Skracacz linkow Wykop Go!
 
-## Skracanie długich linków do wpisów i znalezisk.
+### Skracanie długich linków do wpisów i znalezisk.
 
 Chcesz wysłać komuś link do komentarza w znalezisku? 
 Link na wykopie wyglądać może np. w ten sposób:
@@ -122,7 +122,7 @@ Za pomocą skracacza linków Wykop Go! ten sam link skrócisz do:
 Przenosi on bezpośrednio do linkowanego komentarza pod znaleziskiem.
    
    
-## Przykłady skróconych adresów
+### Przykłady skróconych adresów
    
 Wpis:   
 https://wykopx.pl/.8rSMq   
@@ -141,7 +141,7 @@ https://wykopx.pl/!jyAC.Dq9vH.DqBKQ
    
    
 
-# Kody GXC
+## Kody GXC
    
 Kody GXC takie jak:    
 - `!mXr4`
