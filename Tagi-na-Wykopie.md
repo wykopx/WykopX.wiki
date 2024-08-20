@@ -533,7 +533,7 @@ Istnieje **ponad 668 tagów autorskich**, w tym tylko jeden posiada ponad 10 000
 [comment]: # (https://www.tablesgenerator.com/markdown_tables SELECT name as "tag autorski", followers as "obserwujących", author_username as "właściciel tagu" FROM "tags" WHERE "author_username" IS NOT NULL AND followers > 99 ORDER BY "followers" DESC )
    
    
-Poniżej tabela z listą 440 tagów autorskich, których obserwuje minimum 100 osób.
+Poniżej tabela z listą 440 tagów autorskich, które obserwuje minimum 100 osób.
    
 | tag autorski                     | obserwujących | właściciel tagu                   |
 |----------------------------------|---------------|-----------------------------------|
