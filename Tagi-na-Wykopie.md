@@ -38,6 +38,11 @@ Jeśli wejdziesz na stronę tagu, który nigdy nie został użyty, wyświetli si
    
 
 
+# Najpopularniejsze tagi
+
+Poniżej tabela z najpopularniejszymi tagami na wykopie, obserwowanymi przez ponad 1000 użytkowników.
+
+
 
 | nazwa_tagu                               | obserwujacych |
 |------------------------------------------|---------------|
