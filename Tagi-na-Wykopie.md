@@ -1,8 +1,7 @@
-Podstawową funkcjonalnością na Wykopie są tagi, które pozwalają na kategoryzowanie treści.
+Podstawową funkcjonalnością na Wykopie są #tagi, które pozwalają na kategoryzowanie treści.
        
-Obecnie Wykop X pracuje nad ulepszoną wersją prezentacji wszystkich istniejących tagów.
      
-# Statystyki tagów
+# Ciekawostki o tagach
       
 Kilka ciekawostek o tagach na Wykopie:   
    
@@ -14,7 +13,6 @@ Kilka ciekawostek o tagach na Wykopie:
 _Przykładowo, jeśli wejdziesz na tag [#zwolnij](https://wykop.pl/tag/zwolnij) zobaczysz stronę z wpisami i znaleziskami z tym tagiem.   
 Jeśli wejdziesz na stronę tagu, który nigdy nie został użyty, wyświetli się strona 404 np.: [#bekjsutr](https://wykop.pl/tag/bekjsutr)_
       
-    
    
 - jest około **22 tys. tagów**, obserwowanych przez 1 użytkownika
 - jest ponad **38 tys. tagów**, obserwowanych przez więcej niż 1 użytkownika (min. 2 obserwujących)
@@ -22,6 +20,12 @@ Jeśli wejdziesz na stronę tagu, który nigdy nie został użyty, wyświetli si
      
 - 88% tagów ma między 1 a 10 obserwujących
     
+   
+---
+
+
+# Statystyki tagów
+
       
 | Ponad x obserwujących tag                | Liczba tagów |
 |------------------------------------------|---------------|
@@ -46,12 +50,6 @@ Jeśli wejdziesz na stronę tagu, który nigdy nie został użyty, wyświetli si
 | 40000+ obserwujących                        | 4          |
 
 
-
-       
-- tylko **3 tagi mają ponad 8000 obserwujących**
-- nie ma żadnego tagu, który miałby 9000 - 9999 obserwujących
-- istnieje **tylko 1 tag**, który ma **ponad 10 000 obserwujących**
-   
 
 
 # Najpopularniejsze tagi
