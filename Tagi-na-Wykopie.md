@@ -71,9 +71,9 @@ Poniżej tabela z najpopularniejszymi tagami na wykopie, obserwowanymi przez pon
 
 
 
-| tag                                      | obserwujących |
-|------------------------------------------|---------------|
-| ciekawostki                              | 69681         |
+| tag                                      | obserwujących | w proponowanych|
+|------------------------------------------|---------------|----------------|
+| ciekawostki                              | 69681         |✔|
 | informacje                               | 53969         |
 | heheszki                                 | 47968         |
 | czarnyhumor                              | 45971         |
@@ -518,6 +518,10 @@ Poniżej tabela z najpopularniejszymi tagami na wykopie, obserwowanymi przez pon
 | wietnamwpjoterze                         | 1004          |
 | biznes                                   | 1003          |
    
+
+![image](https://github.com/user-attachments/assets/d57c477f-cda5-4398-bc36-10a0840bd2ad)
+
+
 
 ---
    
