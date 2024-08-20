@@ -6,33 +6,39 @@ http://go.wykopx.pl
    
 `Wykop Go` pozwala na kilka trików ułatwiających korzystanie z Wykopu:
    
+### Archiwum X
 |  [Archiwum X](https://github.com/wykopx/WykopX/wiki/Archiwum-X) |  Przykład |  
 |---|---|
 | Pokaż treść usuniętego wpisu	|  https://wykopx.pl/wpis/12345	|  
    
 
+### Tagi i użytkownicy
 |  [Szybkie linki](https://github.com/wykopx/WykopX/wiki/WykopGo#szybkie-linki-do-profili-uxytkownikow-i-stron-tagow) |  Przykład |  
 |---|---|
-| szybkie przechodzenie na tagi	|  https://go.wykopx.pl/ciekawostki	|  
-|  szybkie przechodzenie na profile użytkowników	|  https://go.wykopx.pl/@NadiaFrance	| 
+| szybkie przechodzenie na tagi	|  https://wykopx.pl/ciekawostki	|  
+| szybkie przechodzenie na tagi	|  https://wykopx.pl/#ciekawostki	|  
+|  szybkie przechodzenie na profile użytkowników	|  https://wykopx.pl/@NadiaFrance	| 
    
 ➖  
-   
+
+### Wyszukiwanie   
+
 |  [Szybkie wyszukiwanie](https://github.com/wykopx/WykopX/wiki/WykopGo#Wyszukiwanie-aktywnosci-uzytkownika) |  Przykład |  
 |---|---|
-| wyszukiwanie aktywności użytkownika na tagu | https://go.wykopx.pl/@NadiaFrance/#ciekawostki |
-| wyszukiwanie aktywności użytkownika na kilku tagach | https://go.wykopx.pl/@NadiaFrance/#ciekawostki,francja |
+| wyszukiwanie aktywności użytkownika na tagu | https://wykopx.pl/@NadiaFrance/#ciekawostki |
+| wyszukiwanie aktywności użytkownika na kilku tagach | https://wykopx.pl/@NadiaFrance/#ciekawostki,francja |
    
 ➖   
-   
+
+### Skracanie URL   
 
 | [Skracanie adresów URL](https://github.com/wykopx/WykopX/wiki/WykopGo#skracacz-linkow-wykop-go) (kody GXC) | Skrócony adres |
 |---|---|
-| skracanie linków do wpisów	|  https://go.wykopx.pl/.8ro3d	|  
-| skracanie linków do komentarzy pod wpisami |  https://go.wykopx.pl/.8rnf8.Uo8Ne	|  
-| skracanie linków do znalezisk	|  https://go.wykopx.pl/!mXr4	|  
-| skracanie linków do komentarzy pod znaleziskami |  https://go.wykopx.pl/!mXr4.E5V3H	|  
-| skracanie linków do podkomentarzy pod znaleziskami |  https://go.wykopx.pl/!mXr4.E5V3H.E5Vig	|  
+| skracanie linków do wpisów	|  https://wykopx.pl/.8ro3d	|  
+| skracanie linków do komentarzy pod wpisami |  https://wykopx.pl/.8rnf8.Uo8Ne	|  
+| skracanie linków do znalezisk	|  https://wykopx.pl/!mXr4	|  
+| skracanie linków do komentarzy pod znaleziskami |  https://wykopx.pl/!mXr4.E5V3H	|  
+| skracanie linków do podkomentarzy pod znaleziskami |  https://wykopx.pl/!mXr4.E5V3H.E5Vig	|  
 
 
 
@@ -46,11 +52,11 @@ Wykop Go! to najszybszy sposób, żeby przejśc na dowolny **#tag na mikroblogu*
       
 ### Profile @użytkowników 
       
-Wpisz w przeglądarce adres `go.wykopx.pl/` i dodaj po nim nazwę użytkownika poprzedzając ją małpą `@`
-- `go.wykopx.pl/@NadiaFrance`
+Wpisz w przeglądarce adres `wykopx.pl/` i dodaj po nim nazwę użytkownika poprzedzając ją małpą `@`
+- `wykopx.pl/@NadiaFrance`
     
 Przykładowy adres    
-https://go.wykopx.pl/@NadiaFrance   
+https://wykopx.pl/@NadiaFrance   
      
 przeniesie Cię natychmiastowo na profil użytkownika   
 `www.wykop.pl/ludzie/NadiaFrance`   
@@ -61,27 +67,18 @@ przeniesie Cię natychmiastowo na profil użytkownika
    
 ### Strony #tagów
 Wpisz w przeglądarce adres `go.wykopx.pl/` i dodaj po nim nazwę tagu - możesz poprzedzić ją znakiem hash `#` ale nie jest to konieczne:
-  - `go.wykopx.pl/heheszki`
-  - `go.wykopx.pl/#heheszki`
+  - `wykopx.pl/heheszki`
+  - `wykopx.pl/#heheszki`
    
    
 Oba adresy:
-**https://go.wykopx.pl/heheszki** oraz    
-**https://go.wykopx.pl/#heheszki**  
+**https://wykopx.pl/heheszki** oraz    
+**https://wykopx.pl/#heheszki**  
 przeniosą Cię natychmiastowo na mikroblog - na stronę tagu #heheszki:
 
 `www.wykop.pl/tag/heheszki`   
    
-   
-Zamiast wpisywać `go.wykopx.pl` możesz także użyć po prostu adresu   `wykopx.pl`
-     
-
-tak więc adresy poniżej również przekierują Cię na odpowiednie strony wykopu:
-      
-`wykopx.pl/heheszki` albo    
-`wykopx.pl/#heheszki` 
-`wykopx.pl/@NadiaFrance`  
-    
+        
 
 ---
 
@@ -90,10 +87,10 @@ tak więc adresy poniżej również przekierują Cię na odpowiednie strony wyko
 
    
 Wyszukiwanie wpisów użytkownika na **konkretnym tagu**
-https://go.wykopx.pl/@NadiaFrance/#francja      
+https://wykopx.pl/@NadiaFrance/#francja      
    
 Wyszukiwanie wpisów użytkownika na **kilku #tagach**
-https://go.wykopx.pl/@NadiaFrance/#francja,paryz      
+https://wykopx.pl/@NadiaFrance/#francja,paryz      
     
 
 
@@ -110,7 +107,7 @@ Link na wykopie wyglądać może np. w ten sposób:
 `wykop.pl/link/7148581/telefon-posla-za-8-tysiecy-z-publicznych-srodkow-nie-chcialem-naciagac/komentarz/117487771/jeden-lepszy-telefon-na-kilka-lat-zamiast-slabszego-urzadzenia-wymienianego-co-roku-to-z-perspektywy-czasu-jest-bardziej-ekonomiczny-wydatek-to-rownow#117492013`
    
 Za pomocą skracacza linków Wykop Go! ten sam link skrócisz do:   
-**`go.wykopx.pl/!jyAC.Dq9vH.DqBKQ`**  
+**`wykopx.pl/!jyAC.Dq9vH.DqBKQ`**  
 
 Przenosi on bezpośrednio do linkowanego komentarza pod znaleziskiem.
    
@@ -118,19 +115,19 @@ Przenosi on bezpośrednio do linkowanego komentarza pod znaleziskiem.
 ## Przykłady skróconych adresów
    
 Wpis:   
-https://go.wykopx.pl/.8rSMq   
+https://wykopx.pl/.8rSMq   
    
 Komentarz pod wpisem:   
-https://go.wykopx.pl/.8rR9Q.Umiee   
+https://wykopx.pl/.8rR9Q.Umiee   
    
 Znalezisko:   
-https://go.wykopx.pl/!jyAC   
+https://wykopx.pl/!jyAC   
    
 Komentarz w znalezisku:   
-https://go.wykopx.pl/!jyAC.Dq9vH   
+https://wykopx.pl/!jyAC.Dq9vH   
    
 Podkomentarz w znalezisku   
-https://go.wykopx.pl/!jyAC.Dq9vH.DqBKQ   
+https://wykopx.pl/!jyAC.Dq9vH.DqBKQ   
    
    
 
