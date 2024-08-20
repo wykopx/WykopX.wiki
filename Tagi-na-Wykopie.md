@@ -74,71 +74,71 @@ Poniżej tabela z najpopularniejszymi tagami na wykopie, obserwowanymi przez pon
 | tag                                      | obserwujących | w proponowanych|
 |------------------------------------------|---------------|----------------|
 | ciekawostki                              | 69681         |✔|
-| informacje                               | 53969         |
-| heheszki                                 | 47968         |
-| czarnyhumor                              | 45971         |
-| gry                                      | 36335         |
-| technologia                              | 34485         |
-| motoryzacja                              | 32072         |
-| humorobrazkowy                           | 28187         |
-| programowanie                            | 19612         |
-| nauka                                    | 13375         |
-| pracbaza                                 | 12823         |
-| naukaprogramowania                       | 11380         |
-| ps4                                      | 11266         |
+| informacje                               | 53969         |✔|
+| heheszki                                 | 47968         |✔|
+| czarnyhumor                              | 45971         |✔|
+| gry                                      | 36335         |✔|
+| technologia                              | 34485         |✔|
+| motoryzacja                              | 32072         |✔|
+| humorobrazkowy                           | 28187         |✔|
+| programowanie                            | 19612         |✔|
+| nauka                                    | 13375         |✔|
+| pracbaza                                 | 12823         |✔|
+| naukaprogramowania                       | 11380         |✔|
+| ps4                                      | 11266         |✔|
 | unknownews                               | 10627         |
-| programista15k                           | 10261         |
-| historia                                 | 9361          |
+| programista15k                           | 10261         |✔|
+| historia                                 | 9361          |✔|
 | nsfw                                     | 8185          |
-| astronomia                               | 8143          |
-| ekonomia                                 | 8141          |
+| astronomia                               | 8143          |✔|
+| ekonomia                                 | 8141          |✔|
 | danielmagical                            | 8137          |
-| mecz                                     | 7629          |
+| mecz                                     | 7629          |✔|
 | famemma                                  | 7423          |
-| film                                     | 7270          |
+| film                                     | 7270          |✔|
 | gruparatowaniapoziomu                    | 7269          |
-| webdev                                   | 7149          |
-| f1                                       | 6757          |
-| polityka                                 | 6697          |
+| webdev                                   | 7149          |✔|
+| f1                                       | 6757          |✔|
+| polityka                                 | 6697          |✔|
 | rozdajo                                  | 6680          |
 | cebuladeals                              | 6510          |
-| netflix                                  | 6464          |
+| netflix                                  | 6464          |✔|
 | prokuratorboners                         | 6434          |
-| muzyka                                   | 6370          |
-| gotujzwykopem                            | 6303          |
-| pilkanozna                               | 6132          |
+| muzyka                                   | 6370          |✔|
+| gotujzwykopem                            | 6303          |✔|
+| pilkanozna                               | 6132          |✔|
 | starszezwoje                             | 6110          |
 | gielda                                   | 5804          |
-| mikrokoksy                               | 5801          |
-| linux                                    | 5713          |
-| wroclaw                                  | 5551          |
-| ciekawostkihistoryczne                   | 5461          |
-| fotografia                               | 5458          |
+| mikrokoksy                               | 5801          |✔|
+| linux                                    | 5713          |✔|
+| wroclaw                                  | 5551          |✔|
+| ciekawostkihistoryczne                   | 5461          |✔|
+| fotografia                               | 5458          |✔|
 | historieriley                            | 5401          |
 | kryptowaluty                             | 5395          |
 | kursyudemy                               | 5379          |
 | tinder                                   | 5246          |
 | przegryw                                 | 5207          |
 | mirekmasterclass                         | 5202          |
-| ksiazki                                  | 5161          |
+| ksiazki                                  | 5161          |✔|
 | ladnapani                                | 5058          |
 | wojna                                    | 5056          |
 | podrugiejstroniebajora                   | 5022          |
 | kononowicz                               | 4966          |
-| rower                                    | 4928          |
+| rower                                    | 4928          |✔|
 | golgif                                   | 4858          |
-| motocykle                                | 4777          |
+| motocykle                                | 4777          |✔|
 | logikarozowychpaskow                     | 4712          |
 | ukraina                                  | 4593          |
-| spacex                                   | 4523          |
+| spacex                                   | 4523          |✔|
 | cycki                                    | 4246          |
 | perfumy                                  | 4220          |
 | wykopskubietotalizatora                  | 4219          |
-| nieruchomosci                            | 4214          |
+| nieruchomosci                            | 4214          |✔|
 | dupeczkizprzypadku                       | 4098          |
 | raportpokustnika                         | 4079          |
 | pasta                                    | 3956          |
-| bookmeter                                | 3874          |
+| bookmeter                                | 3874          |✔|
 | garscnewsow                              | 3848          |
 | narkotykizawszespoko                     | 3842          |
 | prestizowygruz                           | 3820          |
@@ -170,7 +170,7 @@ Poniżej tabela z najpopularniejszymi tagami na wykopie, obserwowanymi przez pon
 | smiertelnewypadki                        | 2872          |
 | szpitalnadoriel                          | 2857          |
 | zwiazki                                  | 2827          |
-| bieganie                                 | 2811          |
+| bieganie                                 | 2811          |✔|
 | szkolastandard                           | 2769          |
 | gifyzdorysowanymibuzkamiiraczkami        | 2766          |
 | pierdzepokotach                          | 2699          |
@@ -179,7 +179,7 @@ Poniżej tabela z najpopularniejszymi tagami na wykopie, obserwowanymi przez pon
 | topatencjon                              | 2646          |
 | namrabcontent                            | 2622          |
 | slodkijezu                               | 2591          |
-| skoki                                    | 2544          |
+| skoki                                    | 2544          |✔|
 | wartosciowelinki                         | 2529          |
 | astronomiaodkuchni                       | 2526          |
 | modameska                                | 2512          |
@@ -343,7 +343,7 @@ Poniżej tabela z najpopularniejszymi tagami na wykopie, obserwowanymi przez pon
 | diy                                      | 1416          |
 | malolatkipersymonki                      | 1412          |
 | giovane                                  | 1410          |
-| paryz2024                                | 1410          |
+| paryz2024                                | 1410          |✔|
 | nsfwgif                                  | 1409          |
 | zartyjanusza                             | 1404          |
 | pixelemirka                              | 1402          |
@@ -518,6 +518,9 @@ Poniżej tabela z najpopularniejszymi tagami na wykopie, obserwowanymi przez pon
 | wietnamwpjoterze                         | 1004          |
 | biznes                                   | 1003          |
    
+
+Podczas zakładania konta na Wykopie, w ostatnim kroku Wykop pokazuje listę 40 wybranych tagów, z których trzeba wybrać minimum 3 tagi do zaobserwowania.
+Tagi te oznaczone są w tabeli znakiem ✔
 
 ![image](https://github.com/user-attachments/assets/d57c477f-cda5-4398-bc36-10a0840bd2ad)
 
