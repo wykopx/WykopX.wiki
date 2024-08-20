@@ -7,9 +7,9 @@
 
 ---
    
-# Archiwum X - faza testów (alpha)
+# Archiwum X - usunięte wpisy 
 
-Już wkrótce dodatek Wykop X będzie udostępniał możliwość sprawdzenia usuniętych treści na Wykopie :)
+Obecnie Wykop X pozwala na odtworzenie treści usuniętych wpisów. W planach jest również możliwość podglądu komentarzy oraz znalezisk.
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/2b209125-c5ec-485a-bc00-916fa0046ab3)
 
