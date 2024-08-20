@@ -22,7 +22,9 @@ Jeśli wejdziesz na stronę tagu, który nigdy nie został użyty, wyświetli si
      
 - 88% tagów ma między 1 a 10 obserwujących
     
-   
+
+Jeśli interesuje Cię jakaś konkretna informacja dotycząca statystyk i #tagów na wykopie, dodaj wpis na tagu [#wykopx](https://wykop.pl/tag/wykopx)   
+
 ---
 
 
