@@ -41,9 +41,11 @@ Jesteście naprawdę super!
 ***  
    
     
-# #wykopwnowymstylu
-Zachęcam do zaobserwowania mojego autorskiego tagu dedykowanemu projektowi Wykop X:    
-[**#wykopwnowymstylu**](https://wykop.pl/tag/wykopwnowymstylu) na Wykopie. Raz na jakiś czas umieszczam tam informacje o nowych funkcjach dostępnych w moich aplikacjach.
+# #wykopx
+Zachęcam do zaobserwowania tagu #wykopx    
+[**#wykopx**](https://wykop.pl/tag/wykopx). 
+   
+Raz na jakiś czas umieszczam tam informacje o nowych funkcjach dostępnych w moich aplikacjach.
         
      
 ***
