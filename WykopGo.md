@@ -6,6 +6,11 @@ http://go.wykopx.pl
    
 `Wykop Go` pozwala na kilka trików ułatwiających korzystanie z Wykopu:
    
+|  [Archiwum X](https://github.com/wykopx/WykopX/wiki/Archiwum-X) |  Przykład |  
+|---|---|
+| Pokaż treść usuniętego wpisu	|  https://wykopx.pl/wpis/12345	|  
+   
+
 |  [Szybkie linki](https://github.com/wykopx/WykopX/wiki/WykopGo#szybkie-linki-do-profili-uxytkownikow-i-stron-tagow) |  Przykład |  
 |---|---|
 | szybkie przechodzenie na tagi	|  https://go.wykopx.pl/ciekawostki	|  
