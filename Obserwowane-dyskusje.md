@@ -50,7 +50,7 @@ Skrypt dla wykopu jest całkowicie bezpieczny, więc wpisujemy na klawiaturze:
 
 
 
-### 2. Ręczne usuwanie obserwowanych dyskusji
+## 2. Ręczne usuwanie obserwowanych dyskusji
 
 ### 2.1 Usuwanie obserwowanych dyskusji na stronie www
    
@@ -70,6 +70,19 @@ W aplikacji musisz
 
 ![image](https://github.com/user-attachments/assets/c3556912-87a4-4a3e-9f67-c509fcba0375)
 
+
+### 999+ powiadomień z obserwowanych dyskusji
+   
+W grudniu 2023 roku Wykop [w tym wpisie](https://wykop.pl/wpis/73894889/dzien-dobry-wykop-dzis-chcielibysmy-poznac-wasze-z) zapowiedział, że powiadomienia w dyskusjach będą zgrupowane, to znaczy, że mieliśmy dostać tylko jedno powiadomienie do każdej z obserwowanych dyskusji z informacją o tym ile osób, dodało w niej nowe komentarze.
+
+Oczywiste jest więc, że maksymalnie dostalibyśmy maksymalnie 100 powiadomień.
+
+![Grupowanie powiadomień z dyskusji](https://github.com/user-attachments/assets/b73fc68d-8939-4611-9922-683e06b88e60)
+
+
+Niestety funkcji grupowania powiadomień Wykop nie wprowadził, przez co każdy komentarz dodany pod dowolną obserwowaną dyskusją pojawia się jako **nowe powiadomienie**. A to oznacza, że powiadomień będzie wtedy bardzo, bardzo dużo. Niestety jest to najgorsza niedoróbka i gdyby Wykop jednak zdecydował się na zapowiadane grupowanie powiadomień, cała funkcja obserwowania dyskusji byłaby naprawdę niesamowicie przydatna i wygodna.
+
+Na szczęście usunięcie wszystkich powiadomień, które już przyszły jest bardzo proste
 
 
 1. wejdź na stronę: https://wykop.pl/powiadomienia/dyskusje
