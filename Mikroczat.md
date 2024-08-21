@@ -734,13 +734,6 @@ Przykład - animowany avatar @paputka na liście użytkowników:
 
     
 
-### 2024-04-12 Otwarcie mikroczat.pl
-
-Pierwsze publiczne zaprezentowanie mikroczat.pl [[wpis na mikroblogu](https://wykop.pl/wpis/75836211/mikroczat-o-20-00)]   
-Pierwsze otwarcie #nocnejzmiany na Mikro**czacie** [[wpis na tagu #nocnazmiana](https://wykop.pl/wpis/75841379/mikroczat-0-00-minela-polnoc)]
-
-
-
    
 
 
@@ -801,12 +794,25 @@ https://wykop.pl/link/2915405/mirkoczat-pl-czat-dla-wykopu
        
    
 
-`2018-05-22` Strona mirkoczat.pl umiera       
+`2018-05-22`    
+Strona mirkoczat.pl umiera       
     
-Po trzech latach działania strony mirkoczat.pl - niestety aplikacja zostaje wyłączona przez autora.   
+Po 3 latach działania strony mirkoczat.pl - niestety aplikacja zostaje wyłączona przez autora.   
     
 https://wykop.pl/wpis/32169851/dwa-tygodnie-temu-veesp-wyrzucil-mirkoczat-z-serwe   
         
 ![image](https://github.com/wykopx/WykopX/assets/123825950/72beff92-5ebe-4b1f-a906-dcee2e9abd25)   
       
+     
+
+`2024-04-12`   
+Powstaje Mikroczat (mikroczat.pl)
+
+Projekt Wykop X rozrasta się o nową aplikację - mikroczat w wersji beta.    
+    
+Pierwsze publiczne zaprezentowanie mikroczat.pl [[wpis na mikroblogu](https://wykop.pl/wpis/75836211/mikroczat-o-20-00)]      
+Pierwsze otwarcie #nocnejzmiany na Mikro**czacie** [[wpis na tagu #nocnazmiana](https://wykop.pl/wpis/75841379/mikroczat-0-00-minela-polnoc)]   
+   
+   
+
    
