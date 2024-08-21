@@ -118,8 +118,8 @@ Usuń także powiadomienia, które zdążyły już do Ciebie przyjść metodą o
    
    
 Źródła:
-- 2023-12-01 wpis @wykop zapowiadający pracę nad nową funkcją: ([wpis](https://wykop.pl/wpis/73894889/dzien-dobry-wykop))
-- 2024-08-01 znalezisko "[Nowość na Wykopie: obserwowane dyskusje](https://wykop.pl/artykul/7028985/nowosc-na-wykopie-obserwowane-dyskusje)" 
-- 2024-08-01 wpis "[Jak wyłączyć funkcję obserwowanych dyskusji](https://wykop.pl/wpis/77465943/jak-wylaczyc)"
-- 2024-08-01 wpis "[Błędy w nowej funkcji. Co poszło nie tak?](https://wykop.pl/wpis/77479653/to-juz-drugi)"
+- 2023-12-01 wpis @wykop zapowiadający [rozpoczęcie prac nad nową funkcją](https://wykop.pl/wpis/73894889/dzien-dobry-wykop)   
+- 2024-08-01 znalezisko [N"owość na Wykopie: obserwowane dyskusje"](https://wykop.pl/artykul/7028985/nowosc-na-wykopie-obserwowane-dyskusje)   
+- 2024-08-01 wpis ["Jak wyłączyć funkcję obserwowanych dyskusji"](https://wykop.pl/wpis/77465943/jak-wylaczyc)
+- 2024-08-01 wpis ["Błędy w nowej funkcji. Co poszło nie tak?"](https://wykop.pl/wpis/77479653/to-juz-drugi)
     
