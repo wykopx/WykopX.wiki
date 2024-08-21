@@ -7,10 +7,10 @@ Na tej stronie dowiesz się jak sobie z nimi poradzić.
 ## Jak pozbyć się komunikatu `OSIĄGNIĘTO LIMIT (100) OBSERWOWANYCH DYSKUSJI` 
 
 Masz do wyboru dwie możliwości
-- [skorzystanie z mojego skryptu](https://github.com/wykopx/WykopX/wiki/Obserwowane-dyskusje#skrypt-do-resetu-listy-obserwowanych), który wyczyści listę w kilka sekund
-- [usunięcie ręcznie wszystkich](https://github.com/wykopx/WykopX/wiki/Obserwowane-dyskusje#r%C4%99czne-usuwanie-obserwowanych-dyskusji) dyskusji z listy obserwowanych
+- 1. [skorzystanie z mojego skryptu](https://github.com/wykopx/WykopX/wiki/Obserwowane-dyskusje#skrypt-do-resetu-listy-obserwowanych), który wyczyści listę w kilka sekund
+- 2. [usunięcie ręcznie wszystkich](https://github.com/wykopx/WykopX/wiki/Obserwowane-dyskusje#r%C4%99czne-usuwanie-obserwowanych-dyskusji) dyskusji z listy obserwowanych
 
-### Skrypt do resetu listy obserwowanych
+### 1. Skrypt do resetu listy obserwowanych
 
 Skrypt ten po uruchomieniu dodaje na górną belkę przycisk `Usuń obserwowane dyskusje`.
 Po kliknięciu przycisku wykonają się następujące akcje:
@@ -51,14 +51,20 @@ Skrypt dla wykopu jest całkowicie bezpieczny, więc wpisujemy na klawiaturze:
 
 
 
-### Ręczne usuwanie obserwowanych dyskusji
+### 2. Ręczne usuwanie obserwowanych dyskusji
 
-Możesz wejść na stronę: https://wykop.pl/obserwowane/dyskusje
-i na niej usuwać zaobserwowane dyskusje ręcznie. Wykop podzielił 100 obserwowanych dyskusji na strony po 25 dyskusji.
-Musisz więc przeklikać się po kolejnych 4 stronach odklikując 25 elementów na każdej
+Możesz wejść na stronę: https://wykop.pl/obserwowane/dyskusje i na niej usuwać zaobserwowane dyskusje ręcznie. Wykop podzielił 100 obserwowanych dyskusji na strony po 25 dyskusji. Musisz więc przeklikać się po kolejnych 4 stronach odklikując 25 elementów na każdej
+
+Inną opcją jest skorzystanie z aplikacji w telefonie, gdzie Wykop wyświetla wszystkie obserwowane jedna po drugiej.
+W aplikacji musisz 
+- otworzyć menu po lewej stronie
+- wybrać przycisk `Obserwowane`
+- przejdź na kartę `Dyskusje`
+- odznaczaj w aplikacji kolejno wszystkie obserwowane elementy
 
 ![image](https://github.com/user-attachments/assets/936af77d-ba57-4a12-9ab8-7c27fb9d7076)
 
+![image](https://github.com/user-attachments/assets/c3556912-87a4-4a3e-9f67-c509fcba0375)
 
 
 
