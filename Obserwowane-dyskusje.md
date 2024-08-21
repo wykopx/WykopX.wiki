@@ -97,7 +97,7 @@ Jeśli nie chcesz korzystać z funkcji powiadomień o obserwowanych dyskusjach, 
 
 2. `Odznacz` (wyłącz) trzy suwaki zaznaczone poniżej:
 
-![image](https://github.com/user-attachments/assets/aa380fa1-2cc9-40e3-b1fe-de494ed6f981)
+![image](https://github.com/user-attachments/assets/7edb8699-5df4-4cf5-b602-5042f19a68b5)
 
 
 
