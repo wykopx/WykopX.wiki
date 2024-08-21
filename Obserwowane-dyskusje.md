@@ -7,7 +7,7 @@ Na tej stronie dowiesz się jak sobie z nimi poradzić.
 ### Jak pozbyć się komunikatu `OSIĄGNIĘTO LIMIT (100) OBSERWOWANYCH DYSKUSJI` 
 
 Masz do wyboru dwie możliwości
-- skorzystanie z mojego skryptu, który wyczyści listę w kilka sekund
+- [skorzystanie z mojego skryptu](https://github.com/wykopx/WykopX/wiki/Obserwowane-dyskusje#skrypt-do-resetu-listy-obserwowanych), który wyczyści listę w kilka sekund
 - usunięcie ręcznie wszystkich 100 dyskusji z listy obserwowanych
 
 ### Skrypt do resetu listy obserwowanych
