@@ -80,7 +80,7 @@ W aplikacji mobilnej:
    
 ---
    
-## 999+ powiadomień z obserwowanych dyskusji
+# 999+ powiadomień z obserwowanych dyskusji
       
 W grudniu 2023 roku Wykop [w tym wpisie](https://wykop.pl/wpis/73894889/dzien-dobry-wykop-dzis-chcielibysmy-poznac-wasze-z) zapowiedział, że powiadomienia w dyskusjach będą grupowane, to znaczy, że mieliśmy dostać tylko jedno powiadomienie do każdej z obserwowanych dyskusji z informacją o tym ile osób, dodało w niej nowe komentarze.
     
@@ -104,7 +104,7 @@ Na szczęście usunięcie wszystkich powiadomień, które już przyszły jest ba
 ---
    
    
-## Calkowite wylaczenie obserwowania dyskusji
+# Calkowite wylaczenie obserwowania dyskusji
 
 Jeśli nie chcesz korzystać z funkcji powiadomień o obserwowanych dyskusjach, możesz ją całkowicie wyłączyć.
 
