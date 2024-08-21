@@ -1,16 +1,15 @@
 Wprowadzone po ponad 9 miesiącach pracy programistów wykopu `Obserwowane dyskusje` mają niestety kilka niedociągnięć.
 Na tej stronie dowiesz się jak sobie z nimi poradzić.
 
-
 # Limit 100 obserwowanych
 
-## Jak pozbyć się komunikatu `OSIĄGNIĘTO LIMIT (100) OBSERWOWANYCH DYSKUSJI` 
+# Jak pozbyć się komunikatu `OSIĄGNIĘTO LIMIT (100) OBSERWOWANYCH DYSKUSJI` 
 
 Masz do wyboru dwie możliwości
 - 1. [skorzystanie z mojego skryptu](https://github.com/wykopx/WykopX/wiki/Obserwowane-dyskusje#skrypt-do-resetu-listy-obserwowanych), który wyczyści listę w kilka sekund
 - 2. [usunięcie ręcznie wszystkich](https://github.com/wykopx/WykopX/wiki/Obserwowane-dyskusje#r%C4%99czne-usuwanie-obserwowanych-dyskusji) dyskusji z listy obserwowanych
 
-### 1. Skrypt do resetu listy obserwowanych
+## 1. Skrypt do resetu listy obserwowanych
 
 Skrypt ten po uruchomieniu dodaje na górną belkę przycisk `Usuń obserwowane dyskusje`.
 Po kliknięciu przycisku wykonają się następujące akcje:
@@ -22,7 +21,7 @@ Po kliknięciu przycisku wykonają się następujące akcje:
 
 
 
-**INSTRUKCJA UŻYCIA SKRYPTU**
+### INSTRUKCJA UŻYCIA SKRYPTU
 1. Wejdź na 
 https://raw.githubusercontent.com/wykopx/WykopX/main/Wykop%20XS/wykop_xs_przycisk_do_usuwania_obserwowanych_dyskusji.js
 
@@ -53,13 +52,13 @@ Skrypt dla wykopu jest całkowicie bezpieczny, więc wpisujemy na klawiaturze:
 
 ### 2. Ręczne usuwanie obserwowanych dyskusji
 
-### 2.1 Na stronie www
+### 2.1 Usuwanie obserwowanych dyskusji na stronie www
    
 Możesz wejść na stronę: https://wykop.pl/obserwowane/dyskusje i na niej usuwać zaobserwowane dyskusje ręcznie. Wykop podzielił 100 obserwowanych dyskusji na strony po 25 dyskusji. Musisz więc przeklikać się po kolejnych 4 stronach odklikując 25 elementów na każdej
 
 ![image](https://github.com/user-attachments/assets/936af77d-ba57-4a12-9ab8-7c27fb9d7076)
 
-### 2.2 W aplikacji mobilnej
+### 2.2 Usuwanie obserwowanych dyskusji w aplikacji mobilnej
    
 Inną opcją jest skorzystanie z aplikacji w telefonie, gdzie Wykop wyświetla wszystkie obserwowane jedna po drugiej.
 W aplikacji musisz 
@@ -73,22 +72,6 @@ W aplikacji musisz
 
 
 
-
-INSTRUKCJA
-Kod wystarczy skopiować i, będąc na stronie wykopu, wkleić w konsoli (F12 albo CTRL+SHIFT+C)
-Pojawi się przycisk "Usuń obserwowane dyskusje".
-
-JAK DZIAŁA TEN KOD?
-- pobiera listę wszystkich obserwowanych dyskusji (wykop dzieli je po 25 sztuk, więc trzeba pobrać je 4 razy)
-- wyświetla się monit pokazujący ile dyskusji obserwujesz (maks. 100 - taki jest limit wykopu)
-- jeśli wybierzesz usuwanie idziemy dalej
-- dla każdej dyskusji sprawdzamy jej typ - czy mamy do czynienia z wpisem / znaleziskiem / komentarzem do znaleziska
-- usuwamy odpowiednią metodą (są 3 różne adresy API do usuwania każdego z typów)
-
---
-Uwaga: skrypt NIE USUWA POWIADOMIEŃ KTÓRE JUŻ PRZYSZŁY
-
-Żeby pozbyć się powiadomień (np. 999+ powiadomień)
 1. wejdź na stronę: https://wykop.pl/powiadomienia/dyskusje
 
 2. Kliknij przycisk kosza Usuń wszystkie
