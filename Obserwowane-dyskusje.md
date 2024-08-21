@@ -53,8 +53,14 @@ Skrypt dla wykopu jest całkowicie bezpieczny, więc wpisujemy na klawiaturze:
 
 ### 2. Ręczne usuwanie obserwowanych dyskusji
 
+### 2.1 Na stronie www
+   
 Możesz wejść na stronę: https://wykop.pl/obserwowane/dyskusje i na niej usuwać zaobserwowane dyskusje ręcznie. Wykop podzielił 100 obserwowanych dyskusji na strony po 25 dyskusji. Musisz więc przeklikać się po kolejnych 4 stronach odklikując 25 elementów na każdej
 
+![image](https://github.com/user-attachments/assets/936af77d-ba57-4a12-9ab8-7c27fb9d7076)
+
+### 2.2 W aplikacji mobilnej
+   
 Inną opcją jest skorzystanie z aplikacji w telefonie, gdzie Wykop wyświetla wszystkie obserwowane jedna po drugiej.
 W aplikacji musisz 
 - otworzyć menu po lewej stronie
@@ -62,7 +68,6 @@ W aplikacji musisz
 - przejdź na kartę `Dyskusje`
 - odznaczaj w aplikacji kolejno wszystkie obserwowane elementy
 
-![image](https://github.com/user-attachments/assets/936af77d-ba57-4a12-9ab8-7c27fb9d7076)
 
 ![image](https://github.com/user-attachments/assets/c3556912-87a4-4a3e-9f67-c509fcba0375)
 
