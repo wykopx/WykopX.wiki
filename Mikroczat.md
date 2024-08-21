@@ -812,7 +812,7 @@ https://wykop.pl/wpis/32169851/dwa-tygodnie-temu-veesp-wyrzucil-mirkoczat-z-serw
 
 `2024-04-12`   
    
-Powstaje Mikroczat (mikroczat.pl) stworzony w projekcie Wykop X
+Powstaje wersja beta nowego Mikroczatu (www.mikroczat.pl) stworzonego w ramach projektu Wykop X
    
        
 Pierwsze publiczne zaprezentowanie mikroczat.pl [[wpis na mikroblogu](https://wykop.pl/wpis/75836211/mikroczat-o-20-00)]      
