@@ -88,3 +88,17 @@ Na szczęście usunięcie wszystkich powiadomień, które już przyszły jest ba
 1. wejdź na stronę: https://wykop.pl/powiadomienia/dyskusje
 
 2. Kliknij przycisk kosza Usuń wszystkie
+
+## Calkowite wylaczenie obserwowania dyskusji
+
+Jeśli nie chcesz korzystać z funkcji powiadomień o obserwowanych dyskusjach, możesz ją wyłączyć.
+
+1. Wejdź na https://wykop.pl/ustawienia/powiadomienia
+
+2. `Odznacz` (wyłącz) trzy suwaki zaznaczone poniżej:
+
+![image](https://github.com/user-attachments/assets/aa380fa1-2cc9-40e3-b1fe-de494ed6f981)
+
+
+
+https://wykop.pl/wpis/77465943/jak-wylaczyc-nowa-funkcje-powiadomien-https-wykop-
