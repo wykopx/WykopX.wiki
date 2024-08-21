@@ -1,7 +1,8 @@
+# Limit 100 obserwowanych
+
 Wprowadzone po ponad 9 miesiącach pracy programistów wykopu `Obserwowane dyskusje` mają niestety kilka niedociągnięć.
 Na tej stronie dowiesz się jak sobie z nimi poradzić.
 
-# Limit 100 obserwowanych
 
 # Jak pozbyć się komunikatu `OSIĄGNIĘTO LIMIT (100) OBSERWOWANYCH DYSKUSJI` 
 
