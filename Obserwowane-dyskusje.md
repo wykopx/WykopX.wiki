@@ -1,22 +1,67 @@
 Wprowadzone po ponad 9 miesiącach pracy programistów wykopu `Obserwowane dyskusje` mają niestety kilka niedociągnięć.
 Na tej stronie dowiesz się jak sobie z nimi poradzić.
-Limit 100 
 
-### Komunikat `OSIĄGNIĘTO LIMI (100) OBSERWOWANYCH DYSKUSJI` 
 
+# Limit 100 obserwowanych
+
+### Jak pozbyć się komunikatu `OSIĄGNIĘTO LIMI (100) OBSERWOWANYCH DYSKUSJI` 
+
+Masz do wyboru dwie możliwości
+- usunięcie ręcznie wszystkich 100 dyskusji z listy obserwowanych
+- skorzystanie z mojego skryptu, który wyczyści listę w kilka sekund
+
+### Skrypt do resetu listy obserwowanych
+
+Skrypt ten po uruchomieniu dodaje na górną belkę przycisk `Usuń obserwowane dyskusje`.
+Po kliknięciu przycisku wykonają się następujące akcje:
+- skrypt sprawdzi na serwerze wykopu ile dyskusji masz zaobserwowanych
+- pokaże ci okno z komunikatem i liczbą
+- masz do wyboru kontynuowanie lub przerwanie
+- jeśli wybierzesz kontynuowanie, skrypt rozpocznie usuwanie wszystkich obserwowanych wpisów, znalezisk i komentarzy pod znaleziskami
+- po kilku sekundach skrypt przekieruje Cię na stronę z obserwowanymi dyskusjami, która powinna być pusta
+
+
+
+**INSTRUKCJA UŻYCIA SKRYPTU**
+1. Wejdź na 
+https://raw.githubusercontent.com/wykopx/WykopX/main/Wykop%20XS/wykop_xs_przycisk_do_usuwania_obserwowanych_dyskusji.js
+
+2. Zaznacz całą treść kodu (`CTRL + A`) i skopiuj go (`CTRL + C`)
+
+3. Wejdź na dowolną stronę wykopu
+
+4. Otwórz konsolę narzędzi developerskich (klawisze `CTRL + SHIFT + J` lub w Firefoxie `CTRL + SHIFT + K`)
+
+5. Niektóre przeglądarki ostrzegą Cię przed ryzykiem wklejania skryptów z niepewnych źródeł. 
+Skrypt dla wykopu jest całkowicie bezpieczny, więc wpisujemy na klawiaturze:
+`allow pasting` 
+
+![image](https://github.com/user-attachments/assets/ae854ff2-39ac-4777-b871-ef3ffd9b0c54)
+
+6. Wklejamy całość skryptu (klawiszami `CTRL + V`)
+
+7. Pojawi się przycisk na górnej belce nawigacyjnej wykopu
+   
+![image](https://github.com/user-attachments/assets/493db33c-8855-4fa3-bc7f-d389b0fe3c4a)
+   
+
+8. Po kliknięciu przycisku i potwierdzeniu, skrypt rozpocznie usuwanie obserwowanych dyskusji
 
 ![image](https://github.com/user-attachments/assets/c9457c32-a31f-4b22-905a-829b0fd1f92d)
 
 
-Napisałem na szybko mały skrypcik, który dodaje tymczasowy przycisk do czyszczenia listy obserwowanych dyskusji
-Zamiast klikać 100 razy ikonkę usuwania na 4 podstronach, skrypt robi to w około 10 sekund.
 
-CO ROBI SKRYPT
-Skrypt powoduje, że przestajesz obserwować wszystkie obserwowane dyskusje, które widać na:
-https://wykop.pl/obserwowane/dyskusje
+### Ręczne usuwanie obserwowanych dyskusji
 
-KOD DOSTĘPNY NA
-https://github.com/wykopx/WykopX/blob/main/Wykop%20XS/wykop_xs_przycisk_do_usuwania_obserwowanych_dyskusji.js
+Możesz wejść na stronę: https://wykop.pl/obserwowane/dyskusje
+i na niej usuwać zaobserwowane dyskusje ręcznie. Wykop podzielił 100 obserwowanych dyskusji na strony po 25 dyskusji.
+Musisz więc przeklikać się po kolejnych 4 stronach odklikując 25 elementów na każdej
+
+![image](https://github.com/user-attachments/assets/936af77d-ba57-4a12-9ab8-7c27fb9d7076)
+
+
+
+
 
 INSTRUKCJA
 Kod wystarczy skopiować i, będąc na stronie wykopu, wkleić w konsoli (F12 albo CTRL+SHIFT+C)
