@@ -185,7 +185,7 @@ A może trafiłeś na stronę 404 bo wpis, który chciałeś przeczytać został
 
 - jeśli trafisz na usunięty wpis z błędem 404, wystarczy, że zamienisz adres wpisu dodając "x" np.
 https://wykop.pl/wpis/7654321 zamień na
-https://wykop**x**.pl/wpis/7654321 
+https://wykopx.pl/wpis/7654321 
 
 Archiwum X pokaże Ci archiwalną, usuniętą treść interesującego Cię wpisu.
 
