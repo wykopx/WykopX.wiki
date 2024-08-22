@@ -5,7 +5,7 @@ Wszystko napisane w wolnym czasie przeze mnie - czyli **przez jednego Mireczka z
 
 Aplikacje Wykop X:
 - style Wykop X Style
-- styl Twitter X Style
+- styl Twitter X Ads Blocker
 - skrypt Wykop XS
 - Mikro**czat** (https://mikroczat.pl)
 - Wykop GO (go.wykopx.pl)
