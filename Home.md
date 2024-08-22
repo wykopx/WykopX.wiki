@@ -4,8 +4,8 @@ Tak, setki - bo różnych opcji, z których możesz skorzystać jest **ponad 500
 Wszystko napisane w wolnym czasie przeze mnie - czyli **przez jednego Mireczka z wykopu** 😀
 
 Aplikacje Wykop X:
-- style Wykop X Style
-- styl Twitter X Ads Blocker
+- [style Wykop X Style](https://github.com/wykopx/WykopX/wiki#wykop-x-style)
+- [styl Twitter X Ads Blocker](https://github.com/wykopx/WykopX/wiki#twitter-x-ads-blocker)
 - skrypt Wykop XS
 - Mikro**czat** (https://mikroczat.pl)
 - Wykop GO (go.wykopx.pl)
