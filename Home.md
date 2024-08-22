@@ -5,6 +5,7 @@ Wszystko napisane w wolnym czasie przeze mnie - czyli **przez jednego Mireczka z
 
 Aplikacje Wykop X:
 - style Wykop X Style
+- styl Twitter X Style
 - skrypt Wykop XS
 - Mikro**czat** (https://mikroczat.pl)
 - Wykop GO (go.wykopx.pl)
@@ -63,6 +64,28 @@ oraz na smartfonach z Androidem (przeglądarki Kiwi Browser oraz Firefox).
 - [📱 Instrukcja instalacji Wykop X na Androidzie](https://wykopx.pl/x/android)
    
    
+---
+   
+   
+   
+# Twitter X Ads Blocker
+   
+Podobny, choć nie aż tak rozbudowany styl dla serwisu Twitter / X.
+   
+Podstawowa funkcja to blokowanie reklam oraz tweetów sponsorowanych.
+   
+Dodatkowo możliwość ukrywania kilku paneli takich jak Trendy, Stopka czy reklama Subskrypcji Premium
+Jest też ciekawa funkcja, która wyświetla pełną datę i czas przy każdym wpisie
+
+To wszystko uzyskane za pomocą prostego stylu CSS dostępnego tutaj:
+
+https://userstyles.world/style/17771/twitter-x-ads-blocker    
+
+   
+---
+   
+   
+
 # Wykop XS
 **Wykop XS** to skrypt napisany w języku JavaScript, który dodaje dodatkowe funkcje na Wykopie, których nie da się osiągnąć za pomocą styli CSS. 
 Dodatkowe funkcje z Wykop XS włączyć mozna są za pomocą Wykop X Style. 
