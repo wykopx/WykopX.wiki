@@ -8,13 +8,13 @@ Aplikacje Wykop X:
 - [styl Twitter X Ads Blocker](https://github.com/wykopx/WykopX/wiki#twitter-x-ads-blocker)
 - skrypt Wykop XS
 - Mikro**czat** (https://mikroczat.pl)
+- [Archiwum X](https://github.com/wykopx/WykopX/wiki#archiwum-x)
 - Wykop GO (go.wykopx.pl)
 - API.wykopx.pl
 - skrypt XHR Blocker
 - skrypt Ban Info
 
 W fazie przygotowania:
-- Archiwum X
 - SELECT X FROM
 - Statystyki Wykopu
 - rozszerzenie do przeglądarki WykopX
