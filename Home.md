@@ -9,7 +9,7 @@ Aplikacje Wykop X:
 - [Mikroczat](https://github.com/wykopx/WykopX/wiki#mikroczat) - mikroczat.pl (beta)
 - [Archiwum X](https://github.com/wykopx/WykopX/wiki#archiwum-x) (beta)
 
-- Wykop GO (go.wykopx.pl)
+- [Wykop GO](https://github.com/wykopx/WykopX/wiki/WykopGo) (go.wykopx.pl)
 - skrypt Wykop XS
 - skrypt XHR Blocker
 - skrypt Ban Info
