@@ -12,6 +12,10 @@
 Obecnie Wykop X pozwala na odtworzenie treści usuniętych wpisów.   
 W planach jest również możliwość podglądu komentarzy oraz znalezisk.
 
+Archiwum X powstało, aby zapobiec cenzurze.
+
+![image](https://github.com/user-attachments/assets/c2f1072d-02b6-4f64-bdc9-dd134fa880f9)
+
 
 
 # Funkcje Archiwum X
