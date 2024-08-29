@@ -28,8 +28,9 @@ https://raw.githubusercontent.com/wykopx/WykopX/main/Wykop%20X%20Bookmarklets/od
 
 Aby skorzystać z Bookmarklet Wykop X po prostu kliknij 
   
+   
 
-Edytowanie ulubionej w Firefoxie: 
+Edytowanie ulubionej w Firefoxie:    
 ![image](https://github.com/user-attachments/assets/688117f0-5482-4594-b2c8-dd6859d45154)
 
 
