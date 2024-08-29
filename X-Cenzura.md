@@ -6,13 +6,15 @@ Wystarczy kliknąć i gotowe - cenzura znika ( ͡° ͜ʖ ͡°)
 
 
 
+```
 Bookmarklet:
-https://github.com/wykopx/WykopX/blob/main/Wykop%20X%20Bookmarklets/odcenzuruj.js
-
-
+```
+https://github.com/wykopx/WykopX/blob/main/Wykop%20X%20Bookmarklets/odcenzuruj.js   
+   
+   
 https://raw.githubusercontent.com/wykopx/WykopX/main/Wykop%20X%20Bookmarklets/odcenzuruj.js
-
-
+   
+   
 ### Jak zainstalowac
 
 1. Skopiuj cały kod skryptu z powyższego adresu
