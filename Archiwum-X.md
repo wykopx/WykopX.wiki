@@ -17,7 +17,7 @@ https://wykop.pl/link/7528187/cenzura-na-wykopie-strona-pokazujaca-mikroblog-bez
    
 # Archiwum X - usunięte wpisy 
 
-Obecnie xtrona Wykop X - Archiwum pozwala na odtworzenie oryginalnej treści 
+Obecnie strona Wykop X - Archiwum pozwala na odtworzenie oryginalnej treści 
 - usuniętych wpisów
 - wymoderowanych / ocenzurowanych wpisów
 - oryginalnych tagów dodanych we wpisie
