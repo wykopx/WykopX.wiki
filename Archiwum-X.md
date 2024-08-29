@@ -31,8 +31,9 @@ W planach jest rozwinięcie projektu o archiwizację
 
 Archiwum X powstało, aby zapobiec cenzurze internetu!
 
-![image](https://github.com/user-attachments/assets/c2f1072d-02b6-4f64-bdc9-dd134fa880f9)
+![image](https://github.com/user-attachments/assets/38ec9930-0063-427f-a3b5-2876de6ade33)
 
+---
 
 
 # Funkcje Archiwum X
