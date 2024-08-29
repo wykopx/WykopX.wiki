@@ -37,6 +37,13 @@ Słownik słów oparty jest o oficjalną listę 'słów kontrowersyjnych'
    
 ```https://wykop.pl/static/lista_slow_kontrowersyjnych.pdf```
 
-
+### Przyklad dzialania
+      
+Przykład działania odcenzurowania na wpisie:   
+https://wykop.pl/wpis/77886859/alkohol    
+      
+![cenzura](https://github.com/user-attachments/assets/994bfbe0-8410-4f6b-88ea-381bcab051fe)   
+      
+   
 
 
