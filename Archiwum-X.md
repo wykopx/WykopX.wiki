@@ -27,6 +27,10 @@ W planach jest rozwinięcie projektu o archiwizację
 - znalezisk
 - komentarzy pod wpisami
 - komentarzy pod znaleziskami
+Niestety jest to technicznie bardzo obciążające zadanie. 
+Jeśli jesteś przeciwko cenzurze i chcesz wesprzeć rozwój całego projektu Wykop X, możesz zrzucić się na dalszy rozwój tutaj:
+https://buycoffee.to/wykopx
+
 
 
 Archiwum X powstało, aby zapobiec cenzurze internetu!
