@@ -30,10 +30,12 @@ Aby skorzystać z Bookmarklet Wykop X po prostu kliknij
 
 ### Jak dziala skrypt
 
-Skrypt po kliknieciu zamienia wszystkie ocenzurowane słowa na stronie wykopu i zamienia je na wersje bez cenzury. 
-Słownik słów oparty jest o oficjalną listę 'słów kontrowersyjnych'
+Skrypt po kliknieciu zamienia wszystkie ocenzurowane słowa na stronie wykopu i zamienia je na wersje bez cenzury.    
+   
 
-https://wykop.pl/static/lista_slow_kontrowersyjnych.pdf
+Słownik słów oparty jest o oficjalną listę 'słów kontrowersyjnych'
+   
+```https://wykop.pl/static/lista_slow_kontrowersyjnych.pdf```
 
 
 
