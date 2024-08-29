@@ -6,7 +6,7 @@ Wystarczy kliknąć i gotowe - cenzura znika ( ͡° ͜ʖ ͡°)
 
 
 
-## Skopiuj skrypt 'Bookramklet'
+## Skopiuj skrypt 'Bookmarklet'
 
 ```
 Bookmarklet
