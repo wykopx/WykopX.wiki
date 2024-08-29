@@ -18,7 +18,7 @@ https://raw.githubusercontent.com/wykopx/WykopX/main/Wykop%20X%20Bookmarklets/od
 
 ### Jak zainstalowac
 
-1. Skopiuj cały kod tego skryptu
+1. Skopiuj cały kod skryptu z powyższego adresu
 2. Wciśnij na dowolnej stronie `CTRL+D` aby otworzyć okno dodawania strony do Ulubionych lub edytuj istniejącą ulubioną stronę (dowolną)
 3. W polu adresu URL usuń adres ulubionej strony i wklej w to miejsce cały skopiowany powyżej kod
 4. Ustaw dowolną nazwą np. 'Wykop' albo 'Odcenzuruj'
