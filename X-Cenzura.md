@@ -1,6 +1,6 @@
 # Cenzura na wykopie
 
-Bookmarklet, który odcezurowuje wszystkie słowa we wpisach i komentarzach na stronie Wykopu.
+Bookmarklet, który odcenzurowuje **wszystkie słowa** we wpisach i komentarzach na dowolnej stronie Wykopu.
 
 Wystarczy kliknąć i gotowe - cenzura znika ( ͡° ͜ʖ ͡°)
 
