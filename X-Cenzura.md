@@ -36,7 +36,7 @@ Edytowanie ulubionej w Firefoxie:
 
 Edytowanie ulubionej w Chrome:   
    
-![image](https://github.com/user-attachments/assets/59b7afef-c40b-4aaf-b1e0-b06884037530)
+![image](https://github.com/user-attachments/assets/1ef4ae30-e9ec-4204-bd67-6c0e3e02e634)
 
 
    
