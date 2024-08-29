@@ -18,7 +18,7 @@ Wersja do skopiowania
 https://raw.githubusercontent.com/wykopx/WykopX/main/Wykop%20X%20Bookmarklets/odcenzuruj.js
    
    
-### Jak zainstalowac
+## Jak zainstalowac
 
 1. Skopiuj cały kod skryptu z powyższego adresu
 2. Wciśnij na dowolnej stronie `CTRL+D` aby otworzyć okno dodawania strony do Ulubionych lub edytuj istniejącą ulubioną stronę (dowolną)
@@ -30,7 +30,7 @@ Aby skorzystać z Bookmarklet Wykop X po prostu kliknij
 
 
 
-### Jak dziala skrypt
+## Jak dziala skrypt
 
 Skrypt po kliknieciu zamienia wszystkie ocenzurowane słowa na stronie wykopu i zamienia je na wersje bez cenzury.    
    
@@ -39,7 +39,7 @@ Słownik słów oparty jest o oficjalną listę 'słów kontrowersyjnych'
    
 ```https://wykop.pl/static/lista_slow_kontrowersyjnych.pdf```
 
-### Przyklad dzialania
+## Przyklad dzialania
       
 Przykład działania odcenzurowania na wpisie:   
 https://wykop.pl/wpis/77886859/alkohol    
