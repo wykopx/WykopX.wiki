@@ -8,7 +8,7 @@ Wystarczy kliknąć i gotowe - cenzura znika ( ͡° ͜ʖ ͡°)
 
 Bookmarklet:
 ```
-https://github.com/wykopx/WykopX/blob/main/Wykop%20X%20Bookmarklets/odcenzuruj.js
+[https://github.com/wykopx/WykopX/blob/main/Wykop%20X%20Bookmarklets/odcenzuruj.js](https://github.com/wykopx/WykopX/blob/main/Wykop%20X%20Bookmarklets/odcenzuruj.js)
 ```
 
 ```
