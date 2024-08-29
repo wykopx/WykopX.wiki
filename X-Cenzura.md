@@ -28,7 +28,7 @@ https://raw.githubusercontent.com/wykopx/WykopX/main/Wykop%20X%20Bookmarklets/od
 4. Ustaw dowolną nazwą np. 'Wykop' albo 'Odcenzuruj'
 4. Gotowe. 
 
-Aby skorzystać z Bookmarklet Wykop X po prostu kliknij 
+Aby skorzystać z Bookmarklet Wykop X po prostu w nią kliknij, tak jakbyś chciał otworzyć ulubioną stronę. Po kliknięciu wykona się skrypt, który odcenzuruje wszystko na wykopie.
   
       
 
