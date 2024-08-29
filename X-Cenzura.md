@@ -28,13 +28,20 @@ https://raw.githubusercontent.com/wykopx/WykopX/main/Wykop%20X%20Bookmarklets/od
 
 Aby skorzystać z Bookmarklet Wykop X po prostu kliknij 
   
-   
+      
 
-Edytowanie ulubionej w Firefoxie:    
+Edytowanie ulubionej w Firefoxie:   
+    
 ![image](https://github.com/user-attachments/assets/688117f0-5482-4594-b2c8-dd6859d45154)
 
+Edytowanie ulubionej w Chrome:   
+   
+![image](https://github.com/user-attachments/assets/59b7afef-c40b-4aaf-b1e0-b06884037530)
 
 
+   
+---
+   
 ## Jak dziala skrypt
 
 Skrypt po kliknieciu zamienia wszystkie ocenzurowane słowa na stronie wykopu i zamienia je na wersje bez cenzury.    
