@@ -58,7 +58,7 @@ Archiwum X będzie od razu wyświetlać treść usuniętego przez moderację wpi
 
    
 
-## Usunięte komentarze (w planach)
+## Usuniete komentarze (w planach)
 W późniejszym czasie rozwoju projektu Archiwum X planuję dodać także sprawdzanie usuniętych komentarzy:
 
 - komentarze usunięte przez osobę, która go napisała
