@@ -2,9 +2,13 @@
 
 **Czy wiesz, że...**   ( ͡° ͜ʖ ͡°)    
 > ...ponad 10% wpisów na Mikroblogu jest **usuniętych już 3 godziny po dodaniu**?  
+   
+   
+---
+   
+   
 
-
-Zapraszam do wykopania znaleziska:   
+Zapraszam do wykopania znaleziska o Archiwum X:   
 https://wykop.pl/link/7528187/cenzura-na-wykopie-strona-pokazujaca-mikroblog-bez-cenzury
    
 [![image](https://github.com/user-attachments/assets/f2e0b99e-a415-4d1a-8885-69f614f9ea8f)](https://wykop.pl/link/7528187/cenzura-na-wykopie-strona-pokazujaca-mikroblog-bez-cenzury)   
