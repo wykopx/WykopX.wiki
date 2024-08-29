@@ -7,11 +7,12 @@ Wystarczy kliknąć i gotowe - cenzura znika ( ͡° ͜ʖ ͡°)
 
 
 ```
-Bookmarklet:
+Bookmarklet
 ```
 https://github.com/wykopx/WykopX/blob/main/Wykop%20X%20Bookmarklets/odcenzuruj.js   
    
    
+```Wersja do skopiowania```
 https://raw.githubusercontent.com/wykopx/WykopX/main/Wykop%20X%20Bookmarklets/odcenzuruj.js
    
    
