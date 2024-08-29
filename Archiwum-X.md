@@ -17,10 +17,19 @@ https://wykop.pl/link/7528187/cenzura-na-wykopie-strona-pokazujaca-mikroblog-bez
    
 # Archiwum X - usunięte wpisy 
 
-Obecnie Wykop X pozwala na odtworzenie treści usuniętych wpisów.   
-W planach jest również możliwość podglądu komentarzy oraz znalezisk.
+Obecnie xtrona Wykop X - Archiwum pozwala na odtworzenie oryginalnej treści 
+- usuniętych wpisów
+- wymoderowanych / ocenzurowanych wpisów
+- oryginalnych tagów dodanych we wpisie
 
-Archiwum X powstało, aby zapobiec cenzurze.
+
+W planach jest rozwinięcie projektu o archiwizację 
+- znalezisk
+- komentarzy pod wpisami
+- komentarzy pod znaleziskami
+
+
+Archiwum X powstało, aby zapobiec cenzurze internetu!
 
 ![image](https://github.com/user-attachments/assets/c2f1072d-02b6-4f64-bdc9-dd134fa880f9)
 
