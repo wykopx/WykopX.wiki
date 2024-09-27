@@ -14,7 +14,7 @@ Wszystko napisane w wolnym czasie przeze mnie - czyli **przez jednego Mireczka z
 
 **Skrypty Wykop X:**
 - [Skypt Wykop XS](https://github.com/wykopx/WykopX/wiki#wykop-xs)
-- skrypt XHR Blocker
+- [skrypt XHR Blocker](https://github.com/wykopx/WykopX/wiki#wykop-xhr-blocker)
 - skrypt Ban Info
 
 W fazie przygotowania:
