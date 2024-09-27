@@ -30,7 +30,8 @@ Rozwijam Wykop X sam poświęcając ogromną ilość czasu (na projektowanie i p
 Niemniej jednak póki co **płacę za utrzymanie wszystkiego z własnych środków**.    
 Jeśli uważasz, że masz ochotę **wesprzeć projekt Wykop X**, poniżej masz informacje jak możesz to zrobić.   
    
-Pamiętaj, że możesz korzystać ze wszystkich funkcji Wykop X **całkowicie za darmo - nie ma żadnej płatności czy abonamentu za dostęp.**   
+Pamiętaj, że możesz korzystać ze wszystkich funkcji Wykop X    
+**całkowicie za darmo - nie ma żadnej płatności czy abonamentu za dostęp.**   
        
 
 # Wsparcie projektu / postaw kawę ☕
