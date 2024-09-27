@@ -13,7 +13,7 @@ Wszystko napisane w wolnym czasie przeze mnie - czyli **przez jednego Mireczka z
 
 
 **Skrypty Wykop X:**
-- skrypt Wykop XS
+- [Skypt Wykop XS](https://github.com/wykopx/WykopX/wiki#wykop-xs)
 - skrypt XHR Blocker
 - skrypt Ban Info
 
