@@ -9,7 +9,7 @@ Wszystko napisane w wolnym czasie przeze mnie - czyli **przez jednego Mireczka z
 **Aplikacje webowe Wykop X:**
 - [Mikroczat](https://github.com/wykopx/WykopX/wiki#mikroczatpl) - wykopowy czat (beta) -> [www.mikroczat.pl](www.mikroczat.pl)
 - [Archiwum X](https://github.com/wykopx/WykopX/wiki#archiwum-x) - archiwalne i usunięte wpisy
-- [Wykop GO](https://github.com/wykopx/WykopX/wiki/WykopGo) (go.wykopx.pl)
+- [Wykop GO](https://github.com/wykopx/WykopX/wiki/WykopGo) - skróty i wyszukiwanie na wykopie
 
 
 **Skrypty Wykop X:**
