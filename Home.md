@@ -7,7 +7,7 @@ Wszystko napisane w wolnym czasie przeze mnie - czyli **przez jednego Mireczka z
 - [Twitter X Ads Blocker](https://github.com/wykopx/WykopX/wiki#twitter-x-ads-blocker) - ukrywanie reklam na Twitterze/X
 
 **Aplikacje webowe Wykop X:**
-- [Mikroczat.pl](https://github.com/wykopx/WykopX/wiki#mikroczatpl) - wykopowy czat (beta)
+- [Mikroczat](https://github.com/wykopx/WykopX/wiki#mikroczatpl) - wykopowy czat (beta) -> [www.mikroczat.pl](www.mikroczat.pl)
 - [Archiwum X](https://github.com/wykopx/WykopX/wiki#archiwum-x) - archiwalne i usunięte wpisy
 - [Wykop GO](https://github.com/wykopx/WykopX/wiki/WykopGo) (go.wykopx.pl)
 
