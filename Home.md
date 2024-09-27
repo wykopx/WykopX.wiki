@@ -3,9 +3,11 @@
 Tak, setki - bo różnych opcji, z których możesz skorzystać jest **ponad 500**.    
 Wszystko napisane w wolnym czasie przeze mnie - czyli **przez jednego Mireczka z wykopu** 😀
 
+Style CSS (userstyles)
+- [styl CSS - Wykop X Style](https://github.com/wykopx/WykopX/wiki#wykop-x-style)
+- [styl  CSS - Twitter X Ads Blocker](https://github.com/wykopx/WykopX/wiki#twitter-x-ads-blocker)
+
 Aplikacje Wykop X:
-- [style Wykop X Style](https://github.com/wykopx/WykopX/wiki#wykop-x-style)
-- [styl Twitter X Ads Blocker](https://github.com/wykopx/WykopX/wiki#twitter-x-ads-blocker)
 - [Mikroczat](https://github.com/wykopx/WykopX/wiki#mikroczatpl) - mikroczat.pl (beta)
 - [Archiwum X](https://github.com/wykopx/WykopX/wiki#archiwum-x) (beta)
 
