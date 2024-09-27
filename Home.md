@@ -20,7 +20,7 @@ Wszystko napisane w wolnym czasie przeze mnie - czyli **przez jednego Mireczka z
 W fazie przygotowania:
 - API.wykopx.pl
 - SELECT X FROM
-- Statystyki Wykopu
+- [Statystyki Wykopu](https://github.com/wykopx/WykopX/wiki#statystyki-wykopu--tagi)
 - rozszerzenie do przeglądarki WykopX
 
    
