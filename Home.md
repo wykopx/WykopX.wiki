@@ -18,7 +18,7 @@ Wszystko napisane w wolnym czasie przeze mnie - czyli **przez jednego Mireczka z
 - skrypt Ban Info
 
 W fazie przygotowania:
-- API.wykopx.pl
+- [API.wykopx.pl](https://github.com/wykopx/WykopX/wiki#api)
 - SELECT X FROM
 - [Statystyki Wykopu](https://github.com/wykopx/WykopX/wiki#statystyki-wykopu--tagi)
 - rozszerzenie do przeglądarki WykopX
