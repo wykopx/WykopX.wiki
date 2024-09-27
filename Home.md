@@ -6,7 +6,7 @@ Wszystko napisane w wolnym czasie przeze mnie - czyli **przez jednego Mireczka z
 Aplikacje Wykop X:
 - [style Wykop X Style](https://github.com/wykopx/WykopX/wiki#wykop-x-style)
 - [styl Twitter X Ads Blocker](https://github.com/wykopx/WykopX/wiki#twitter-x-ads-blocker)
-- [Mikroczat](https://github.com/wykopx/WykopX/wiki#mikroczat) - mikroczat.pl (beta)
+- [Mikroczat](https://github.com/wykopx/WykopX/wiki#mikroczatpl) - mikroczat.pl (beta)
 - [Archiwum X](https://github.com/wykopx/WykopX/wiki#archiwum-x) (beta)
 
 - [Wykop GO](https://github.com/wykopx/WykopX/wiki/WykopGo) (go.wykopx.pl)
