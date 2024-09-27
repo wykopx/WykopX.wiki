@@ -49,7 +49,7 @@ Jesteście naprawdę super!
    
     
 # #wykopx
-Zachęcam do zaobserwowania tagu [**#wykopx**](https://wykop.pl/tag/wykopx): https://wykop.pl/tag/wykopx
+Zachęcam do zaobserwowania tagu [**#wykopx**](https://wykop.pl/tag/wykopx) -> https://wykop.pl/tag/wykopx
    
 Raz na jakiś czas umieszczam tam informacje o nowych funkcjach dostępnych w moich aplikacjach.
         
