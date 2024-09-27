@@ -21,7 +21,7 @@ W fazie przygotowania:
 - [API.wykopx.pl](https://github.com/wykopx/WykopX/wiki#api)
 - [SELECT X FROM](https://github.com/wykopx/WykopX/wiki#select-x-from)
 - [Statystyki Wykopu](https://github.com/wykopx/WykopX/wiki#statystyki-wykopu--tagi)
-- rozszerzenie do przeglądarki WykopX
+- [Wykop X](https://github.com/wykopx/WykopX/wiki#wykop-x) - rozszerzenie do przeglądarki WykopX
 
    
 ***
