@@ -84,12 +84,17 @@ przeniesie Cię natychmiastowo na profil użytkownika
 `www.wykop.pl/ludzie/paliwoda`   
      
    
-Dodatkowo jeśli nazwa użytkownika zawiera wielką literę, myślnik lub podkreślenie można pominąć znak "@" przed loginem.   
+Dodatkowo można pominąć znak "@" przed loginem jeśli nazwa użytkownika zawiera wielką literę, myślnik lub podkreślenie:
+  
 Na przykład działające skróty to:
 [wykopx.pl/NadiaFrance](https://wykopx.pl/NadiaFrance)  (login posiada wielką literę)
 [wykopx.pl/m__b](https://wykopx.pl/m__b)   (login posiada podkreślenie)
 [wykopx.pl/rol-ex](https://wykopx.pl/rol-ex) (login posiada myślnik)
+
+Jeśli login użytkownika składa się tylko z małych liter (np. `@paliwoda`) można pominąć znak @ zapisując login z minimum jedną wielką literą:
    
+[wykopx.pl/Paliwoda](https://wykopx.pl/Paliwoda) 
+
    
 
 ---
