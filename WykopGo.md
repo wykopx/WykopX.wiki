@@ -101,7 +101,8 @@ Jeśli login użytkownika składa się tylko z małych liter (np. `@paliwoda`) m
    
    
 ## Strony #tagów
-Wpisz w przeglądarce adres `wykopx.pl/` i dodaj po nim nazwę tagu - możesz poprzedzić ją znakiem hash `#` ale nie jest to konieczne:
+Wpisz w przeglądarce adres `wykopx.pl/` i dodaj po nim nazwę tagu.   
+Możesz poprzedzić tag znakiem hash `#` ale nie jest to konieczne.
 
   - [wykopx.pl/heheszki](https://wykopx.pl/heheszki)
   - [wykopx.pl/#heheszki](https://wykopx.pl/#heheszki)
