@@ -14,11 +14,12 @@ Zobaczysz wtedy **wersję archiwalną usuniętego z wykopu wpisu** z Archiwum X
 |  Archiwum X | Adres usuniętego wpisu | Wpis archiwalny |  
 |---|---|---|
 | Usunięty wpis |  https://wykop.pl/wpis/77771499/wpis | https://wykopx.pl/wpis/77771499/wpis	|  
-
+   
+   
 Więcej informacji o działaniu aplikacji Archiwum X znajdziesz tutaj:      
 https://github.com/wykopx/WykopX/wiki/Archiwum-X   
-   
-   
+     
+      
 ---
     
    
