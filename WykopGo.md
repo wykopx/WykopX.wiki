@@ -151,42 +151,49 @@ Przenosi on bezpośrednio do konkretnego komentarza pod znaleziskiem.
 ### Przykłady skróconych adresów
    
 **Wpis**   
-- [wykopx.pl/.8rSMq](https://wykopx.pl/.8rSMq)   
+- [wykopx.pl/.8rSMq](https://wykopx.pl/.8rSMq)   (kod GXC)
 - [wykopx.pl/71950771](https://wykopx.pl/71950771)   
 - [wykopx.pl/w71950771](https://wykopx.pl/w71950771)   
    
 
 **Komentarz pod wpisem** 
-- [wykopx.pl/.8rR9Q.Umiee](https://wykopx.pl/.8rR9Q.Umiee)  
+- [wykopx.pl/.8rR9Q.Umiee](https://wykopx.pl/.8rR9Q.Umiee)     (kod GXC)
 - [wykopx.pl/w71947063k254347097](https://wykopx.pl/w71947063k254347097)  
 
 **Znalezisko**   
-- [wykopx.pl/!jyAC](https://wykopx.pl/!jyAC)
+- [wykopx.pl/!jyAC](https://wykopx.pl/!jyAC)   (kod GXC)
 - [wykopx.pl/7148581](https://wykopx.pl/7148581)
 - [wykopx.pl/l7148581](https://wykopx.pl/l7148581)
    
 **Komentarz w znalezisku**   
-- [wykopx.pl/!jyAC.Dq9vH](https://wykopx.pl/!jyAC.Dq9vH)
+- [wykopx.pl/!jyAC.Dq9vH](https://wykopx.pl/!jyAC.Dq9vH)   (kod GXC)
 - [wykopx.pl/l7148581k117487771](https://wykopx.pl/l7148581k117487771)
 
    
 **Podkomentarz w znalezisku**   
-- [wykopx.pl/!jyAC.Dq9vH.DqBKQ](https://wykopx.pl/!jyAC.Dq9vH.DqBKQ)   
+- [wykopx.pl/!jyAC.Dq9vH.DqBKQ](https://wykopx.pl/!jyAC.Dq9vH.DqBKQ)      (kod GXC)
 - [wykopx.pl/l7148581k117487771p117492013](https://wykopx.pl/l7148581k117487771p117492013)
    
    
 
 ## Kody GXC
    
-Kody GXC takie jak:    
+**Kody GXC** takie jak:    
 - `!mXr4`
 - `.8ro3d`
 - `.8rnf8.Uo8Ne`
 - `!mXr4.E5V3H.E5Vig`
    
-to skrócone za pomocą specjalnego algorytmu odpowiedniki numerów ID wpisów / znalezisk / komentarzy / podkomentarzy na Wykopie. 
+to skrócone za pomocą specjalnego algorytmu odpowiedniki numerów ID **wpisów / znalezisk / komentarzy / podkomentarzy** na Wykopie. 
 
-Kazdy kod GXC w sposób jednoznaczny identyfikuje dowolny wpis, komentarz pod wpisem, znalezisko, komentarz w znalezisku lub komentarz pod komentarzem w znalezisku, dlatego wygenerowany kod GXC to sposób na dokładne i unikalne określenie treści, do każdej treści na wykopie.
+Każdy kod GXC w sposób jednoznaczny identyfikuje dowolny:
+- wpis, 
+- komentarz pod wpisem, 
+- znalezisko, 
+- komentarz w znalezisku
+- komentarz pod komentarzem w znalezisku, 
+   
+dlatego wygenerowany kod GXC to sposób na dokładne i unikalne określenie treści, do każdej treści na wykopie.
 
    
 
