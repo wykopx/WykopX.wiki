@@ -7,8 +7,10 @@
    
 ## Archiwum X   
    
-Jeśli trafisz na usunięty wpis, wystarczy w adresie URL zmienić domenę `wykop.pl` na `wykopx.pl`.   
-Zobaczysz wtedy **wersję archiwalną usuniętego z wykopu wpisu**.
+Jeśli trafisz na usunięty wpis (błąd 404), wystarczy w adresie URL zmienić domenę `wykop.pl` na `wykopx.pl`.   
+   
+Zobaczysz wtedy **wersję archiwalną usuniętego z wykopu wpisu** z Archiwum X
+Szczegóły o działaniu [aplikacji Archiwum X tutaj](https://github.com/wykopx/WykopX/wiki/Archiwum-X)
    
 |  Archiwum X | Adres usuniętego wpisu | Wpis archiwalny |  
 |---|---|---|
