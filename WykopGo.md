@@ -77,7 +77,7 @@ Wykop Go! to najszybszy sposób, żeby przejśc na dowolny **#tag na mikroblogu*
 Wpisz w przeglądarce adres    
 `wykopx.pl/` i dodaj po nim nazwę użytkownika poprzedzając ją małpą `@`:
     
-https://wykopx.pl/@paliwoda   
+- [wykopx.pl/@paliwoda](https://wykopx.pl/@paliwoda)   
      
 przeniesie Cię natychmiastowo na profil użytkownika   
    
@@ -87,13 +87,13 @@ przeniesie Cię natychmiastowo na profil użytkownika
 Dodatkowo można pominąć znak "@" przed loginem jeśli nazwa użytkownika zawiera wielką literę, myślnik lub podkreślenie:
   
 Na przykład działające skróty to:
-[wykopx.pl/NadiaFrance](https://wykopx.pl/NadiaFrance)  (login posiada wielką literę)
-[wykopx.pl/m__b](https://wykopx.pl/m__b)   (login posiada podkreślenie)
-[wykopx.pl/rol-ex](https://wykopx.pl/rol-ex) (login posiada myślnik)
+- [wykopx.pl/NadiaFrance](https://wykopx.pl/NadiaFrance)  (login posiada wielką literę)
+- [wykopx.pl/m__b](https://wykopx.pl/m__b)   (login posiada podkreślenie)
+- [wykopx.pl/rol-ex](https://wykopx.pl/rol-ex) (login posiada myślnik)
 
 Jeśli login użytkownika składa się tylko z małych liter (np. `@paliwoda`) można pominąć znak @ zapisując login z minimum jedną wielką literą:
    
-[wykopx.pl/Paliwoda](https://wykopx.pl/Paliwoda) 
+- [wykopx.pl/Paliwoda](https://wykopx.pl/Paliwoda) 
 
    
 
