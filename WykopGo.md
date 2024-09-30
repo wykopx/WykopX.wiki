@@ -75,9 +75,9 @@ przeniesie Cię natychmiastowo na profil użytkownika
    
 Dodatkowo jeśli nazwa użytkownika zawiera wielką literę, myślnik lub podkreślenie można pominąć znak "@" przed loginem.   
 Na przykład działające skróty to:
-https://wykopx.pl/NadiaFrance  (login posiada wielką literę)
-https://wykopx.pl/m__b   (login posiada podkreślenie)
-https://wykopx.pl/rol-ex (login posiada myślnik)
+[wykopx.pl/NadiaFrance](https://wykopx.pl/NadiaFrance)  (login posiada wielką literę)
+[wykopx.pl/m__b](https://wykopx.pl/m__b)   (login posiada podkreślenie)
+[wykopx.pl/rol-ex](https://wykopx.pl/rol-ex) (login posiada myślnik)
    
    
 
@@ -87,8 +87,8 @@ https://wykopx.pl/rol-ex (login posiada myślnik)
 ## Strony #tagów
 Wpisz w przeglądarce adres `wykopx.pl/` i dodaj po nim nazwę tagu - możesz poprzedzić ją znakiem hash `#` ale nie jest to konieczne:
 
-  - `wykopx.pl/heheszki`
-  - `wykopx.pl/#heheszki`
+  - [wykopx.pl/heheszki](https://wykopx.pl/heheszki)
+  - [wykopx.pl/#heheszki](https://wykopx.pl/#heheszki)
    
    
 Oba adresy:
