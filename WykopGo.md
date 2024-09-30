@@ -24,7 +24,7 @@ https://github.com/wykopx/WykopX/wiki/Archiwum-X
     
    
 
-## Tagi i użytkownicy
+## #Tagi i @użytkownicy
 |  [Szybkie linki](https://github.com/wykopx/WykopX/wiki/WykopGo#szybkie-linki-do-profili-uxytkownikow-i-stron-tagow) |  Przykład |  
 |---|---|
 | szybkie przechodzenie na tagi	|  https://wykopx.pl/ciekawostki	|  
