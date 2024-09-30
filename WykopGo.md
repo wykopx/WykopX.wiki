@@ -29,8 +29,14 @@ https://github.com/wykopx/WykopX/wiki/Archiwum-X
 |---|---|
 | szybkie przechodzenie na tagi	|  https://wykopx.pl/ciekawostki	|  
 | szybkie przechodzenie na tagi	|  https://wykopx.pl/#ciekawostki	|  
-|  szybkie przechodzenie na profile użytkowników	|  https://wykopx.pl/@NadiaFrance	| 
    
+|---|---|
+|  szybkie przechodzenie na profil użytkownika	|  [wykopx.pl/@paliwoda](https://wykopx.pl/@paliwoda)	| 
+|  szybkie przechodzenie na profil użytkownika	|  [wykopx.pl/NadiaFrance](https://wykopx.pl/NadiaFrance)	| 
+|  szybkie przechodzenie na profil użytkownika	|  [wykopx.pl/m__b](https://wykopx.pl/m__b)	| 
+|  szybkie przechodzenie na profil użytkownika	|  [wykopx.pl/rol-ex](https://wykopx.pl/rol-ex)	| 
+   
+
 ---
 
 ## Wyszukiwanie aktywnosci   
