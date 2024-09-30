@@ -150,23 +150,29 @@ Przenosi on bezpośrednio do konkretnego komentarza pod znaleziskiem.
    
 ### Przykłady skróconych adresów
    
-Wpis:   
+**Wpis**   
 - [wykopx.pl/.8rSMq](https://wykopx.pl/.8rSMq)   
 - [wykopx.pl/71950771](https://wykopx.pl/71950771)   
+- [wykopx.pl/w71950771](https://wykopx.pl/w71950771)   
    
 
-Komentarz pod wpisem:   
+**Komentarz pod wpisem** 
 - [wykopx.pl/.8rR9Q.Umiee](https://wykopx.pl/.8rR9Q.Umiee)  
-   
-Znalezisko:   
+- [wykopx.pl/w71947063k254347097](https://wykopx.pl/w71947063k254347097)  
+
+**Znalezisko**   
 - [wykopx.pl/!jyAC](https://wykopx.pl/!jyAC)
 - [wykopx.pl/7148581](https://wykopx.pl/7148581)
+- [wykopx.pl/l7148581](https://wykopx.pl/l7148581)
    
-Komentarz w znalezisku:   
-[wykopx.pl/!jyAC.Dq9vH](https://wykopx.pl/!jyAC.Dq9vH)
+**Komentarz w znalezisku**   
+- [wykopx.pl/!jyAC.Dq9vH](https://wykopx.pl/!jyAC.Dq9vH)
+- [wykopx.pl/l7148581k117487771](https://wykopx.pl/l7148581k117487771)
+
    
-Podkomentarz w znalezisku   
-[wykopx.pl/!jyAC.Dq9vH.DqBKQ](https://wykopx.pl/!jyAC.Dq9vH.DqBKQ)   
+**Podkomentarz w znalezisku**   
+- [wykopx.pl/!jyAC.Dq9vH.DqBKQ](https://wykopx.pl/!jyAC.Dq9vH.DqBKQ)   
+- [wykopx.pl/l7148581k117487771p117492013](https://wykopx.pl/l7148581k117487771p117492013)
    
    
 
