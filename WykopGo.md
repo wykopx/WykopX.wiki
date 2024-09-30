@@ -3,7 +3,7 @@
 `Wykop Go` to usługa uruchomiona na serwerze Wykop X pod adresem: `www.wykopx.pl`  
    
    
-`Wykop Go` pozwala na kilka trików ułatwiających korzystanie z Wykopu przez użycie domeny `www.wykopx.pl` na przykład szybkie przechodzenie na konkretny wpis lub znalezisko, na #tag, na profil @użytkownika lub wyszukiwanie aktywności kilku użytkowników na wybranych #tagach.
+`Wykop Go` pozwala na kilka trików ułatwiających korzystanie z Wykopu przez użycie domeny `www.wykopx.pl` na przykład szybkie przechodzenie na konkretny wpis lub znalezisko, na #tag, na profil @użytkownika lub wyszukiwanie aktywności wybranych użytkowników na dowolnym #tagu.
    
 ## Archiwum X   
    
