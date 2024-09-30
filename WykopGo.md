@@ -25,12 +25,12 @@ https://github.com/wykopx/WykopX/wiki/Archiwum-X
    
 
 ## #Tagi i @użytkownicy
-|  [Skrót](https://github.com/wykopx/WykopX/wiki/WykopGo#szybkie-linki-do-profili-uxytkownikow-i-stron-tagow) |  Przykład |  
+|  Skrót |  Przykład |  
 |---|---|
 | szybkie przechodzenie na tagi	|  https://wykopx.pl/ciekawostki	|  
 | szybkie przechodzenie na tagi	|  https://wykopx.pl/#ciekawostki	|  
    
-|  [Skrót](https://github.com/wykopx/WykopX/wiki/WykopGo#szybkie-linki-do-profili-uxytkownikow-i-stron-tagow) |  Przykład |  
+|  Skrót |  Przykład |  
 |---|---|
 |  szybkie przechodzenie na profil użytkownika	|  [wykopx.pl/@paliwoda](https://wykopx.pl/@paliwoda)	| 
 |  szybkie przechodzenie na profil użytkownika	|  [wykopx.pl/NadiaFrance](https://wykopx.pl/NadiaFrance)	| 
