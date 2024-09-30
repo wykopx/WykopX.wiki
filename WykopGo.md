@@ -63,21 +63,30 @@ Wykop Go! to najszybszy sposób, żeby przejśc na dowolny **#tag na mikroblogu*
       
 ### Profile @użytkowników 
       
-Wpisz w przeglądarce adres `wykopx.pl/` i dodaj po nim nazwę użytkownika poprzedzając ją małpą `@`
-- `wykopx.pl/@NadiaFrance`
+Wpisz w przeglądarce adres    
+`wykopx.pl/` i dodaj po nim nazwę użytkownika poprzedzając ją małpą `@`:
     
-Przykładowy adres    
-https://wykopx.pl/@NadiaFrance   
+https://wykopx.pl/@paliwoda   
      
 przeniesie Cię natychmiastowo na profil użytkownika   
-`www.wykop.pl/ludzie/NadiaFrance`   
+   
+`www.wykop.pl/ludzie/paliwoda`   
      
    
+Dodatkowo jeśli nazwa użytkownika zawiera wielką literę, myślnik lub podkreślenie można pominąć znak "@" przed loginem.   
+Na przykład działające skróty to:
+https://wykopx.pl/NadiaFrance  (login posiada wielką literę)
+https://wykopx.pl/m__b   (login posiada podkreślenie)
+https://wykopx.pl/rol-ex (login posiada myślnik)
+   
+   
+
 ---
    
    
 ## Strony #tagów
-Wpisz w przeglądarce adres `go.wykopx.pl/` i dodaj po nim nazwę tagu - możesz poprzedzić ją znakiem hash `#` ale nie jest to konieczne:
+Wpisz w przeglądarce adres `wykopx.pl/` i dodaj po nim nazwę tagu - możesz poprzedzić ją znakiem hash `#` ale nie jest to konieczne:
+
   - `wykopx.pl/heheszki`
   - `wykopx.pl/#heheszki`
    
