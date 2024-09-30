@@ -33,7 +33,7 @@ https://github.com/wykopx/WykopX/wiki/Archiwum-X
    
 ---
 
-## Wyszukiwanie   
+## Wyszukiwanie aktywnosci   
 
 |  [Szybkie wyszukiwanie](https://github.com/wykopx/WykopX/wiki/WykopGo#Wyszukiwanie-aktywnosci-uzytkownika) |  Przykład |  
 |---|---|
