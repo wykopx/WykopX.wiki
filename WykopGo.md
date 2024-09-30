@@ -44,8 +44,11 @@ https://github.com/wykopx/WykopX/wiki/Archiwum-X
 
 |  [Szybkie wyszukiwanie](https://github.com/wykopx/WykopX/wiki/WykopGo#Wyszukiwanie-aktywnosci-uzytkownika) |  Przykład |  
 |---|---|
-| wyszukiwanie aktywności użytkownika na tagu | https://wykopx.pl/@NadiaFrance/#ciekawostki |
-| wyszukiwanie aktywności użytkownika na kilku tagach | https://wykopx.pl/@NadiaFrance/#ciekawostki,francja |
+| wyszukiwanie aktywności użytkownika na tagu | [wykopx.pl/@mickpl/#nieruchomosci](https://wykopx.pl/@mickpl/#nieruchomosci)|
+| wyszukiwanie aktywności użytkownika na kilku tagach | [wykopx.pl/@mickpl/#nieruchomosci,heheszki](https://wykopx.pl/@mickpl/#nieruchomosci,heheszki)|
+| wyszukiwanie aktywności kilku użytkowników | [wykopx.pl/@mickpl,Kolanka](https://wykopx.pl/@mickpl,Kolanka)|
+| wyszukiwanie aktywności kilku użytkowników na konkretnym tagu | [wykopx.pl/@mickpl,Kolanka/#nieruchomosci](https://wykopx.pl/@mickpl,Kolanka/#nieruchomosci) |
+| wyszukiwanie aktywności kilku użytkowników na kilku tagach | [wykopx.pl/@mickpl,Kolanka/#nieruchomosci,heheszki](https://wykopx.pl/@mickpl,Kolanka/#nieruchomosci,heheszki) |
    
 ---
 
