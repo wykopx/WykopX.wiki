@@ -1,4 +1,4 @@
-# Wykop Go! (go.wykopx.pl)
+# Wykop Go
 
 `Wykop Go` to usługa uruchomiona na serwerze Wykop X pod adresem: http://wykopx.pl   
    
