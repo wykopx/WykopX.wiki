@@ -142,7 +142,7 @@ Link na wykopie wyglądać może np. w ten sposób:
 `wykop.pl/link/7148581/telefon-posla-za-8-tysiecy-z-publicznych-srodkow-nie-chcialem-naciagac/komentarz/117487771/jeden-lepszy-telefon-na-kilka-lat-zamiast-slabszego-urzadzenia-wymienianego-co-roku-to-z-perspektywy-czasu-jest-bardziej-ekonomiczny-wydatek-to-rownow#117492013`
    
 Za pomocą skracacza linków Wykop Go! ten sam link skrócisz do:   
-**`go.wykopx.pl/!jyAC.Dq9vH.DqBKQ`**  
+**[wykopx.pl/!jyAC.Dq9vH.DqBKQ](https://wykopx.pl/!jyAC.Dq9vH.DqBKQ)**  
 
 Przenosi on bezpośrednio do konkretnego komentarza pod znaleziskiem.
    
@@ -150,19 +150,22 @@ Przenosi on bezpośrednio do konkretnego komentarza pod znaleziskiem.
 ### Przykłady skróconych adresów
    
 Wpis:   
-https://go.wykopx.pl/.8rSMq   
+- [wykopx.pl/.8rSMq](https://wykopx.pl/.8rSMq)   
+- [wykopx.pl/71950771](https://wykopx.pl/71950771)   
    
+
 Komentarz pod wpisem:   
-https://go.wykopx.pl/.8rR9Q.Umiee   
+- [wykopx.pl/.8rR9Q.Umiee](https://wykopx.pl/.8rR9Q.Umiee)  
    
 Znalezisko:   
-https://go.wykopx.pl/!jyAC   
+- [wykopx.pl/!jyAC](https://wykopx.pl/!jyAC)
+- [wykopx.pl/7148581](https://wykopx.pl/7148581)
    
 Komentarz w znalezisku:   
-https://go.wykopx.pl/!jyAC.Dq9vH   
+[wykopx.pl/!jyAC.Dq9vH](https://wykopx.pl/!jyAC.Dq9vH)
    
 Podkomentarz w znalezisku   
-https://go.wykopx.pl/!jyAC.Dq9vH.DqBKQ   
+[wykopx.pl/!jyAC.Dq9vH.DqBKQ](https://wykopx.pl/!jyAC.Dq9vH.DqBKQ)   
    
    
 
