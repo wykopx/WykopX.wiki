@@ -5,7 +5,7 @@
    
 `Wykop Go` pozwala na kilka trików ułatwiających korzystanie z Wykopu przez użycie domeny `www.wykopx.pl` na przykład szybkie przechodzenie na konkretny wpis lub znalezisko, na #tag, na profil @użytkownika lub wyszukiwanie aktywności wybranych użytkowników na dowolnym #tagu.
    
-## Archiwum X   
+# Archiwum X   
    
 Jeśli trafisz na usunięty wpis (błąd 404), wystarczy w adresie URL zmienić domenę `wykop.pl` na `wykopx.pl`.   
    
@@ -24,7 +24,7 @@ https://github.com/wykopx/WykopX/wiki/Archiwum-X
     
    
 
-## #Tagi i @użytkownicy
+# #Tagi i @użytkownicy
 |  Skrót |  Przykład |  
 |---|---|
 | szybkie przechodzenie na tagi	|  [wykopx.pl/ciekawostki](https://wykopx.pl/ciekawostki)	|  
