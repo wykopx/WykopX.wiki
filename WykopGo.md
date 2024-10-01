@@ -65,13 +65,13 @@ na przykład:
    
    
 Możesz też również będąc na dowolnej stronie internetowej dodać `wykopx.pl/`przed całym adresem URL.
-Na przykład zamieniając adres:
-
-`https://wiadomosci.onet.pl/politico/tusk-idzie-na-wojne-z-ekologami-pablo-escobar-bobrow-wstawia-sie-za-gryzoniami/nrcp88n`   
+Na przykład zamieniając adres:   
    
-![image](https://github.com/user-attachments/assets/bb0ae69d-c489-482c-98c9-079c88c46543)   
+`https://wiadomosci.onet.pl/politico/tusk-idzie-na-wojne-z-ekologami-pablo-escobar-bobrow-wstawia-sie-za-gryzoniami/nrcp88n`      
       
-na taki:   
+![image](https://github.com/user-attachments/assets/bb0ae69d-c489-482c-98c9-079c88c46543)      
+        
+na taki:      
    
 `wykopx.pl/https://wiadomosci.onet.pl/politico/tusk-idzie-na-wojne-z-ekologami-pablo-escobar-bobrow-wstawia-sie-za-gryzoniami/nrcp88n`   
    
