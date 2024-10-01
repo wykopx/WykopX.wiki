@@ -30,8 +30,8 @@ https://github.com/wykopx/WykopX/wiki/Archiwum-X
 
 |  Skrót |  Przykład |  
 |---|---|
-| szybkie przechodzenie na tagi	|  [wykopx.pl/ciekawostki](https://wykopx.pl/ciekawostki)	|  
-| szybkie przechodzenie na tagi	|  [wykopx.pl/#ciekawostki](https://wykopx.pl/#ciekawostki)	|  
+| szybkie przechodzenie na tag	|  [wykopx.pl/ciekawostki](https://wykopx.pl/ciekawostki)	|  
+| szybkie przechodzenie na tag	|  [wykopx.pl/#ciekawostki](https://wykopx.pl/#ciekawostki)	|  
    
 ### Szybkie przechodzenie na profil @użytkownika
 
