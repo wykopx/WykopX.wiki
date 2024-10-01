@@ -50,7 +50,7 @@ https://github.com/wykopx/WykopX/wiki/Archiwum-X
 
 |  [Szybkie wyszukiwanie](https://github.com/wykopx/WykopX/wiki/WykopGo#Wyszukiwanie-aktywnosci-uzytkownika) |  Przykład |  
 |---|---|
-| aktywność 1 użytkownika na tagu | [wykopx.pl/@mickpl/#nieruchomosci](https://wykopx.pl/@mickpl/#nieruchomosci)|
+| aktywność 1 użytkownika na 1 tagu | [wykopx.pl/@mickpl/#nieruchomosci](https://wykopx.pl/@mickpl/#nieruchomosci)|
 | aktywność 1 użytkownika na kilku tagach | [wykopx.pl/@mickpl/#nieruchomosci,heheszki](https://wykopx.pl/@mickpl/#nieruchomosci,heheszki)|
 | aktywność kilku użytkowników | [wykopx.pl/@mickpl,Kolanka](https://wykopx.pl/@mickpl,Kolanka)|
 | aktywność kilku użytkowników na 1 tagu | [wykopx.pl/@mickpl,Kolanka/#nieruchomosci](https://wykopx.pl/@mickpl,Kolanka/#nieruchomosci) |
