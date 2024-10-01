@@ -46,7 +46,7 @@ https://github.com/wykopx/WykopX/wiki/Archiwum-X
 
 ---
 
-## Wyszukiwanie aktywnosci   
+## Wyszukiwanie aktywnosci @uzytkownikow   
 
 |  [Szybkie wyszukiwanie](https://github.com/wykopx/WykopX/wiki/WykopGo#Wyszukiwanie-aktywnosci-uzytkownika) |  Przykład |  
 |---|---|
