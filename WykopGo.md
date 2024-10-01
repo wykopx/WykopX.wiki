@@ -54,7 +54,7 @@ https://github.com/wykopx/WykopX/wiki/Archiwum-X
 ---
 
 # Wyszukiwanie znalezisk z domeny
-🆕🔥 NOWE
+### 🆕🔥 NOWE
 
 Jeśli chcesz wyszukać znaleziska z konkretnej domeny, dodaj ją po prostu po adresie `wykopx.pl/`    
 na przykład:
