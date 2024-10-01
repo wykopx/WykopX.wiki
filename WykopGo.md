@@ -56,24 +56,33 @@ https://github.com/wykopx/WykopX/wiki/Archiwum-X
 # Wyszukiwanie znalezisk z domeny
 🆕🔥 NOWE
 
-Jeśli chcesz wyszukać znaleziska z konkretnej domeny, dodaj ją po prostu po adresie `wykopx.pl/`:
+Jeśli chcesz wyszukać znaleziska z konkretnej domeny, dodaj ją po prostu po adresie `wykopx.pl/`    
+na przykład:
+   
+`wykopx.pl/wiadomosci.onet.pl`   
+   
+![image](https://github.com/user-attachments/assets/9416bdb8-0bc2-4106-a1b9-3ffb0a6a3f85)   
+   
+   
+Możesz też również będąc na dowolnej stronie internetowej dodać `wykopx.pl/`przed całym adresem URL.
+Na przykład zamieniając adres:
 
-![image](https://github.com/user-attachments/assets/9416bdb8-0bc2-4106-a1b9-3ffb0a6a3f85)
-
-
-Możesz też również będąc na dowolnej stronie internetowej dodać przed całym adresem URL zamieniając np. adres:
-
-![image](https://github.com/user-attachments/assets/bb0ae69d-c489-482c-98c9-079c88c46543)
-
-na taki:
-![image](https://github.com/user-attachments/assets/cae9eb69-2b5e-4820-9047-f6a74bd08a74)
-
-
-Wykop Go od razu przekieruje cię na wyszukiwanie najnowszych znalezisk z wybranej domeny:
-
+`https://wiadomosci.onet.pl/politico/tusk-idzie-na-wojne-z-ekologami-pablo-escobar-bobrow-wstawia-sie-za-gryzoniami/nrcp88n`   
+   
+![image](https://github.com/user-attachments/assets/bb0ae69d-c489-482c-98c9-079c88c46543)   
+      
+na taki:   
+   
+`wykopx.pl/https://wiadomosci.onet.pl/politico/tusk-idzie-na-wojne-z-ekologami-pablo-escobar-bobrow-wstawia-sie-za-gryzoniami/nrcp88n`   
+   
+![image](https://github.com/user-attachments/assets/cae9eb69-2b5e-4820-9047-f6a74bd08a74)   
+   
+   
+Wykop Go natychmiast przekieruje cię na wyszukiwanie najnowszych znalezisk z wybranej domeny:
+   
 ![image](https://github.com/user-attachments/assets/48771a31-c583-4f6f-a3d9-bd4533d31d5a)
-
-
+   
+   
 
 ## Skracanie URL   
 
