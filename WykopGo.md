@@ -69,7 +69,7 @@ na przykład:
 ![image](https://github.com/user-attachments/assets/9416bdb8-0bc2-4106-a1b9-3ffb0a6a3f85)   
    
    
-Możesz też również będąc na dowolnej stronie internetowej dodać `wykopx.pl/`przed całym adresem URL.
+Możesz też również będąc na dowolnej stronie internetowej dodać `wykopx.pl/`przed całym adresem URL.    
 Na przykład zamieniając adres:   
    
 `https://wiadomosci.onet.pl/politico/tusk-idzie-na-wojne-z-ekologami-pablo-escobar-bobrow-wstawia-sie-za-gryzoniami/nrcp88n`      
