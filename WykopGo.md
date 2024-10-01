@@ -59,7 +59,7 @@ https://github.com/wykopx/WykopX/wiki/Archiwum-X
 Jeśli chcesz wyszukać znaleziska z konkretnej domeny, dodaj ją po prostu po adresie `wykopx.pl/`    
 na przykład:
    
-`[wykopx.pl/wiadomosci.onet.pl](wykopx.pl/wiadomosci.onet.pl)`   
+[https://wykopx.pl/wiadomosci.onet.pl](wykopx.pl/wiadomosci.onet.pl)   
    
 ![image](https://github.com/user-attachments/assets/9416bdb8-0bc2-4106-a1b9-3ffb0a6a3f85)   
    
