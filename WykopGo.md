@@ -25,11 +25,16 @@ https://github.com/wykopx/WykopX/wiki/Archiwum-X
    
 
 # #Tagi i @użytkownicy
+
+### Szybkie przechodzenie na #tag
+
 |  Skrót |  Przykład |  
 |---|---|
 | szybkie przechodzenie na tagi	|  [wykopx.pl/ciekawostki](https://wykopx.pl/ciekawostki)	|  
 | szybkie przechodzenie na tagi	|  [wykopx.pl/#ciekawostki](https://wykopx.pl/#ciekawostki)	|  
    
+### Szybkie przechodzenie na profil @użytkownika
+
 |  Skrót |  Przykład |  
 |---|---|
 |  szybkie przechodzenie na profil użytkownika	|  [wykopx.pl/@paliwoda](https://wykopx.pl/@paliwoda)	| 
