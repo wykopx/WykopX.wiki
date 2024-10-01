@@ -84,7 +84,7 @@ Wykop Go natychmiast przekieruje cię na wyszukiwanie najnowszych znalezisk z wy
    
    
 
-## Skracanie URL   
+# Skracanie URL   
 
 | [Skracanie adresów URL](https://github.com/wykopx/WykopX/wiki/WykopGo#skracacz-linkow-wykop-go) (kody GXC) | Skrócony adres |
 |---|---|
