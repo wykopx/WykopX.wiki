@@ -10,7 +10,8 @@ Style:
 ⭐ **Wykop X Blank** https://userstyles.world/style/8419/wykop-x-blank   
 ⭐ **Wykop X Style - blokowanie zielonek** https://userstyles.world/style/8177/wykop-x-style-zielonki   
 
-⭐ **Twitter/𝕏 Ads Blocker** https://userstyles.world/style/17771/twitter-x-ads-blocker  
+⭐ **Wykop X Style - Ads Blocker** https://userstyles.world/style/8220/wykop-x-style-ads-blocker
+⭐ **Twitter/𝕏 - Ads Blocker** https://userstyles.world/style/17771/twitter-x-ads-blocker  
 
   
 
