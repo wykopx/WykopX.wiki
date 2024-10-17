@@ -85,7 +85,7 @@ Styl do blokowania reklam  na Wykopie znajduje się tutaj:
 
 https://userstyles.world/style/8220/wykop-x-style-ads-blocker
 
-Szczegółowe informacje znajdziesz tutaj:
+Szczegółowe informacje znajdziesz tutaj:   
 https://github.com/wykopx/WykopX/wiki/X-AdBlock-Blokowanie-reklam
    
 ---
@@ -105,7 +105,7 @@ To wszystko uzyskane za pomocą prostego stylu CSS dostępnego tutaj:
 
 https://userstyles.world/style/17771/twitter-x-ads-blocker    
 
-Szczegółowe informacje znajdziesz tutaj:
+Szczegółowe informacje znajdziesz tutaj:   
 https://github.com/wykopx/WykopX/wiki/X-AdBlock-Blokowanie-reklam
    
 ---
