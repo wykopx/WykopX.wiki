@@ -11,12 +11,17 @@ Możesz skorzystać więc z dowolnego dodatku.
 Jeśli interesuje Cię **wyłącznie blokowanie reklam**, skorzystaj ze specjalnego stylu CSS:
 **Wykop X Style - AdBlock - blokowanie reklam na wykopie** 
 
+
+
 Jak łatwo i skutecznie blokować reklamy i wykopy sponsorowane przeczytaj poniżej.
 
 
 ## 🚯 Blokowanie reklam na Twitterze / X 
 
 Stworzyliśmy także styl CSS do blokowania wszystkich reklam na 𝕏 (Twitterze):
+
+Możesz w nim wybrać blokowanie osobno reklam i Tweetów sponsorowanych.
+Jeśli zdecydujesz się na nieblokowanie, możesz ustawić zmianę ich wyglądu, na przykład jako wyszarzone lub rozmyte, albo z dodatkowym znakiem "Advertisement".
 
 [Twitter X Ads Blocker](https://userstyles.world/style/17771/twitter-x-ads-blocker) - https://userstyles.world/style/17771/twitter-x-ads-blocker
 
@@ -26,6 +31,7 @@ Stworzyliśmy także styl CSS do blokowania wszystkich reklam na 𝕏 (Twitterze
 ### Wykop X Style Ad Blocker
 
 https://userstyles.world/style/8220/wykop-x-style-adblock
+
 
 ![image](https://github.com/user-attachments/assets/19740b5b-d4a9-4018-9c34-0cbbefd76cdd)
 
