@@ -2,8 +2,8 @@
 
 ## 🚯 Blokowanie reklam na Wykopie
 Każdy z dodatków Wykop X domyślnie blokuje **wszystkie reklamy na wykopie**
-- każdy ze styli CSS z serii Wykop X Style
-- każdy ze skryptów z serii Wykop XS 
+- każdy ze styli CSS z serii [Wykop X Style](https://styl.wykopx.pl/) (zobacz: https://styl.wykopx.pl/)
+- każdy ze skryptów z serii [Wykop XS](https://greasyfork.org/pl/users/1016629-wykop-x) (zobacz: https://greasyfork.org/pl/users/1016629-wykop-x)
 - rozszerzenie do przeglądarki Wykop X
 
 Możesz skorzystać więc z dowolnego dodatku.
