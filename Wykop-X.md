@@ -153,7 +153,7 @@ Nic prostrzego, od tego jest Mirkolos Wykop X.
 
 Zobacz osobny artykuł opisujący funkcje Mirkolos w rozszerzeniu Wykop X:
 
-https://github.com/wykopx/WykopX/wiki/Mirkolos-i-Wykop-Analyzer
+https://github.com/wykopx/WykopX/wiki/MirkoLos-i-MirkoWolacz
 
 
 ***
