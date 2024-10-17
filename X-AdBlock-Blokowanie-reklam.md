@@ -8,7 +8,7 @@ Każdy z dodatków Wykop X domyślnie blokuje **wszystkie reklamy na wykopie**
 
 Możesz skorzystać więc z dowolnego dodatku.
 
-Jeśli interesuje Cię **wyłącznie blokowanie reklam**, skorzystaj ze specjalnego stylu CSS, który posiada tylko opcje blokowania reklam na wykopie:
+Jeśli interesuje Cię **wyłącznie blokowanie reklam**, skorzystaj ze specjalnego stylu CSS, który posiada tylko opcje blokowania reklam na wykopie, bez dodatkowych funkcji:
 
 
 [Wykop X Style Ad Blocker](https://userstyles.world/style/8220/wykop-x-style-adblock) - https://userstyles.world/style/8220/wykop-x-style-adblock
