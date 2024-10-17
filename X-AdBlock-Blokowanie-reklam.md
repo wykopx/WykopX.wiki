@@ -19,7 +19,7 @@ Szczegóły dotyczące blokowania reklam na wykopie opisane są [poniżej](https
 
 ## 🚯 Blokowanie reklam na Twitterze / 𝕏 
 
-Stworzyliśmy także styl CSS do blokowania wszystkich reklam na 𝕏 (Twitterze):
+Niedawno stworzyliśmy także styl CSS do blokowania wszystkich reklam na 𝕏 (Twitterze):
 
 Możesz w nim wybrać blokowanie osobno reklam i Tweetów sponsorowanych.
 Jeśli zdecydujesz się na nieblokowanie, możesz ustawić zmianę ich wyglądu, na przykład jako wyszarzone lub rozmyte, albo z dodatkowym znakiem "Advertisement".
