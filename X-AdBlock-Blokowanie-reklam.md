@@ -8,7 +8,10 @@ Każdy z dodatków Wykop X domyślnie blokuje **wszystkie reklamy na wykopie**
 
 Możesz skorzystać z dowolnego dodatku przedstawionego poniżej.
 Jeśli interesuje Cię **wyłącznie blokowanie reklam**, skorzystaj ze specjalnego stylu 
-**Wykop X Style - AdBlock - blokowanie reklam na wykopie**
+**Wykop X Style - AdBlock - blokowanie reklam na wykopie** 
+
+Jak łatwo i skutecznie blokować reklamy i wykopy sponsorowane przeczytaj poniżej.
+
 
 ## 🚯 Blokowanie reklam na Twitterze / X 
 
