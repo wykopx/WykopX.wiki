@@ -4,7 +4,8 @@ Wszystko napisane w wolnym czasie przeze mnie - czyli **przez jednego Mireczka z
 
 **Style CSS (userstyles)**
 - [Wykop X Style](https://github.com/wykopx/WykopX/wiki#wykop-x-style) - główny dodatek Wykop X
-- [Twitter X Ads Blocker](https://github.com/wykopx/WykopX/wiki#twitter-x-ads-blocker) - ukrywanie reklam na Twitterze/X
+- [Wykop X Ads Blocker](https://github.com/wykopx/WykopX/wiki/X-AdBlock-Blokowanie-reklam) - blokowanie reklam na Wykopie
+- [Twitter 𝕏 Ads Blocker](https://github.com/wykopx/WykopX/wiki/X-AdBlock-Blokowanie-reklam) - ukrywanie reklam na Twitterze/𝕏
 
 **Aplikacje webowe Wykop X:**
 - [Mikroczat](https://github.com/wykopx/WykopX/wiki#mikroczatpl) - wykopowy czat (beta) -> [www.mikroczat.pl](www.mikroczat.pl)
