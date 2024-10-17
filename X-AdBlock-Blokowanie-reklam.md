@@ -1,4 +1,4 @@
-# Blokowanie reklam na Wykopie oraz Twitterze 𝕏
+# Blokowanie reklam na Wykopie oraz Twitterze / X
 
 ## 🚯 Blokowanie reklam na Wykopie
 Każdy z dodatków Wykop X domyślnie blokuje **wszystkie reklamy na wykopie**
