@@ -1,12 +1,19 @@
 Skrypty:   
 ⭐ **Wykop XS** https://greasyfork.org/en/scripts/458860-wykop-xs   
+⭐ **Wykop XS - lista plusujących** https://greasyfork.org/pl/scripts/489949-wykop-xs-lista-plusujacych   
+⭐ **Wykop XS - informacje o banach** https://greasyfork.org/pl/scripts/490495-wykop-xs-ban-info   
 ⭐ **Wykop XS - XHR Blocker** https://greasyfork.org/pl/scripts/486722-wykop-xs-xhr-blocker   
 
 ---
 Style:   
 ⭐ **Wykop X Style**: https://userstyles.world/style/8174/wykop-x-style   
 ⭐ **Wykop X Blank** https://userstyles.world/style/8419/wykop-x-blank   
+⭐ **Wykop X Style - blokowanie zielonek** https://userstyles.world/style/8177/wykop-x-style-zielonki   
+
+⭐ **Twitter/𝕏 Ads Blocker** https://userstyles.world/style/17771/twitter-x-ads-blocker  
+
   
+
 ***     
 💲 Wspomóż rozwój Wykop X na [https://buycoffee.to/wykopx](https://buycoffee.to/wykopx)    
 ***   
