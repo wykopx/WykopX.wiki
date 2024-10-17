@@ -36,7 +36,7 @@ Pamiętaj, że możesz korzystać ze wszystkich funkcji Wykop X
 **całkowicie za darmo - nie ma żadnej płatności czy abonamentu za dostęp.**   
        
 
-# Wsparcie projektu / postaw kawę ☕
+# Wsparcie projektu ☕
 
 Jeśli chcesz się dorzucić i wesprzeć projekt Wykop X - możesz to zrobić.    
 **Wyślij mi kilka złotych na kawę** (i utrzymanie serwerów i aplikacji) przez stronę:   
