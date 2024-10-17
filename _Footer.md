@@ -6,8 +6,8 @@ Skrypty:
 
 ---
 Style:   
-⭐ **Wykop X Style**: https://userstyles.world/style/8174/wykop-x-style   
 ⭐ **Wykop X Blank** https://userstyles.world/style/8419/wykop-x-blank   
+⭐ **Wykop X Style**: https://userstyles.world/style/8174/wykop-x-style   
 ⭐ **Wykop X Style - blokowanie zielonek** https://userstyles.world/style/8177/wykop-x-style-zielonki   
 
 ⭐ **Wykop X Style - Ads Blocker** https://userstyles.world/style/8220/wykop-x-style-ads-blocker
