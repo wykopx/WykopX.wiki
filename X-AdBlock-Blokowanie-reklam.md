@@ -29,7 +29,7 @@ Jeśli zdecydujesz się na nieblokowanie, możesz ustawić zmianę ich wyglądu,
 ![image](https://github.com/user-attachments/assets/b6f643ee-a1b9-4440-a329-ef2ad462bee6)
 
 
-## Wykop X Style Ad Blocker
+## 🚯 Wykop X Style Ad Blocker
 
 https://userstyles.world/style/8220/wykop-x-style-adblock
 
