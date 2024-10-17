@@ -14,8 +14,7 @@ Jeśli interesuje Cię **wyłącznie blokowanie reklam**, skorzystaj ze specjaln
 [Wykop X Style Ad Blocker](https://userstyles.world/style/8220/wykop-x-style-adblock) - https://userstyles.world/style/8220/wykop-x-style-adblock
 
 
-
-Jak łatwo i skutecznie blokować reklamy i wykopy sponsorowane przeczytaj poniżej.
+Szczegóły dotyczące blokowania reklam na wykopie opisane są poniżej.
 
 
 ## 🚯 Blokowanie reklam na Twitterze / X 
