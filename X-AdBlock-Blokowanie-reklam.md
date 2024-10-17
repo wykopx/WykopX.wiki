@@ -18,7 +18,7 @@ Jak łatwo i skutecznie blokować reklamy i wykopy sponsorowane przeczytaj poni�
 
 Stworzyliśmy także styl CSS do blokowania wszystkich reklam na 𝕏 (Twitterze):
 
-https://userstyles.world/style/17771/twitter-x-ads-blocker
+[Twitter X Ads Blocker](https://userstyles.world/style/17771/twitter-x-ads-blocker) - https://userstyles.world/style/17771/twitter-x-ads-blocker
 
 ![image](https://github.com/user-attachments/assets/b6f643ee-a1b9-4440-a329-ef2ad462bee6)
 
