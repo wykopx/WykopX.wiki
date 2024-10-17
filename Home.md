@@ -71,13 +71,30 @@ oraz na smartfonach z Androidem (przeglądarki Kiwi Browser oraz Firefox).
 - [📱 Instrukcja instalacji Wykop X na Androidzie](https://wykopx.pl/x/android)
    
    
+
+  
 ---
    
    
    
-# Twitter X Ads Blocker
+# Wykop X Ads Blocker
    
-Podobny, choć nie aż tak rozbudowany styl dla serwisu Twitter / X.
+Prosty styl, który służy wyłącznie do blokowania reklam i treści sponsorowanych na Wykopie.
+   
+Styl do blokowania reklam  na Wykopie znajduje się tutaj:
+
+https://userstyles.world/style/8220/wykop-x-style-ads-blocker
+
+Szczegółowe informacje znajdziesz tutaj:
+https://github.com/wykopx/WykopX/wiki/X-AdBlock-Blokowanie-reklam
+   
+---
+   
+   
+   
+# Twitter 𝕏 Ads Blocker
+   
+Podobny, choć nie aż tak rozbudowany styl dla serwisu Twitter / 𝕏.
    
 Podstawowa funkcja to blokowanie reklam oraz tweetów sponsorowanych.
    
@@ -88,6 +105,8 @@ To wszystko uzyskane za pomocą prostego stylu CSS dostępnego tutaj:
 
 https://userstyles.world/style/17771/twitter-x-ads-blocker    
 
+Szczegółowe informacje znajdziesz tutaj:
+https://github.com/wykopx/WykopX/wiki/X-AdBlock-Blokowanie-reklam
    
 ---
    
