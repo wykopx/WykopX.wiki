@@ -61,7 +61,9 @@ Jeśli interesuje Cię jakaś konkretna informacja dotycząca statystyk i #tagó
 
 # Najpopularniejsze tagi
 
-Poniżej tabela z najpopularniejszymi tagami na wykopie, obserwowanymi przez ponad 1000 użytkowników.
+Poniżej tabela z najpopularniejszymi tagami na wykopie, obserwowanymi przez ponad 1000 użytkowników.   
+Tagi oznaczone ✔ pojawiają się w sugestiach podczas zakładania konta.    
+Aby kontynuować i założyć konto, nowy użytkownik musi zaobserować minimum 3 tagi pokazane na tej liście.   
 
 `Dane z dnia: 2024-08-20`
 
