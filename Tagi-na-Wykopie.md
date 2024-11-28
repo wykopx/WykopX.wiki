@@ -61,9 +61,13 @@ Jeśli interesuje Cię jakaś konkretna informacja dotycząca statystyk i #tagó
 
 # Najpopularniejsze tagi
 
-Poniżej tabela z najpopularniejszymi tagami na wykopie, obserwowanymi przez ponad 1000 użytkowników.   
-Tagi oznaczone ✔ pojawiają się w sugestiach podczas zakładania konta.    
-Aby kontynuować i założyć konto, nowy użytkownik musi zaobserować minimum 3 tagi pokazane na tej liście.   
+Poniżej tabela z najpopularniejszymi tagami na wykopie, obserwowanymi przez ponad 1000 użytkowników.      
+   
+(✔) Podczas zakładania konta na Wykopie, w drugim kroku, Wykop pokazuje listę 40 wybranych tagów. Tagi te oznaczone są w tabeli znakiem ✔.
+Aby kontynuować proces zakładania konta, nowy użytkownik musi wybrać minimum 3 tagi z tej listy do zaobserwowania.
+   
+![image](https://github.com/user-attachments/assets/d57c477f-cda5-4398-bc36-10a0840bd2ad)
+   
 
 `Dane z dnia: 2024-08-20`
 
@@ -520,11 +524,6 @@ Aby kontynuować i założyć konto, nowy użytkownik musi zaobserować minimum 
 | wietnamwpjoterze                         | 1004          |
 | biznes                                   | 1003          |
    
-
-(*) Podczas zakładania konta na Wykopie, w drugim kroku, Wykop pokazuje listę 40 wybranych tagów, z których trzeba wybrać minimum 3 tagi do zaobserwowania.
-Tagi te oznaczone są w tabeli znakiem ✔
-
-![image](https://github.com/user-attachments/assets/d57c477f-cda5-4398-bc36-10a0840bd2ad)
 
 
 
