@@ -4,6 +4,7 @@ Wykop X - Rozszerzenie do przeglądarek Chrome, Opera, Edge
 
 - [Menu kontekstowe przeglądarki](https://github.com/wykopx/WykopX/wiki/Wykop-X#menu-kontekstowe)
 - [Wykop X Notifier](https://github.com/wykopx/WykopX/wiki/Wykop-X#notifier) - ikona rozszerzenia z powiadomieniami
+- [Lista powiadomien](https://github.com/wykopx/WykopX/wiki/Wykop-X#lista-powiadomien) - lista powiadomień z #tagów i @wołań
 - [Analizator wpisów i znalezisk](https://github.com/wykopx/WykopX/wiki/Wykop-X#analizator-wpisow-i-znalezisk) - statystyki plusujących wpis lub wykopujących znalezisko
 - [Mirkowołacz](https://github.com/wykopx/WykopX/wiki/Wykop-X#mirkowo%C5%82acz) - tworzenie listy do wołania użytkowników
 - [Mirkolos](https://github.com/wykopx/WykopX/wiki/Wykop-X#mirkolos) - losowanie wśród plusujących i komentujących
@@ -112,7 +113,7 @@ pojawia się dymek ze szczegółowymi informacjami dotyczacymi powiadomień:
    
 --- 
    
-# Lista powiadomień   
+# Lista powiadomien   
    
 Wykop X wyświetla powiadomienia z tagów oraz gdy ktoś Cię woła w formie listy.   
 Treść wiadomości można włączyć/wyłączyć osobno dla powiadomień przeczytanych i nieprzeczytanych.
