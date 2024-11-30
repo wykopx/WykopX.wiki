@@ -109,6 +109,27 @@ pojawia się dymek ze szczegółowymi informacjami dotyczacymi powiadomień:
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/bd5d443f-dae9-4ac6-84fe-c94008ff87bd)   
 
+   
+--- 
+   
+# Lista powiadomień   
+   
+Wykop X wyświetla powiadomienia z tagów oraz gdy ktoś Cię woła w formie listy.   
+Treść wiadomości można włączyć/wyłączyć osobno dla powiadomień przeczytanych i nieprzeczytanych.
+   
+Przy powiadomieniach z tagów możesz:
+- wyłączyć wyświetlanie powiadomień o nowych znaleziskach 
+- wyłączyć wyświetlanie powiadomień o nowych wpisach
+- włączyć/wyłączyć grupowanie powiadomień z tych samych tagów
+    
+Przykład grupowania powiadomień z tagów:
+   
+![image](https://github.com/user-attachments/assets/f08de154-17b1-4aa9-9cda-3ae60cca6fd2)
+     
+   
+   
+---
+   
 
 # Analizator wpisow i znalezisk
 Na mikroblogu generuje statystyki osób, które plusowały lub komentowały dowolny wpis.   
