@@ -42,9 +42,9 @@ Jeśli jednak nie interesują Cię inne funkcje jak lista plusujących, zmiana w
 ![image](https://github.com/user-attachments/assets/19740b5b-d4a9-4018-9c34-0cbbefd76cdd)
 
 
-### A co z moim domyślnym blockerem reklam?
+### "A co z moim domyślnym blockerem reklam?"
 
-Jeśli korzystasz z uBlocka, AdBlocka czy dowolnego innego mechanizmu blokującego reklamy, możesz z czystym sumieniem wyłączyć go dla domeny wykop.pl.
+Jeśli korzystasz z uBlock Origin, uBlock Lite, AdBlocka czy dowolnego innego mechanizmu blokującego reklamy, możesz z czystym sumieniem wyłączyć go dla domeny wykop.pl.
 
 Reklamy na Wykopie mają sztywną formę i bardzo łatwo je zablokować - można to zrobić w zasadzie jedną, krótką linijką. 
    
@@ -66,7 +66,7 @@ W dodatkach Wykop X stosowane są te 3 reguły i są one całkowicie wystarczaj�
     }
 ```
    
-Każdy z dodatków Wykop X Style / Wykop XS w prosty i wydajny sposób blokuje wybrane reklamy, a **wyłączenie uBlocka** dla domeny wykop.pl spowoduje, że sam wykop będzie chodził nieco płynniej.
+Każdy z dodatków Wykop X Style / Wykop XS w prosty i wydajny sposób blokuje wybrane reklamy, a **wyłączenie uBlocka** dla domeny wykop.pl spowoduje, że sam wykop będzie chodził nieco płynniej, ponieważ przeglądarka nie będzie musiała sprawdzać całej listy kilku tysięcy filtrów pod kątem domeny wykop.pl i elementów istniejących na tej stronie.
    
    
 # Domyslny widok Wykopu 
