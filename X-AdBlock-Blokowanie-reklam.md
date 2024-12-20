@@ -71,7 +71,7 @@ Każdy z dodatków Wykop X Style / Wykop XS w prosty i wydajny sposób blokuje w
    
 # Domyslny widok Wykopu 
 
-A tak może wyglądać Wykop bez blokowania reklam ( ͡° ͜ʖ ͡°)
+A tak czasem wygląda Wykop bez blokowania reklam ( ͡° ͜ʖ ͡°)
    
 ![FAJNY TEN WYKOP](https://github.com/user-attachments/assets/8b0270e8-6230-43ff-a4d8-07d5184635e9)
     
