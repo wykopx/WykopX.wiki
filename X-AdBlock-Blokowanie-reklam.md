@@ -33,7 +33,7 @@ Jeśli zdecydujesz się na nieblokowanie, możesz ustawić zmianę ich wyglądu,
 
 Każdy z dodatków Wykop X ma domyślnie włączone blokowanie reklam.
 
-Jeśli jednak nie interesują Cię inne funkcje jak lista plusujących, zmiana wyglądu elementów Wykopu czy naprawianie wykopowych błędów, możesz skotrzystać ze stylu CSS, który służy tylko do blokowania reklam i nie ma żadnych innych funkcji.
+Jeśli jednak nie interesują Cię inne funkcje jak lista plusujących, zmiana wyglądu elementów Wykopu czy naprawianie wykopowych błędów, możesz skorzystać ze stylu CSS, który służy tylko do blokowania reklam i nie ma żadnych innych funkcji.
 
 [Wykop X Style Ads Blocker](https://userstyles.world/style/8220/wykop-x-style-adblock) - https://userstyles.world/style/8220/wykop-x-style-adblock
 
