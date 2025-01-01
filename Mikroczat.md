@@ -24,16 +24,29 @@ Wejdź na wykopowy Mikro**czat**: **https://mikroczat.pl/**
 Mikroczat całkowicie zmienia koncepcję korzystania z Wykopu i Mikrobloga zamieniając #tagi na **kanały tematyczne**, umożliwiając łatwiejsze pisanie wiadomości prywatnych, a także unikalna **możliwość tworzenia prywatnych pokoi** do rozmów **pomiędzy wieloma użytkownikami**.   
 
 Interfejs okna przypomina i działa jak znane serwisy typu Czateria czy Polczat, a sama idea działania zbliżona jest do IRC'a lub Discorda.
-
-Na mikroczacie są dwa główne tryby działania: "wykop" i "czat", które można włączać lub wyłączać:
    
+   
+   
+### "wykop" i "czat"
+Na mikroczacie są dwa główne tryby działania: `"wykop"` i `"czat"`, które można włączać lub wyłączać
+- `"wykop"` - po włączeniu trybu `"wykop"` pokazywane są wiadomości z wykopowego mikrobloga
+- `"czat"` - po włączeniu tego pokazywane są wiadomości wysyłane poza wykopem bezpośrednio między użytkownikami mikroczatu
+   
+
+      
 Włączone oba tryby "wykop" i "czat" z domyślnym wysyłaniem nowych wiadomości na "czat":   
 ![image](https://github.com/user-attachments/assets/b781e940-27a3-4b8c-8701-f4c8002d9b0c)   
-     
+        
 Włączony tryb "wykop" i wyłączony tryb "czat" (domyślnie wysyłanie nowych wiadomości na "wykop"):   
 ![image](https://github.com/user-attachments/assets/479f47a0-4e82-47b1-905f-860eec0f656e)
+      
+Zaznaczony "ptaszek" określa czy nowe wiadomości, które piszesz wysyłane są na "wykop" (czyli na mikroblog):
+![image](https://github.com/user-attachments/assets/6ed9a9f5-045c-4445-86ad-6ea7dd3bbd0e)
+    
+czy mają być tylko widoczne na mikroczacie:   
+![image](https://github.com/user-attachments/assets/2124fd1e-81db-470c-9097-f0accf133b31)
+        
 
-   
    
 ### Kanały tematyczne
 Wchodząc na kanał tematyczny **widzisz wszystkie wiadomości** wysłane przez użytkowników - zarówno wpisy jak i komentarze. 
