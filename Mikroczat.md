@@ -121,7 +121,7 @@ Mikroczat w wersji testowej `beta` został uruchomiony 13 kwietnia 2024 roku.
 ![image](https://github.com/user-attachments/assets/22886745-9d3d-47d6-bd5f-6006521fb3fd)
       
    
-- **kliknięcie prawym przyciskiem na nazwę użytkownika** w dowolnej wiadomości
+- (chwilowo wyłączone) **kliknięcie prawym przyciskiem na nazwę użytkownika** w dowolnej wiadomości
   - ustawia tryb odpowiadania na dyskusję
   - wstawia nazwę @Użytkownika jako treść w edytorze nowej wiadomości 
   - użytkownik zostanie zawołany do Twojej wiadomości
@@ -131,10 +131,12 @@ Mikroczat w wersji testowej `beta` został uruchomiony 13 kwietnia 2024 roku.
 ![image](https://github.com/wykopx/WykopX/assets/123825950/b77d3f22-4865-49cf-81d7-5e904c78e58e)
          
       
-- **TRYB DYSKUSJI**
-  - uruchom **tryb dyskusji** klikając dwukrotnie na dowolną wiadomość
-  - w trybie dyskusji znikają z wszystkie wiadomości spoza wybranej dyskusji
-  - automatycznie włącza się tryb odpowiedzi na wybraną dyskusję (dodasz komentarz, a nie nowy wpis)
+- **WIDOK DYSKUSJI**
+  - uruchom `Widok Dyskusji` klikając dwukrotnie na dowolną wiadomość lub liczbę odpowiedzi przy wiadomości
+  - w `Widoku Dyskusji` znikają z wszystkie wiadomości spoza wybranej dyskusji
+  - automatycznie włącza się `tryb odpowiedzi` na wybraną dyskusję (dodasz komentarz, a nie nowy wpis)
+  - jeśli masz `✔` ustawiony przy trybie `czat` - Twoja odpowiedź zostanie automatycznie wysłana jako komentarz na wykopie
+  - odpowiadanie na dyskusje dostępne jest tylko dla zalogowanych użytkowników
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/9b33108b-6b7e-4335-9812-d5d335eceaf4)
      
