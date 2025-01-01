@@ -27,11 +27,11 @@ Interfejs okna przypomina i działa jak znane serwisy typu Czateria czy Polczat,
    
    
    
-### "wykop" i "czat"
-Na mikroczacie są dwa główne tryby działania: `"wykop"` i `"czat"`, które można włączać lub wyłączać
+### Przyciski "wykop" i "czat"
+Na mikroczacie są dwa główne tryby działania: `"wykop"` i `"czat"`, które można włączać lub wyłączać niezależnie od siebie
 - `"wykop"` - po włączeniu trybu `"wykop"` pokazywane są wiadomości z wykopowego mikrobloga
 - `"czat"` - po włączeniu tego pokazywane są wiadomości wysyłane poza wykopem bezpośrednio między użytkownikami mikroczatu
-   
+"✔" - oznacza na który kanał wysyłasz wiadomości
 
       
 Włączone oba tryby `"wykop"` i `"czat"` z domyślnym wysyłaniem nowych wiadomości na `"czat"`:    
