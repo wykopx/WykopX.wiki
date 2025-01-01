@@ -39,11 +39,11 @@ Włączone oba tryby `"wykop"` i `"czat"` z domyślnym wysyłaniem nowych wiadom
       
 ![image](https://github.com/user-attachments/assets/b781e940-27a3-4b8c-8701-f4c8002d9b0c)    
          
-Włączony tryb `"wykop"` i wyłączony tryb `"czat"` (domyślnie wysyłanie nowych wiadomości na `"wykop"`):     
+Włączony tryb `"wykop"` i wyłączony tryb `"czat"` z domyślnym wysyłaniem nowych wiadomości na `"wykop"`:     
      
 ![image](https://github.com/user-attachments/assets/423d80c0-2136-46d5-92e9-8296c7b8b245)   
    
-Włączony tryb `"czat"` i wyłączony tryb `"czat"` (domyślnie wysyłanie nowych wiadomości na `"wykop"`):      
+Włączony tryb `"czat"` i wyłączony tryb `"wykop"` - wiadomości wysyłane na `"czat"`:      
    
 ![image](https://github.com/user-attachments/assets/7df1bcd0-2b31-4c6c-9636-f99b8d27f8f1)   
    
