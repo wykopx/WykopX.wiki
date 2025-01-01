@@ -31,9 +31,10 @@ Włączone oba tryby "wykop" i "czat" z domyślnym wysyłaniem nowych wiadomośc
 ![image](https://github.com/user-attachments/assets/b781e940-27a3-4b8c-8701-f4c8002d9b0c)   
      
 Włączony tryb "wykop" i wyłączony tryb "czat" (domyślnie wysyłanie nowych wiadomości na "wykop"):   
-![image](https://github.com/user-attachments/assets/8b73bdbb-f87b-498c-88d2-1dd34fe6b82e)
+![image](https://github.com/user-attachments/assets/479f47a0-4e82-47b1-905f-860eec0f656e)
 
-
+   
+   
 ### Kanały tematyczne
 Wchodząc na kanał tematyczny **widzisz wszystkie wiadomości** wysłane przez użytkowników - zarówno wpisy jak i komentarze. 
 Odpisując na kanale ogólnym, dodajesz wpis na tym samym #tagu co inni lub dołączając się do dyskusji pod którymś z wpisów.
