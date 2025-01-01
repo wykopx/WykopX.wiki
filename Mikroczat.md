@@ -151,7 +151,7 @@ Mikro**czat** zajmuje się odpowiednim oznaczeniem wszystkich wiadomości.
 - jeśli w treści wiadomości dodasz wołanie oznaczając któregoś z użytkowników będących w pokoju, Twoja wiadomość wyśle się jako odpowiedź do **jego najnowszej wiadomości** na kanale (na wykopie doda się komentarz pod wpisem, a nie nowy wpis)
 
 
-### PRZELACZNIKI
+### PRZELACZNIKI (funkcja chwilowo wyłączona)
 
 Jeśli wołasz kogoś wpisując w wiadomości @NazwęUżytkownika, ale chcesz, żeby został on zawołany **w nowym wpisie**, a nie w komentarzu jako odpowiedzi pod innym, istniejącym już wpisem dodaj **na początku wiadomości(!)** flagę `-N`  (jak **N**owa dyskusja). 
 
@@ -171,101 +171,6 @@ Przykład użycia przełącznika `-N`:
 
 ---
    
-# Pierwsze logowanie 
-
-Obecnie dostępne są 2 sposoby logowania na mikro**czat**.    
-Wybierz ten, który odpowiada Ci najbardziej
-   
-   
-## 1. Logowanie przez Wykop
-
-
-### Zainstaluj skrypt
-
-Jest to najprostszy i najwygodniejszy sposób logowania.
-   
-- Zainstaluj rozszerzenie [Tampermonkey](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) albo [Violentmonkey](https://chromewebstore.google.com/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag) obsługujące skrypty userscript
-   
-- Zainstaluj skrypt [Wykop XS Mikroczat](https://greasyfork.org/en/scripts/489949-wykop-xs-mikroczat) ze strony:
-https://greasyfork.org/en/scripts/489949-wykop-xs-mikroczat
-
-![image](https://github.com/wykopx/WykopX/assets/123825950/6f8da37c-3954-48d2-9e9b-98571b063116)
-
-- Wejdź na https://www.wykop.pl
-
-- Na stronie Wykopu pojawi się nowy przycisk (**Czat**) w belce nawigacyjnej oraz w menu kategorii po lewej stronie. 
- - przycisk automatycznie zaloguje Cię Twoim aktywnym kontem wykopowym na mikro**czacie**
- - kliknięcie w przycisk otworzy mikro**czat** w nowej karcie      
- - kliknięcie PPM (**prawym przyciskiem myszy**_ otworzy mikro**czat** w nowym, minimalistycznym oknie bez dodatkowych przycisków   
-
-
-### Przycisk Czat na belce   
-     
-![image](https://github.com/wykopx/WykopX/assets/123825950/9f9e6e40-3403-4ff1-a790-609797e1a918)
-   
-   
-    
-### Przycisk Czat w menu po lewej
-   
-![image](https://github.com/wykopx/WykopX/assets/123825950/833886f8-9747-4bc5-a19e-da62f1cfa282)
-
-      
-
-### Logowanie SHIFT + klik #tagu  
-      
-Możesz też zalogować się na mikroczat klikając na dowolny tag we wpisie czy znalezisku, wciskając przycisk `SHIFT`.      
-Zostaniesz automatycznie zalogowany swoim kontem wykopowym na kanale wybranego tagu.   
-      
-![image](https://github.com/wykopx/WykopX/assets/123825950/7efe34f1-cd9e-4c25-b2b5-2af5f2b01bdd) 
-      
-   
-## 2. Logowanie tokenem
-   
-Możesz wejść na stronę https://mikroczat.pl/ i podać swój wykopowy token logowania.
-Nie jet to trudne, a zrobić to wystarczy tylko jeden raz.
-
-- wejdź na Wykop
-- otwórz panel narzędzi deweloperskich klawiszem `F12` lub skrótem klawiaturowym `CTRL` + `SHIFT` + `C`
-- przejdź na zakładkę `Aplikacja` (w Firefoxie na zakładkę `Dane`)
-- w panelu po lewej w sekcji `Pamięć` wybierz `Pamięć lokalna` (w Firefoxie `Lokalna pamięć`
-- znajdź na liście `https://wykop.pl`
-- w głównym okienku pojawi się lista kilku wartości. Nas interesują tylko `userKeep` (do logowania na dłużej) lub `token` (do logowania na 24h) oraz 
-   
-   
-W  przeglądarkach Chrome / Edge / Opera:   
-![image](https://github.com/wykopx/WykopX/assets/123825950/7d542580-82b0-4b27-9ff1-8d31603f29a3)
-    
----   
-   
-W przeglądarce Firefox:      
-![image](https://github.com/wykopx/WykopX/assets/123825950/bf859cce-2399-4860-80a9-8e487f92857c)
-   
-   
-Masz teraz dwie możliwości:
-
-- `userKeep`   
-Użyj krótszego tokenu `userKeep` jeśli chcesz być zalogowany na stałe.    
-Nie będzie potem już trzeba wklejać nowego tokenu - Mikroczat będzie automatycznie odświeżał go przy kolejnych odwiedzinach.   
-   
-Zostaniesz zalogowany "na stałe" to znaczy, że nie będzie trzeba logować się ponownie po 24 godzinach.       
-Oczywiście nadal w dowolnej chwili możesz **wylogować się** z Mikroczatu klikając przycisk "Wyloguj".    
-Wtedy Twój token logowania "na stałe" jest usuwany z pamięci przeglądarki.
-       
-   
-- `token`  jednodniowy 
-
-Po użyciu jednodniowego tokena zalogujesz się na maksymalnie 24 godziny.    
-Następnego dnia Wykop odświeży Twój osobisty token i mikro**czat** wyloguje cię z Twojego konta.     
-Jeśli będziesz chciał zalogować się na Mikroczat ponownie, będzie trzeba podać nowy, odświeżony token.   
-    
-
-Skopiuj wartość jednego z wybranych tokenów i wklej go na stronie https://mikroczat.pl/ w oknie logowania:  
-   
-![image](https://github.com/wykopx/WykopX/assets/123825950/10c0165c-76dc-4b49-a162-841d154dd511)   
-  
-    
-Po zamknięciu okna zostaniesz automatycznie zalogowany na Mikro**czat** swoim kontem z Wykopu.
-      
   
 **UWAGA**   
 Mikroczat w żadnym przypadku nie zapisuje ani nie przesyła na swój serwer twoich tokenów logowania, ponieważ są to dane wrażliwe.   
