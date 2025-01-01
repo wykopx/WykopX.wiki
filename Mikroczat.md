@@ -327,6 +327,9 @@ https://losowyczat.pl/
 
 Lista zmian na Mikro**czacie**
 
+### 2024-07 -> 2024=11
+Całkowite przebudowanie Mikroczata dla lepszej optymalizacji działania
+
 ### 2024-05-21
 
 - wprowadzenie możliwości przełączania się pomiędzy transmisjami live na YouTube
