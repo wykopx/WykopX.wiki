@@ -32,7 +32,7 @@ Na mikroczacie są dwa główne tryby działania: `"wykop"` i `"czat"`, które m
 - `"wykop"` - po włączeniu trybu `"wykop"` pokazywane są wiadomości z wykopowego mikrobloga
 - `"czat"` - po włączeniu tego pokazywane są wiadomości wysyłane poza wykopem bezpośrednio między użytkownikami mikroczatu   
    
-`✔` - oznacza na który kanał wysyłasz wiadomości
+`✔` - oznacza w którym trybie wysyłasz wiadomości (czy na wykopowy mikroblog, czy tylko na mikroczat)
 
       
 Włączone oba tryby `"wykop"` i `"czat"` z domyślnym wysyłaniem nowych wiadomości na `"czat"`:    
