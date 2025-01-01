@@ -738,11 +738,18 @@ Strona mirkoczat.pl umiera
     
 Po 3 latach działania strony mirkoczat.pl - niestety aplikacja zostaje wyłączona przez autora.   
     
-https://wykop.pl/wpis/32169851/dwa-tygodnie-temu-veesp-wyrzucil-mirkoczat-z-serwe   
+https://wykop.pl/wpis/32169851/dwa-tygodnie-temu-veesp-wyrzucil-mirkoczat 
         
 ![image](https://github.com/wykopx/WykopX/assets/123825950/72beff92-5ebe-4b1f-a906-dcee2e9abd25)   
       
      
+`2021-08-08`
+Powstaje mirkochat.pl 
+
+https://wykop.pl/link/6222655/mirkoczat-wrocil
+
+![image](https://github.com/user-attachments/assets/080d35ba-a092-4220-81dd-c133d05a034f)
+
 
 ---   
    
