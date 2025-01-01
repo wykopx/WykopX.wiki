@@ -683,23 +683,23 @@ Przykład - animowany avatar @paputka na liście użytkowników:
    
 # Historia czatow na Wykopie
 
-## Mirkoloader / 2014
+## 2014 | skrypt Mirkoloader
    
 `2014-06-12`    
 **Skrypt Mirkoloader** - https://greasyfork.org/en/scripts/2422-mirkoloader     
 > Automatycznie pokazuje nowe wpisy na mirko.
        
-W 2014 roku powstał skrypt Mikroloader, który w zasadzie robił jedną rzecz - co kilka sekund wczytywał nowe wpisy na stronie Mikroblog/Najnowsze
+W 2014 roku powstał skrypt Mikroloader, który w zasadzie robił jedną rzecz - co kilka sekund wczytywał nowe wpisy na stronie mikroblog-najnowsze
 
 
 ---  
     
-## Mirko live / 2015
+## 2015 | skrypt Mirko live
    
 `2015-05-17`  
 Skrypt Mirko live - https://greasyfork.org/en/scripts/9892-mirko-live   
      
-Rok później pojawił się kolejny skrypt z bardzo podobną funkcjonalnością, ale troche lepszym działaniem oraz możliwością włączenia dźwięku, który powiadamiał o nowej wiadomości.
+Rok później, czyli w 2015, pojawił się kolejny skrypt z bardzo podobną funkcjonalnością, ale troche lepszym działaniem oraz możliwością włączenia dźwięku, który powiadamiał o nowej wiadomości.
 
 > Autor: @kondominium-rosyjsko-niemieckie   
 > Zamienia zwykłe mirko w czat - wiadomości ładują się automatycznie + dźwięk nowej wiadomości._
@@ -713,7 +713,7 @@ https://wykop.pl/link/2552201/dodatek-mirko-live
 
 ---   
    
-## mirko_czat / 2015
+## 2015 | mirkoczat.pl
 
 `2015-10-22`    
 > Powstaje mirkoczat.pl, beta test podczas AMA z MiriamShaded  [[wpis](https://wykop.pl/wpis/14838643/beta-test-mirko-czat)]   
@@ -726,13 +726,11 @@ Autor: [@mirko_czat](https://wykop.pl/ludzie/mirko_chat/wpisy/dodane)
 ![image](https://github.com/wykopx/WykopX/assets/123825950/192b39a2-4f74-43d0-bbe2-94a61b61791d)
       
 
-
 `2015-12-18`    
 Oficjalne znalezisko MirkoCzat.pl - czat dla Wykopu      
 https://wykop.pl/link/2915405/mirkoczat-pl-czat-dla-wykopu         
        
    
-
 `2018-05-22`    
 Strona mirkoczat.pl umiera       
     
@@ -743,17 +741,19 @@ https://wykop.pl/wpis/32169851/dwa-tygodnie-temu-veesp-wyrzucil-mirkoczat
 ![image](https://github.com/wykopx/WykopX/assets/123825950/72beff92-5ebe-4b1f-a906-dcee2e9abd25)   
       
      
-`2021-08-08`   
-Powstaje mirkochat.pl stworzony przez `@aptitude`    
+## 2021 | mirkochat.pl   
    
-https://wykop.pl/link/6222655/mirkoczat-wrocil
-   
+`2021-08-08`     
+Powstaje mirkochat.pl stworzony przez `@aptitude`       
+      
+https://wykop.pl/link/6222655/mirkoczat-wrocil   
+      
 ![image](https://github.com/user-attachments/assets/080d35ba-a092-4220-81dd-c133d05a034f)
 
 
 ---   
    
-## mikroczat.pl / 2024
+## 2024 | mikroczat.pl
 
 
 `2024-04-12`   
@@ -761,9 +761,15 @@ https://wykop.pl/link/6222655/mirkoczat-wrocil
 Powstaje wersja beta nowego Mikroczatu (www.mikroczat.pl) stworzonego w ramach projektu Wykop X
    
        
-Pierwsze publiczne zaprezentowanie mikroczat.pl [[wpis na mikroblogu](https://wykop.pl/wpis/75836211/mikroczat-o-20-00)]      
+Pierwsze zaprezentowanie bety Mikroczatu [[wpis na mikroblogu](https://wykop.pl/wpis/75836211/mikroczat-o-20-00)]      
 Pierwsze otwarcie #nocnejzmiany na Mikro**czacie** [[wpis na tagu #nocnazmiana](https://wykop.pl/wpis/75841379/mikroczat-0-00-minela-polnoc)]   
    
+`2024-12-31` #sylwesterzwykopem
    
+Pierwsze znalezisko i otwarcie czatu dla szerszego grona Wykopków
+   
+![image](https://github.com/user-attachments/assets/281eb13f-8b5b-4b46-9b02-bf0cdef0bac3)
+   
+
 
    
