@@ -190,28 +190,31 @@ Logowanie na telefonie jest bardzo proste i szybkie - nie jest wymagane podawani
    
 Jest również całkowicie bezpieczne i żadne Twoje wrażliwe dane nie są zagrożone. Więcej informacji w części [Bezpieczeństwo](https://github.com/wykopx/WykopX/wiki/Mikroczat#bezpieczenstwo)
  
-Aby zalogować się na telefonie trzeba jednak najpierw zalogować się swoim kontem Wykopowym na komputerze lub tablecie w jeden z wymienionych wyżej sposobów.  
+Możesz zalogować się na telefonie na dwa sposoby:
+     
+**Sposób 1** - WykopConnect  
+Klikając na "Zaloguj przez WykopConnect" w okienku logowania. Prosto, szybko i wygodnie.     
+      
+**Sposób 2** - kod QR    
+Skanując kod QR z mikroczatu otwartego w przeglądarce na komputerze.     
+   
+Wyjaśnienie `Sposobu 2` czyli logowania za pomocą kodu QR.   
 
-Poniższy proces logowania na telefonie wystarczy wykonać tylko jeden raz.
-
-### Jak zalogować się na Mikroczat na telefonie
-
-
-1. Otwórz `Na komputerze` stronę www.mikroczat.pl i **kliknij w ikonkę telefonu** 📱 
+1. `Na komputerze` | Otwórz stronę www.mikroczat.pl i **kliknij w ikonkę telefonu** 📱 
    
 ![image](https://github.com/wykopx/WykopX/assets/123825950/9fd5b9b0-c7da-4155-94b1-89237da0d2b6)
 
 
-Mikroczat pokaże Ci kod QR, który automatycznie zaloguje Cię Twoim kontem na Mikroczacie.   
+Mikroczat pokaże Ci wygenerowany dla Ciebie kod QR do logowania   
       
 ![image](https://github.com/wykopx/WykopX/assets/123825950/e2cc61ce-e475-497c-a8c3-5c0aa744cfd5)
    
    
-2. `Na telefonie` otwórz dowolną przeglądarkę mobilną:   
-Chrome, Opera, Firefox, Vivaldi, Maxthon lub Edge   
+2. `Na telefonie` | Otwórz dowolną przeglądarkę mobilną:   
+Chrome, Edge, Firefox, Brave, Opera, Vivaldi, Maxthon... 
    
    
-3. `Na telefonie` **Kliknij przycisk skanowania kodów QR**   
+3. `Na telefonie` | **Kliknij przycisk skanowania kodów QR**   
 - w przeglądarce Edge jest to **ikonka aparatu**
 - w pozostałych przeglądarkach **ikonka przypomina kod QR**
 - przycisk ten znajdziesz na ekranie startowym lub w pasku adresu podczas otwierania nowej karty
@@ -239,10 +242,10 @@ Edge
 
 
 
-4. `Na telefonie` Zeskanuj kod QR z ekranu komputera i pozwól przeglądarce na otwarcie Mikroczatu
+4. `Na telefonie` | Zeskanuj kod QR z ekranu komputera.
 
-Gotowe.    
-Od teraz za każdym razem gdy wejdziesz na www.mikroczat.pl będziesz zalogowany swoim kontem.
+Przeglądarka automatycznie otworzy mikroczat z zalogowanym kontem.    
+
    
    
 ---
