@@ -6,7 +6,6 @@ Wejdź na wykopowy Mikro**czat**: **https://mikroczat.pl/**
 - [Czym jest Mikroczat](https://github.com/wykopx/WykopX/wiki/Mikroczat#czym-jest-mikroczat)
 - [Podstawy obsługi mikroczatu](https://github.com/wykopx/WykopX/wiki/Mikroczat#podstawy-obslugi)
 - [Bezpieczeństwo, polityka prywatności i RODO](https://github.com/wykopx/WykopX/wiki/Mikroczat#bezpieczenstwo)
-- [Lista pomysłów i planowanych funkcji](https://github.com/wykopx/WykopX/wiki/Mikroczat#w-planach)
 - [Changelog](https://github.com/wykopx/WykopX/wiki/Mikroczat#changelog)
 - [Historia czatow na Wykopie 2014-2025](https://github.com/wykopx/WykopX/wiki/Mikroczat#historia-czatow-na-wykopie)
     
@@ -274,37 +273,36 @@ https://github.com/wykopx/WykopX/wiki/%E2%80%90Polityka-Prywatnosci-i-RODO#mikro
    
 ### Logowanie mobilne   
    
-Mikroczat nie przechowuje i nie będzie przechowywał żadnych informacji dotyczących logowania, haseł czy tokenów użytkowników (byłoby to potencjalnie niebezpieczne oraz komplikowało kwestie RODO i przechowywania danych osobowych), pracuję obecnie nad jak najprostrzym dla użytkownika, ale też maksymalnie bezpiecznym rozwiązaniem.
+Mikroczat nie przechowuje i nie będzie przechowywał żadnych informacji dotyczących haseł czy tokenów użytkowników (byłoby to potencjalnie niebezpieczne oraz komplikowało kwestie RODO i przechowywania danych osobowych), pracuję obecnie nad jak najprostrzym dla użytkownika, ale też maksymalnie bezpiecznym rozwiązaniem.
 
-Przykładowo Mikroczat mógłby zapisywać na serwerze Twój token logowania i przypisać do niego unikalny kod autoryzacyjny np. `9AF36`, który wystarczyłoby podać w telefonie, po czym następowałoby automatyczne zalogowanie Twoimi danymi. Łatwo i szybko.
+Przykładowo Mikroczat mógłby zapisywać na serwerze Twój token logowania i przypisać do niego unikalny kod autoryzacyjny np. `9AF36`, który wystarczyłoby podać w telefonie, po czym następowałoby automatyczne zalogowanie Twoimi danymi. 
 
 To rozwiązanie jest proste i skuteczne ma jednak 3 duże wady:
-- stałbym się w tym momencie administratorem Twoich danych osobowych i zgodnie z dyrektywami Unii Europejskiej zaczęłyby na mnie ciążyć ogromna odpowiedzialność i [obowiązki](https://gdpr.pl/baza-wiedzy/akty-prawne/interaktywny-tekst-gdpr/artykul-24-obowiazki-administratora)
+- stałbym się w tym momencie administratorem Twoich danych osobowych i zgodnie z dyrektywami Unii Europejskiej zaczęłyby na mnie ciążyć odpowiedzialność i [obowiązki](https://gdpr.pl/baza-wiedzy/akty-prawne/interaktywny-tekst-gdpr/artykul-24-obowiazki-administratora)
 - potencjalnie mógłbym wykorzystać Twój token niezgodnie z prawem i uzyskać dostęp do Twojego konta (a tego nie chcesz ani Ty, ani ja)
-- ktoś, kto włamałby się na serwer Mikroczatu mógłby uzyskać dostęp do danych osobowych użytkowników
+- ktoś, kto hipotetycznie włamałby się na serwer Mikroczatu mógłby uzyskać dostęp do danych osobowych użytkowników
 
 
    
 ***
 
-# W planach
+# Start
 
-Mikroczat ruszył 12 kwietnia 2024 roku. Obecnie jest w fazie testów beta - podstawowa funkcjonalność.
-
-Poniżej lista niektórych funkcji, które mam w planach. Jeśli masz jakiś ciekawy pomysł, co nowego przydałoby się na Mikro**czacie** daj znać - napisz na kanale [#wykopwnowymstylu](https://mikroczat.pl/chat/wykopwnowymstylu) lub [#mikroczat](https://mikroczat.pl/chat/mikroczat)
+Mikroczat w wersji testowej ruszył 12 kwietnia 2024 roku. Od 2024-12-31 jest w wersji beta/
 
 
-### Lista planowanych funkcji:
-
+### Lista planowanych funkcji i pomysłów
 
 - karty z pokojami w jednym oknie Mikro**czatu** (obecnie można otworzyć kilka pokoi, ale każdy w osobnym oknie / karcie przeglądarki)
-
+    
+- dodanie przycisków LennyFace ( ͡° ͜ʖ ͡°)     
+   
 - zamiana emotikonek na emotki z Gadu-Gadu na przykład:  :( :-< :-P :p :) !! ??  zamienione na 
 ![gg](https://github.com/wykopx/WykopX/assets/123825950/a132012e-08db-4580-af57-c2f64f3d9471)
-
+   
 - zamiana domyślnych systemowych emoji na emotki z Gadu-Gadu na przykład ☹😡😛😕🙂❗❓ ![gg](https://github.com/wykopx/WykopX/assets/123825950/a132012e-08db-4580-af57-c2f64f3d9471)
-
-- #losowymirekczat - czyli losowanie randomowego Mirka/Mirabelki tak jak w umarłym projekcie z 2017 roku:
+   
+- losowy czat `#losowymirekczat` - czyli losowanie randomowego Mirka/Mirabelki tak jak w umarłym projekcie z 2017 roku:
 https://wykop.pl/link/7000301/pogadaj-z-losowym-mirkiem-0-0 
 https://wykop.pl/link/4003577/pogadaj-z-losowym-mirkiem-%CA%96
 https://losowyczat.pl/
@@ -314,7 +312,6 @@ https://losowyczat.pl/
 - skórki kolorystyczne (oprócz trybów nocny/dzienny)
 
 - przycisk do przełączania skórek i trybu nocnego 
-(obecnie tryb nocny / dzienny na mikroczacie jest synchronizowany z włączonym trybem na Wykopie, jeśli weszło się na mikroczat przez przycisk `Mikroczat` 
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/2d2faf58-6ba0-4913-851d-b08249c80fbe)
 
