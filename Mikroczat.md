@@ -745,11 +745,10 @@ https://wykop.pl/wpis/32169851/dwa-tygodnie-temu-veesp-wyrzucil-mirkoczat
    
 `2021-08-08`     
 Powstaje mirkochat.pl stworzony przez `@aptitude`       
-      
-https://wykop.pl/link/6222655/mirkoczat-wrocil   
-      
+     
+   
 ![image](https://github.com/user-attachments/assets/080d35ba-a092-4220-81dd-c133d05a034f)
-
+https://wykop.pl/link/6222655/mirkoczat-wrocil  
 
 ---   
    
@@ -769,7 +768,6 @@ Pierwsze otwarcie #nocnejzmiany na Mikro**czacie** [[wpis na tagu #nocnazmiana](
 Pierwsze znalezisko i otwarcie czatu dla szerszego grona Wykopków
    
 ![image](https://github.com/user-attachments/assets/281eb13f-8b5b-4b46-9b02-bf0cdef0bac3)
-   
-
+https://wykop.pl/link/7618991/sylwester-z-wykopem-na-mirkoczat
 
    
