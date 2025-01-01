@@ -35,10 +35,13 @@ Na mikroczacie są dwa główne tryby działania: `"wykop"` i `"czat"`, które m
 
       
 Włączone oba tryby "wykop" i "czat" z domyślnym wysyłaniem nowych wiadomości na "czat":   
+   
 ![image](https://github.com/user-attachments/assets/b781e940-27a3-4b8c-8701-f4c8002d9b0c)   
         
 Włączony tryb "wykop" i wyłączony tryb "czat" (domyślnie wysyłanie nowych wiadomości na "wykop"):   
-![image](https://github.com/user-attachments/assets/479f47a0-4e82-47b1-905f-860eec0f656e)
+   
+![image](https://github.com/user-attachments/assets/423d80c0-2136-46d5-92e9-8296c7b8b245)
+
       
 Zaznaczony "ptaszek" określa czy nowe wiadomości, które piszesz wysyłane są na "wykop" (czyli na mikroblog):
 ![image](https://github.com/user-attachments/assets/6ed9a9f5-045c-4445-86ad-6ea7dd3bbd0e)
