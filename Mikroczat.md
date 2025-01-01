@@ -23,7 +23,16 @@ Wejdź na wykopowy Mikro**czat**: **https://mikroczat.pl/**
 
 Mikroczat całkowicie zmienia koncepcję korzystania z Wykopu i Mikrobloga zamieniając #tagi na **kanały tematyczne**, umożliwiając łatwiejsze pisanie wiadomości prywatnych, a także unikalna **możliwość tworzenia prywatnych pokoi** do rozmów **pomiędzy wieloma użytkownikami**.   
 
-Interfejs okna przypomina i działa jak znane serwisy typu Czateria czy Polczat - wszystkie wiadomości są wysyłane w 100% przez serwery Wykopu
+Interfejs okna przypomina i działa jak znane serwisy typu Czateria czy Polczat, a sama idea działania zbliżona jest do IRC'a lub Discorda.
+
+Na mikroczacie są dwa główne tryby działania: "wykop" i "czat", które można włączać lub wyłączać:
+   
+Włączone oba tryby "wykop" i "czat" z domyślnym wysyłaniem nowych wiadomości na "czat":   
+![image](https://github.com/user-attachments/assets/b781e940-27a3-4b8c-8701-f4c8002d9b0c)   
+     
+Włączony tryb "wykop" i wyłączony tryb "czat" (domyślnie wysyłanie nowych wiadomości na "wykop"):   
+![image](https://github.com/user-attachments/assets/8b73bdbb-f87b-498c-88d2-1dd34fe6b82e)
+
 
 ### Kanały tematyczne
 Wchodząc na kanał tematyczny **widzisz wszystkie wiadomości** wysłane przez użytkowników - zarówno wpisy jak i komentarze. 
