@@ -8,7 +8,7 @@ Wejdź na wykopowy Mikro**czat**: **https://mikroczat.pl/**
 - [Bezpieczeństwo, polityka prywatności i RODO](https://github.com/wykopx/WykopX/wiki/Mikroczat#bezpieczenstwo)
 - [Lista pomysłów i planowanych funkcji](https://github.com/wykopx/WykopX/wiki/Mikroczat#w-planach)
 - [Changelog](https://github.com/wykopx/WykopX/wiki/Mikroczat#changelog)
-- [Historia czatow na Wykopie od 2014 roku](https://github.com/wykopx/WykopX/wiki/Mikroczat#historia-czatow-na-wykopie)
+- [Historia czatow na Wykopie 2014-2025](https://github.com/wykopx/WykopX/wiki/Mikroczat#historia-czatow-na-wykopie)
     
     
      
