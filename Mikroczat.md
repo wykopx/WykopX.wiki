@@ -2,8 +2,6 @@ Wejdź na wykopowy Mikro**czat**: **https://mikroczat.pl/**
 
    
 # Spis treści
-- [Jak zalogować się na komputerze](https://github.com/wykopx/WykopX/wiki/Mikroczat#pierwsze-logowanie)
-- [Jak zalogować się na telefonie](https://github.com/wykopx/WykopX/wiki/Mikroczat#logowanie-na-telefonie)
 ---  
 - [Czym jest Mikroczat](https://github.com/wykopx/WykopX/wiki/Mikroczat#czym-jest-mikroczat)
 - [Podstawy obsługi mikroczatu](https://github.com/wykopx/WykopX/wiki/Mikroczat#podstawy-obslugi)
