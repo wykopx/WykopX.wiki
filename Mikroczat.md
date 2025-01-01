@@ -79,12 +79,13 @@ Mikroczat w wersji testowej `beta` został uruchomiony 13 kwietnia 2024 roku.
 
 ### Odpowiadanie w dyskusjach
 
-- **TRYB ODPOWIADANIA NA DYSKUSJĘ**
-  - jeśli odpowiadasz na dyskusję, pojawi się po lewej stronie kolorowy numer ID danej dyskusji   
-  - każda dyskusja ma unikalny kolor generowany na podstawie id wpisu rozpoczynającego dyskusję
-  - twoja wiadomość zostanie wysłana jako komentarz, a nie jako nowy wpis
+- **WIDOK DYSKUSJI**
+  - aby wejść w tryb dyskusji kliknij dwukrotnie w wiadomość na "mirko" lub w przycisk liczby komentarzy po prawej stronie
+  - każda dyskusja ma unikalny kolor generowany na podstawie [id] wiadomości rozpoczynającej dyskusję
+  - twoja wiadomość zostanie wysłana jako komentarz do dyskusji
+  - w widoku dyskusji pokazywany jest komunikat jak poniżej
    
-![image](https://github.com/wykopx/WykopX/assets/123825950/2cfb47a1-f349-4102-a382-24c5e77d4b9e)
+![image](https://github.com/user-attachments/assets/22886745-9d3d-47d6-bd5f-6006521fb3fd)
       
    
 - **kliknięcie prawym przyciskiem na nazwę użytkownika** w dowolnej wiadomości
