@@ -1,4 +1,4 @@
-# Limit 100 obserwowanych
+# Limit 1000 obserwowanych
 
 Wprowadzone po ponad 9 miesiącach pracy programistów wykopu `Obserwowane dyskusje` mają niestety kilka niedociągnięć.
 Na tej stronie dowiesz się jak sobie z nimi poradzić.
