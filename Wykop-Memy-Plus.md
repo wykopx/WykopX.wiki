@@ -28,6 +28,8 @@ https://wykopx.pl/cdn/c3201142/467671391f87325c72517ac188869366c7e160927f10fd765
    
 Skrypt [Wykop XS - Obrazki+](https://greasyfork.org/en/scripts/524200-wykop-xs-obrazki)   
   
+https://greasyfork.org/en/scripts/524200-wykop-xs-obrazki
+
 - uruchamia się tylko, gdy otworzysz obrazek z wykopu w nowej karcie   
 - nie jest włączony na żadnej stronie wykopu innej niż otwarty obrazek   
 - po otwarciu obrazka automatycznie przekierowuje z adresu:    
