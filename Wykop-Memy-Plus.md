@@ -1,5 +1,6 @@
 # Wykop Memy+ 
 
+
 Każdy obrazek na serwerach `Wykopu` ma adres URL w postaci:   
     
 https://wykop.pl/cdn/c3201142/467671391f87325c72517ac188869366c7e160927f10fd7656ea66254659ca71.jpg
@@ -20,11 +21,12 @@ Otwórz poniższy link i wciśnij klawisze `[H]` i `[E]`, aby obrócić wkurzone
      
 https://wykopx.pl/cdn/c3201142/467671391f87325c72517ac188869366c7e160927f10fd7656ea66254659ca71.jpg  
 
-     
+![image](https://github.com/user-attachments/assets/88b0479a-a48b-4a3e-a238-a56069e717ff)
      
 ![Nie wytrzymie znowu obróciło](https://wykop.pl/cdn/c3201142/671d42628515229dac53f831f38bd5492f519db03cae5becb54fbe06d7a5d6e3.jpg)
    
 Skrypt [Wykop XS - Obrazki+](https://greasyfork.org/en/scripts/524200-wykop-xs-obrazki)   
+  
 - uruchamia się tylko, gdy otworzysz obrazek z wykopu w nowej karcie   
 - nie jest włączony na żadnej stronie wykopu innej niż otwarty obrazek   
 - po otwarciu obrazka automatycznie przekierowuje z adresu:    
@@ -33,8 +35,3 @@ na:
 `https://wykopx.pl/cdn/.....`
 
 
-
-https://greasyfork.org/en/scripts/524200-wykop-xs-obrazki
-
-Wykop XS - Images+
-Otwiera obrazki z wykopu poprzez www.wykopx.pl - z dodatkowymi funkcjami. Otwórz dowolny obrazek na wykopie i zamień w adresie URL 'wykop.pl' na 'wykopx.pl'. Obrazek możesz obrócić, odbić lustrzanie, udostępnić, skopiować, zapisać, włączyć pełny ekran. Oprócz przycisków masz też wygodne skróty klawiaturowe do każdej z tych akcji. | Wykop Live Chat: https://mikroczat.pl | Wykop X Project: https://wykopx.pl | Wiki: https://wiki.wykopx.pl
