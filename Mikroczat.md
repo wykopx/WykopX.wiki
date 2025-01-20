@@ -779,8 +779,6 @@ Znalezisko: https://wykop.pl/link/7618991/sylwester-z-wykopem-na-mirkoczat
 # Lista Emoji obsługiwanych na Mikroczacie
 
 
-
-
 | emoji | kod |
 | --- | --- |
 | 👍 | `:+1:`|
@@ -897,7 +895,7 @@ Znalezisko: https://wykop.pl/link/7618991/sylwester-z-wykopem-na-mirkoczat
 | ✒️ | `:black_nib:` |
 | ▪️ | `:black_small_square:` |
 | 🔲 | `:black_square_button:` |
-| :blonde_man: | `:blonde_man:` |
+| 👱 | `:blonde_man:` |
 | 👱‍♀️ | `:blonde_woman:` |
 | 🌼 | `:blossom:` |
 | 🐡 | `:blowfish:` |
@@ -2010,7 +2008,7 @@ Znalezisko: https://wykop.pl/link/7618991/sylwester-z-wykopem-na-mirkoczat
 | 😋 | `:yum:` |
 | ⚡ | `:zap:` |
 | 🤐 | `:zipper_mouth_face:` |
-| 💤 | `:zzz:
+| 💤 | `:zzz:` |
 
 
 
