@@ -778,6 +778,10 @@ Znalezisko: https://wykop.pl/link/7618991/sylwester-z-wykopem-na-mirkoczat
 
 # Lista Emoji obsługiwanych na Mikroczacie
 
+Możesz wkleić emoji (na Windows skrót klawiaturowy `[WIN]`+`[.]` (kropka)
+albo wpisać na klawiaturze kod konkretnej emoji. 
+
+Na przykład wpisanie w wiadomości `:alien:` spowoduje wyświetlenie emoji 👽
 
 | emoji | kod |
 | --- | --- |
