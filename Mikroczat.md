@@ -4,6 +4,7 @@ Wejdź na wykopowy Mikro**czat**: **https://mikroczat.pl/**
 # Spis treści
 ---  
 - [Czym jest Mikroczat](https://github.com/wykopx/WykopX/wiki/Mikroczat#czym-jest-mikroczat)
+- [Lista emoji obsługiwanych na Mikroczacie](https://github.com/wykopx/WykopX/wiki/Mikroczat#lista-emoji-obs%C5%82ugiwanych-na-mikroczacie)
 - [Podstawy obsługi mikroczatu](https://github.com/wykopx/WykopX/wiki/Mikroczat#podstawy-obslugi)
 - [Bezpieczeństwo, polityka prywatności i RODO](https://github.com/wykopx/WykopX/wiki/Mikroczat#bezpieczenstwo)
 - [Changelog](https://github.com/wykopx/WykopX/wiki/Mikroczat#changelog)
