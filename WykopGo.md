@@ -46,7 +46,7 @@ https://github.com/wykopx/WykopX/wiki/Archiwum-X
 
 ---
 
-## Wyszukiwanie aktywnosci @uzytkownikow   
+# Wyszukiwanie aktywnosci @uzytkownikow   
 
 |  [Szybkie wyszukiwanie](https://github.com/wykopx/WykopX/wiki/WykopGo#Wyszukiwanie-aktywnosci-uzytkownika) |  Przykład |  
 |---|---|
@@ -57,9 +57,30 @@ https://github.com/wykopx/WykopX/wiki/Archiwum-X
 | aktywność kilku użytkowników na kilku tagach | [wykopx.pl/@mickpl,Kolanka/#nieruchomosci,heheszki](https://wykopx.pl/@mickpl,Kolanka/#nieruchomosci,heheszki) |
    
 ---
+# Obrazki+ 
+Po otwarciu dowolnego obrazka z wykopu zamień `wykop.pl` na `wykopx.pl`.   
+Otworzy Ci się ten sam obrazek z dodatkowymi opcjami pozwalającymi na obrót obrazka, odbicie w pionie/poziomie, szybkie zapisanie lub udostępnienie.
+Ciekawostka: oprócz domeny `wykopx.pl` identycznie działa również domena `mikroczat.pl`. Po dwukrotnym kliknięciu na dowolny obrazek na wykopowym czacie, otwiera się on właśnie z domeny `mikroczat.pl`.
+
+### Skrypt Wykop XS - Obrazki+
+Możesz skorzystać też ze skryptu, który przy każdym otwarciu obrazka będzie automatycznie otwierał wersję z domeny `wykopx.pl`
+   
+**[Wykop XS - Obrazki+ ](https://greasyfork.org/pl/scripts/524200-wykop-xs-obrazki+)
+https://greasyfork.org/pl/scripts/524200-wykop-xs-obrazki+   
+    
+
+### Przykład działania:   
+   
+Otwórz poniższy link i wciśnij klawisze [H] i [E], aby obrócić wkurzonego prezydenta:
+https://wykopx.pl/cdn/c3201142/467671391f87325c72517ac188869366c7e160927f10fd7656ea66254659ca71.jpg
+   
+
+   
+![image](https://github.com/user-attachments/assets/9c3f8a52-b8a6-4149-b6bd-b0042ef51d20)
+
+
 
 # Wyszukiwanie znalezisk z domeny
-### 🆕🔥 NOWE
 
 Jeśli chcesz wyszukać znaleziska z konkretnej domeny, dodaj ją po prostu po adresie `wykopx.pl/`    
 na przykład:
