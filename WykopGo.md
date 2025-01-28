@@ -76,7 +76,7 @@ https://github.com/wykopx/WykopX/wiki/Archiwum-X
 ---   
    
 # Obrazki+ 
-Po otwarciu dowolnego obrazka z wykopu zamień w jego adresie `wykop.pl` na `wykopx.pl`.    
+Po otwarciu dowolnego obrazka z wykopu zamień w jego adresie `wykop.pl` na `wykopx.pl`:    
       
    
 ![image](https://github.com/user-attachments/assets/415abffd-d9e9-4412-ab7e-1f6db59047b6)
