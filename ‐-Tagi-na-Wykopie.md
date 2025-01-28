@@ -63,9 +63,10 @@ Jeśli interesuje Cię jakaś konkretna informacja dotycząca statystyk i #tagó
 
 Poniżej tabela z najpopularniejszymi tagami na wykopie, obserwowanymi przez ponad 1000 użytkowników.      
    
-(✔) Podczas zakładania konta na Wykopie, w drugim kroku, Wykop pokazuje listę 40 wybranych tagów. Tagi te oznaczone są w tabeli znakiem ✔.
-Aby kontynuować proces zakładania konta, nowy użytkownik musi wybrać minimum 3 tagi z tej listy do zaobserwowania.
-   
+(✔) Podczas zakładania konta na Wykopie, w drugim kroku, Wykop pokazuje listę 40 wybranych tagów.    
+Tagi te oznaczone są w tabeli znakiem ✔.   
+Aby kontynuować proces zakładania konta, nowy użytkownik musi wybrać minimum 3 tagi z tej listy do zaobserwowania.   
+      
 ![image](https://github.com/user-attachments/assets/d57c477f-cda5-4398-bc36-10a0840bd2ad)
    
 
