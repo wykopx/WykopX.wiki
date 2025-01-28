@@ -47,18 +47,18 @@ https://github.com/wykopx/WykopX/wiki/Archiwum-X
 
 |  Skrót |  Przykład |  
 |---|---|
-| szybkie przechodzenie na tag	|  [wykopx.pl/ciekawostki](https://wykopx.pl/ciekawostki)	|  
-| szybkie przechodzenie na tag	|  [wykopx.pl/#ciekawostki](https://wykopx.pl/#ciekawostki)	|  
+| [wykopx.pl/ciekawostki](https://wykopx.pl/ciekawostki)	|  szybkie przechodzenie na tag	|  
+| [wykopx.pl/#ciekawostki](https://wykopx.pl/#ciekawostki)      |  szybkie przechodzenie na tag|  
    
 ### Szybkie przechodzenie na profil @użytkownika
 
 |  Skrót |  Przykład |  
 |---|---|
-|  szybkie przechodzenie na profil użytkownika	|  [wykopx.pl/@paliwoda](https://wykopx.pl/@paliwoda)	| 
-|  szybkie przechodzenie na profil użytkownika	|  [wykopx.pl/Paliwoda](https://wykopx.pl/Paliwoda)	| 
-|  szybkie przechodzenie na profil użytkownika	|  [wykopx.pl/NadiaFrance](https://wykopx.pl/NadiaFrance)	| 
-|  szybkie przechodzenie na profil użytkownika	|  [wykopx.pl/m__b](https://wykopx.pl/m__b)	| 
-|  szybkie przechodzenie na profil użytkownika	|  [wykopx.pl/rol-ex](https://wykopx.pl/rol-ex)	| 
+| [wykopx.pl/@paliwoda](https://wykopx.pl/@paliwoda)	|   szybkie przechodzenie na profil użytkownika	|  
+| [wykopx.pl/Paliwoda](https://wykopx.pl/Paliwoda)	|   szybkie przechodzenie na profil użytkownika	|  
+| [wykopx.pl/NadiaFrance](https://wykopx.pl/NadiaFrance)	|   szybkie przechodzenie na profil użytkownika	|  
+| [wykopx.pl/m__b](https://wykopx.pl/m__b)	|   szybkie przechodzenie na profil użytkownika	|  
+| [wykopx.pl/rol-ex](https://wykopx.pl/rol-ex)	|   szybkie przechodzenie na profil użytkownika	|  
    
 
 ---
