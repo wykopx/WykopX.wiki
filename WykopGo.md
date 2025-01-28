@@ -83,7 +83,19 @@ Po otwarciu dowolnego obrazka z wykopu zamień w jego adresie `wykop.pl` na `wyk
    
    
 Otworzy Ci się ten sam obrazek z **dodatkowymi opcjami** pozwalającymi na obrót obrazka, odbicie w pionie/poziomie, szybkie zapisanie lub udostępnienie na inne urządzenie, przez komunikatory lub otwarcie w programie graficznym.   
-   
+
+Obrazek otwiera się zawsze na ciemnym tle, dzięki czemu nie widzisz oślepiających w nocy białych pasków po bokach lub z góry i z dołu.   
+
+Dostępnych jest wiele skrótów klawiaturowych m.in.:   
+`[E]` - obracanie w lewo   
+`[R]` - obrazanie w prawo   
+`[H]` - odbicie lustrzane w poziomie    
+`[V]` - odbicie lustrzane w pionie    
+`[F1]` - pobieranie obrazka i zapisanie na dysku/w pamięci smartfona   
+`[F11]` - pełny ekran   
+`[ESC]` - zamknięcie karty z obrazkiem   
+
+
 Ciekawostka: oprócz domeny `wykopx.pl` identycznie działa również domena `mikroczat.pl`.    
 Po dwukrotnym kliknięciu na dowolny obrazek na wykopowym czacie, otwiera się on właśnie z domeny `mikroczat.pl`.   
    
