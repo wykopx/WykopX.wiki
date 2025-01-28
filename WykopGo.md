@@ -10,8 +10,8 @@
 - [Obrazki+](https://github.com/wykopx/WykopX/wiki/WykopGo#obrazki) - wyświetlanie dodatkowych opcji przy obrazkach 
    
 ### Wyszukiwanie w Wykop Go:   
-- [wykopx.pl/#heheszki][(https://github.com/wykopx/WykopX/wiki/WykopGo#tagi-i-u%C5%BCytkownicy) - szybkie przechodzenie na dowolny #tag
-- [wykopx.pl/@NadiaFrance][(https://github.com/wykopx/WykopX/wiki/WykopGo#tagi-i-u%C5%BCytkownicy) - szybkie przechodzenie na profil @użytkownika
+- [wykopx.pl/#heheszki](https://github.com/wykopx/WykopX/wiki/WykopGo#tagi-i-u%C5%BCytkownicy) - szybkie przechodzenie na dowolny #tag
+- [wykopx.pl/@NadiaFrance](https://github.com/wykopx/WykopX/wiki/WykopGo#tagi-i-u%C5%BCytkownicy) - szybkie przechodzenie na profil @użytkownika
 - [wykopx.pl/@NadiaFrance/#heheszki](https://github.com/wykopx/WykopX/wiki/WykopGo#wyszukiwanie-aktywnosci-uzytkownikow) - szybkie wyszukiwanie aktywności użytkownika na konkretnych tagach
 - [wykopx.pl/rmf24.pl](https://github.com/wykopx/WykopX/wiki/WykopGo#wyszukiwanie-znalezisk-z-domeny) - wyszukiwanie wszystkich znalezisk z wybranej domeny   
    
