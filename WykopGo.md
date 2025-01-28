@@ -77,6 +77,10 @@ https://github.com/wykopx/WykopX/wiki/Archiwum-X
    
 # Obrazki+ 
 Po otwarciu dowolnego obrazka z wykopu zamień w jego adresie `wykop.pl` na `wykopx.pl`.    
+      
+   
+![image](https://github.com/user-attachments/assets/415abffd-d9e9-4412-ab7e-1f6db59047b6)
+   
    
 Otworzy Ci się ten sam obrazek z **dodatkowymi opcjami** pozwalającymi na obrót obrazka, odbicie w pionie/poziomie, szybkie zapisanie lub udostępnienie na inne urządzenie, przez komunikatory lub otwarcie w programie graficznym.   
    
