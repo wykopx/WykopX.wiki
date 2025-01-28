@@ -16,7 +16,7 @@
 - [wykopx.pl/rmf24.pl](https://github.com/wykopx/WykopX/wiki/WykopGo#wyszukiwanie-znalezisk-z-domeny) - wyszukiwanie wszystkich znalezisk z wybranej domeny   
    
 ### Skracanie adresów Wykopu:   
-- [Skracanie adresów do wpisów i znalezisk](https://github.com/wykopx/WykopX/wiki/WykopGo#skracacz-linkow-wykop-go)
+- [Skracanie adresów wpisów, komentarzy i znalezisk](https://github.com/wykopx/WykopX/wiki/WykopGo#skracacz-linkow-wykop-go)
 - [Kody GXC](https://github.com/wykopx/WykopX/wiki/WykopGo#skracacz-linkow-wykop-go)
    
       
