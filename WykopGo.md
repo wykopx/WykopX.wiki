@@ -93,7 +93,7 @@ Skrypt dostępny tutaj: https://greasyfork.org/pl/scripts/524200-wykop-xs-obrazk
     
 ### Przykład działania:      
       
-Otwórz poniższy link i wciśnij klawisze [H] i [E], aby obrócić wkurzonego prezydenta:    
+Otwórz poniższy link i wciśnij klawisze `[H]` i `[E]`, aby obrócić wkurzonego prezydenta:    
    
 https://wykopx.pl/cdn/c3201142/467671391f87325c72517ac188869366c7e160927f10fd7656ea66254659ca71.jpg
       
