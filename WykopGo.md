@@ -5,6 +5,23 @@
    
 `Wykop Go` pozwala na kilka trików ułatwiających korzystanie z Wykopu przez użycie domeny `www.wykopx.pl` na przykład szybkie przechodzenie na konkretny wpis lub znalezisko, na #tag, na profil @użytkownika lub wyszukiwanie aktywności wybranych użytkowników na dowolnym #tagu.
    
+Funkcje Wykop Go:
+- [Archiwum X](https://github.com/wykopx/WykopX/wiki/WykopGo#archiwum-x) - archiwum usuniętych/wymoderowanych wpisów
+- [Obrazki+](https://github.com/wykopx/WykopX/wiki/WykopGo#obrazki) - wyświetlanie dodatkowych opcji przy obrazkach 
+
+Wyszukiwanie w Wykop Go:
+- [Skrót wykopx.pl/#heheszki][(https://github.com/wykopx/WykopX/wiki/WykopGo#tagi-i-u%C5%BCytkownicy) - szybkie przechodzenie na dowolny #tag
+- [Skrót wykopx.pl/@NadiaFrance][(https://github.com/wykopx/WykopX/wiki/WykopGo#tagi-i-u%C5%BCytkownicy) - szybkie przechodzenie na profil @użytkownika
+- [Wyszukiwanie wykopx.pl/@NadiaFrance/#heheszki](https://github.com/wykopx/WykopX/wiki/WykopGo#wyszukiwanie-aktywnosci-uzytkownikow) - szybkie wyszukiwanie aktywności użytkownika na konkretnych tagach
+- [Skrót wykopx.pl/rmf24.pl](https://github.com/wykopx/WykopX/wiki/WykopGo#wyszukiwanie-znalezisk-z-domeny) - wyszukiwanie wszystkich znalezisk z wybranej domeny
+
+Skracanie adresów Wykopu:
+- [Skracanie adresów do wpisów i znalezisk](https://github.com/wykopx/WykopX/wiki/WykopGo#skracacz-linkow-wykop-go)
+- [Kody GXC](https://github.com/wykopx/WykopX/wiki/WykopGo#skracacz-linkow-wykop-go)
+
+   
+---
+   
 # Archiwum X   
    
 Jeśli trafisz na usunięty wpis (błąd 404), wystarczy w adresie URL zmienić domenę `wykop.pl` na `wykopx.pl`.   
@@ -70,7 +87,7 @@ Po dwukrotnym kliknięciu na dowolny obrazek na wykopowym czacie, otwiera się o
 ### Skrypt Wykop XS - Obrazki+   
 Możesz skorzystać też ze [skryptu](https://greasyfork.org/pl/scripts/524200-wykop-xs-obrazki+), który przy każdym otwarciu obrazka będzie automatycznie otwierał wersję z domeny `wykopx.pl`:
    
-**[Wykop XS - Obrazki+](https://greasyfork.org/pl/scripts/524200-wykop-xs-obrazki+)      
+**[Wykop XS - Obrazki+](https://greasyfork.org/pl/scripts/524200-wykop-xs-obrazki+)**      
 Skrypt dostępny tutaj: https://greasyfork.org/pl/scripts/524200-wykop-xs-obrazki+      
       
     
