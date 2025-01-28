@@ -85,11 +85,11 @@ Po dwukrotnym kliknięciu na dowolny obrazek na wykopowym czacie, otwiera się o
    
    
 ### Skrypt Wykop XS - Obrazki+   
-Możesz skorzystać też ze [skryptu](https://greasyfork.org/pl/scripts/524200-wykop-xs-obrazki+), który przy każdym otwarciu obrazka będzie automatycznie otwierał wersję z domeny `wykopx.pl`:
-   
-**[Wykop XS - Obrazki+](https://greasyfork.org/pl/scripts/524200-wykop-xs-obrazki+)**      
-Skrypt dostępny tutaj: https://greasyfork.org/pl/scripts/524200-wykop-xs-obrazki+      
+Możesz skorzystać też ze [skryptu](https://greasyfork.org/pl/scripts/524200-wykop-xs-obrazki+), który przy każdym otwarciu obrazka będzie automatycznie zamiast samego obrazka z wykopu będzie otwierał go z dodatkowymi przyciskami na domenie `wykopx.pl`:   
       
+**[Wykop XS - Obrazki+](https://greasyfork.org/pl/scripts/524200-wykop-xs-obrazki+)**         
+Skrypt dostępny tutaj: https://greasyfork.org/pl/scripts/524200-wykop-xs-obrazki+        
+         
     
 ### Przykład działania:      
       
