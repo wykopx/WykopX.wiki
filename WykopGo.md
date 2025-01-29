@@ -105,8 +105,10 @@ Dostępnych jest wiele skrótów klawiaturowych m.in.:
 - `[ESC]` - zamknięcie karty z obrazkiem   
 
 
-Ciekawostki: 
-- oprócz domeny `wykopx.pl` identycznie działa również domena `mikroczat.pl`. Po dwukrotnym kliknięciu na dowolny obrazek na wykopowym czacie, otwiera się on właśnie z domeny `mikroczat.pl`.   
+Ciekawostki:    
+- oprócz domeny `wykopx.pl` identycznie działa również domena `mikroczat.pl`. 
+Po dwukrotnym kliknięciu na dowolny obrazek na [wykopowym czacie](https://github.com/wykopx/WykopX/wiki/Mikroczat), otwiera się on właśnie z domeny `mikroczat.pl`.   
+   
 - możesz też użyć adresu `wykopx.pl/d/...` wtedy przeglądarka od razu rozpocznie pobieranie obrazka zamiast go wyświetlić
    
    
