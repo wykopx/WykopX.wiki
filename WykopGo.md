@@ -81,6 +81,15 @@ Po otwarciu dowolnego obrazka z wykopu zamień w jego adresie `wykop.pl` na `wyk
    
 ![image](https://github.com/user-attachments/assets/415abffd-d9e9-4412-ab7e-1f6db59047b6)
    
+|  Przykład |  
+|---|
+| Adres URL do Obrazka+ |
+|  https://wykopx.pl/cdn/c3201142/467671391f87325c72517ac188869366c7e160927f10fd7656ea66254659ca71.jpg  |  
+|  https://mikroczat.pl/cdn/c3201142/467671391f87325c72517ac188869366c7e160927f10fd7656ea66254659ca71.jpg  |  
+| Adres URL - pobranie obrazka |
+|  https://wykopx.pl/d/c3201142/467671391f87325c72517ac188869366c7e160927f10fd7656ea66254659ca71.jpg  |  
+| Oryginalny adres URL obrazka na serwerze Wykopu |
+|  https://wykop.pl/cdn/c3201142/467671391f87325c72517ac188869366c7e160927f10fd7656ea66254659ca71.jpg  |  
    
 Otworzy Ci się ten sam obrazek z **dodatkowymi opcjami** pozwalającymi na obrót obrazka, odbicie w pionie/poziomie, szybkie zapisanie lub udostępnienie na inne urządzenie, przez komunikatory lub otwarcie w programie graficznym.   
 
@@ -96,8 +105,9 @@ Dostępnych jest wiele skrótów klawiaturowych m.in.:
 - `[ESC]` - zamknięcie karty z obrazkiem   
 
 
-Ciekawostka: oprócz domeny `wykopx.pl` identycznie działa również domena `mikroczat.pl`.    
-Po dwukrotnym kliknięciu na dowolny obrazek na wykopowym czacie, otwiera się on właśnie z domeny `mikroczat.pl`.   
+Ciekawostki: 
+- oprócz domeny `wykopx.pl` identycznie działa również domena `mikroczat.pl`. Po dwukrotnym kliknięciu na dowolny obrazek na wykopowym czacie, otwiera się on właśnie z domeny `mikroczat.pl`.   
+- możesz też użyć adresu `wykopx.pl/d/...` wtedy przeglądarka od razu rozpocznie pobieranie obrazka zamiast go wyświetlić
    
    
 ### Skrypt Wykop XS - Obrazki+   
