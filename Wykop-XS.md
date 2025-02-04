@@ -130,19 +130,20 @@ https://greasyfork.org/pl/scripts/458860-wykop-xs
 
 ### Mini-skrypty Wykop XS
 Jeśli nie chcesz instalować głównego skryptu Wykop XS, a chcesz skorzystać z konkretnych funkcji, możesz wybrać zamiast niego jeden z mini-skryptów Wykop XS, wybierz odpowiedni skrypt, z którego chcesz skorzystać poniżej.   
+
+Znajduja się one na stronie:
+https://skrypty.wykopx.pl
    
 Jeśli dodasz jednak Wykop XS nie musisz dodawać mini-skryptów, ponieważ Wykop XS posiada wszystkie funkcje zawarte w pozostałych mini skryptach.    
 Są one stworzone dla osób, które nie chcą instalować głównego skryptu Wykop XS.   
     
 - `Wykop XS - Lista plusujących, animowane awatary, przycisk ulubione:` https://greasyfork.org/pl/scripts/489949-wykop-xs-lista-plusujacych
-- `Wykop XS - Logowanie na Mikroczat:` https://greasyfork.org/pl/scripts/489949-wykop-xs-mikroczat
 - `Wykop XS - BanInfo:` https://greasyfork.org/pl/scripts/490495-wykop-xs-ban-info
 - `Wykop XS - XHR Blocker:` https://greasyfork.org/pl/scripts/486722-wykop-xs-xhr-blocker
      
    
 `UWAGA`
 Każdy ze skryptów Wykop XS ma wbudowane i domyślnie włączone funkcje:
-- naprawiania nieznikającej ikonki z liczbą powiadomień po przeczytaniu wszystkich powiadomień
 - blokowania wszystkich reklam na wykopie
    
        
@@ -153,7 +154,7 @@ Każdy ze skryptów Wykop XS ma wbudowane i domyślnie włączone funkcje:
 [![image](https://user-images.githubusercontent.com/123825950/217402891-f5f2b38c-5b86-4e63-9757-fc862e5a1307.png)](https://greasyfork.org/scripts/458860-wykop-xs/code/Wykop%20XS.user.js)
 
 
-3. Kliknij na `Zainstaluj` w Tampermonkey:
+3. Kliknij na `Zainstaluj` w ViolentMonkey:
 
 ![image](https://user-images.githubusercontent.com/123825950/217635248-8482c9c1-acd1-4f20-a1c0-123355be428a.png)
 
