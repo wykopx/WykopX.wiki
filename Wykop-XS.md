@@ -79,14 +79,16 @@ Dwa z najbardziej znanych i popularnych to
 Zainstaluj jedno z tych rozszerzeń, aby móc włączać skrypty.  
 
 ### Tampermonkey
-Wykop XS przez kilka lat działał również w rozszerzeniu Tampermonkey. Jednak od grudnia 2024 zmiany na Wykopie spowodowały, że rozszerzenie TamperMonkey zainstalowane na komputerach przestało poprawnie działać, dlatego zalecane jest skorzystanie z ViolentMonkey, który jest przetestowany i działa bez żadnych problemów. Co ciekawe skrypty Wykop XS działają na TamperMonkey zainstalowanym na smartfonach bez problemu.
+Wykop XS przez kilka lat działał również w rozszerzeniu Tampermonkey. Jednak od grudnia 2024 zmiany na Wykopie spowodowały, że **rozszerzenie TamperMonkey zainstalowane na komputerach przestało poprawnie działać**, dlatego zalecane jest skorzystanie z **ViolentMonkey**, który jest przetestowany i działa bez żadnych problemów. 
+
+Co ciekawe skrypty Wykop XS działają na **TamperMonkey zainstalowanym na smartfonach bez problemu**.
 
 ### GreaseMonkey
 Nie testowaliśmy rozszerzenia GreaseMonkey więc nie wiemy czy działają na nim skrypty Wykop XS.
    
 
     
-### Na smartfonach   
+# Na smartfonach   
    
 Jeśli chcesz zainstalować skrypt na telefonie - musisz skorzystać z przeglądarki, która obsługuje rozszerzenia. 
 Obecnie jest to możliwe na 3 mobilnych przeglądarkach: Kiwi Browser, Firefox, Edge Canary.   
