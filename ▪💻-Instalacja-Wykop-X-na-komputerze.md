@@ -67,26 +67,27 @@ Jeśli nie chcesz, przejdź do **Kroku 5. Konfiguracja Wykop X Style**
 ***  
 
 # **Krok 3.** 
-**Zainstaluj rozszerzenie TamperMonkey:**
-_(Możesz też zainstalować dowolne inne rozszerzenie obsługujące skrypty np. ViolentMonkey)_
+**Zainstaluj rozszerzenie ViolentMonkey:**
 
-[Chrome](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)     
-[Edge](https://microsoftedge.microsoft.com/addons/detail/tampermonkey/iikmkjmpaadaobahmlepeloendndfphd)      
-[Firefox](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/)     
-[Opera](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=en)   
-[Safari](https://apps.apple.com/us/app/tampermonkey/id1482490089)   
-[Kiwi Browser](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)   (Android)
+[Chrome](https://chrome.google.com/webstore/detail/violent-monkey/jinjaccalgkegednnccohejagnlnfdag)     
+[Edge](https://microsoftedge.microsoft.com/addons/detail/eeagobfjdenkkddmbclomhiblgggliao)      
+[Firefox](https://addons.mozilla.org/firefox/addon/violentmonkey/)     
+[Opera](https://chrome.google.com/webstore/detail/violent-monkey/jinjaccalgkegednnccohejagnlnfdag)   
+[Kiwi Browser](https://chrome.google.com/webstore/detail/violent-monkey/jinjaccalgkegednnccohejagnlnfdag)   (Android)
+[Edge Mobile](https://chrome.google.com/webstore/detail/violent-monkey/jinjaccalgkegednnccohejagnlnfdag)   (Android)
+[Firefox Mobile](https://addons.mozilla.org/firefox/addon/violentmonkey/)       (Android) 
 
 
 # **Krok 4.** 
-**Zainstaluj skrypt Wykop XS:**
+**Zainstaluj skrypt Wykop XS** lub dowolny mini-skrypt Wykop XS
+
+Listę wszystkich skryptów Wykop XS znajdziesz na:
+https://skrypty.wykopx.pl
 
 
-Wykop XS na greasyfork.org: https://greasyfork.org/pl/scripts/458860-Wykop-XS  
+Kliknij przycisk `Zainstaluj skrypt` i potwierdź instalację w VilentMonkey
 
-Kliknij przycisk `Zainstaluj skrypt` i potwierdź instalację w Tampermonkey
-
-![image](https://github.com/wykopx/WykopX/assets/123825950/2753b0c0-4dbe-437f-b216-f1025f3e5b44)
+![image](https://github.com/user-attachments/assets/e863015d-376d-4eb5-9cd2-62d5877f5ead)
    
 
     
