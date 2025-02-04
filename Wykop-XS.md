@@ -156,16 +156,15 @@ Każdy ze skryptów Wykop XS ma wbudowane i domyślnie włączone funkcje:
 
 3. Kliknij na `Zainstaluj` w ViolentMonkey:
 
-![image](https://user-images.githubusercontent.com/123825950/217635248-8482c9c1-acd1-4f20-a1c0-123355be428a.png)
+![image](https://github.com/user-attachments/assets/1eec9a05-cb39-46a3-900b-e5f742465d38)
 
-Albo zamiast kroków 1-3 po prostu wejdź na http://script.wykopx.pl  
-Pojawi się od razu to samo okno co w punkcie 3.   
    
   
 Gotowe :)   
   
-Domyślnie Wykop X Style włącza wszystkie funkcje Wykop XS. 
-Możesz je konfigurować za pomocą ustawień w Wykop X Style.
+
+Jeśli korzystasz również ze styli Wykop X Style lub Wykop X Style Blank to domyślnie wszystkie funkcje Wykop XS są włączone. 
+Możesz je konfigurować, zmieniać ustawienia lub wyłączać za pomocą ustawień w Wykop X Style.
 
 Wszystkie funkcje Wykop XS, które możesz włączyć, wyłączyć lub dostosować oznaczone są ikonką: ❎
 
