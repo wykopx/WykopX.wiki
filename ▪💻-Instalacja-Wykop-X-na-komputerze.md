@@ -12,9 +12,9 @@ Poniższa instrukcja pomoże Ci zainstalować i skonfigurować Wykop X Style ora
 Pobierz rozszerzenie odpowiednie dla swojej przeglądarki:    
 [Chrome](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)     
 [Edge](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)      
-[Firefox](https://addons.mozilla.org/pl/firefox/addon/styl-us/)      
-[Safari - 'Cascadea'](https://apps.apple.com/app/cascadea/id1432182561)    
-[Kiwi Browser](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne) (Android) 
+[Firefox](https://addons.mozilla.org/pl/firefox/addon/styl-us/)         
+[Safari - 'Cascadea'](https://apps.apple.com/app/cascadea/id1432182561)       
+[Kiwi Browser](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne) (Android)    
     
 
 [Opera](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)     
@@ -72,19 +72,19 @@ Jeśli nie chcesz, przejdź do **Kroku 5. Konfiguracja Wykop X Style**
 [Chrome](https://chrome.google.com/webstore/detail/violent-monkey/jinjaccalgkegednnccohejagnlnfdag)     
 [Edge](https://microsoftedge.microsoft.com/addons/detail/eeagobfjdenkkddmbclomhiblgggliao)      
 [Firefox](https://addons.mozilla.org/firefox/addon/violentmonkey/)     
-[Opera](https://chrome.google.com/webstore/detail/violent-monkey/jinjaccalgkegednnccohejagnlnfdag)   
-[Kiwi Browser](https://chrome.google.com/webstore/detail/violent-monkey/jinjaccalgkegednnccohejagnlnfdag)   (Android)
-[Edge Mobile](https://chrome.google.com/webstore/detail/violent-monkey/jinjaccalgkegednnccohejagnlnfdag)   (Android)
-[Firefox Mobile](https://addons.mozilla.org/firefox/addon/violentmonkey/)       (Android) 
-
-
-# **Krok 4.** 
-**Zainstaluj skrypt Wykop XS** lub dowolny mini-skrypt Wykop XS
-
-Listę wszystkich skryptów Wykop XS znajdziesz na:
-https://skrypty.wykopx.pl
-
-
+[Opera](https://chrome.google.com/webstore/detail/violent-monkey/jinjaccalgkegednnccohejagnlnfdag)       
+[Kiwi Browser](https://chrome.google.com/webstore/detail/violent-monkey/jinjaccalgkegednnccohejagnlnfdag)   (Android)      
+[Edge Mobile](https://chrome.google.com/webstore/detail/violent-monkey/jinjaccalgkegednnccohejagnlnfdag)   (Android)      
+[Firefox Mobile](https://addons.mozilla.org/firefox/addon/violentmonkey/)       (Android)     
+    
+   
+# **Krok 4.**    
+**Zainstaluj skrypt Wykop XS** lub dowolny mini-skrypt Wykop XS   
+    
+Listę wszystkich skryptów Wykop XS znajdziesz na:       
+https://skrypty.wykopx.pl    
+    
+     
 Kliknij przycisk `Zainstaluj skrypt` i potwierdź instalację w VilentMonkey
 
 ![image](https://github.com/user-attachments/assets/e863015d-376d-4eb5-9cd2-62d5877f5ead)
