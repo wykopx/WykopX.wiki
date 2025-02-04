@@ -56,7 +56,6 @@ Włączanie, wyłączanie i zmiana opcji Wykop XS dokonywana jest za pomocą pan
 Ikonka emoji ❎ wyświetlana jest przy opcjach, które **wymagają do poprawnego działania** skryptu _Wykop XS_.
 
 
-Upewnij się że Tampermonkey [automatycznie aktualizuje go do nowych wersji](https://github.com/wykopx/WykopX/wiki/Wykop-XS#w%C5%82%C4%85cz-utomatyczne-aktualizacje-skryptu-w-tampermonkey).
 
 
 ![image](https://github.com/wykopx/WykopX/assets/123825950/738e2b99-80cc-4663-8029-31c9935f6f82)  
@@ -71,15 +70,6 @@ Aby zainstalować skrypt **Wykop XS** musisz mieć w przeglądarce rozszerzenie,
 
 Dwa z najbardziej znanych i popularnych to 
 
-**Tampermonkey:**  
-[Chrome](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=pl),   
-[Edge](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=pl),   
-[Opera](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=pl),  
-[Firefox](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/),   
-[Safari](https://apps.apple.com/us/app/tampermonkey/id1482490089),   
-[Opera](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=pl)    
-
-
 **Violentmonkey:**  
 [Chrome](https://chrome.google.com/webstore/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag?hl=pl),   
 [Edge](https://chrome.google.com/webstore/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag?hl=pl&edge),   
@@ -87,6 +77,12 @@ Dwa z najbardziej znanych i popularnych to
 [Firefox](https://addons.mozilla.org/en-US/firefox/addon/violentmonkey/)  
    
 Zainstaluj jedno z tych rozszerzeń, aby móc włączać skrypty.  
+
+### Tampermonkey
+Wykop XS przez kilka lat działał również w rozszerzeniu Tampermonkey. Jednak od grudnia 2024 zmiany na Wykopie spowodowały, że rozszerzenie TamperMonkey zainstalowane na komputerach przestało poprawnie działać, dlatego zalecane jest skorzystanie z ViolentMonkey, który jest przetestowany i działa bez żadnych problemów. Co ciekawe skrypty Wykop XS działają na TamperMonkey zainstalowanym na smartfonach bez problemu.
+
+### GreaseMonkey
+Nie testowaliśmy rozszerzenia GreaseMonkey więc nie wiemy czy działają na nim skrypty Wykop XS.
    
 
     
@@ -96,25 +92,22 @@ Jeśli chcesz zainstalować skrypt na telefonie - musisz skorzystać z przegląd
 Obecnie jest to możliwe na 3 mobilnych przeglądarkach: Kiwi Browser, Firefox, Edge Canary.   
    
 ### Kiwi Browser, Firefox
-Rozszerzenia Tampermonkey oraz ViolentMonkey działają bez problemu
+Rozszerzenia ViolentMonkey działa bez problemu
    
 - przeglądarka mobilna [Kiwi Browser](https://github.com/wykopx/WykopX/wiki/%E2%96%AA%F0%9F%93%B1-Instalacja-Wykop-X-na-Androidzie)   
 - przeglądarka mobilna [Firefox Nightly](https://play.google.com/store/apps/details?id=org.mozilla.fenix)   
    
 
 ### Edge   
-Od niedawna rozszerzenia obsługuje też na smartfonach przeglądarka Edge (w wersji Canary)   
-   
-- przeglądarka mobilna [Edge Canary](https://play.google.com/store/apps/details?id=com.microsoft.emmx.canary&hl=en_CA)
-   
-UWAGA! W mobilnej aplikacji Edge Canary rozszerzenia **Tampermonkey i ViolentMonkey nie działają** poprawnie.    
-  
-Natomiast bezproblemowo działa rozszerzenie   
-[Ace Script for Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/ace-script-for-microsoft-/jollcmlmongdaenbbcffkenckdflhafn)
-   
+Od niedawna rozszerzenia obsługuje też na smartfonach przeglądarka Edge:
+
+Wykop XS możesz dodać w dowolnym z poniższych rozszerzeń w Edge Mobile na smarfonach:
+- ViolentMonkey
+- TamperMonkey
+
+- [Ace Script for Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/ace-script-for-microsoft-/jollcmlmongdaenbbcffkenckdflhafn)
 Extension ID tego rozszerzenia, które trzeba podać to:   
-   
-    jollcmlmongdaenbbcffkenckdflhafn
+    `jollcmlmongdaenbbcffkenckdflhafn`
       
     
 ![image](https://github.com/wykopx/WykopX/assets/123825950/2aa27e84-6bc2-4079-8851-0bc4c80a2cc5)
