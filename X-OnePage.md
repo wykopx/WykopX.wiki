@@ -2,12 +2,17 @@
 [https://buycoffee.to/wykopx](https://buycoffee.to/wykopx)
 ---
    
----
 # Wykop XS - OnePage Komentarze i Notatki
 ### **Wykopowy Depaginator - wczytuje wszystkie komentarze i notatki na jednej stronie usuwając wykopową paginację**
     
    
+Skrypt do dodania w ViolentMonkey znajduje się tutaj:
+https://greasyfork.org/en/scripts/524988-wykop-xs-onepage-komentarze-i-notatki
+      
    
+---
+
+
 # KOMENTARZE
 domyślnie wykop dzieli komentarze na strony, jeśli jest ich **ponad 50** (dla zalogowanego użytkownika) lub **ponad 25** (dla niezalogowanych)
 
