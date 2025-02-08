@@ -40,7 +40,7 @@ tylko jako: `"pierwsza strona / 150 komentarzy"`
    
 # NOTATKI 
 
-Po wejściu na swój profil w panel notatek (np. https://wykop.pl/ludzie/TwojNick/notatki )
+Po wejściu na swój profil w panel notatek (np. `https://wykop.pl/ludzie/TwojNick/notatki` )
 wykop dzieli notatki wyświetlając **tylko 50 pierwszych notatek**, resztę dzieli na strony. 
 Jeśli masz sporo notatek (kilkaset/kilka tysięcy) przechodzenie pomiędzy dziesiątkami stron jest bezsensowne, a znalezienie czegokolwiek praktycznie niemożliwe.
 
@@ -75,7 +75,7 @@ tylko jako: `"pierwsza strona / 605 notatek"`
    
 
 # NOTATKI NA PROFILU
-po wejściu na swój profil (np. https://wykop.pl/ludzie/TwojNick )   
+po wejściu na swój profil (np. `https://wykop.pl/ludzie/TwojNick` )   
 w panelu bocznym po prawej stronie Wykop wyświetla 3 najnowsze notatki   
    
 - ten skrypt **ładuje 50 najnowszych notatek** w panelu bocznym na Twoim profilu zamiast domyślnie 3 notatek    
