@@ -1,4 +1,5 @@
-### 💲 Możesz zostać patronem i wesprzeć projekt Wykop X:    
+   
+💲 Możesz zostać patronem i wesprzeć projekt Wykop X:    
 [https://buycoffee.to/wykopx](https://buycoffee.to/wykopx)
 ---
    
