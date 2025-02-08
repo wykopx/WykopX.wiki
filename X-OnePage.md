@@ -3,7 +3,7 @@
 ---
    
 # Wykop XS - OnePage Komentarze i Notatki
-### **Wykopowy Depaginator - wczytuje wszystkie komentarze i notatki na jednej stronie usuwając wykopową paginację**
+**Wykopowy Depaginator** - wczytuje wszystkie komentarze i notatki na jednej stronie usuwając wykopową paginację
     
    
 Skrypt do dodania w ViolentMonkey znajduje się tutaj:   
