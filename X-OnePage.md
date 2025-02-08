@@ -6,8 +6,8 @@
 **Wykopowy Depaginator** - wczytuje wszystkie komentarze i notatki na jednej stronie usuwając wykopową paginację
     
    
-Skrypt do dodania w ViolentMonkey znajduje się tutaj:   
-https://greasyfork.org/en/scripts/524988-wykop-xs-onepage-komentarze-i-notatki
+Skrypt do dodania w ViolentMonkey znajduje się tutaj:     
+https://greasyfork.org/pl/scripts/524988-wykop-xs-onepage-komentarze-i-notatki
       
    
 ---
