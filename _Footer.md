@@ -1,8 +1,11 @@
 Skrypty:   
 ⭐ **Wykop XS** https://greasyfork.org/en/scripts/458860-wykop-xs   
-⭐ **Wykop XS - lista plusujących** https://greasyfork.org/pl/scripts/489949-wykop-xs-lista-plusujacych   
-⭐ **Wykop XS - informacje o banach** https://greasyfork.org/pl/scripts/490495-wykop-xs-ban-info   
-⭐ **Wykop XS - XHR Blocker** https://greasyfork.org/pl/scripts/486722-wykop-xs-xhr-blocker   
+⭐ **Wykop XS - lista plusujących** https://github.com/wykopx/WykopX/wiki/X-Lista-plusujacych   
+⭐ **Wykop XS - Ban-Info - informacje o banach** https://github.com/wykopx/WykopX/wiki/X-Informacje-o-banach   
+⭐ **Wykop XS - XHR Blocker** https://github.com/wykopx/WykopX/wiki/XHR-Blocker  
+⭐ **Wykop XS - OnePage - usuwa paginację** https://github.com/wykopx/WykopX/wiki/X-OnePage   
+   
+
 
 ---
 Style:   
