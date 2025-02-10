@@ -238,7 +238,7 @@ Ponieważ w trybie "Wykop" wiadomości wysyłane przez Mikroczat wysyłąne są 
 |                         |                   |                   |                    |
 | Komentarze              |     10/15 min     |     30/15 min     |      50/15 min     |
 | Wpisy na Mikroblogu     |     15/30 min     |     20/30 min     |      30/30 min     |
-| Prywatne wiadomości (PM)     | 10 konwersacji/1h | 50 konwersacji/1h | 100 konwersacji/1h |
+| Prywatne wiadomości (PM)     | 10 osób/60 min | 50 osób/ 60 min | 100 osób/ 60 min |
 | Przywoływanie ‹¹›           |      20 osób      |      50 osób      |      150 osób      |
 
 
