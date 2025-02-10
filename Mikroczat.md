@@ -233,13 +233,11 @@ Ponieważ w trybie "Wykop" wiadomości wysyłane przez Mikroczat wysyłąne są 
    
 **Limity liczby wysłanych wiadomości:**   
    
-| Akcja                   |      Zieloni      |    Pomarańczowi   |       Bordowi      |
-|-------------------------|:-----------------:|:-----------------:|:------------------:|
-|                         |                   |                   |                    |
-| Komentarze              |     10/15 min     |     30/15 min     |      50/15 min     |
-| Wpisy na Mikroblogu     |     15/30 min     |     20/30 min     |      30/30 min     |
-| Prywatne wiadomości (PM)     | 10 osób/60 min | 50 osób/ 60 min | 100 osób/ 60 min |
-| Przywoływanie ‹¹›           |      20 osób      |      50 osób      |      150 osób      |
+|             	| Wpisy na mikroblogu 	| Komentarze  	| Prywatne wiadomości (PM) 	| @Przywoływanie 	|
+|-------------	|---------------------	|-------------	|--------------------------	|----------------	|
+| Bordo       	| 30 / 30 min         	| 50 / 15 min 	| 100 osób / 60 min        	| 150 wołań      	|
+| Pomarańczki 	| 20 / 30 min         	| 30 / 15 min 	| 50 osób / 60 min         	| 50 wołań       	|
+| Zielonki    	| 15 / 30 min         	| 10 / 15 min 	| 10 osób / 60 min         	| 20 wołań       	|
 
 
 Powyższą tabelę oraz informacje o limitach na Wykopie zawsze znajdziesz na stronie:   
