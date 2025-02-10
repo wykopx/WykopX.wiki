@@ -7,7 +7,7 @@ Wejdź na wykopowy Mikro**czat**: **https://mikroczat.pl/**
 - [Podstawy obsługi mikroczatu](https://github.com/wykopx/WykopX/wiki/Mikroczat#podstawy-obslugi)
 - [Logowanie na telefonie](https://github.com/wykopx/WykopX/wiki/Mikroczat#logowanie-na-telefonie)
 - [Lista emoji obsługiwanych na Mikroczacie](https://github.com/wykopx/WykopX/wiki/Mikroczat#lista-emoji-obs%C5%82ugiwanych-na-mikroczacie)
-- [Limity na mikroczacie](https://github.com/wykopx/WykopX/wiki/Mikroczat#limity)
+- [Limity wiadomości na Mikroczacie](https://github.com/wykopx/WykopX/wiki/Mikroczat#limity-wiadomosci)
 
 
 Bezpieczeństwo i prywatność
@@ -262,14 +262,13 @@ Przeglądarka automatycznie otworzy mikroczat z zalogowanym kontem.
        
 ---   
    
-# Limity
-Aby uniknąć spamu wprowadzonych jest kilka podstawowych limitów wysyłania wiadomości, które obowiązują na "Czacie". 
-Ponieważ w trybie "Wykop" wiadomości wysyłane są na wykopowy mikroblog - obowiązują tam limity wykopowe, tak samo jak wykopowy regulamin, zarówno w kontekście treści wpisów jak i dodawanych do wiadomości multimediów (zdjęć, filmików, pornografii, odnośników do stron, spamu etc.)
+# Limity wiadomosci
    
-Oto porównanie limitów dla Wykopi i Mikroczatu   
 
-### Limity Wykop
+## Limity Wykop
 - Limity wiadomości na wykop.pl i na Mikroczacie w trybie "Wykop"
+
+Ponieważ w trybie "Wykop" wiadomości wysyłane przez Mikroczat wysyłąne są na wykopowy mikroblog - obowiązuje tam wykopowy Regulamin oraz wykopowe limity wiadomości. Pamiętaj, że musisz przestrzegać zasad opisanych w regulaminach Wykop.pl  - zarówno w kontekście treści wpisów jak i dodawanych do wiadomości multimediów (zdjęć, filmików, pornografii, odnośników do stron, spamu etc.)
 
 
 | Akcja                   |      Zieloni      |    Pomarańczowi   |       Bordowi      |
@@ -283,6 +282,40 @@ Oto porównanie limitów dla Wykopi i Mikroczatu
 
 Informację o limitach na Wykopie zawsze znajdziesz na stronie:   
 https://wykop.pl/faq/konto#limity-na-koncie
+
+
+## Limity Mikroczat
+
+Na Mikroczacie wiadomości wysyłać mogą oprócz zielonek, pomarańczek i bordo także:
+   
+- **użytkownicy niezalogowani**   
+(ich nicki wygenerowane są automatycznie i zaczynają się od tyldy np. `~OdważnyBohater`)   
+   
+- **użytkownicy z banem**   
+(jeśli masz bana na wykopie, możesz nadal wysyłać wiadomości na Mikroczacie w trybie "Czat"
+
+
+Taka swoboda i wolność słowa jest jednak bardzo kusząca dla trolli i spamerów, szczególnie na niezalogowanych kontach i zielonek, które na wykopie dostały szybko bana. Dodanych jest więc kilka anty-spamerskich funkcji niwelujących nadmierny spam, ale zachować otwarty charakter czatu bez wprowadzania jakiejkolwiek cenzury. 
+
+Na Mikroczacie nie ma "banów", ani moderowania treści. 
+
+Limity nałożone są na długość wiadomości
+
+|                                	| Limit znaków w wiadomości 	|
+|--------------------------------	|:-------------------------:	|
+|                                	|                           	|
+| ~NiezalogowaniUżytkownicy      	|            200            	|
+|                                	|                           	|
+| Bordo                          	|           11 780          	|
+| Pomarańczki                    	|           11 780          	|
+| Zielonki                       	|            117            	|
+|                                	|                           	|
+| Bordo z banem na wykopie       	|           10 000          	|
+| Pomarańczki z banem na wykopie 	|            1000           	|
+| Zielonki z banem na wykopie    	|            100            	|
+|                                	|                           	|
+| Konta firmowe                  	|            1000           	|
+| Konta firmowe z banem          	|            117            	|
 
 
 ###
