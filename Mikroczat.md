@@ -5,9 +5,12 @@ Wejdź na wykopowy Mikro**czat**: **https://mikroczat.pl/**
 ---  
 - [Czym jest Mikroczat](https://github.com/wykopx/WykopX/wiki/Mikroczat#czym-jest-mikroczat)
 - [Podstawy obsługi mikroczatu](https://github.com/wykopx/WykopX/wiki/Mikroczat#podstawy-obslugi)
-- [Logowanie na telefonie](https://github.com/wykopx/WykopX/wiki/Mikroczat#logowanie-na-telefonie)
 - [Lista emoji obsługiwanych na Mikroczacie](https://github.com/wykopx/WykopX/wiki/Mikroczat#lista-emoji-obs%C5%82ugiwanych-na-mikroczacie)
 - [Limity wiadomości na Mikroczacie](https://github.com/wykopx/WykopX/wiki/Mikroczat#limity-wiadomosci)
+
+
+Logowanie   
+- [Logowanie na telefonie](https://github.com/wykopx/WykopX/wiki/Mikroczat#logowanie-na-telefonie)
 
 
 Bezpieczeństwo i prywatność
@@ -265,9 +268,6 @@ Przeglądarka automatycznie otworzy mikroczat z zalogowanym kontem.
 # Limity wiadomosci
    
 
-## Limity Wykop
-- Limity wiadomości na wykop.pl i na Mikroczacie w trybie "Wykop"
-
 
 
 ## Limity Mikroczat
@@ -304,6 +304,9 @@ Na Mikroczacie nie ma "banów", ani moderowania treści.
 | Konta firmowe z banem          	|            117            	|        brak limitu       	|
 
 
+
+## Limity Wykop
+- Limity wiadomości na wykop.pl i na Mikroczacie w trybie "Wykop"
 
 
 Ponieważ w trybie "Wykop" wiadomości wysyłane przez Mikroczat wysyłąne są na wykopowy mikroblog - obowiązuje tam wykopowy Regulamin oraz wykopowe limity wiadomości. Pamiętaj, że musisz przestrzegać zasad opisanych w regulaminach Wykop.pl  - zarówno w kontekście treści wpisów jak i dodawanych do wiadomości multimediów (zdjęć, filmików, pornografii, odnośników do stron, spamu etc.)
