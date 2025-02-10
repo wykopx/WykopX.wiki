@@ -4,9 +4,16 @@ Wejdź na wykopowy Mikro**czat**: **https://mikroczat.pl/**
 # Spis treści
 ---  
 - [Czym jest Mikroczat](https://github.com/wykopx/WykopX/wiki/Mikroczat#czym-jest-mikroczat)
-- [Lista emoji obsługiwanych na Mikroczacie](https://github.com/wykopx/WykopX/wiki/Mikroczat#lista-emoji-obs%C5%82ugiwanych-na-mikroczacie)
 - [Podstawy obsługi mikroczatu](https://github.com/wykopx/WykopX/wiki/Mikroczat#podstawy-obslugi)
+- [Logowanie na telefonie](https://github.com/wykopx/WykopX/wiki/Mikroczat#logowanie-na-telefonie)
+- [Lista emoji obsługiwanych na Mikroczacie](https://github.com/wykopx/WykopX/wiki/Mikroczat#lista-emoji-obs%C5%82ugiwanych-na-mikroczacie)
+- [Limity na mikroczacie](https://github.com/wykopx/WykopX/wiki/Mikroczat#limity)
+
+
+Bezpieczeństwo i prywatność
 - [Bezpieczeństwo, polityka prywatności i RODO](https://github.com/wykopx/WykopX/wiki/Mikroczat#bezpieczenstwo)
+
+Pozostałe   
 - [Changelog](https://github.com/wykopx/WykopX/wiki/Mikroczat#changelog)
 - [Historia czatow na Wykopie 2014-2025](https://github.com/wykopx/WykopX/wiki/Mikroczat#historia-czatow-na-wykopie)
     
@@ -186,9 +193,10 @@ Stosowany jest protokół HTTPS co oznacza, że przesyłane dane pomiędzy Twoj�
 Od połowy maja Mikroczat dostępny jest już także na urządzeniach mobilnych.    
 Wygląd kanału z dyskusjami zoptymalizowany jest pod kątem wyświetlania na ekranie smartfona, a odtwarzacz YouTube na kanałach ze streamami specjalnie dostosowany, aby wygodnie było z nich korzystać także na telefonach.    
    
-Logowanie na telefonie jest bardzo proste i szybkie - nie jest wymagane podawanie hasła, tokenów ani żadnych innych danych.   
-   
-Jest również całkowicie bezpieczne i żadne Twoje wrażliwe dane nie są zagrożone. Więcej informacji w części [Bezpieczeństwo](https://github.com/wykopx/WykopX/wiki/Mikroczat#bezpieczenstwo)
+Logowanie na telefonie jest bardzo proste i szybkie - nie jest wymagane podawanie hasła, tokenów ani żadnych innych danych. 
+Nie trzeba nawet logować się przez Wykop (Sposób 2: Logowanie kodem QR)     
+      
+Logowanie na Mikroczat na telefonie jest całkowicie bezpieczne i żadne Twoje wrażliwe dane nie są zagrożone. Więcej informacji w części [Bezpieczeństwo](https://github.com/wykopx/WykopX/wiki/Mikroczat#bezpieczenstwo)
  
 Możesz zalogować się na telefonie na dwa sposoby:
      
@@ -247,6 +255,42 @@ Edge
 Przeglądarka automatycznie otworzy mikroczat z zalogowanym kontem.    
 
    
+
+
+
+
+       
+---   
+   
+# Limity
+Aby uniknąć spamu wprowadzonych jest kilka podstawowych limitów wysyłania wiadomości, które obowiązują na "Czacie". 
+Ponieważ w trybie "Wykop" wiadomości wysyłane są na wykopowy mikroblog - obowiązują tam limity wykopowe, tak samo jak wykopowy regulamin, zarówno w kontekście treści wpisów jak i dodawanych do wiadomości multimediów (zdjęć, filmików, pornografii, odnośników do stron, spamu etc.)
+   
+Oto porównanie limitów dla Wykopi i Mikroczatu   
+
+### Limity Wykop
+- Limity wiadomości na wykop.pl i na Mikroczacie w trybie "Wykop"
+
+
+| Akcja                   |      Zieloni      |    Pomarańczowi   |       Bordowi      |
+|-------------------------|:-----------------:|:-----------------:|:------------------:|
+|                         |                   |                   |                    |
+| Dodawanie Znalezisk (*) |       6/12h       |       12/6h       |       96/24h       |
+| Komentarze              |     10/15 min     |     30/15 min     |      50/15 min     |
+| Wpisy na Mikroblogu     |     15/30 min     |     20/30 min     |      30/30 min     |
+| Przywoływanie           |      20 osób      |      50 osób      |      150 osób      |
+| Prywatne wiadomości     | 10 konwersacji/1h | 50 konwersacji/1h | 100 konwersacji/1h |
+
+Informację o limitach na Wykopie zawsze znajdziesz na stronie:   
+https://wykop.pl/faq/konto#limity-na-koncie
+
+
+###
+
+
+
+
+
    
 ---
 
