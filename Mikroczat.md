@@ -268,20 +268,6 @@ Przeglądarka automatycznie otworzy mikroczat z zalogowanym kontem.
 ## Limity Wykop
 - Limity wiadomości na wykop.pl i na Mikroczacie w trybie "Wykop"
 
-Ponieważ w trybie "Wykop" wiadomości wysyłane przez Mikroczat wysyłąne są na wykopowy mikroblog - obowiązuje tam wykopowy Regulamin oraz wykopowe limity wiadomości. Pamiętaj, że musisz przestrzegać zasad opisanych w regulaminach Wykop.pl  - zarówno w kontekście treści wpisów jak i dodawanych do wiadomości multimediów (zdjęć, filmików, pornografii, odnośników do stron, spamu etc.)
-
-
-| Akcja                   |      Zieloni      |    Pomarańczowi   |       Bordowi      |
-|-------------------------|:-----------------:|:-----------------:|:------------------:|
-|                         |                   |                   |                    |
-| Dodawanie Znalezisk (*) |       6/12h       |       12/6h       |       96/24h       |
-| Komentarze              |     10/15 min     |     30/15 min     |      50/15 min     |
-| Wpisy na Mikroblogu     |     15/30 min     |     20/30 min     |      30/30 min     |
-| Przywoływanie           |      20 osób      |      50 osób      |      150 osób      |
-| Prywatne wiadomości     | 10 konwersacji/1h | 50 konwersacji/1h | 100 konwersacji/1h |
-
-Informację o limitach na Wykopie zawsze znajdziesz na stronie:   
-https://wykop.pl/faq/konto#limity-na-koncie
 
 
 ## Limity Mikroczat
@@ -299,23 +285,63 @@ Tak duża swoboda, wolność słowa oraz brak cenzury są jednak bardzo kuszące
 
 Na Mikroczacie nie ma "banów", ani moderowania treści. 
 
-Limity nałożone są na długość wysyłanych wiadomości:
+**Limity długości wysyłanych wiadomości (liczba znaków):**
 
-|                                	| Limit znaków w wiadomości 	|
-|--------------------------------	|:-------------------------:	|
-|                                	|                           	|
-| ~NiezalogowaniUżytkownicy      	|            200            	|
-|                                	|                           	|
-| Bordo                          	|           11 780          	|
-| Pomarańczki                    	|           11 780          	|
-| Zielonki                       	|            117            	|
-|                                	|                           	|
-| Bordo z banem na wykopie       	|           10 000          	|
-| Pomarańczki z banem na wykopie 	|            1000           	|
-| Zielonki z banem na wykopie    	|            100            	|
-|                                	|                           	|
-| Konta firmowe                  	|            1000           	|
-| Konta firmowe z banem          	|            117            	|
+|                                	| Limit znaków w wiadomości 	| Wiadomości prywatne (IM) 	|
+|--------------------------------	|:-------------------------:	|:------------------------:	|
+|                                	|                           	|                          	|
+| ~NiezalogowaniUżytkownicy      	|            200            	|        brak limitu       	|
+|                                	|                           	|                          	|
+| Bordo                          	|           11 780          	|        brak limitu       	|
+| Pomarańczki                    	|           11 780          	|        brak limitu       	|
+| Zielonki                       	|            117            	|        brak limitu       	|
+|                                	|                           	|                          	|
+| Bordo z banem na wykopie       	|           10 000          	|        brak limitu       	|
+| Pomarańczki z banem na wykopie 	|            1000           	|        brak limitu       	|
+| Zielonki z banem na wykopie    	|            100            	|        brak limitu       	|
+|                                	|                           	|                          	|
+| Konta firmowe                  	|            1000           	|        brak limitu       	|
+| Konta firmowe z banem          	|            117            	|        brak limitu       	|
+
+
+
+
+Ponieważ w trybie "Wykop" wiadomości wysyłane przez Mikroczat wysyłąne są na wykopowy mikroblog - obowiązuje tam wykopowy Regulamin oraz wykopowe limity wiadomości. Pamiętaj, że musisz przestrzegać zasad opisanych w regulaminach Wykop.pl  - zarówno w kontekście treści wpisów jak i dodawanych do wiadomości multimediów (zdjęć, filmików, pornografii, odnośników do stron, spamu etc.)
+
+**Limity długości wysyłanych wiadomości (liczba znaków):**   
+- 20 000 znaków   
+   
+**Limity liczby wysłanych wiadomości:**   
+   
+| Akcja                   |      Zieloni      |    Pomarańczowi   |       Bordowi      |
+|-------------------------|:-----------------:|:-----------------:|:------------------:|
+|                         |                   |                   |                    |
+| Komentarze              |     10/15 min     |     30/15 min     |      50/15 min     |
+| Wpisy na Mikroblogu     |     15/30 min     |     20/30 min     |      30/30 min     |
+| Prywatne wiadomości (PM)     | 10 konwersacji/1h | 50 konwersacji/1h | 100 konwersacji/1h |
+
+| Przywoływanie ‹¹›           |      20 osób      |      50 osób      |      150 osób      |
+
+
+Powyższą tabelę oraz informacje o limitach na Wykopie zawsze znajdziesz na stronie:   
+https://wykop.pl/faq/konto#limity-na-koncie
+
+Pamiętaj o specjalnych zasadach powiadomień na wykopie:  
+ 
+‹¹› W każdej publicznej wiadomości na wykopie (wpisy i komentarze) możesz przywołać innych użytkowników wpisując ich nick porzedony małpą, np: 
+@przykladowy-uzytkownik    
+Limit przywoływań oznacza ile maksymalnie powiadomień zostanie wysłanych, gdy otagujesz użytkowników w swojej wiadomości.    
+Jeśli dodasz więcej osób (ponad limit), nie dostaną one powiadomień o wołaniu.
+
+‹²› Pamiętaj, że gdy jako **pierwsze we wpisie** dodasz @Przywroływanie użytkownika:
+- jedyne powiadomienia, jakie zostaną wysłane do tego wpisu trafią do otagowanych w treści osób
+- gdy dodasz dowolny #tag - nikt, kto subskrybuje ten tag nie otrzyma powiadomienia
+- gdy dodasz dowolny #tag - wpis nie pojawi się na stronie tagu np. `wykop.pl/tag/heheszki`
+
+‹³› @Przywoływanie użytkowników działa zarówno we wpisach jak i w komentarzach 
+
+‹⁴› #tagowanie wysyła powiadomienia tylko we wpisach (w nowych wiadomościach rozpoczynających dyskusję)
+
 
 
 ###
