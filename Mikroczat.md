@@ -305,17 +305,74 @@ Tokeny służące do uwierzytelniania komunikacji bezpośrednio pomiędzy Twoją
    
 
    
+---   
    
-# Logowanie na telefonie  
+# Logowanie na telefonie
+
+Od połowy maja Mikroczat dostępny jest już także na urządzeniach mobilnych.    
+Wygląd kanału z dyskusjami zoptymalizowany jest pod kątem wyświetlania na ekranie smartfona, a odtwarzacz YouTube na kanałach ze streamami specjalnie dostosowany, aby wygodnie było z nich korzystać także na telefonach.    
    
-Mikroczat nie przechowuje i nie będzie przechowywał żadnych informacji dotyczących haseł czy tokenów użytkowników (byłoby to potencjalnie niebezpieczne oraz komplikowało kwestie RODO i przechowywania danych osobowych), pracuję obecnie nad jak najprostrzym dla użytkownika, ale też maksymalnie bezpiecznym rozwiązaniem.
+Logowanie na telefonie jest bardzo proste i szybkie - nie jest wymagane podawanie hasła, tokenów ani żadnych innych danych. 
+Nie trzeba nawet logować się przez Wykop (Sposób 2: Logowanie kodem QR)     
+      
+Logowanie na Mikroczat na telefonie jest całkowicie bezpieczne i żadne Twoje wrażliwe dane nie są zagrożone. Więcej informacji w części [Bezpieczeństwo](https://github.com/wykopx/WykopX/wiki/Mikroczat#bezpieczenstwo)
+ 
+Możesz zalogować się na telefonie na dwa sposoby:
+     
+**Sposób 1** - WykopConnect  
+Klikając na "Zaloguj przez WykopConnect" w okienku logowania. Prosto, szybko i wygodnie.     
+      
+**Sposób 2** - kod QR    
+Skanując kod QR z mikroczatu otwartego w przeglądarce na komputerze.     
+   
+Wyjaśnienie `Sposobu 2` czyli logowania za pomocą kodu QR.   
 
-Przykładowo Mikroczat mógłby zapisywać na serwerze Twój token logowania i przypisać do niego unikalny kod autoryzacyjny np. `9AF36`, który wystarczyłoby podać w telefonie, po czym następowałoby automatyczne zalogowanie Twoimi danymi. 
+1. `Na komputerze` | Otwórz stronę www.mikroczat.pl i **kliknij w ikonkę telefonu** 📱 
+   
+![image](https://github.com/wykopx/WykopX/assets/123825950/9fd5b9b0-c7da-4155-94b1-89237da0d2b6)
 
-To rozwiązanie jest proste i skuteczne ma jednak 3 duże wady:
-- stałbym się w tym momencie administratorem Twoich danych osobowych i zgodnie z dyrektywami Unii Europejskiej zaczęłyby na mnie ciążyć odpowiedzialność i [obowiązki](https://gdpr.pl/baza-wiedzy/akty-prawne/interaktywny-tekst-gdpr/artykul-24-obowiazki-administratora)
-- potencjalnie mógłbym wykorzystać Twój token niezgodnie z prawem i uzyskać dostęp do Twojego konta (a tego nie chcesz ani Ty, ani ja)
-- ktoś, kto hipotetycznie włamałby się na serwer Mikroczatu mógłby uzyskać dostęp do danych osobowych użytkowników
+
+Mikroczat pokaże Ci wygenerowany dla Ciebie kod QR do logowania   
+      
+![image](https://github.com/wykopx/WykopX/assets/123825950/e2cc61ce-e475-497c-a8c3-5c0aa744cfd5)
+   
+   
+2. `Na telefonie` | Otwórz dowolną przeglądarkę mobilną:   
+Chrome, Edge, Firefox, Brave, Opera, Vivaldi, Maxthon... 
+   
+   
+3. `Na telefonie` | **Kliknij przycisk skanowania kodów QR**   
+- w przeglądarce Edge jest to **ikonka aparatu**
+- w pozostałych przeglądarkach **ikonka przypomina kod QR**
+- przycisk ten znajdziesz na ekranie startowym lub w pasku adresu podczas otwierania nowej karty
+    
+Poniżej przedstawione jest umieszczenie tego przycisku na poszczególnych przeglądarkach:   
+   
+Chrome | Firefox     
+       
+![image](https://github.com/wykopx/WykopX/assets/123825950/772e31ef-9320-4b20-b403-6ac3b4e56536) 
+![image](https://github.com/wykopx/WykopX/assets/123825950/cee917e4-e69f-4955-8cfd-674820c1a1ec) 
+    
+---   
+   
+Opera | Brave       
+![image](https://github.com/wykopx/WykopX/assets/123825950/eaeaf2fc-6bcc-4cdf-b2a2-129cea2da28b) 
+![image](https://github.com/wykopx/WykopX/assets/123825950/249636d8-aed6-4c6c-8fb2-96a0c45860e1)
+    
+---   
+   
+Edge   
+![image](https://github.com/wykopx/WykopX/assets/123825950/cd85c631-0a0c-4760-8319-7172161f602e) 
+   
+
+
+
+
+
+4. `Na telefonie` | Zeskanuj kod QR z ekranu komputera.
+
+Przeglądarka automatycznie otworzy mikroczat z zalogowanym kontem.    
+
 
 
    
@@ -2052,72 +2109,4 @@ spowoduje wyświetlenie emoji 👽
 
 
        
----   
-   
-# Logowanie na telefonie
-
-Od połowy maja Mikroczat dostępny jest już także na urządzeniach mobilnych.    
-Wygląd kanału z dyskusjami zoptymalizowany jest pod kątem wyświetlania na ekranie smartfona, a odtwarzacz YouTube na kanałach ze streamami specjalnie dostosowany, aby wygodnie było z nich korzystać także na telefonach.    
-   
-Logowanie na telefonie jest bardzo proste i szybkie - nie jest wymagane podawanie hasła, tokenów ani żadnych innych danych. 
-Nie trzeba nawet logować się przez Wykop (Sposób 2: Logowanie kodem QR)     
-      
-Logowanie na Mikroczat na telefonie jest całkowicie bezpieczne i żadne Twoje wrażliwe dane nie są zagrożone. Więcej informacji w części [Bezpieczeństwo](https://github.com/wykopx/WykopX/wiki/Mikroczat#bezpieczenstwo)
- 
-Możesz zalogować się na telefonie na dwa sposoby:
-     
-**Sposób 1** - WykopConnect  
-Klikając na "Zaloguj przez WykopConnect" w okienku logowania. Prosto, szybko i wygodnie.     
-      
-**Sposób 2** - kod QR    
-Skanując kod QR z mikroczatu otwartego w przeglądarce na komputerze.     
-   
-Wyjaśnienie `Sposobu 2` czyli logowania za pomocą kodu QR.   
-
-1. `Na komputerze` | Otwórz stronę www.mikroczat.pl i **kliknij w ikonkę telefonu** 📱 
-   
-![image](https://github.com/wykopx/WykopX/assets/123825950/9fd5b9b0-c7da-4155-94b1-89237da0d2b6)
-
-
-Mikroczat pokaże Ci wygenerowany dla Ciebie kod QR do logowania   
-      
-![image](https://github.com/wykopx/WykopX/assets/123825950/e2cc61ce-e475-497c-a8c3-5c0aa744cfd5)
-   
-   
-2. `Na telefonie` | Otwórz dowolną przeglądarkę mobilną:   
-Chrome, Edge, Firefox, Brave, Opera, Vivaldi, Maxthon... 
-   
-   
-3. `Na telefonie` | **Kliknij przycisk skanowania kodów QR**   
-- w przeglądarce Edge jest to **ikonka aparatu**
-- w pozostałych przeglądarkach **ikonka przypomina kod QR**
-- przycisk ten znajdziesz na ekranie startowym lub w pasku adresu podczas otwierania nowej karty
-    
-Poniżej przedstawione jest umieszczenie tego przycisku na poszczególnych przeglądarkach:   
-   
-Chrome | Firefox     
-       
-![image](https://github.com/wykopx/WykopX/assets/123825950/772e31ef-9320-4b20-b403-6ac3b4e56536) 
-![image](https://github.com/wykopx/WykopX/assets/123825950/cee917e4-e69f-4955-8cfd-674820c1a1ec) 
-    
----   
-   
-Opera | Brave       
-![image](https://github.com/wykopx/WykopX/assets/123825950/eaeaf2fc-6bcc-4cdf-b2a2-129cea2da28b) 
-![image](https://github.com/wykopx/WykopX/assets/123825950/249636d8-aed6-4c6c-8fb2-96a0c45860e1)
-    
----   
-   
-Edge   
-![image](https://github.com/wykopx/WykopX/assets/123825950/cd85c631-0a0c-4760-8319-7172161f602e) 
-   
-
-
-
-
-
-4. `Na telefonie` | Zeskanuj kod QR z ekranu komputera.
-
-Przeglądarka automatycznie otworzy mikroczat z zalogowanym kontem.    
-
    
