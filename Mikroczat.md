@@ -888,7 +888,8 @@ Znalezisko: https://wykop.pl/link/7618991/sylwester-z-wykopem-na-mirkoczat
 Możesz wkleić emoji (na Windows skrót klawiaturowy `[WIN]`+`[.]` (kropka)
 albo wpisać na klawiaturze kod konkretnej emoji. 
 
-Na przykład wpisanie w wiadomości `:alien:` spowoduje wyświetlenie emoji 👽
+Na przykład wpisanie w wiadomości `:alien:` 
+spowoduje wyświetlenie emoji 👽
 
 | emoji | kod |
 | --- | --- |
@@ -1641,7 +1642,6 @@ Na przykład wpisanie w wiadomości `:alien:` spowoduje wyświetlenie emoji 👽
 | ⭕ | `:o:` |
 | 🅾️ | `:o2:` |
 | 🌊 | `:ocean:` |
-| :octocat: | `:octocat:` |
 | 🐙 | `:octopus:` |
 | 🍢 | `:oden:` |
 | 🏢 | `:office:` |
@@ -1702,7 +1702,7 @@ Na przykład wpisanie w wiadomości `:alien:` spowoduje wyświetlenie emoji 👽
 | 😣 | `:persevere:` |
 | 🤺 | `:person_fencing:` |
 | 🙍‍♀️ | `:frowning_woman:` |
-| :blonde_man: | `:blonde_man:` |
+| 👱‍♂️ | `:blonde_man:` |
 | 🙎‍♀️ | `:pouting_woman:` |
 | ☎️ | `:phone:` |
 | ⛏️ | `:pick:` |
