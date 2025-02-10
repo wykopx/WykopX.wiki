@@ -296,17 +296,17 @@ https://github.com/wykopx/WykopX/wiki/%E2%80%90Polityka-Prywatnosci-i-RODO#mikro
    
 
   
-**TOKENY LOGOWANIA**
-Mikroczat nie korzysta z Twojego hasła, ani nie ma do niego dostępny w żadnym momencie. Wykop udostępnia specjalną, bezpieczną metodę autoryzacji użytkowników czyli "WykopConnect", z których korzystają wszystkie [Aplikacje Wykopowe](https://github.com/wykopx/Aplikacje-wykopowe/wiki), w tym także Mikroczat. 
-
-W WykopConnect, podczas pierwszego logowania przydzielasz dostęp do niezbędnych opcji działania w Twoim imieniu dla aplikacji Mikroczat. Nie wyłączaj ich. Jeśli wyłączysz którąś z opcji, Mikroczat nie będzie działał w pełni funkcjonalnie (np. nie będziesz mógł plusować lub wysyłać wiadomości). JEśli wyłączysz kilka opcji i Mikroczat nie uzyska dostępu do działania, prawdopodobnie nie będzie mógł się uruchomić. 
-
-Tokeny służące do uwierzytelniania komunikacji bezpośrednio pomiędzy Twoją przeglądarką, a serwerem Wykopu, bez żadnych pośredników są zapisane bezpiecznie w Twojej przeglądarce (lokalnie na Twoim komputerze). Tokeny są usuwane z pamięci Twojej przeglądarki, gdy klikniesz na przycisk "Wyloguj" na Mikroczacie.
-
-
+### Tokeny logowania
+Mikroczat nie korzysta z Twojego hasła, ani nie ma do niego dostępny w żadnym momencie. Wykop udostępnia specjalną, bezpieczną metodę autoryzacji użytkowników czyli "WykopConnect", z których korzystają wszystkie [Aplikacje Wykopowe](https://github.com/wykopx/Aplikacje-wykopowe/wiki), w tym także Mikroczat.    
+   
+W WykopConnect, podczas pierwszego logowania przydzielasz dostęp do niezbędnych opcji działania w Twoim imieniu dla aplikacji Mikroczat. Nie wyłączaj ich. Jeśli wyłączysz którąś z opcji, Mikroczat nie będzie działał w pełni funkcjonalnie (np. nie będziesz mógł plusować lub wysyłać wiadomości). JEśli wyłączysz kilka opcji i Mikroczat nie uzyska dostępu do działania, prawdopodobnie nie będzie mógł się uruchomić.    
+   
+Tokeny służące do uwierzytelniania komunikacji bezpośrednio pomiędzy Twoją przeglądarką, a serwerem Wykopu, bez żadnych pośredników są zapisane bezpiecznie w Twojej przeglądarce (lokalnie na Twoim komputerze). Tokeny są usuwane z pamięci Twojej przeglądarki, gdy klikniesz na przycisk "Wyloguj" na Mikroczacie.   
+   
 
    
-### Logowanie mobilne   
+   
+# Logowanie na telefonie  
    
 Mikroczat nie przechowuje i nie będzie przechowywał żadnych informacji dotyczących haseł czy tokenów użytkowników (byłoby to potencjalnie niebezpieczne oraz komplikowało kwestie RODO i przechowywania danych osobowych), pracuję obecnie nad jak najprostrzym dla użytkownika, ale też maksymalnie bezpiecznym rozwiązaniem.
 
