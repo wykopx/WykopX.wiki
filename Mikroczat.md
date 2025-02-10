@@ -745,9 +745,6 @@ Alternatywnie możesz użyć też dowolnego z przełączników z tej listy -n --
     
 Poprawki:     
          
-- usunięcie automatycznie dodawanego tagu kanału podczas odpisywania komuś na wiadomość
-![image](https://github.com/wykopx/WykopX/assets/123825950/e5bbb4c6-76be-4e95-8532-0721ddfd427a)
-      
 **Nowe funkcje:**   
       
 - dodanie dźwięku podczas zalogowania oraz wylogowania z Mikro**czatu** 
