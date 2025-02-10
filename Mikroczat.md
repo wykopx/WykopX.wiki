@@ -295,11 +295,11 @@ Na Mikroczacie wiadomości wysyłać mogą oprócz zielonek, pomarańczek i bord
 (jeśli masz bana na wykopie, możesz nadal wysyłać wiadomości na Mikroczacie w trybie "Czat"
 
 
-Taka swoboda i wolność słowa jest jednak bardzo kusząca dla trolli i spamerów, szczególnie na niezalogowanych kontach i zielonek, które na wykopie dostały szybko bana. Dodanych jest więc kilka anty-spamerskich funkcji niwelujących nadmierny spam, ale zachować otwarty charakter czatu bez wprowadzania jakiejkolwiek cenzury. 
+Tak duża swoboda, wolność słowa oraz brak cenzury są jednak bardzo kuszące dla trolli internetowych i spamerów, szczególnie na niezalogowanych kontach i zielonek, które na wykopie dostały szybko bana. Dlatego też Mikroczat posiada kilka anty-spamerskich funkcji niwelujących nadmierny spam, aby zachować otwarty charakter czatu bez wprowadzania jakiejkolwiek cenzury. 
 
 Na Mikroczacie nie ma "banów", ani moderowania treści. 
 
-Limity nałożone są na długość wiadomości
+Limity nałożone są na długość wysyłanych wiadomości:
 
 |                                	| Limit znaków w wiadomości 	|
 |--------------------------------	|:-------------------------:	|
