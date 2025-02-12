@@ -207,13 +207,13 @@ Na Mikroczacie nie ma "banów", ani moderowania treści.
 |                                	| Limit znaków w wiadomości 	| Wiadomości prywatne (IM) 	|
 |--------------------------------	|:-------------------------:	|:------------------------:	|
 |                                	|                           	|                          	|
-| ~NiezalogowaniUżytkownicy      	|            200            	|        brak limitu       	|
+| ~NiezalogowaniUżytkownicy      	|            117            	|        brak limitu       	|
 |                                	|                           	|                          	|
 | Bordo                          	|           11 780          	|        brak limitu       	|
 | Pomarańczki                    	|           11 780          	|        brak limitu       	|
 | Zielonki                       	|            117            	|        brak limitu       	|
 |                                	|                           	|                          	|
-| Bordo z banem na wykopie       	|           10 000          	|        brak limitu       	|
+| Bordo z banem na wykopie       	|            1000          	|        brak limitu       	|
 | Pomarańczki z banem na wykopie 	|            1000           	|        brak limitu       	|
 | Zielonki z banem na wykopie    	|            100            	|        brak limitu       	|
 |                                	|                           	|                          	|
