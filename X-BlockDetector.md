@@ -35,7 +35,7 @@ Wykop X Block Detector to wykrywanie osób, które mają cię na czarnej liście
 ## Lista osób, które Cię blokują
 
 Po zalogowaniu się na Mikroczacie w panelu **"Blockers"**:   
-https://mikroczat.pl/czat/#blockers   
+https://mikroczat.pl/czat/#blockdetector   
 zobaczysz listę osób, które mają Ciebie na czarnej liście.
 
 ![image](https://github.com/user-attachments/assets/4245028b-abfc-4937-ab63-6b7fb9bb3151)
