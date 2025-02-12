@@ -1,6 +1,6 @@
 Wykop X Block Detector to wykrywanie osób, które mają cię na czarnej liście, to znaczy - zablokowali Cię na wykopie.
 
-# Wykrywanie blokujących na wykopie
+## Wykrywanie wpisów, na które nie możesz odpowiedzieć
 
 `Wykop XS` z włączoną funkcją `BlockDetector` wykrywa, którzy użytkownicy blokują Cię i dodaje informację, gdy nie możesz odpowiedzieć pod wpisem, gdy autor ma Ciebie na czarnej liście.
 
@@ -32,7 +32,7 @@ Wykop X Block Detector to wykrywanie osób, które mają cię na czarnej liście
 ![image](https://github.com/wykopx/WykopX/assets/123825950/b73bf0d8-a375-477e-a67d-69d202ec3282)
 
 
-# Pokazywanie listy osób blokujących Cię
+## Lista osób, które Cię blokują
 
 Po zalogowaniu się na Mikroczacie w panelu "BlockDetector" 
 https://mikroczat.pl/czat/#blockdetector
