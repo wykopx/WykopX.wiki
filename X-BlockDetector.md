@@ -39,3 +39,18 @@ https://mikroczat.pl/czat/#blockers
 zobaczysz listę osób, które mają Ciebie na czarnej liście.
 
 ![image](https://github.com/user-attachments/assets/4245028b-abfc-4937-ab63-6b7fb9bb3151)
+
+Uwaga - wykop w żaden sposób nie udostępnia informacji o tym kto ma cię na czarnej liście.   
+Mikroczat stosuje więc kilka różnych metod, aby wykrywać takie osoby. 
+
+Po zalogowaniu możesz zobaczyć tylko kilka-kilkanaście osób lub nawet pustą listę.
+
+Wraz z korzystaniem z Mikroczatu zostanie jednak wykrytych coraz to więcej osób, które Cię zablokowały.
+   
+   
+Możesz jednak porównać liczbę wykrytych osób (zaznaczone na zielono)   
+z liczbą wszystkich osób, które cię czarnolistują (zaznaczone na niebiesko)
+      
+  
+![image](https://github.com/user-attachments/assets/1525d05f-d224-43f1-9149-07f6186311e8)
+
