@@ -319,17 +319,18 @@ Po chwili Wykop przeniesie cię na Mikroczat i zostaniesz automatycznie zalogowa
    
 ![image](https://github.com/user-attachments/assets/b4f91114-e6ba-432c-8ec7-b84bd497348d)
 
-Ważne: aby wszystko działało bez problemów, nie odznaczaj żadnej z tych opcji. Jeśli je wyłączysz, Mikroczat nie będzie mógł poprawnie wczytywać wiadomości, wysyłać wiadomości w Twoim imieniu, plusować i pobierać dancych z Wykopu. 
+Ważne: aby wszystko działało bez problemów, nie odznaczaj żadnej z tych opcji.    
+Jeśli je wyłączysz, Mikroczat nie będzie mógł poprawnie wczytywać wiadomości, wysyłać wiadomości w Twoim imieniu, plusować i pobierać dancych z Wykopu. 
 
-Jeśli przez pomyłkę odznaczysz którąś z opcji, będziesz musiał Usunąć uprawnienia dla aplikacji Mikroczat i wykonanie całej procedury od nowa.
+Jeśli przez pomyłkę odznaczysz którąś z opcji, będziesz musiał Usunąć uprawnienia dla aplikacji Mikroczat (zobacz: [Usuwanie uprawnień](https://github.com/wykopx/WykopX/wiki/Mikroczat#usuwanie-uprawnien)) i wykonać całą procedurę `Pierwsze loowanie` od nowa.
 
 
 ---   
    
 # Usuwanie uprawnien 
 
-Jeśli chcesz usunąć lub zmienić uprawnienia dla aplikacji Mikroczat, skorzystaj ze strony "Połączone aplikacje" na wykopie.    
-W ten sam sposób działa to dla każdej aplikacji wykopowej (np. Wypiek, Bookmeter, Wykopaka itp.)
+Jeśli chcesz usunąć uprawnienia dla aplikacji Mikroczat, skorzystaj ze strony "Połączone aplikacje" na wykopie.    
+Jest to uniwersalny sposób na usuwanie uprawnień dla każdej aplikacji wykopowej (np. Wypiek, Bookmeter, Wykopaka itp.)
 
 1. Wejdź na Wykopie w ustawieniach na stronę `Dostęp do konta`:
 https://wykop.pl/ustawienia/dostep-do-konta
@@ -338,7 +339,9 @@ https://wykop.pl/ustawienia/dostep-do-konta
 
 ![image](https://github.com/user-attachments/assets/dbccbfe1-6663-4c04-bd18-5d7de385ce2d)
 
-Po usunięciu uprawnień Mikroczat nie ma już żadnego dostępu do Twojego konta (nie będzie można wczytywać wiadomości, wysyłać nowych wiadomości i nie będziesz zalogowany swoim wykopowym kontem). Aby ponownie móc skorzystać, musisz jeszcze raz wykonać procedurę Pierwszego logowania
+Po usunięciu uprawnień Mikroczat nie ma już żadnego dostępu do Twojego konta (nie będzie można wczytywać wiadomości, wysyłać nowych wiadomości i nie będziesz zalogowany swoim wykopowym kontem). 
+
+Aby ponownie móc skorzystać z Mikroczatu, musisz jeszcze raz wykonać procedurę Pierwszego logowania (zobacz: [Pierwsze logowanie](https://github.com/wykopx/WykopX/wiki/Mikroczat#pierwsze-logowanie))
 
    
 ---   
