@@ -15,6 +15,8 @@ Logowanie
 
 Bezpieczeństwo i prywatność
 - [Bezpieczeństwo, polityka prywatności i RODO](https://github.com/wykopx/WykopX/wiki/Mikroczat#bezpieczenstwo)
+- [Pierwsze logowanie](https://github.com/wykopx/WykopX/wiki/Mikroczat#pierwsze-logowanie)
+- [Usuwanie uprawnień](https://github.com/wykopx/WykopX/wiki/Mikroczat#usuwanie-uprawnien)
 
 Pozostałe   
 - [Changelog](https://github.com/wykopx/WykopX/wiki/Mikroczat#changelog)
@@ -324,7 +326,7 @@ Jeśli przez pomyłkę odznaczysz którąś z opcji, będziesz musiał Usunąć 
 
 ---   
    
-# Usuwanie uprawnień 
+# Usuwanie uprawnien 
 
 Jeśli chcesz usunąć lub zmienić uprawnienia dla aplikacji Mikroczat, skorzystaj ze strony "Połączone aplikacje" na wykopie.    
 W ten sam sposób działa to dla każdej aplikacji wykopowej (np. Wypiek, Bookmeter, Wykopaka itp.)
