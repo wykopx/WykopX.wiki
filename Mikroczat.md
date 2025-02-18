@@ -301,6 +301,21 @@ W WykopConnect, podczas pierwszego logowania przydzielasz dostęp do niezbędnyc
 Tokeny służące do uwierzytelniania komunikacji bezpośrednio pomiędzy Twoją przeglądarką, a serwerem Wykopu, bez żadnych pośredników są zapisane bezpiecznie w Twojej przeglądarce (lokalnie na Twoim komputerze). Tokeny są usuwane z pamięci Twojej przeglądarki, gdy klikniesz na przycisk "Wyloguj" na Mikroczacie.   
    
 
+---   
+   
+# Usunięie uprawnień 
+
+Jeśli chcesz usunąć lub zmienić uprawnienia dla aplikacji Mikroczat, skorzystaj ze strony "Połączone aplikacje" na wykopie.    
+W ten sam sposób działa to dla każdej aplikacji wykopowej (np. Wypiek, Bookmeter, Wykopaka itp.)
+
+1. Wejdź na Wykopie w ustawieniach na stronę `Dostęp do konta`:
+https://wykop.pl/ustawienia/dostep-do-konta
+
+2. Przy aplikacji "mikroczat" kliknij na przycisk `✖` (Usuń)
+
+![image](https://github.com/user-attachments/assets/dbccbfe1-6663-4c04-bd18-5d7de385ce2d)
+
+
    
 ---   
    
