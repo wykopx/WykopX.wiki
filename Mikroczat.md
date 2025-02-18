@@ -301,9 +301,30 @@ W WykopConnect, podczas pierwszego logowania przydzielasz dostęp do niezbędnyc
 Tokeny służące do uwierzytelniania komunikacji bezpośrednio pomiędzy Twoją przeglądarką, a serwerem Wykopu, bez żadnych pośredników są zapisane bezpiecznie w Twojej przeglądarce (lokalnie na Twoim komputerze). Tokeny są usuwane z pamięci Twojej przeglądarki, gdy klikniesz na przycisk "Wyloguj" na Mikroczacie.   
    
 
+
 ---   
    
-# Usunięie uprawnień 
+# Pierwsze logowanie
+
+Po klikięciu na `Zaloguj` po raz pierwszy, zostaniesz przeniesiony na stronę przydzielania uprawnień:    
+`https://wykop.pl/connect/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx`
+
+Zobaczysz wtedy okienko `ŁĄCZENIE KONTA Z APLIKACJĄ` (zdjęcie poniżej)    
+  
+Nie odznaczaj żadnej z opcji. Kliknij na `Połącz z aplikacją`.   
+   
+Po chwili Wykop przeniesie cię na Mikroczat i zostaniesz automatycznie zalogowany na swoje konto.   
+   
+![image](https://github.com/user-attachments/assets/b4f91114-e6ba-432c-8ec7-b84bd497348d)
+
+Ważne: aby wszystko działało bez problemów, nie odznaczaj żadnej z tych opcji. Jeśli je wyłączysz, Mikroczat nie będzie mógł poprawnie wczytywać wiadomości, wysyłać wiadomości w Twoim imieniu, plusować i pobierać dancych z Wykopu. 
+
+Jeśli przez pomyłkę odznaczysz którąś z opcji, będziesz musiał Usunąć uprawnienia dla aplikacji Mikroczat i wykonanie całej procedury od nowa.
+
+
+---   
+   
+# Usuwanie uprawnień 
 
 Jeśli chcesz usunąć lub zmienić uprawnienia dla aplikacji Mikroczat, skorzystaj ze strony "Połączone aplikacje" na wykopie.    
 W ten sam sposób działa to dla każdej aplikacji wykopowej (np. Wypiek, Bookmeter, Wykopaka itp.)
@@ -315,6 +336,7 @@ https://wykop.pl/ustawienia/dostep-do-konta
 
 ![image](https://github.com/user-attachments/assets/dbccbfe1-6663-4c04-bd18-5d7de385ce2d)
 
+Po usunięciu uprawnień Mikroczat nie ma już żadnego dostępu do Twojego konta (nie będzie można wczytywać wiadomości, wysyłać nowych wiadomości i nie będziesz zalogowany swoim wykopowym kontem). Aby ponownie móc skorzystać, musisz jeszcze raz wykonać procedurę Pierwszego logowania
 
    
 ---   
