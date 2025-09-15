@@ -5,6 +5,15 @@ https://github.com/wykopx/WykopX/wiki/Mikroczat#changelog
 
 
 
+---
+# [3.1.0] Usunięcie Kategorii
+> 2025-xx
+Wykop po 3 latach usunął nową funkcję "kategorii". W Wykop X Style istniało kilkadziesiąt różnych opcji pozwalających na zmianę/ukrywanie/modyfikacje działania kategorii na Wykopie, zostają one więc usunięte. Zmiana nazwy "Menu kategorii" na "Menu boczne"
+
+<img width="548" height="953" alt="image" src="https://github.com/user-attachments/assets/bd02408a-05d2-4a64-994c-c997783672af" />
+<img width="555" height="869" alt="image" src="https://github.com/user-attachments/assets/1bbac3c9-328c-46dd-afda-5257287be737" />
+<img width="558" height="391" alt="image" src="https://github.com/user-attachments/assets/c94ae81a-c06e-4f47-9135-5da9ac8af9dc" />
+
 
 
 ---
