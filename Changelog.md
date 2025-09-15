@@ -7,15 +7,20 @@ https://github.com/wykopx/WykopX/wiki/Mikroczat#changelog
 
 ---
 # [3.1.0] Usunięcie Kategorii
-> 2025-09-02
+> 2025-06-30 Wpis: https://wykop.pl/wpis/82163221/zmiany
+> 2025-09-02 Wpis: https://wykop.pl/wpis/82923931/zmiany-w-lewym-menu
 
-Wykop po 3 latach od wprowadzenia nowego wykopu, opartego o całkowicie nową funkcję "Kategorii" postanowił usunąć tę funkcję.
-Wpis: https://wykop.pl/wpis/82923931/zmiany-w-lewym-menu
+Wykop po 3 latach od wprowadzenia nowego wykopu, opartego o całkowicie nową funkcję "Kategorii" postanowił usunąć tę funkcję. 
+
+Przycisk "Hity" został przeniesiony z menu po lewej na pasek górny. 
+Funkcja ta istniała **od 3 lat w Wykop X**, więc nie jest już potrzebna i zostaje usunięta.
+
 <img width="600" height="416" alt="image" src="https://github.com/user-attachments/assets/64c81228-87ab-4ad1-a8c0-d7190ffccc9c" />
 
 W Wykop X Style istniało kilkadziesiąt różnych opcji pozwalających na zmianę, ukrywanie, modyfikacje działania kategorii na Wykopie, zarówno w "menu kategorii" po lewej stronie jak i w innych miejscach portalu (np. ukrywanie przycisku "Dodaj tag do kategorii").
 - wszystkie te funkcje zostają więc usunięte. 
 - zmiana nazwy "Menu kategorii" na "Menu boczne"
+
 
 
 <img width="548" height="953" alt="image" src="https://github.com/user-attachments/assets/bd02408a-05d2-4a64-994c-c997783672af" />
