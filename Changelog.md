@@ -5,6 +5,23 @@ https://github.com/wykopx/WykopX/wiki/Mikroczat#changelog
 
 
 
+
+
+---
+# [3.0.85] COPYRIGHT TROLLING - JUDYTA PAPP
+> 2025-05-17
+
+<img width="722" height="193" alt="image" src="https://github.com/user-attachments/assets/05d3b56e-2962-48cd-8686-7aa785bf396c" />
+
+
+   
+      
+---
+
+
+
+
+
 # Info o zmianach na wykopie
 
 Od kilku dni (22-24.05) Wykop wprowadza spore zmiany na stronie internetowej.   
