@@ -7,8 +7,8 @@ https://github.com/wykopx/WykopX/wiki/Mikroczat#changelog
 
 ---
 # [3.1.0] Usunięcie Kategorii
-> 2025-06-30 Wpis: https://wykop.pl/wpis/82163221/zmiany
-> 2025-09-02 Wpis: https://wykop.pl/wpis/82923931/zmiany-w-lewym-menu
+> 2025-06-30 Wpis: https://wykop.pl/wpis/82163221/zmiany   
+> 2025-09-02 Wpis: https://wykop.pl/wpis/82923931/zmiany-w-lewym-menu   
 
 Wykop po 3 latach od wprowadzenia nowego wykopu, opartego o całkowicie nową funkcję "Kategorii" postanowił usunąć tę funkcję. 
 
