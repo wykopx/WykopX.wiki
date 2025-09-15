@@ -8,8 +8,13 @@ https://github.com/wykopx/WykopX/wiki/Mikroczat#changelog
 
 
 ---
-# [3.0.85] COPYRIGHT TROLLING - JUDYTA PAPP
+# [3.0.85] Judyta Papp
 > 2025-05-17
+
+COPYRIGHT TROLLING - JUDYTA PAPP
+
+W maju Wykop.pl musiał przez miesiąc wyświetlać przeprosiny dla Judyty Papp po wygranej przez nią sprawie copyright trollingu.
+Opcja pozwala na ukrycie tych przeprosin wyświetlanych na stronie głównej.
 
 <img width="722" height="193" alt="image" src="https://github.com/user-attachments/assets/05d3b56e-2962-48cd-8686-7aa785bf396c" />
 
