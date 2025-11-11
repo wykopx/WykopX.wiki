@@ -5,7 +5,9 @@ https://github.com/wykopx/WykopX/wiki/Mikroczat#changelog
 
 
 ---
-# [3.1.5] Wykop XS
+# [3.1.5] Linkowany wpis/znalez.
+Dotyczy tylko użytkowników Wykop XS.
+
 Naprawienie uciążliwego błędu tekstu wyjeżdzającego poza ramkę linkowanego wpisu / znaleziska
 
 <img width="652" height="489" alt="image" src="https://github.com/user-attachments/assets/d7d275a1-c711-440e-b4e6-b95bd8e96494" />
