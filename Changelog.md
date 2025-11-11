@@ -5,6 +5,9 @@ https://github.com/wykopx/WykopX/wiki/Mikroczat#changelog
 
 
 
+<img width="652" height="489" alt="image" src="https://github.com/user-attachments/assets/d7d275a1-c711-440e-b4e6-b95bd8e96494" />
+
+
 ---
 # [3.1.0] Usunięcie Kategorii
 > 2025-06-30 Wpis: https://wykop.pl/wpis/82163221/zmiany   
