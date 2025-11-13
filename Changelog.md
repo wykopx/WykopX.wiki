@@ -5,7 +5,6 @@ https://github.com/wykopx/WykopX/wiki/Mikroczat#changelog
 
 # [4.0.0] Wykop X²
 > 2025-11-13 
-https://github.com/wykopx/WykopX/wiki/Wykop-X
 
 Rozszerzenie do przeglądarek Chrome, Edge, Opera:
 ### Do pobrania w Chrome Web Store:
