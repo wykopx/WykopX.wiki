@@ -1,8 +1,9 @@
 Wykop X - Rozszerzenie do przeglądarek Chrome, Opera, Edge    
 
 ### Do pobrania w Chrome Web Store:
-## https://chromewebstore.google.com/detail/WykopX/beklflicdekggpdfmpcliimhekdhjpkb
-
+[## https://chromewebstore.google.com/detail/WykopX
+](## https://chromewebstore.google.com/detail/WykopX/beklflicdekggpdfmpcliimhekdhjpkb
+)
 Niedługo dostępne będzie również w Microsoft Add-ons
 
 - [Menu kontekstowe przeglądarki](https://github.com/wykopx/WykopX/wiki/Wykop-X#menu-kontekstowe)
