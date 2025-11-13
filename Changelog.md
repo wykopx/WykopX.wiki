@@ -1,18 +1,18 @@
-Ta strona dostępna jest pod adresem `https://wykopx.pl/changelog`
+> Ta strona dostępna jest pod adresem `https://wykopx.pl/changelog`
    
-Changelog Mikroczatu (mikroczat.pl) dostępny jest tutaj:      
-https://github.com/wykopx/WykopX/wiki/Mikroczat#changelog   
+> Zobacz też [Changelog Mikroczatu](https://github.com/wykopx/WykopX/wiki/Mikroczat#changelog) (mikroczat.pl)
+  
 
 # [4.0.0] Wykop X²
 > 2025-11-13 
 
-Rozszerzenie do przeglądarek Chrome, Edge, Opera:
+Rozszerzenie Wykop X² do przeglądarek Chrome, Edge, Opera:
 ### Do pobrania w Chrome Web Store:
 [https://chromewebstore.google.com/detail/WykopX
 ](https://chromewebstore.google.com/detail/WykopX/beklflicdekggpdfmpcliimhekdhjpkb
 )   
 
-Więcej info na Wiki Wykop X²
+Więcej informacji o rozszerzeniu Wykop X²:
 https://github.com/wykopx/WykopX/wiki/Wykop-X
 
 <img width="939" height="357" alt="image" src="https://github.com/user-attachments/assets/98fa024a-379b-47a5-9df1-a5cd9f1b6412" />
