@@ -15,8 +15,10 @@ Rozszerzenie Wykop X² do przeglądarek Chrome, Edge, Opera:
 Więcej informacji o rozszerzeniu Wykop X²:   
 https://github.com/wykopx/WykopX/wiki/Wykop-X
    
-<img width="939" height="357" alt="image" src="https://github.com/user-attachments/assets/98fa024a-379b-47a5-9df1-a5cd9f1b6412" />
    
+<img width="939" height="357" alt="image" src="https://github.com/user-attachments/assets/98fa024a-379b-47a5-9df1-a5cd9f1b6412" />
+      
+<img width="866" height="242" alt="image" src="https://github.com/user-attachments/assets/7c3c1a2f-4fa7-4483-8f9c-2c8ac711062d" />
    
 <img width="792" height="247" alt="image" src="https://github.com/user-attachments/assets/0dcb5ca6-bd79-40b7-a8a1-ed49f55be234" />
    
