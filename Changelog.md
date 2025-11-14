@@ -7,7 +7,7 @@
 > 2025-11-13 
 
 Rozszerzenie Wykop X² do przeglądarek Chrome, Edge, Opera:
-### Rozszerzenie Chrome:
+### Rozszerzenie Chrome
 Pobierz na przeglądarkach Chrome/Edge/Opera/Brave/Comet/Chromium:
 [https://chromewebstore.google.com/detail/WykopX
 ](https://chromewebstore.google.com/detail/WykopX/beklflicdekggpdfmpcliimhekdhjpkb
