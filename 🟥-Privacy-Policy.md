@@ -3,8 +3,9 @@
 
 This comprehensive Privacy Policy outlines our practices regarding user data for our Chrome extension. It is provided in both English and Polish for accessibility. We prioritize transparency and compliance with all relevant regulations, including the Chrome Web Store User Data Policy, Google's guidelines for extensions, and applicable laws such as the EU GDPR. This policy clearly states that our extension does not collect, transmit, use, or share any personal or sensitive user information, as defined by Google's policies and broader legal standards.
 
-[English Version](https://github.com/wykopx/WykopX/wiki/%F0%9F%9F%A5-Privacy-Policy#nglish) | [Wersja polska](https://github.com/wykopx/WykopX/wiki/%F0%9F%9F%A5-Privacy-Policy#wersja-polska)
-English Version
+[English Version](https://github.com/wykopx/WykopX/wiki/%F0%9F%9F%A5-Privacy-Policy#english) | [Wersja polska](https://github.com/wykopx/WykopX/wiki/%F0%9F%9F%A5-Privacy-Policy#wersja-polska)
+
+## English Version
 Effective Date
 October 27, 2025
 
