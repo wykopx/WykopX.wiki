@@ -3,10 +3,12 @@
 
 This comprehensive Privacy Policy outlines our practices regarding user data for our Chrome extension. It is provided in both English and Polish for accessibility. We prioritize transparency and compliance with all relevant regulations, including the Chrome Web Store User Data Policy, Google's guidelines for extensions, and applicable laws such as the EU GDPR. This policy clearly states that our extension does not collect, transmit, use, or share any personal or sensitive user information, as defined by Google's policies and broader legal standards.
 
-[English Version](https://github.com/wykopx/WykopX/wiki/_new#english) | [Wersja polska](https://github.com/wykopx/WykopX/wiki/_new#polish)
+[English Version](https://github.com/wykopx/WykopX/wiki/%F0%9F%9F%A5-Privacy-Policy#nglish) | [Wersja polska](https://github.com/wykopx/WykopX/wiki/%F0%9F%9F%A5-Privacy-Policy#wersja-polska)
 English Version
 Effective Date
 October 27, 2025
+
+### English 
 
 ### Introduction
 We are dedicated to safeguarding your privacy and ensuring that our Chrome extension operates with the highest standards of data protection. This Privacy Policy details precisely how our extension interacts—or in this case, does not interact—with any form of user data. It complies fully with the Chrome Web Store's requirements, including prominent disclosures, limited use policies, and Google's rules for extensions that handle personal or sensitive information. Personal or sensitive information includes, but is not limited to, user-generated content, personal communications, browsing history, form data, website content, financial information, names, addresses, phone numbers, usernames, emails, government-issued IDs, account numbers, health information, logins, cookies, and passwords. Our extension does not handle any such data, and this policy explicitly states that no personal or sensitive user information is collected, transmitted, used, or shared.
@@ -45,10 +47,10 @@ Since no user data is collected or stored, there are no storage practices or ret
 ### User Access and Rights to Data
 As no user data is collected, there is no data available for users to access, check, correct, delete, or otherwise manage. This includes no processes for partial or full data deletion, as none exists. However, if you have inquiries or believe any data might be involved (though it is not), you may contact us for confirmation. For compliance with laws like GDPR, we affirm that users have rights to access, rectification, erasure, restriction, portability, and objection—though these are inapplicable here due to the absence of data. Requests will be handled promptly, with no impact on extension use.
 
-Children's Privacy
+### Children's Privacy
 Our extension is not directed at children under 13 years of age (or equivalent minimum age in relevant jurisdictions, such as 16 under GDPR). Since no data is collected, we do not knowingly collect information from children. If you believe a child has used our extension, please contact us, though no remedial actions would be necessary due to the absence of data handling.
 
-Limited Use Compliance Statement
+### Limited Use Compliance Statement
 In accordance with the Chrome Web Store User Data Policy, the use and transfer of information received from Google APIs to any other app will adhere to the Google API Services User Data Policy, including the Limited Use requirements. Specifically:
 
 We do not access or use any data beyond what is necessary (which is nothing in this case).
@@ -57,15 +59,16 @@ Data is not sold, rented, or transferred under any circumstances.
 Access is limited to what's disclosed, with no undisclosed uses, and all practices are congruent with the extension's stated purpose.
 No prominent pre-installation disclosures or explicit consents are required, as no data is handled.
 
-Changes to This Privacy Policy
+### Changes to This Privacy Policy
 We reserve the right to update this Privacy Policy periodically to reflect changes in our practices, legal requirements, or Google's policies. Any modifications will be posted on this page with a revised effective date. We encourage you to review this policy regularly. Continued use of the extension after changes constitutes acceptance of the updated terms.
 
-Contact Information
+### Contact Information
 If you have any questions, concerns, or requests regarding this Privacy Policy or our extension's practices, please reach out to us at awesome.extension@proton.me We aim to respond within a reasonable timeframe, such as 30 days for GDPR-related inquiries.
 
-Wersja Polska
+### Wersja Polska
 Data wejścia w życie
 27 października 2025 r.
+
 
 Wstęp
 Jesteśmy zaangażowani w ochronę Twojej prywatności i zapewnienie, że nasze rozszerzenie Chrome działa zgodnie z najwyższymi standardami ochrony danych. Niniejsza Polityka Prywatności szczegółowo opisuje, w jaki sposób nasze rozszerzenie wchodzi w interakcje – lub w tym przypadku nie wchodzi – z jakimikolwiek danymi użytkownika. Jest w pełni zgodna z wymaganiami Chrome Web Store, w tym z wymogami dotyczącymi prominentnych ujawnienia, polityk ograniczonego użycia oraz zasad Google dla rozszerzeń obsługujących dane osobowe lub wrażliwe. Dane osobowe lub wrażliwe obejmują między innymi treści generowane przez użytkownika, komunikację osobistą, historię przeglądania, dane z formularzy, treści stron internetowych, informacje finansowe, imiona, adresy, numery telefonów, nazwy użytkownika, e-maile, identyfikatory wydane przez rząd, numery prawa jazdy, numery kont oraz informacje zdrowotne. Nasze rozszerzenie nie obsługuje żadnych takich danych, a niniejsza polityka wyraźnie stwierdza, że żadne dane osobowe lub wrażliwe użytkownika nie są zbierane, przesyłane, używane ani udostępniane.
