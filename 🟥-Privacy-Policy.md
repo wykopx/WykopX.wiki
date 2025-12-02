@@ -3,7 +3,7 @@
 
 This comprehensive Privacy Policy outlines our practices regarding user data for our Chrome extension. It is provided in both English and Polish for accessibility. We prioritize transparency and compliance with all relevant regulations, including the Chrome Web Store User Data Policy, Google's guidelines for extensions, and applicable laws such as the EU GDPR. This policy clearly states that our extension does not collect, transmit, use, or share any personal or sensitive user information, as defined by Google's policies and broader legal standards.
 
-[English Version](https://github.com/wykopx/WykopX/wiki/%F0%9F%9F%A5-Privacy-Policy#english) | [Wersja polska](https://github.com/wykopx/WykopX/wiki/%F0%9F%9F%A5-Privacy-Policy#wersja-polska)
+[English Version](https://github.com/wykopx/WykopX/wiki/%F0%9F%9F%A5-Privacy-Policy#english-version) | [Wersja polska](https://github.com/wykopx/WykopX/wiki/%F0%9F%9F%A5-Privacy-Policy#wersja-polska)
 
 ## English Version
 Effective Date
@@ -71,15 +71,15 @@ Data wejścia w życie
 27 października 2025 r.
 
 
-Wstęp
+### Wstęp
 Jesteśmy zaangażowani w ochronę Twojej prywatności i zapewnienie, że nasze rozszerzenie Chrome działa zgodnie z najwyższymi standardami ochrony danych. Niniejsza Polityka Prywatności szczegółowo opisuje, w jaki sposób nasze rozszerzenie wchodzi w interakcje – lub w tym przypadku nie wchodzi – z jakimikolwiek danymi użytkownika. Jest w pełni zgodna z wymaganiami Chrome Web Store, w tym z wymogami dotyczącymi prominentnych ujawnienia, polityk ograniczonego użycia oraz zasad Google dla rozszerzeń obsługujących dane osobowe lub wrażliwe. Dane osobowe lub wrażliwe obejmują między innymi treści generowane przez użytkownika, komunikację osobistą, historię przeglądania, dane z formularzy, treści stron internetowych, informacje finansowe, imiona, adresy, numery telefonów, nazwy użytkownika, e-maile, identyfikatory wydane przez rząd, numery prawa jazdy, numery kont oraz informacje zdrowotne. Nasze rozszerzenie nie obsługuje żadnych takich danych, a niniejsza polityka wyraźnie stwierdza, że żadne dane osobowe lub wrażliwe użytkownika nie są zbierane, przesyłane, używane ani udostępniane.
 
 Zgodnie z politykami Google (zaktualizowanymi w 2019 r., październiku 2019 r., listopadzie 2020 r. i obowiązującymi od stycznia 2021 r.), nawet rozszerzenia, które nie zbierają danych, są zachęcane do publikowania Polityki Prywatności w celu zapewnienia przejrzystości i zgodności z prawem (np. RODO). Podejmujemy konserwatywne podejście, aby zapewnić pełną zgodność.
 
-Definicja Danych Użytkownika
+### Definicja Danych Użytkownika
 Dla jasności, "dane użytkownika" obejmują wszelkie informacje, które mogłyby identyfikować osobę lub odnosić się do jej aktywności, takie jak identyfikatory osobowe (np. imię, email, adres IP), historia przeglądania, informacje o urządzeniu, dane lokalizacyjne lub wszelkie wrażliwe szczegóły, w tym treści generowane przez użytkownika, komunikację osobistą, dane z formularzy, treści stron internetowych, informacje finansowe/płatnicze, identyfikatory wydane przez rząd, numery prawa jazdy, numery kont oraz informacje zdrowotne. Nasze rozszerzenie nie obsługuje żadnej z tych kategorii.
 
-Praktyki Zbierania Danych
+### Praktyki Zbierania Danych
 Nasze rozszerzenie Chrome jest zaprojektowane do działania wyłącznie lokalnie na Twoim urządzeniu, bez zbierania, przechowywania lub przetwarzania jakichkolwiek danych użytkownika. To rozszerzenie nie zbiera, nie przesyła, nie używa ani nie udostępnia żadnych danych osobowych lub wrażliwych. Konkretnie, obejmuje to:
 
 Brak dostępu do lub rejestrowania historii przeglądania, odwiedzonych URL-i, domen lub treści internetowych (np. brak skrobania lub monitorowania).
@@ -90,10 +90,10 @@ Brak interakcji z ciasteczkami, lokalnym przechowywaniem, trwałymi identyfikato
 Brak automatycznego zbierania danych poprzez API, uprawnienia lub interakcje użytkownika.
 Rozszerzenie nie wykonuje żadnych żądań sieciowych do zewnętrznych serwerów, w tym naszych własnych, zapewniając całkowitą operację offline, gdzie to możliwe. Żądamy tylko najniższych niezbędnych uprawnień do funkcjonowania, bez obsługi danych.
 
-Wykorzystywanie Danych
+### Wykorzystywanie Danych
 Ponieważ żadne dane użytkownika nie są zbierane, nie ma wykorzystania takich danych do jakichkolwiek celów, w tym między innymi do świadczenia lub ulepszania usług, analiz, personalizacji, reklamy, rozpoznawania użytkowników, wysyłania komunikatów promocyjnych lub wewnętrznych ulepszeń. Wszystkie funkcje rozszerzenia opierają się wyłącznie na predefiniowanej logice i nie dostosowują się na podstawie wejść lub zachowań użytkownika. Dane nie są przechowywane przez żaden okres, ponieważ żadne nie są zbierane ani przechowywane.
 
-Udostępnianie i Ujawnianie Danych
+### Udostępnianie i Ujawnianie Danych
 Nasze rozszerzenie nie udostępnia, nie przesyła, nie sprzedaje ani nie ujawnia żadnych danych użytkownika stronom trzecim, podmiotom powiązanym, dostawcom usług, brokerom danych, odsprzedawcom lub jakimkolwiek innym jednostkom. Obejmuje to:
 
 Brak udostępniania danych reklamodawcom, dostawcom analiz, sieciom społecznościowym lub jakimkolwiek usługom trzecim.
@@ -102,16 +102,16 @@ Brak udziału w jakichkolwiek aktywnościach agregacji danych, profilowania, spr
 Brak ujawniania w ramach wymogów prawnych, takich jak wezwania sądowe lub nakazy, ponieważ nie mielibyśmy żadnych danych do dostarczenia.
 Nie transferujemy danych w żadnych okolicznościach, zapewniając pełną zgodność z zakazem Google dotyczącym sprzedaży lub transferów do brokerów danych.
 
-Przechowywanie i Środki Bezpieczeństwa
+### Przechowywanie i Środki Bezpieczeństwa
 Ponieważ żadne dane użytkownika nie są zbierane ani przechowywane, nie ma stosowanych praktyk przechowywania ani okresów retencji. Jednak wdrażamy solidne praktyki bezpieczeństwa w rozwoju rozszerzenia, aby chronić przed potencjalnymi lukami, w tym przeglądy kodu, przestrzeganie wytycznych bezpieczeństwa Chrome, użycie bezpiecznych połączeń (np. HTTPS/WSS, jeśli byłyby potrzebne, choć nie są), standardów szyfrowania (np. AES/RSA dla hipotetycznych transmisji) oraz regularne aktualizacje. Unikamy czarnych list szyfrów i zapewniamy, że rozszerzenie żąda tylko niezbędnych uprawnień. Bezpieczeństwo Twojego urządzenia pozostaje Twoją odpowiedzialnością.
 
-Dostęp Użytkownika i Prawa do Danych
+### Dostęp Użytkownika i Prawa do Danych
 Ponieważ żadne dane użytkownika nie są zbierane, nie ma danych dostępnych dla użytkowników do dostępu, sprawdzania, korygowania, usuwania lub innego zarządzania. Obejmuje to brak procesów częściowego lub pełnego usuwania danych, ponieważ żadne nie istnieją. Jednak jeśli masz zapytania lub uważasz, że jakieś dane mogą być zaangażowane (choć nie są), możesz skontaktować się z nami w celu potwierdzenia. Dla zgodności z prawem takim jak RODO, potwierdzamy, że użytkownicy mają prawa do dostępu, sprostowania, usunięcia, ograniczenia, przenoszenia i sprzeciwu – choć te są nieistotne tutaj ze względu na brak danych. Żądania będą obsługiwane niezwłocznie, bez wpływu na użycie rozszerzenia.
 
-Prywatność Dzieci
+### Prywatność Dzieci
 Nasze rozszerzenie nie jest skierowane do dzieci poniżej 13 roku życia (lub równoważnego minimalnego wieku w odpowiednich jurysdykcjach, takiego jak 16 lat w ramach RODO). Ponieważ żadne dane nie są zbierane, nie zbieramy świadomie informacji od dzieci. Jeśli uważasz, że dziecko użyło naszego rozszerzenia, skontaktuj się z nami, choć żadne działania naprawcze nie będą potrzebne ze względu na brak obsługi danych.
 
-Oświadczenie o Zgodności z Ograniczonym Użytkowaniem
+### Oświadczenie o Zgodności z Ograniczonym Użytkowaniem
 Zgodnie z Polityką Danych Użytkownika Chrome Web Store, użycie i transfer informacji otrzymanych z API Google do jakiejkolwiek innej aplikacji będzie zgodne z Polityką Danych Użytkownika Usług API Google, w tym wymaganiami Ograniczonego Użytkowania. Konkretnie:
 
 Nie uzyskujemy dostępu ani nie używamy żadnych danych poza tym, co jest niezbędne (co w tym przypadku oznacza nic).
@@ -120,10 +120,10 @@ Dane nie są sprzedawane, wynajmowane ani transferowane w żadnych okoliczności
 Dostęp jest ograniczony do tego, co jest ujawnione, bez nieujawnionych użyć, a wszystkie praktyki są zgodne z podanym celem rozszerzenia.
 Nie są wymagane prominentne ujawnienia przed instalacją ani wyraźne zgody, ponieważ żadne dane nie są obsługiwane.
 
-Zmiany w Niniejszej Polityce Prywatności
+### Zmiany w Niniejszej Polityce Prywatności
 Zastrzegamy sobie prawo do okresowej aktualizacji niniejszej Polityki Prywatności w celu odzwierciedlenia zmian w naszych praktykach, wymogach prawnych lub politykach Google. Wszelkie modyfikacje zostaną opublikowane na tej stronie z zaktualizowaną datą wejścia w życie. Zachęcamy do regularnego przeglądania tej polityki. Kontynuowanie korzystania z rozszerzenia po zmianach stanowi akceptację zaktualizowanych warunków.
 
-Informacje Kontaktowe
+### Informacje Kontaktowe
 Jeśli masz jakiekolwiek pytania, obawy lub prośby dotyczące niniejszej Polityki Prywatności lub praktyk naszego rozszerzenia, skontaktuj się z nami pod adresem awesome.extension@proton.me Staramy się odpowiadać w rozsądnym czasie, takim jak 30 dni dla zapytań związanych z RODO.
 
-© 2025 AwesomeExtensions. All rights reserved.
+_© 2025 AwesomeExtensions. All rights reserved._
