@@ -6,6 +6,9 @@ Nie ma takiego endpointa. Prawidłowy endpoint to: - /profile/menu/tags
 
 <img width="870" height="116" alt="image" src="https://github.com/user-attachments/assets/f6f026f5-a02a-49c6-8df3-f500d99a9cbd" />
 
+<img width="1000" height="243" alt="image" src="https://github.com/user-attachments/assets/68277bf8-47d2-42f0-8ed6-9d882056050a" />
+
+
 
 - ## ❌ - /profile/menu/tags
 Ten endpoint pokazujący listę przypiętych, obserwowanych tagów (w menu po lewej)  nie jest w ogóle wymieniony na doc.wykop.pl
