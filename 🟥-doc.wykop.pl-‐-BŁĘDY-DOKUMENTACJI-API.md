@@ -22,3 +22,14 @@ Literówka, oczywiście poprawny endpoint to /hits/entries
 
 <img width="860" height="306" alt="image" src="https://github.com/user-attachments/assets/f1d2024d-0003-4dbc-afb6-f026c7e8d6ca" />
 
+
+- ## ❌ /links
+
+Po usunięciu nowej funkcji dodanej w 2023 wraz z nową wersją wykopu, dokumentacja nadal wspomina o parametrach, które nie są już obsługiwane - przy pobieraniu znalezisk parametry category oraz bucket powinny być usunięte, ponieważ nie działają.
+
+przykład:
+https://wykop.pl/api/v3/links?type=upcoming&category=motoryzacja
+https://wykop.pl/api/v3/links?type=upcoming&bucket=20k0dkmm2420k0dkmm24
+
+<img width="775" height="514" alt="image" src="https://github.com/user-attachments/assets/15bc6ecd-4851-4bae-90d7-a707712f506a" />
+
