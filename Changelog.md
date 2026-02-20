@@ -17,8 +17,8 @@ https://userstyles.world/style/8419/wykop-x-style-3-blank
 
 Niezależnie od tego, którego dodatku używasz, blokowanie reklamy LisekApp już powinno u Ciebie działać.
 
-Rozszerzenie Wykop X² w Chrome Web Store - aktualizacja za kilka dni   
-https://chromewebstore.google.com/detail/awesome-wykop-x%C2%B2/beklflicdekggpdfmpcliimhekdhjpkb?hl=pl
+Rozszerzenie [Awesome Wykop X²](https://chromewebstore.google.com/detail/awesome-wykop-x%C2%B2/beklflicdekggpdfmpcliimhekdhjpkb?hl=pl) w Chrome Web Store - aktualizacja za kilka dni   
+https://chromewebstore.google.com/detail/wykop-x/beklflicdekggpdfmpcliimhekdhjpkb
 
 ## Nowa reklama na Wykopie - LisekApp
 Wykop wprowadził nową reklamę, której nie wyłapują dotychczasowe reguły CSS użyte w Wykop X, Wykop X Style i Wykop XS.
