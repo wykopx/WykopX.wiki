@@ -8,10 +8,10 @@
 
 Aktualizacja: Zaktualizowane zostały:
 
-- wszystkie skrypty (Wykop XS)
+- wszystkie skrypty ([Wykop XS](https://greasyfork.org/pl/users/1016629-wykop-x))
 https://greasyfork.org/pl/users/1016629-wykop-x
 
-- style (Wykop X Style oraz Wykop X Style Blank)   
+- style ([Wykop X Style](https://userstyles.world/style/8174/wykop-x-style-3) oraz [Wykop X Style Blank][https://userstyles.world/style/8419/wykop-x-style-3-blank))   
 https://userstyles.world/style/8174/wykop-x-style-3   
 https://userstyles.world/style/8419/wykop-x-style-3-blank   
 
