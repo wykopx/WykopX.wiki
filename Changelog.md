@@ -6,7 +6,19 @@
 # [3.1.6] Reklama Lisek App
 > 2026-02-20 
 
+Aktualizacja: Zaktualizowane zostały:
 
+- wszystkie skrypty (Wykop XS)
+https://greasyfork.org/pl/users/1016629-wykop-x
+
+- style (Wykop X Style oraz Wykop X Style Blank) 
+
+Niezależnie od tego, którego dodatku używasz, blokowanie reklamy LisekApp już powinno u Ciebie działać.
+
+Rozszerzenie Wykop X² w Chrome Web Store - aktualizacja za kilka dni
+https://chromewebstore.google.com/detail/awesome-wykop-x%C2%B2/beklflicdekggpdfmpcliimhekdhjpkb?hl=pl
+
+## Nowa reklama na Wykopie - LisekApp
 Wykop wprowadził nową reklamę, której nie wyłapują dotychczasowe reguły CSS użyte w Wykop X, Wykop X Style i Wykop XS.
    
 Użytkownicy Wykop X zobaczyli dziś na Wykopie pierwszą reklamę od stycznia 2023 roku ;)   
