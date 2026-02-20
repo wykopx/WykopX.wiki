@@ -8,6 +8,8 @@
 Wykop wprowadził nową reklamę, której nie wyłapują dotychczasowe reguły CSS użyte w Wykop X, Wykop X Style i Wykop XS.
    
 Użytkownicy Wykop X zobaczyli dziś na Wykopie pierwszą reklamę od stycznia 2023 roku ;)   
+
+Filtry uBlocka również nie blokują tej reklamy.
    
 
 Tak pojawia się w prawym sidebarze na szerokim ekranie:
