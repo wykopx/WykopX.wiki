@@ -13,9 +13,9 @@ Filtry uBlocka również nie blokują tej reklamy.
    
 
 Tak pojawia się w prawym sidebarze na szerokim ekranie:
-
-<img width="328" height="286" alt="image" src="https://github.com/user-attachments/assets/133b4d11-f9a7-45ee-8bbc-ffce7237d0b5" />
-
+   
+<img width="341" height="616" alt="image" src="https://github.com/user-attachments/assets/cb7d578b-0e38-490d-ab83-5af660c7a4e6" />
+   
 
 A tak na wąskim ekranie i na telefonach
 
