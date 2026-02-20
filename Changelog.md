@@ -4,14 +4,14 @@
   
 ---
 # [3.1.6] Reklama Lisek App
-> 2026-02-20 
+> 2026-02-20 Wykop X v.3.1.6 
 
-Aktualizacja: Zaktualizowane zostały:
+Zaktualizowane zostały:
 
 - wszystkie skrypty ([Wykop XS](https://greasyfork.org/pl/users/1016629-wykop-x))
 https://greasyfork.org/pl/users/1016629-wykop-x
 
-- style ([Wykop X Style](https://userstyles.world/style/8174/wykop-x-style-3) oraz [Wykop X Style Blank][https://userstyles.world/style/8419/wykop-x-style-3-blank))   
+- style ([Wykop X Style](https://userstyles.world/style/8174/wykop-x-style-3) oraz [Wykop X Style Blank](https://userstyles.world/style/8419/wykop-x-style-3-blank))   
 https://userstyles.world/style/8174/wykop-x-style-3   
 https://userstyles.world/style/8419/wykop-x-style-3-blank   
 
