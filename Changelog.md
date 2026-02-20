@@ -10,12 +10,30 @@ Wykop wprowadził nową reklamę, której nie wyłapują dotychczasowe reguły C
 Użytkownicy Wykop X zobaczyli dziś na Wykopie pierwszą reklamę od stycznia 2023 roku ;)   
 
 Filtry uBlocka również nie blokują tej reklamy.
+
+Do tej pory wszystkie reklamy na Wykopie miały dodawaną klasę:
+```
+class="pub-slot-wrapper"
+```
+
+<img width="891" height="73" alt="image" src="https://github.com/user-attachments/assets/9a5ba4c0-5322-494f-980d-e3b723380af7" />
+
    
 
 Tak pojawia się w prawym sidebarze na szerokim ekranie:
    
 <img width="341" height="616" alt="image" src="https://github.com/user-attachments/assets/cb7d578b-0e38-490d-ab83-5af660c7a4e6" />
    
+Natomiast kod reklamy Lisek App wygląda inaczej:
+
+```
+<section class="lisek-app" style="opacity: 1;">
+  <div class="wrapper"><img src="/static/img/pub/lisek-app.png" alt="">
+    <a href="https://ad.bluepartner.eu/redirect?partner_id=7016&amp;creation_type=LINK&amp;creation_id=2770" target="_blank"></a>
+  </div>
+</section>
+```
+
 
 A tak na wąskim ekranie i na telefonach
 
