@@ -2,8 +2,10 @@
    
 > Zobacz też [Changelog Mikroczatu](https://github.com/wykopx/WykopX/wiki/Mikroczat#changelog) (mikroczat.pl)
   
-
+---
+# [3.1.6] Reklama Lisek App
 > 2026-02-20 
+
 
 Wykop wprowadził nową reklamę, której nie wyłapują dotychczasowe reguły CSS użyte w Wykop X, Wykop X Style i Wykop XS.
    
