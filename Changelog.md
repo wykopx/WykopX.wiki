@@ -9,7 +9,16 @@ Wykop wprowadził nową reklamę, której nie wyłapują dotychczasowe reguły C
    
 Użytkownicy Wykop X zobaczyli dziś na Wykopie pierwszą reklamę od stycznia 2023 roku ;)   
    
+
+Tak pojawia się w prawym sidebarze na szerokim ekranie:
+
 <img width="328" height="286" alt="image" src="https://github.com/user-attachments/assets/133b4d11-f9a7-45ee-8bbc-ffce7237d0b5" />
+
+
+A tak na wąskim ekranie i na telefonach
+
+<img width="569" height="366" alt="image" src="https://github.com/user-attachments/assets/a46084c7-6841-4bbe-9345-401717f56f8d" />
+
    
    
 # [4.0.0] Wykop X²
