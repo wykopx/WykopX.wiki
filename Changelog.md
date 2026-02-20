@@ -16,14 +16,6 @@ Do tej pory wszystkie reklamy na Wykopie miały dodawaną klasę:
 class="pub-slot-wrapper"
 ```
 
-<img width="891" height="73" alt="image" src="https://github.com/user-attachments/assets/9a5ba4c0-5322-494f-980d-e3b723380af7" />
-
-   
-
-Tak pojawia się w prawym sidebarze na szerokim ekranie:
-   
-<img width="341" height="616" alt="image" src="https://github.com/user-attachments/assets/cb7d578b-0e38-490d-ab83-5af660c7a4e6" />
-   
 Natomiast kod reklamy Lisek App wygląda inaczej:
 
 ```
@@ -33,6 +25,17 @@ Natomiast kod reklamy Lisek App wygląda inaczej:
   </div>
 </section>
 ```
+
+
+
+<img width="891" height="73" alt="image" src="https://github.com/user-attachments/assets/9a5ba4c0-5322-494f-980d-e3b723380af7" />
+
+   
+
+Tak pojawia się w prawym sidebarze na szerokim ekranie:
+   
+<img width="341" height="616" alt="image" src="https://github.com/user-attachments/assets/cb7d578b-0e38-490d-ab83-5af660c7a4e6" />
+   
 
 
 A tak na wąskim ekranie i na telefonach
