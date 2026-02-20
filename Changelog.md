@@ -4,9 +4,10 @@
   
 
 > 2026-02-20 
+
 Wykop wprowadził nową reklamę, której nie wyłapują dotychczasowe reguły CSS użyte w Wykop X, Wykop X Style i Wykop XS.
    
-Także użytkownicy Wykop X zobaczyli na Wykopie pierwszą reklamę od stycznia 2023 roku ;)   
+Użytkownicy Wykop X zobaczyli dziś na Wykopie pierwszą reklamę od stycznia 2023 roku ;)   
    
 <img width="328" height="286" alt="image" src="https://github.com/user-attachments/assets/133b4d11-f9a7-45ee-8bbc-ffce7237d0b5" />
    
