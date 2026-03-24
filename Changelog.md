@@ -3,6 +3,9 @@
 > Zobacz też [Changelog Mikroczatu](https://github.com/wykopx/WykopX/wiki/Mikroczat#changelog) (mikroczat.pl)
   
 ---
+# [3.1.7] Reklama Lidl #parkside
+> 2025-03-24 Wykop X v.3.1.7
+
 # [3.1.6] Reklama Lisek App
 > 2026-02-20 Wykop X v.3.1.6 
 
@@ -20,12 +23,12 @@ Niezależnie od tego, którego dodatku używasz, blokowanie reklamy LisekApp ju�
 Rozszerzenie [Awesome Wykop X²](https://chromewebstore.google.com/detail/awesome-wykop-x%C2%B2/beklflicdekggpdfmpcliimhekdhjpkb?hl=pl) w Chrome Web Store - aktualizacja za kilka dni   
 https://chromewebstore.google.com/detail/wykop-x/beklflicdekggpdfmpcliimhekdhjpkb
 
+
 ## Nowa reklama na Wykopie - LisekApp
-Wykop wprowadził nową reklamę, której nie wyłapują dotychczasowe reguły CSS użyte w Wykop X, Wykop X Style i Wykop XS.
+Wykop wprowadził nową formę reklamy, której nie wyłapują powszechne blockery reklam takie jak uBlock Origin, AdBlock, Brave, itp. dotychczasowe reguły CSS użyte w Wykop X, Wykop X Style i Wykop XS również nie blokowały tej reklamy. 
    
 Użytkownicy Wykop X zobaczyli dziś na Wykopie pierwszą reklamę od stycznia 2023 roku ;)   
 
-Filtry uBlocka również nie blokują tej reklamy.
 
 Do tej pory wszystkie reklamy na Wykopie miały dodawaną klasę:
 ```
@@ -46,6 +49,10 @@ Natomiast kod reklamy Lisek App wygląda inaczej:
 
 <img width="891" height="73" alt="image" src="https://github.com/user-attachments/assets/9a5ba4c0-5322-494f-980d-e3b723380af7" />
 
+
+Reklama Lidl Parkside z marca 2026 roku:
+
+<img width="570" height="480" alt="image" src="https://github.com/user-attachments/assets/eb3b4dd2-5fb8-46bd-b08f-2b1f76cd7202" />
    
 
 Tak pojawia się w prawym sidebarze na szerokim ekranie:
