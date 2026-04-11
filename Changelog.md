@@ -10,6 +10,15 @@
 
 Za co? Za napisanie jednego, krótkiego wpisu:   
 https://wykop.pl/wpis/85704605/wykop   
+
+
+Oficjalny powód:
+- naruszenie praw autorskich
+- naruszenie znaku towarowego
+
+Niestetyt nie podano czyich praw autorskich i jakiego znaku towarowego dotyczyło naruszenie w pytaniu o to co dzieje się na wykopie.
+   
+
    
 ![Wpis](https://github.com/user-attachments/assets/bbbeeb58-0d2d-4fbd-941f-967fedfb7472)
    
