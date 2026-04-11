@@ -4,7 +4,7 @@
 Każdy z dodatków Wykop X domyślnie blokuje **wszystkie reklamy na wykopie**
 - każdy ze styli CSS z serii [Wykop X Style](https://style.wykopx.pl/) (zobacz: https://style.wykopx.pl/)
 - każdy ze skryptów z serii [Wykop XS](https://greasyfork.org/pl/users/1016629-wykop-x) (zobacz: https://skrypty.wykopx.pl)
-- rozszerzenie do przeglądarki Wykop X
+- rozszerzenie do przeglądarki [Wykop X](https://github.com/wykopx/WykopX/wiki/Wykop-X)
 
 Możesz skorzystać więc z dowolnego dodatku.
 
