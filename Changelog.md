@@ -1,8 +1,17 @@
+
+https://wykop.pl/wpis/85704605/wykop
+
+<img width="1368" height="1323" alt="image" src="https://github.com/user-attachments/assets/bbbeeb58-0d2d-4fbd-941f-967fedfb7472" />
+
+
 > Ta strona dostępna jest pod adresem `https://wykopx.pl/changelog`
    
 > Zobacz też [Changelog Mikroczatu](https://github.com/wykopx/WykopX/wiki/Mikroczat#changelog) (mikroczat.pl)
   
 ---
+# [3.2.2] Blokowanie reklam
+> 2025-04-11 Wykop X Style + Wykop XS v.3.2.2
+
 # [3.1.7] Reklama Lidl #parkside
 > 2025-03-24 Wykop X v.3.1.7
 
