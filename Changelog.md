@@ -6,17 +6,20 @@
   
 
 
-# Ban permanentny za napisanie jednego wpisu:
+# Ban permanentny 
 
+Za co? Za napisanie jednego, krótkiego wpisu:   
+https://wykop.pl/wpis/85704605/wykop   
+   
+![Wpis](https://github.com/user-attachments/assets/bbbeeb58-0d2d-4fbd-941f-967fedfb7472)
+   
 <img  alt="image" src="https://github.com/user-attachments/assets/e2b8aca9-ef0f-41d1-8c6b-c9820b72ebf1" />
-
-
+   
+   
 <img alt="image" src="https://github.com/user-attachments/assets/a85f358e-747e-40e0-910b-c9931d9e371f" />
    
 
-https://wykop.pl/wpis/85704605/wykop
    
-![Wpis](https://github.com/user-attachments/assets/bbbeeb58-0d2d-4fbd-941f-967fedfb7472)
    
 
 ---
