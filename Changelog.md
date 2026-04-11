@@ -8,7 +8,7 @@
 
 # Ban permanentny za napisanie jednego wpisu:
 
-<img width="1322" height="598" alt="image" src="https://github.com/user-attachments/assets/e2b8aca9-ef0f-41d1-8c6b-c9820b72ebf1" />
+<img  alt="image" src="https://github.com/user-attachments/assets/e2b8aca9-ef0f-41d1-8c6b-c9820b72ebf1" />
 
    
 https://wykop.pl/wpis/85704605/wykop
