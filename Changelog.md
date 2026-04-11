@@ -16,7 +16,7 @@ Oficjalny powód:
 - naruszenie praw autorskich
 - naruszenie znaku towarowego
 
-Niestetyt nie podano czyich praw autorskich i jakiego znaku towarowego dotyczyło naruszenie w pytaniu o to co dzieje się na wykopie.
+Niestety nie podano czyich praw autorskich i jakiego znaku towarowego dotyczyło naruszenie w pytaniu o to co dzieje się na wykopie.
    
 
    
