@@ -1,6 +1,5 @@
 # Blokowanie reklam na Wykopie
 
-## 🚯 Blokowanie reklam na Wykopie
 Każdy z dodatków Wykop X domyślnie blokuje **wszystkie reklamy na wykopie**
 
 ### Rozszerzenie do przeglądarek
