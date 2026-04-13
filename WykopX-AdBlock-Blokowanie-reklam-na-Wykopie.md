@@ -22,19 +22,7 @@ Jeśli interesuje Cię **wyłącznie blokowanie reklam**, skorzystaj ze specjaln
 [Wykop X Style Ad Blocker](https://userstyles.world/style/8220/wykop-x-style-adblock) - https://userstyles.world/style/8220/wykop-x-style-adblock
 
 
-Szczegóły dotyczące blokowania reklam na wykopie opisane są [poniżej](https://github.com/wykopx/WykopX/wiki/X-AdBlock-Blokowanie-reklam#-wykop-x-style-ad-blocker).
 
-
-## 🚯 Blokowanie reklam na Twitterze / 𝕏 
-
-Niedawno stworzyliśmy także styl CSS do blokowania wszystkich reklam na 𝕏 (Twitterze):
-
-Możesz w nim wybrać blokowanie osobno reklam i Tweetów sponsorowanych.
-Jeśli zdecydujesz się na nieblokowanie, możesz ustawić zmianę ich wyglądu, na przykład jako wyszarzone lub rozmyte, albo z dodatkowym znakiem "Advertisement".
-
-[Twitter X Ads Blocker](https://userstyles.world/style/17771/twitter-x-ads-blocker) - https://userstyles.world/style/17771/twitter-x-ads-blocker
-
-![image](https://github.com/user-attachments/assets/b6f643ee-a1b9-4440-a329-ef2ad462bee6)
 
 
 ## 🚯 Wykop X Style Ad Blocker
@@ -84,4 +72,19 @@ A tak czasem wygląda strona główna Wykopu bez blokowania reklam ( ͡° ͜ʖ �
 ![FAJNY TEN WYKOP](https://github.com/user-attachments/assets/8b0270e8-6230-43ff-a4d8-07d5184635e9)
     
     
+
+
+
+
+## 🚯 Blokowanie reklam na Twitterze / 𝕏 
+
+Niedawno stworzyliśmy także styl CSS do blokowania wszystkich reklam na 𝕏 (Twitterze):
+
+Możesz w nim wybrać blokowanie osobno reklam i Tweetów sponsorowanych.
+Jeśli zdecydujesz się na nieblokowanie, możesz ustawić zmianę ich wyglądu, na przykład jako wyszarzone lub rozmyte, albo z dodatkowym znakiem "Advertisement".
+
+[Twitter X Ads Blocker](https://userstyles.world/style/17771/twitter-x-ads-blocker) - https://userstyles.world/style/17771/twitter-x-ads-blocker
+
+![image](https://github.com/user-attachments/assets/b6f643ee-a1b9-4440-a329-ef2ad462bee6)
+
 
