@@ -2,14 +2,20 @@
 
 ## 🚯 Blokowanie reklam na Wykopie
 Każdy z dodatków Wykop X domyślnie blokuje **wszystkie reklamy na wykopie**
-- rozszerzenie do przeglądarki [Wykop X](https://github.com/wykopx/WykopX/wiki/Wykop-X)
-- style CSS z serii [Wykop X Style](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style)
-- skrypty z serii [Wykop XS](https://greasyfork.org/pl/users/1016629-wykop-x) (zobacz: https://github.com/wykopx/WykopX/wiki/Wykop-XS)
 
-Możesz skorzystać więc z dowolnego dodatku.
+### Rozszerzenie do przeglądarek [więcej info](https://github.com/wykopx/WykopX/wiki/Wykop-X)
+https://chromewebstore.google.com/detail/WykopX/beklflicdekggpdfmpcliimhekdhjpkb   
+   
+### style CSS z serii [Wykop X Style](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style)
+https://github.com/wykopx/WykopX/wiki/Wykop-X-Style   
+   
+### Skrypty z serii [Wykop XS](https://greasyfork.org/pl/users/1016629-wykop-x) (więcej info: https://github.com/wykopx/WykopX/wiki/Wykop-XS)
+https://greasyfork.org/pl/users/1016629-wykop-x   
+
+
+Aby całkowicie zablokować wszystkie reklamy na Wykopie możesz skorzystać więc z dowolnego dodatku. 
 
 Jeśli interesuje Cię **wyłącznie blokowanie reklam**, skorzystaj ze specjalnego stylu CSS, który posiada tylko opcje blokowania reklam na wykopie, bez dodatkowych funkcji:
-
 
 [Wykop X Style Ad Blocker](https://userstyles.world/style/8220/wykop-x-style-adblock) - https://userstyles.world/style/8220/wykop-x-style-adblock
 
