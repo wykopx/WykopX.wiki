@@ -7,7 +7,7 @@ Każdy z dodatków Wykop X domyślnie blokuje **wszystkie reklamy na wykopie**
 https://chromewebstore.google.com/detail/WykopX/beklflicdekggpdfmpcliimhekdhjpkb   
 Więcej informacji o rozszerzeniu [tutaj](https://github.com/wykopx/WykopX/wiki/Wykop-X)
    
-### style CSS z serii [Wykop X Style](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style)
+### Style CSS z serii [Wykop X Style](https://github.com/wykopx/WykopX/wiki/Wykop-X-Style)
 https://github.com/wykopx/WykopX/wiki/Wykop-X-Style   
    
 ### Skrypty z serii [Wykop XS](https://greasyfork.org/pl/users/1016629-wykop-x) 
