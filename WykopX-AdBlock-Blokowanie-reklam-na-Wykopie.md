@@ -38,9 +38,8 @@ Jeśli jednak nie interesują Cię inne funkcje jak lista plusujących, zmiana w
 ![image](https://github.com/user-attachments/assets/19740b5b-d4a9-4018-9c34-0cbbefd76cdd)
 
 
-## uBlock
+# uBlock
 
-"A co z moim domyślnym blockerem reklam?"
 
 Edit: 2026-04-13
 Najpopularniejsze oficjalne skrypty do uBlock zaczęły blokować nie tylko reklamy, ale też całą domenę "wykop.pl", przez co nie da się otworzyć Wykopu z włączonym filtrem.
