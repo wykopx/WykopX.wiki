@@ -55,6 +55,9 @@ Autor znaleziska uznanego za "nieprawdziwą informację" o dziwo bana nie dosta�
    
 <img width="438" height="340" alt="image" src="https://github.com/user-attachments/assets/130aa34e-c394-44bf-a879-151c914b70e9" />
    
+- powód bana? Oczywiście jak zawsze - nieznany. 
+
+<img width="749" height="307" alt="image" src="https://github.com/user-attachments/assets/a95b8bfb-ef6b-4d81-8df1-f90bd43e6959" />
 
 
 - mój wpis opisujący błąd w commicie na GitHubie - usunięty:
