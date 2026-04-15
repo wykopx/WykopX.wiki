@@ -28,6 +28,39 @@ Niestety nie podano czyich praw autorskich i jakiego znaku towarowego dotyczyło
 <img alt="image" src="https://github.com/user-attachments/assets/a85f358e-747e-40e0-910b-c9931d9e371f" />
    
 
+
+2026-04-14 
+Znalezisko o błędnym filtrze uBlocka, który blokował całą domenę wykop.pl
+https://wykop.pl/link/7926711/wykop-blokuje-ublock
+
+- znalezisko - usunięte
+
+<img width="968" height="185" alt="image" src="https://github.com/user-attachments/assets/72d8d533-d1f4-4b1b-bd93-511704355b82" />
+
+
+- Dodany przeze mnie link powiązany z kilkudziesięcioma plusami do strony [Blokowanie reklam na Wykopie](https://github.com/wykopx/WykopX/wiki/X-AdBlock-Blokowanie-reklam) - usunięte
+
+- mój komentarz pod znaleziskiem - usunięty
+
+<img width="966" height="533" alt="image" src="https://github.com/user-attachments/assets/71ea7352-6feb-40ad-950a-3023f3ee39ca" />
+
+
+- wszystkie moje komentarze w znalezisku usunięte
+
+Autor znaleziska uznanego za "nieprawdziwą informację" o dziwo bana nie dostał:
+<img width="387" height="202" alt="image" src="https://github.com/user-attachments/assets/d783f6e0-9ff0-43d4-985d-85e486078653" />
+
+
+- ja natomiast dostałem ban permanentny
+   
+<img width="438" height="340" alt="image" src="https://github.com/user-attachments/assets/130aa34e-c394-44bf-a879-151c914b70e9" />
+   
+
+
+- mój wpis opisujący błąd w commicie na GitHubie - usunięty:
+
+<img width="632" height="1218" alt="image" src="https://github.com/user-attachments/assets/19ce86b2-e890-47b3-8529-a93bc138e51f" />
+https://wykopx.pl/wpis/85741409/krystian3w-jednym-commitem-polozyl-wykop
    
    
 
