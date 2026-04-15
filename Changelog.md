@@ -33,7 +33,11 @@ Niestety nie podano czyich praw autorskich i jakiego znaku towarowego dotyczyło
 Znalezisko o błędnym filtrze uBlocka, który blokował całą domenę wykop.pl
 https://wykop.pl/link/7926711/wykop-blokuje-ublock
 
-- znalezisko - usunięte
+- znalezisko - usunięte za rzekome
+```
+naruszenie regulaminu - informacja nieprawdziwa:
+https://wykop.pl/link/7926711/wykop-blokuje-ublock/komentarz/136468881/to-nie-wykop-blokuje-ublock-tylko-jakis-smieszek-dodal-cala-domene-wykopu-do-listy-filtrow
+```
 
 <img width="968" height="185" alt="image" src="https://github.com/user-attachments/assets/72d8d533-d1f4-4b1b-bd93-511704355b82" />
 
@@ -45,7 +49,6 @@ https://wykop.pl/link/7926711/wykop-blokuje-ublock
 <img width="966" height="533" alt="image" src="https://github.com/user-attachments/assets/71ea7352-6feb-40ad-950a-3023f3ee39ca" />
 
 
-- wszystkie moje komentarze w znalezisku usunięte
 
 Autor znaleziska uznanego za "nieprawdziwą informację" o dziwo bana nie dostał:
 <img width="387" height="202" alt="image" src="https://github.com/user-attachments/assets/d783f6e0-9ff0-43d4-985d-85e486078653" />
