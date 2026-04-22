@@ -18,8 +18,8 @@ Za [ten komentarz](https://wykop.pl/wpis/85832845/nadchodza-zmiany-w-regulaminie
 **"Wkrótce. Szczegóły na priv :)" **
 
 
-<img width="1151" height="946" alt="image" src="https://github.com/user-attachments/assets/f8350e46-3c0d-449c-ab63-7f2a11e84985" />
+<img src="https://github.com/user-attachments/assets/f8350e46-3c0d-449c-ab63-7f2a11e84985" />
 
-<img width="477" height="227" alt="image" src="https://github.com/user-attachments/assets/9082690f-b1d7-4688-be6a-61224bfbd430" />
+<img src="https://github.com/user-attachments/assets/9082690f-b1d7-4688-be6a-61224bfbd430" />
 
-<img width="921" height="390" alt="image" src="https://github.com/user-attachments/assets/a44871cd-c7e7-4332-abbb-120883b9d56a" />
+<img src="https://github.com/user-attachments/assets/a44871cd-c7e7-4332-abbb-120883b9d56a" />
