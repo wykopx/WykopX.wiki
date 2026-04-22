@@ -2,7 +2,7 @@
 
 
 2026-04-22
-Kolejny ban nowego konta.
+Kolejny ban permanentny nowego konta **[WykopX_4](https://wykop.pl/ludzie/WykopX_4)**
 
 ID: 11807715
 Powód: Inne
@@ -19,8 +19,6 @@ Za [ten komentarz](https://wykop.pl/wpis/85832845/nadchodza-zmiany-w-regulaminie
 
 
 <img width="1151" height="946" alt="image" src="https://github.com/user-attachments/assets/f8350e46-3c0d-449c-ab63-7f2a11e84985" />
-
-
 
 <img width="477" height="227" alt="image" src="https://github.com/user-attachments/assets/9082690f-b1d7-4688-be6a-61224bfbd430" />
 
