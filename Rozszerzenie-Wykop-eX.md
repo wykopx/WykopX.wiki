@@ -1,4 +1,5 @@
-Wykop X - Rozszerzenie do przeglądarek Chrome, Opera, Edge    
+# Wykop eX - eXtension for Wykop
+Rozszerzenie do przeglądarek Chrome, Opera, Edge    
 
 ### Do pobrania w Chrome Web Store:
 [https://chromewebstore.google.com/detail/WykopX
