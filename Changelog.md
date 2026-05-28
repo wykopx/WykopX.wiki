@@ -15,9 +15,6 @@
 **Sekcja "Dla Ciebie" na stronie głównej** wyświetla 3 losowo wybrane (!) znaleziska dodane w przeciągu ostatniego tygodnia
 W ten sposób na stronie głównej to samo znalezisko może pojawić się dwukrotnie (zobacz zrzut ekranu poniżej) 
 
-https://github.com/user-attachments/assets/dcfc0663-faf1-4b27-acf2-299613ccb5ef
-
-
     
 Wykop X Style odkąd ta funkcja się pojawiła czyli od 13 maja, blokował ją automatycznie.
 **Wykop X Style od wersji 3.3.0 pozwala na włączanie/wyłączanie sekcji "Dla Ciebie".**
@@ -28,9 +25,13 @@ Wykop X Style odkąd ta funkcja się pojawiła czyli od 13 maja, blokował ją a
 <img alt="Jak ukryć sekcję Dla Ciebie na stronie głównej wykopu - Wykop X Style" src="https://github.com/user-attachments/assets/45ebc9bb-c94e-4fda-aced-d618c6f9ac25" />
       
 Użytkownicy, jak zwykle przy wprowadzaniu nowych, niepotrzebnych funkcji, oczywiście nie są zainteresowani i pytają jak to wyłączyć. 
-   
+     
+https://github.com/user-attachments/assets/dcfc0663-faf1-4b27-acf2-299613ccb5ef
+     
     
 <img width="1624" alt="Dla Ciebie - opinie uzytkownikow wykop pl" src="https://github.com/user-attachments/assets/419c6808-e1c6-47a7-9bff-d5fe8a1936c0" />
+
+
 
 
 ---
