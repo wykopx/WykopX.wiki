@@ -21,7 +21,7 @@ https://github.com/user-attachments/assets/dcfc0663-faf1-4b27-acf2-299613ccb5ef
 Użytkownicy oczywiście nie są zainteresowani nową funkcją i pytają jak to wyłączyć. 
 
 Wykop X Style automatycznie blokował tę nową sekcję odkąd tylko się pojawiła.
-Wykop X Style od wersji 3.3.0 pozwala na włączanie/wyłączanie sekcji "Dla Ciebie".
+**Wykop X Style od wersji 3.3.0 pozwala na włączanie/wyłączanie sekcji "Dla Ciebie".**
 
 <img alt="Jak ukryć sekcję Dla Ciebie na stronie głównej wykopu - Wykop X Style" src="https://github.com/user-attachments/assets/7612d0a3-913a-4432-af0f-0a2fccabad28" />
 
