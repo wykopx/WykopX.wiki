@@ -10,23 +10,35 @@
 # [3.3.0] "Dla Ciebie"
 > 2026-05-29 Wykop X v.3.3.0 
 
-Od wprowadzenia nowego regulaminu Wykopu w maju 2026 Wykop wprowadził nową, rewolucyjną funkcję, o którą nikt nie prosił. 
+13 maja 2026 r. na Wykopie pojawiła się nowa, rewolucyjna funkcja.
 
-Sekcja "Dla Ciebie" na stronie głównej wyświetla 3 losowo wybrane (!) znaleziska dodane w przeciągu ostatniego tygodnia
+**Sekcja "Dla Ciebie" na stronie głównej** wyświetla 3 losowo wybrane (!) znaleziska dodane w przeciągu ostatniego tygodnia
 W ten sposób na stronie głównej to samo znalezisko może pojawić się dwukrotnie (zobacz zrzut ekranu poniżej) 
 
 https://github.com/user-attachments/assets/dcfc0663-faf1-4b27-acf2-299613ccb5ef
 
 
-Użytkownicy oczywiście nie są zainteresowani nową funkcją i pytają jak to wyłączyć. 
-
-Wykop X Style automatycznie blokował tę nową sekcję odkąd tylko się pojawiła.
+    
+Wykop X Style odkąd ta funkcja się pojawiła czyli od 13 maja, blokował ją automatycznie.
 **Wykop X Style od wersji 3.3.0 pozwala na włączanie/wyłączanie sekcji "Dla Ciebie".**
-
+     
 <img alt="Jak ukryć sekcję Dla Ciebie na stronie głównej wykopu - Wykop X Style" src="https://github.com/user-attachments/assets/7612d0a3-913a-4432-af0f-0a2fccabad28" />
-
-
+      
+     
 <img alt="Jak ukryć sekcję Dla Ciebie na stronie głównej wykopu - Wykop X Style" src="https://github.com/user-attachments/assets/45ebc9bb-c94e-4fda-aced-d618c6f9ac25" />
+      
+Użytkownicy, jak zwykle przy wprowadzaniu nowych, niepotrzebnych funkcji, oczywiście nie są zainteresowani i pytają jak to wyłączyć. 
+   
+    
+<img width="1624" alt="Dla Ciebie - opinie uzytkownikow wykop pl" src="https://github.com/user-attachments/assets/419c6808-e1c6-47a7-9bff-d5fe8a1936c0" />
+
+
+---
+
+
+
+
+
 
 
 # Ban permanentny 
