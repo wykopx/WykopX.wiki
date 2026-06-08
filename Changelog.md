@@ -5,6 +5,34 @@
 > Zobacz też [Changelog Mikroczatu](https://github.com/wykopx/WykopX/wiki/Mikroczat#changelog) (mikroczat.pl)
   
 
+# Kolejny ban - WykopX_5
+
+Pomimo dodania tylko jednego wpisu 5 dni temu Moderacja znowu zbanowała moje kolejne konto za:
+```
+- naruszenie praw autorskich
+- naruszenie znaku towarowego;
+- prośby skierowane do serwisu, między innymi usunięcie własnej treści, edycja własnego, znaleziska, dodatnie wskazanego tagu do własnej treści, itp;
+- wszystkie inne...
+```
+
+Konto na którym wykonana była jedna aktywność - dodanie tego wpisu:
+```
+Bardzo proszę Administrację Wykopu o przypisanie do mojego konta tagów autorskich:
+#wykopx oraz #wykopwnowymstylu
+
+#moderacja #moderacjacontent #wykop #nowywykop
+@a__s @m__b @p__p @brechtbakker @Moderacja @wykop
+```
+
+Wpis:
+https://wykopx.pl/wpis/86344835/bardzo-prosze-administracje-wykopu
+
+<img src="https://github.com/user-attachments/assets/4d2c35da-74b9-4923-a206-f36cbf8bd139" />
+
+
+Usunięty został cały profil (zdjęcie profilowe, zdjęcie w tle, opis, linki)
+<img  src="https://github.com/user-attachments/assets/360a6542-68d7-4a4e-ad87-e05827d7f4e9" />
+
 
 
 # [3.3.0] "Dla Ciebie"
