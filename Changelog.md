@@ -6,8 +6,8 @@
 
 
 # Anna Stecka manipuluje glosami na Wykopie
-> 2026-06-14
-**Na głównej Wykopu pojawiają się nisko plusowane linki z Wykopaliska Wykopywane przez konto @a__s**
+> 2026-06-14   
+**Na głównej Wykopu pojawiają się nisko plusowane linki z Wykopaliska wykopywane przez Annę Stecką (@a__s)**
 
 
 Aby wejść na stronę Główną Wykopu znaleziska, które są w Wykopalisku, które działa jak swoista "poczekalnia" muszą zdobyć określoną liczbę Wykopów i komentarzy, zwiększające popularność konkretnego Znaleziska.  Zazwyczaj aby wejść na główną Znalezisko musiało zdobyć minimum 100 Wykopów lub, jeśli linkowało do stron, które wykupiły sobie odpowiedni pakiet sponsorski (jak np. fxmag.pl, rmf.fm) musiały zdobyć kilkadziesiąt (w okolicach minimum 40 Wykopów).
