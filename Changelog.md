@@ -41,6 +41,30 @@ https://github.com/MajkiIT/polish-ads-filter/commit/7e5f92b9dc286134aef584a3235c
 <img width="910" height="78" alt="image" src="https://github.com/user-attachments/assets/e8389c52-efc5-44fa-96dc-193b4c083ca7" />
 
 
+
+---
+
+
+
+# Główna wykopu - bug
+> 2026-05-13
+**Na głównej Wykopu pojawiają się nisko plusowane linki z Wykopaliska**
+
+Po wprowadzeniu sekcji "Dla Ciebie" na stronie głównej, pojawił się na Wykopie nowy błąd. 
+Główna wykopu wyświetla na pierwszym miejscu... 25. znalezisko z Wykopaliska. 
+
+Z tego powodu, na Głównej wykopu pojawiają się znaleziska z bardzo niską liczbą wykopów (niżej na zrzucie ekranu widać, że na Głównej pokazane jest znalezisko z 8 wykopami i bez żadnych komentarzy). 
+
+Znalezisko takie znajduje się na głównej przez kilkanaście minut, po czym znika. 
+
+<img src="https://github.com/user-attachments/assets/c1dc6c00-d49d-46da-9b76-d13d188da169" />
+
+
+   
+
+
+---
+
 # Kolejny ban - WykopX_5
 
 Pomimo dodania tylko jednego wpisu 5 dni temu Moderacja znowu zbanowała moje kolejne konto za:
@@ -68,6 +92,8 @@ https://wykopx.pl/wpis/86344835/bardzo-prosze-administracje-wykopu
 
 Usunięty został cały profil (zdjęcie profilowe, zdjęcie w tle, opis, linki)
 <img  src="https://github.com/user-attachments/assets/360a6542-68d7-4a4e-ad87-e05827d7f4e9" />
+
+
 
 
 
