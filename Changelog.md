@@ -10,13 +10,17 @@
 **Na głównej Wykopu pojawiają się nisko plusowane linki z Wykopaliska wykopywane przez Annę Stecką (@a__s)**
 
 
-Aby wejść na stronę Główną Wykopu znaleziska, które są w Wykopalisku, które działa jak swoista "poczekalnia" muszą zdobyć określoną liczbę Wykopów i komentarzy, zwiększające popularność konkretnego Znaleziska.  Zazwyczaj aby wejść na główną Znalezisko musiało zdobyć minimum 100 Wykopów lub, jeśli linkowało do stron, które wykupiły sobie odpowiedni pakiet sponsorski (jak np. fxmag.pl, rmf.fm) musiały zdobyć kilkadziesiąt (w okolicach minimum 40 Wykopów).
+Aby dostać się na stronę Główną Wykopu - każde znalezisko musi zyskać na popularności będąc w "Wykopalisku", które działa jak swoista "poczekalnia". Jeśli jest bardzo ineresujące i zyska określoną liczbę Wykopów i komentarzy, zwiększających jego popularność ma szansę zostać "opublikowane" - tzn. trafić na stronę Główną serwisu dostępną bezpośrednio pod ścieżką wykop.pl/   
+
+Zazwyczaj, aby wejść na główną Znalezisko musiało zdobyć minimum 80-100 Wykopów. Wyjątkiem były Znaleziska linkujące do portali takich jak rmf.fm, fxmag.pl, które wykupiły sobie odpowiedni pakiet sponsorski - wtedy wystarczało około 40 Wykopów.
    
-Od niedawna strona Główna pokazuje jednak na pierwszym miejscu Znaleziska z... ośmioma, dziesięcioma albo piętnastoma Wykopami. Ba, zdarzy się czasem, że nawet z zaledwie dwoma. 
+Od niedawna strona Główna pokazuje jednak na pierwszym miejscu Znaleziska z... ośmioma, dziesięcioma albo piętnastoma Wykopami.
+Ba, zdarzy się czasem, że nawet z zaledwie dwoma Wykopami.
    
-Okazuje się, że Wykop zmienił algorytm, ponieważ te **znaleziska, które nie przekroczyły żadnego progu popularności są na Głównej ponieważ... wykopała je Anna Stecka z konta @a__s.** 
+Okazuje się, że Wykop zmienił algorytm, ponieważ te **znaleziska, które nie przekroczyły żadnego progu popularności są na Głównej nie dlatego, że zdobyły popularność i zostały "opublikowane" tylko dlatego, że wykopała je Anna Stecka z konta @a__s.** 
    
-Tak. Anna Stecka złamała w ten sposób Regulaminu Wykopu poprzez manipulację głosami oraz działaniem zakłócającym funkcjonowanie Serwisu Wykop.pl.
+Tak. 
+Anna Stecka łamie w ten sposób Regulaminu Wykopu poprzez **manipulację głosami** oraz **działaniem zakłócającym funkcjonowanie Serwisu** Wykop.pl.
    
 **Gdy znalezisko z kilkoma plusami zostaje Wykopane przez Annę Stecką, z automatu trafia jako pierwsze znalezisko na stronie głównej**   
 https://wykop.pl   
