@@ -4,6 +4,49 @@
    
   
 
+
+# Anna Stecka manipuluje glosami na Wykopie> 2026-05-13
+**Na głównej Wykopu pojawiają się nisko plusowane linki z Wykopaliska Wykopywane przez konto @a__s**
+
+
+Aby wejść na stronę Główną Wykopu znaleziska, które są w Wykopalisku, które działa jak swoista "poczekalnia" muszą zdobyć określoną liczbę Wykopów i komentarzy, zwiększające popularność konkretnego Znaleziska.  Zazwyczaj aby wejść na główną Znalezisko musiało zdobyć minimum 100 Wykopów lub, jeśli linkowało do stron, które wykupiły sobie odpowiedni pakiet sponsorski (jak np. fxmag.pl, rmf.fm) musiały zdobyć kilkadziesiąt (w okolicach minimum 40 Wykopów).
+   
+Od niedawna strona Główna pokazuje jednak na pierwszym miejscu Znaleziska z... ośmioma, dziesięcioma albo piętnastoma Wykopami. Ba, zdarzy się czasem, że nawet z zaledwie dwoma. 
+   
+Okazuje się, że Wykop zmienił algorytm, ponieważ te **znaleziska, które nie przekroczyły żadnego progu popularności są na Głównej ponieważ... wykopała je Anna Stecka z konta @a__s.** 
+   
+Tak. Anna Stecka złamała w ten sposób Regulaminu Wykopu poprzez manipulację głosami oraz działaniem zakłócającym funkcjonowanie Serwisu Wykop.pl.
+   
+**Gdy znalezisko z kilkoma plusami zostaje Wykopane przez Annę Stecką, z automatu trafia jako pierwsze znalezisko na stronie głównej**   
+https://wykop.pl   
+   
+**Regulamin Wykopu.**
+**5.8 Użytkownicy są zobowiązani do powstrzymania się od jakichkolwiek działań, mających na celu manipulowanie treściami lub wynikami Znalezisk w Serwisie Wykop.pl (...) oraz do powstrzymywania się od jakichkolwiek działań mogących utrudnić lub zakłócić funkcjonowanie Serwisu Wykop.pl i korzystanie z jego usług w sposób uciążliwy dla innych Użytkowników.**
+   
+<img src="https://github.com/user-attachments/assets/633ee0f4-f0cb-492a-a615-7fd5b0023bb8" />
+  
+
+    
+
+Przykład 1.   
+Znalezisko z 8 wykopami i bez żadnych komentarzy na pierwszym miejscu strony głównej   
+   
+<img src="https://github.com/user-attachments/assets/c1dc6c00-d49d-46da-9b76-d13d188da169" />
+   
+<img src="https://github.com/user-attachments/assets/790a3b43-9c1a-4d8a-81f7-f2b436fa4bef" />
+   
+   
+Przykład 2.   
+26 wykopów, 4 komentarze   
+<img src="https://github.com/user-attachments/assets/26832653-e737-4255-8c37-c87fb58d82e5" />
+      
+<img src="https://github.com/user-attachments/assets/e7fd7119-b22f-4268-aa16-251a9ca1dd2e" />
+   
+   
+---   
+   
+
+
 # [3.3.3] Lista plusujacych
 
 Od kilku tygodni niektórzy użytkownicy Wykop X zgłaszali, że **Lista plusujących przestała się pokazywać**. Dziwiło mnie to, bo nie miałem żadnego problemu i u mnie lista plusujących wyświetlała się na każdej przeglądarce: Chrome, Firefox, Edge, Opera... Dzisiaj po raz pierwszy zauważyłem, że lista plusujących nie wyświetliła się także u mnie - po przypadkowym włączeniu uBlock Origin na stronie wykop.pl
@@ -44,26 +87,6 @@ https://github.com/MajkiIT/polish-ads-filter/commit/7e5f92b9dc286134aef584a3235c
 
 ---
 
-
-
-# Główna wykopu - bug
-> 2026-05-13
-**Na głównej Wykopu pojawiają się nisko plusowane linki z Wykopaliska**
-
-Po wprowadzeniu sekcji "Dla Ciebie" na stronie głównej, pojawił się na Wykopie nowy błąd. 
-Główna wykopu wyświetla na pierwszym miejscu... 25. znalezisko z Wykopaliska. 
-
-Z tego powodu, na Głównej wykopu pojawiają się znaleziska z bardzo niską liczbą wykopów (niżej na zrzucie ekranu widać, że na Głównej pokazane jest znalezisko z 8 wykopami i bez żadnych komentarzy). 
-
-Znalezisko takie znajduje się na głównej przez kilkanaście minut, po czym znika. 
-
-<img src="https://github.com/user-attachments/assets/c1dc6c00-d49d-46da-9b76-d13d188da169" />
-
-
-   
-
-
----
 
 # Kolejny ban - WykopX_5
 
