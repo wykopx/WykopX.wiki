@@ -2,7 +2,6 @@
 
 > Ta strona dostępna jest pod adresem `https://wykopx.pl/changelog`
    
-> Zobacz też [Changelog Mikroczatu](https://github.com/wykopx/WykopX/wiki/Mikroczat#changelog) (mikroczat.pl)
   
 
 # Lista plusujących
@@ -19,6 +18,16 @@ footer ~ * {
     display: none !important;
 }
 ```
+
+Ta konkretna reguła dodawana jest przez filtr:
+ pl: Oficjalne Polskie Filtry do uBlocka Origin:
+    
+<img  src="https://github.com/user-attachments/assets/e35249c4-d1a2-4b39-9783-81a26b27444a" />
+
+To właśnie w Filtrach "Oficjalne Polskie Filtry do uBlocka Origin" dodana jest reguła blokująca, wydaje się, że celowo, listę plusujących na Wykopie. 
+   
+<img width="487" height="141" alt="image" src="https://github.com/user-attachments/assets/50f50e22-e382-40ae-862c-23f102e4db65" />  
+    
 
 <img alt="image" src="https://github.com/user-attachments/assets/678182a0-d073-433a-a3fc-ed8c95d77f34" />
 
