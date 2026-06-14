@@ -5,7 +5,8 @@
   
 
 
-# Anna Stecka manipuluje glosami na Wykopie> 2026-05-13
+# Anna Stecka manipuluje glosami na Wykopie
+> 2026-06-14
 **Na głównej Wykopu pojawiają się nisko plusowane linki z Wykopaliska Wykopywane przez konto @a__s**
 
 
