@@ -5,6 +5,24 @@
 > Zobacz też [Changelog Mikroczatu](https://github.com/wykopx/WykopX/wiki/Mikroczat#changelog) (mikroczat.pl)
   
 
+# Lista plusujących
+Od kilku tygodni niektórzy zgłaszali, że Lista plusujących przestała działać. Dziwiło mnie to, bo nie miałem żadnego problemu i u mnie lista plusujących wyświetlała się na każdej przeglądarce, Chrome, Firefox, Edge, Opera... Zupełnym przypadkiem zauważyłem dzisiaj po raz pierwszy, że lista plusujących nie wyświetliła się także u mnie. 
+
+Okazało się, że winny jest uBlock Origin, który 
+przy włączonej opcji:
+```Parse and enforce cosmetic filters```:
+<img src="https://github.com/user-attachments/assets/e8863074-3712-458d-9404-678afeca4904" />
+
+dodaje regułę ukrywającą **Listę plusujących dodawaną przez Wykop XS**:
+```
+footer ~ * {
+    display: none !important;
+}
+```
+
+<img alt="image" src="https://github.com/user-attachments/assets/678182a0-d073-433a-a3fc-ed8c95d77f34" />
+
+
 # Kolejny ban - WykopX_5
 
 Pomimo dodania tylko jednego wpisu 5 dni temu Moderacja znowu zbanowała moje kolejne konto za:
