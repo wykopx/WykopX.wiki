@@ -4,7 +4,7 @@
    
   
 
-# Lista plusujących
+# [3.3.3] Lista plusujacych
 
 Od kilku tygodni niektórzy użytkownicy Wykop X zgłaszali, że **Lista plusujących przestała się pokazywać**. Dziwiło mnie to, bo nie miałem żadnego problemu i u mnie lista plusujących wyświetlała się na każdej przeglądarce: Chrome, Firefox, Edge, Opera... Dzisiaj po raz pierwszy zauważyłem, że lista plusujących nie wyświetliła się także u mnie - po przypadkowym włączeniu uBlock Origin na stronie wykop.pl
 
