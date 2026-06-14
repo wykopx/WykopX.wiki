@@ -27,12 +27,18 @@ Ta konkretna reguła dodawana jest przez filtr
           
 <img  src="https://github.com/user-attachments/assets/e35249c4-d1a2-4b39-9783-81a26b27444a" />
    
-To właśnie w Filtrach "Oficjalne Polskie Filtry do uBlocka Origin" dodana jest reguła blokująca, wydaje się, że celowo, listę plusujących na Wykopie. 
+To właśnie w Filtrach "Oficjalne Polskie Filtry do uBlocka Origin" dodana jest reguła blokująca listę plusujących na Wykopie. 
       
 <img width="487" height="141" alt="image" src="https://github.com/user-attachments/assets/50f50e22-e382-40ae-862c-23f102e4db65" />  
       
     
 <img alt="image" src="https://github.com/user-attachments/assets/678182a0-d073-433a-a3fc-ed8c95d77f34" />
+
+Regułę dodał 12 kwietnia 2026 roku @krystian3w:   
+      
+https://github.com/MajkiIT/polish-ads-filter/commit/7e5f92b9dc286134aef584a3235c214a7ad595d9
+   
+<img width="910" height="78" alt="image" src="https://github.com/user-attachments/assets/e8389c52-efc5-44fa-96dc-193b4c083ca7" />
 
 
 # Kolejny ban - WykopX_5
