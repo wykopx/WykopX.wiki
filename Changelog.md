@@ -5,30 +5,33 @@
   
 
 # Lista plusujących
-Od kilku tygodni niektórzy zgłaszali, że Lista plusujących przestała działać. Dziwiło mnie to, bo nie miałem żadnego problemu i u mnie lista plusujących wyświetlała się na każdej przeglądarce, Chrome, Firefox, Edge, Opera... Zupełnym przypadkiem zauważyłem dzisiaj po raz pierwszy, że lista plusujących nie wyświetliła się także u mnie. 
 
-Okazało się, że winny jest uBlock Origin, który 
-przy włączonej opcji:
-```Parse and enforce cosmetic filters```:
-<img src="https://github.com/user-attachments/assets/e8863074-3712-458d-9404-678afeca4904" />
+Od kilku tygodni niektórzy użytkownicy Wykop X zgłaszali, że **Lista plusujących przestała się pokazywać**. Dziwiło mnie to, bo nie miałem żadnego problemu i u mnie lista plusujących wyświetlała się na każdej przeglądarce: Chrome, Firefox, Edge, Opera... Dzisiaj po raz pierwszy zauważyłem, że lista plusujących nie wyświetliła się także u mnie - po przypadkowym włączeniu uBlock Origin na stronie wykop.pl
 
-dodaje regułę ukrywającą **Listę plusujących dodawaną przez Wykop XS**:
+Okazało się, że winny jest jeden konkretny filtr uBlock Origin, który 
+przy włączonej opcji:   
+
+```Parse and enforce cosmetic filters```:   
+<img src="https://github.com/user-attachments/assets/e8863074-3712-458d-9404-678afeca4904" />   
+   
+dodaje regułę ukrywającą **Listę plusujących dodawaną przez Wykop XS**:   
+   
 ```
 footer ~ * {
     display: none !important;
 }
 ```
-
-Ta konkretna reguła dodawana jest przez filtr:
- pl: Oficjalne Polskie Filtry do uBlocka Origin:
-    
+  
+Ta konkretna reguła dodawana jest przez filtr   
+** pl: Oficjalne Polskie Filtry do uBlocka Origin**:   
+          
 <img  src="https://github.com/user-attachments/assets/e35249c4-d1a2-4b39-9783-81a26b27444a" />
-
-To właśnie w Filtrach "Oficjalne Polskie Filtry do uBlocka Origin" dodana jest reguła blokująca, wydaje się, że celowo, listę plusujących na Wykopie. 
    
+To właśnie w Filtrach "Oficjalne Polskie Filtry do uBlocka Origin" dodana jest reguła blokująca, wydaje się, że celowo, listę plusujących na Wykopie. 
+      
 <img width="487" height="141" alt="image" src="https://github.com/user-attachments/assets/50f50e22-e382-40ae-862c-23f102e4db65" />  
+      
     
-
 <img alt="image" src="https://github.com/user-attachments/assets/678182a0-d073-433a-a3fc-ed8c95d77f34" />
 
 
