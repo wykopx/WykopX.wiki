@@ -3,6 +3,21 @@
 > Ta strona dostępna jest pod adresem `https://wykopx.pl/changelog`
    
   
+# Nowe reklamy!
+> 2026-06-22 Nowe, mega natrętne reklamy
+
+Wykop wprowadził nowe, natrętne reklamy, których **nie blokuje uBlock**.      
+Każdy styl zserii **Wykop X Style** jak i każdy ze skryptów **Wykop XS** blokują wszystkie reklamy na Wykopie, także te nowe.
+      
+**uBlock Origin** - wyświetlają się reklamy:   
+<img width="1299" height="998" alt="image" src="https://github.com/user-attachments/assets/07be46cb-9d30-4a5e-af34-98281390a076" />
+
+**Wykop XS - brak reklam:**   
+<img width="1303" height="1000" alt="image" src="https://github.com/user-attachments/assets/f1da7365-a36f-4adb-ac1e-924a7192a467" />
+
+**Wykop X Style - brak reklam**   
+
+<img width="1306" height="995" alt="image" src="https://github.com/user-attachments/assets/566e434a-a64b-461a-900c-d94418e0b705" />
 
 
 # Anna Stecka manipuluje glosami na Wykopie
