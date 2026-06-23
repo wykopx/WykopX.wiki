@@ -3,7 +3,7 @@
 > Ta strona dostępna jest pod adresem `https://wykopx.pl/changelog`
    
   
-# Nowe reklamy!
+# [3.4.0] Nowe reklamy!
 > 2026-06-22 Nowe, mega natrętne reklamy
 
 Wykop wprowadził nowe, natrętne reklamy, których **nie blokuje uBlock**.      
