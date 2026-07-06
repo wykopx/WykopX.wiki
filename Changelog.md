@@ -13,11 +13,12 @@ Nowa opcja w Wykop X Style blokuje tego typu nieotagowany spam:
      
 <img alt="Wykop X - wordziel" src="https://github.com/user-attachments/assets/08b3607e-a97c-4ea6-b858-35cf86667b82" />
       
-       
-<img alt="Wykop X - wordziel"  src="https://github.com/user-attachments/assets/5b994b20-140c-4763-ac65-1fd29d8a5e16" />
+      
+<img alt="Wykop X - wordziel"  src="https://github.com/user-attachments/assets/d6f7fb79-1971-4edf-ae97-6e24b9997bed" />
    
+     
+---
    
-  
 # [3.4.0] Nowe reklamy!
 > 2026-06-22 Nowe, mega natrętne reklamy
 
