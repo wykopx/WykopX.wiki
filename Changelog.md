@@ -1,7 +1,19 @@
 
 
 > Ta strona dostępna jest pod adresem `https://wykopx.pl/changelog`
+
+# [3.4.3] Spam wordziel.pl
+> 2026-07-06 Blokowanie spamu z wordziel.pl i flagle.io
+
+Od kiklu tygodni na mikroblogu pojawiają idiotyczne wpisy z gier wordziel i flagle. 
+Apliakcje są na tyle głupio zapropgramowane, że przy udostepnianiu swoich wyników rozwiązywanych zagadek, nie dodawany jest automatycznie tag np. #wordziel przez co nie da się zablokować tego typu wpisów:
+
+Nowa opcja w Wykop X Style blokuje tego typu nieotagowany spam:
    
+     
+<img alt="Wykop X - wordziel" src="https://github.com/user-attachments/assets/08b3607e-a97c-4ea6-b858-35cf86667b82" />
+   
+    
   
 # [3.4.0] Nowe reklamy!
 > 2026-06-22 Nowe, mega natrętne reklamy
