@@ -1,11 +1,34 @@
-
-
 > Ta strona dostępna jest pod adresem `https://wykopx.pl/changelog`
+
+
+
+# [3.4.4] Wykop X Ad Blocker
+> 2026-07-11 
+   
+   
+- blokowanie wpisów z samym #tagiem bez żadnej treści dodawanych przez pomyłkę po kliknięciu na przycisk "Wyślij" zamiast na "Następna"   
+Możesz wybrać czy ukrywać wszystkie puste wpisy czy tylko dodane przez zielonki.
+      
+
+     
+Funkcja dostępna w   
+- [Wykop X Style](https://userstyles.world/style/8174/wykop-x-style) (domyślnie włączona)     
+- [Wykop X Style - Ad Blocker](https://userstyles.world/style/8220/dwykop-blokowaie-reklam-wykopx)   (domyślnie włączona)   
+- [Wykop X Blank](https://userstyles.world/style/8419/wyopx-x-blank)   
+   
+      
+    
+<img alt="Wykop X AdBlocker" src="https://github.com/user-attachments/assets/038ddcc6-877a-4227-99e8-0e52fe0e2a8f" /> 
+   
+  
+       
+--- 
+   
 
 # [3.4.3] Spam wordziel.pl
 > 2026-07-06 Blokowanie spamu z wordziel.pl i flagle.io
 
-Od kiklu tygodni na mikroblogu pojawiają idiotyczne wpisy z gier wordziel i flagle. 
+Od tygodni na mikroblogu pojawiają idiotyczne wpisy z gier wordziel i flagle. 
 Apliakcje są na tyle głupio zapropgramowane, że przy udostepnianiu swoich wyników rozwiązywanych zagadek, nie dodawany jest automatycznie tag np. #wordziel przez co nie da się zablokować tego typu wpisów:
 
 Nowa opcja w Wykop X Style blokuje tego typu nieotagowany spam:
