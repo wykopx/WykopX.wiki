@@ -40,6 +40,12 @@ Nowa opcja w Wykop X Style blokuje tego typu nieotagowany spam:
 <img alt="Wykop X - wordziel"  src="https://github.com/user-attachments/assets/d6f7fb79-1971-4edf-ae97-6e24b9997bed" />
    
      
+     
+Funkcja dostępna w   
+- [Wykop X Style](https://userstyles.world/style/8174/wykop-x-style) (domyślnie włączona)     
+- [Wykop X Style - Ad Blocker](https://userstyles.world/style/8220/dwykop-blokowaie-reklam-wykopx)   (domyślnie włączona)   
+- [Wykop X Blank](https://userstyles.world/style/8419/wyopx-x-blank)   
+
 ---
    
 # [3.4.0] Nowe reklamy!
