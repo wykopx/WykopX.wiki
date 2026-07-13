@@ -1,6 +1,25 @@
 > Ta strona dostępna jest pod adresem `https://wykopx.pl/changelog`
 
 
+# [3.4.5] 
+> 2026-07-13   
+      
+BELKA NA DOLE (W WIDOKU MOBILNYM):         
+**- 📱🚫 Ukryj przycisk Hity (🔥)**   
+**- 📱🚫 Ukryj przycisk "Dodaj znalezisko­" (+)**   
+   
+<img alt="Wykop X Style" src="https://github.com/user-attachments/assets/45174de4-ad2d-4e95-9170-e8a30d04cac0" />
+   
+DLA NIEZALOGOWANYCH:   
+**- 🚫 Ukryj przycisk "Zaloguj się" (górna belka)**   
+**- 🚫 Ukryj przycisk "Dodaj znalezisko­" (+) (belka mobilna na dole)**   
+   
+<img alt="Wykop X Style" src="https://github.com/user-attachments/assets/679a5e41-3006-4487-83a3-2b22df2111da" />
+   
+   
+---
+   
+
 
 # [3.4.4] Wykop X Ad Blocker
 > 2026-07-11 
