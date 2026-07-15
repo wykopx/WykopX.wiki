@@ -8,7 +8,7 @@
    
    
 
-Zapraszam do wykopania znaleziska o Archiwum X:   
+Znalzeisko o Archiwum X:   
 https://wykop.pl/link/7528187/cenzura-na-wykopie-strona-pokazujaca-mikroblog-bez-cenzury
    
 [![image](https://github.com/user-attachments/assets/f2e0b99e-a415-4d1a-8885-69f614f9ea8f)](https://wykop.pl/link/7528187/cenzura-na-wykopie-strona-pokazujaca-mikroblog-bez-cenzury)   
