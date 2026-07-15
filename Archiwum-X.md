@@ -13,6 +13,11 @@ https://wykop.pl/link/7528187/cenzura-na-wykopie-strona-pokazujaca-mikroblog-bez
    
 [![image](https://github.com/user-attachments/assets/f2e0b99e-a415-4d1a-8885-69f614f9ea8f)](https://wykop.pl/link/7528187/cenzura-na-wykopie-strona-pokazujaca-mikroblog-bez-cenzury)   
 
+Cenzura oczywiście zadziałała i obrazek znaleziska został ocenzurowany (usunięty):   
+<img src="https://github.com/user-attachments/assets/b16e7b89-aa34-47f2-937c-45c6770c5720" />
+
+
+
 ---
    
 # Archiwum X - usunięte wpisy 
