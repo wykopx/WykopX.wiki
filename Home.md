@@ -182,18 +182,26 @@ https://github.com/wykopx/WykopX/wiki/XHR-Blocker
 
 ***  
 
-# Wykop X
-**Wykop X** to rozszerzenie do zainstalowania w przeglądarce (działa na przeglądarkach Chrome, Opera, Edge w komputerze oraz na Kiwi Browser na smartfonie). 
+# [Awesome WykopX²](https://chromewebstore.google.com/detail/awesome-wykopx%C2%B2/beklflicdekggpdfmpcliimhekdhjpkb)
+[Awesome WykopX²](https://chromewebstore.google.com/detail/awesome-wykopx%C2%B2/beklflicdekggpdfmpcliimhekdhjpkb) to rozszerzenie do zainstalowania w przeglądarce (działa na przeglądarkach Chrome, Opera, Edge w komputerze oraz na Kiwi Browser i Edge na smartfonach). 
+
+Chrome Web Store:
+https://chromewebstore.google.com/detail/Awesome-WykopX/beklflicdekggpdfmpcliimhekdhjpkb
+
+
+Rozszerzenie [Awesome WykopX²](https://chromewebstore.google.com/detail/awesome-wykopx%C2%B2/beklflicdekggpdfmpcliimhekdhjpkb) dodaje do przeglądarki funkcje takie jak:   
    
-Dodaje do przeglądarki funkcje takie jak
 - liczba nieprzeczytanych powiadomień na ikonce koło paska adresu
+   
 - menu kontekstowe na stronach wykopu z dziesiątkami funkcji
-- okno popup i panel boczny z dodatkowymi funkcjami takimi jak 
+   
+- okno popup i panel boczny z dodatkowymi funkcjami:
   - **Analizator wpisów i znalezisk** ze statystykami plusujących
   - **Mirkowołacz** - tworzy gotowe listy do wołania użytkowników
   - **Mirkolos** (do losowania użytkowników plusujących/komentujących wpisy)   
   - importowanie/eksportowanie listy obserwowanych lub blokowanych tagów
   - sprawdzanie, czy możesz odpowiedzieć we wpisie (czy jesteś zablokowany przez autora)
+   
 - i dużo, dużo więcej...   
 
 
