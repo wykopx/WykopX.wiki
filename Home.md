@@ -1,4 +1,4 @@
-Witaj na GitHubie projektu WykopX - zestawu skryptów, styli CSS, botów oraz aplikacji (na PC, Androida oraz iOS).
+Witaj na GitHubie projektu WykopX - zestawu skryptów, styli CSS, botów oraz aplikacji (na PC, Androida oraz iOS) czyli wszystkiego co związane z Wykopem.
 
 ## Zapraszam na nową stronę: [www.wykopx.pl](https://www.wykopx.pl)
      
