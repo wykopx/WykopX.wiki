@@ -42,20 +42,21 @@ Wejdź na https://wykopx.pl
 ## Usługi Wykop X
 - [Archiwum X](https://github.com/wykopx/WykopX/wiki#archiwum-x) - archiwalne i usunięte wpisy
 - [Wykop GO](https://github.com/wykopx/WykopX/wiki/WykopGo) - skróty i wyszukiwanie na wykopie
-
-
+   
+   
 ## Skrypty Wykop XS:
 - [skrypt Wykop XS](https://github.com/wykopx/WykopX/wiki#wykop-xs)
 - [skrypt XHR Blocker](https://github.com/wykopx/WykopX/wiki#wykop-xhr-blocker)
-- skrypt Ban Info
-
+- skrypt Ban Info   
+   
+     
 ## Rozszerzenie 
 **Browser extension - rozszerzenie do przeglądarek Chrome i Edge**
 - [Awesome WykopX²](https://chromewebstore.google.com/detail/awesome-wykopx%C2%B2/beklflicdekggpdfmpcliimhekdhjpkb) - rozszerzenie do przeglądarek
-
-
-
-W fazie przygotowania:
+   
+   
+   
+## W fazie przygotowania:
 - [API.wykopx.pl](https://github.com/wykopx/WykopX/wiki#api)
 - [SELECT X FROM](https://github.com/wykopx/WykopX/wiki#select-x-from)
 - [Statystyki Wykopu](https://github.com/wykopx/WykopX/wiki#statystyki-wykopu--tagi)
