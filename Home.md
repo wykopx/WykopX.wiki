@@ -15,15 +15,16 @@ Wszystko stworzone w wolnym czasie przeze mnie - czyli **przez jednego Mireczka 
    
 Strona internetowa [Wykop](https://wykopx.pl)[X](https://wykopx.pl):
    
-- https://wykopx.pl 
-Na dowolnej stronie wykopu zamień w adresie URL 'wykop.pl' na 'wykopx.pl' czyli po prostu dodaj 'x'. 
+- https://wykopx.pl    
+Na dowolnej stronie wykopu zamień w adresie URL 'wykop.pl' na 'wykopx.pl' czyli po prostu dodaj 'x'.    
 Otworzysz ten sam wpis, znalezisko czy profil użytkownika przez WykopX.
 
-- aplikacja mobilna
-Dostępna jest zarówno na Androida jak i na iOS. Wejdź na https://wykopx.pl 
+- **aplikacja mobilna**   
+Dostępna jest zarówno na Androida jak i na iOS.   
+Wejdź na https://wykopx.pl 
 
-- aplikacja na PC
-Tak, oprócz otwarcia Wykopu przez przeglądarkę, możesz też zainstalować aplikację na swoim komputerze.
+- **aplikacja na PC**   
+Możesz też zainstalować aplikację WykopX na swoim komputerze.   
 Wejdź na https://wykopx.pl 
    
    
