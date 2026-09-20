@@ -1,10 +1,13 @@
-## Zapraszam na nową stronę [www.wykopx.pl](https://www.wykopx.pl)
-   
-   
----
-   
-   
+Witaj na GitHubie projektu WykopX, zestawu skryptów, styli CSS, botów oraz aplikacji (na PC, Androida oraz iOS).
 
+## Zapraszam na nową stronę: [www.wykopx.pl](https://www.wykopx.pl)
+     
+       
+   
+      
+     
+### Czym jest WykopX?
+       
 **Wykop X** to zestaw kilku aplikacji zmieniających na różne sposoby stronę `www.wykop.pl` i dodającą do niej setki nowych udogodnień i funkcji.
  
 Wszystko napisane w wolnym czasie przeze mnie - czyli **przez jednego Mireczka z wykopu** 😀
