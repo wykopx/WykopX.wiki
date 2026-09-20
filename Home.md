@@ -13,7 +13,7 @@ Witaj na GitHubie projektu WykopX - zestawu skryptów, styli CSS, botów oraz ap
 Wszystko stworzone w wolnym czasie przeze mnie - czyli **przez jednego Mireczka z wykopu** 😀
 
    
-Strona internetowa [Wykop](https://wykopx.pl)X:
+Strona internetowa [Wykop](https://wykopx.pl)[X](https://wykopx.pl):
    
 - https://wykopx.pl 
 Na dowolnej stronie wykopu zamień w adresie URL 'wykop.pl' na 'wykopx.pl' czyli po prostu dodaj 'x'. 
