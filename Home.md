@@ -10,7 +10,27 @@ Witaj na GitHubie projektu WykopX - zestawu skryptów, styli CSS, botów oraz ap
        
 **Wykop X** to zestaw kilku aplikacji zmieniających na różne sposoby stronę `www.wykop.pl` i dodającą do niej setki nowych udogodnień i funkcji.
  
-Wszystko napisane w wolnym czasie przeze mnie - czyli **przez jednego Mireczka z wykopu** 😀
+Wszystko stworzone w wolnym czasie przeze mnie - czyli **przez jednego Mireczka z wykopu** 😀
+
+   
+Strona internetowa [Wykop](https://wykopx.pl)X:
+   
+- https://wykopx.pl 
+Na dowolnej stronie wykopu zamień w adresie URL 'wykop.pl' na 'wykopx.pl' czyli po prostu dodaj 'x'. 
+Otworzysz ten sam wpis, znalezisko czy profil użytkownika przez WykopX.
+
+- aplikacja mobilna
+Dostępna jest zarówno na Androida jak i na iOS. Wejdź na https://wykopx.pl 
+
+- aplikacja na PC
+Tak, oprócz otwarcia Wykopu przez przeglądarkę, możesz też zainstalować aplikację na swoim komputerze.
+Wejdź na https://wykopx.pl 
+   
+   
+<img width="1709" height="1110" alt="image" src="https://github.com/user-attachments/assets/5a8cfbe3-bffe-4dd1-af42-b9f7b1dd63f2" />
+   
+   
+   
 
 **Style CSS (userstyles)**
 - [Wykop X Style](https://github.com/wykopx/WykopX/wiki#wykop-x-style) - główny dodatek Wykop X
