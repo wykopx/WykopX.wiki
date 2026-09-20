@@ -27,7 +27,7 @@ Tak, oprócz otwarcia Wykopu przez przeglądarkę, możesz też zainstalować ap
 Wejdź na https://wykopx.pl 
    
    
-<img width="1709" height="1110" alt="image" src="https://github.com/user-attachments/assets/5a8cfbe3-bffe-4dd1-af42-b9f7b1dd63f2" />
+<img alt="image" src="https://github.com/user-attachments/assets/5a8cfbe3-bffe-4dd1-af42-b9f7b1dd63f2" />
    
    
    
@@ -38,8 +38,7 @@ Wejdź na https://wykopx.pl
    
 - [Twitter 𝕏 Ads Blocker](https://github.com/wykopx/WykopX/wiki/X-AdBlock-Blokowanie-reklam) - ukrywanie reklam na Twitterze/𝕏
 
-**Aplikacje webowe Wykop X:**
-- [Mikroczat](https://github.com/wykopx/WykopX/wiki#mikroczatpl) - wykopowy czat (beta) -> [www.mikroczat.pl](www.mikroczat.pl)
+**Usługi internetowe Wykop X:**
 - [Archiwum X](https://github.com/wykopx/WykopX/wiki#archiwum-x) - archiwalne i usunięte wpisy
 - [Wykop GO](https://github.com/wykopx/WykopX/wiki/WykopGo) - skróty i wyszukiwanie na wykopie
 
