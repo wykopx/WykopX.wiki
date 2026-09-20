@@ -15,7 +15,7 @@ Wszystko stworzone w wolnym czasie przeze mnie - czyli **przez jednego Mireczka 
    
 Strona internetowa [Wykop](https://wykopx.pl)[X](https://wykopx.pl):
    
-- https://wykopx.pl    
+- Strona www: https://wykopx.pl    
 Na dowolnej stronie wykopu zamień w adresie URL 'wykop.pl' na 'wykopx.pl' czyli po prostu dodaj 'x'.    
 Otworzysz ten sam wpis, znalezisko czy profil użytkownika przez WykopX.
 
