@@ -33,27 +33,32 @@ Wejdź na https://wykopx.pl
    
    
 
-**Style CSS (userstyles)**
+## Style CSS (userstyles)
 - [Wykop X Style](https://github.com/wykopx/WykopX/wiki#wykop-x-style) - główny dodatek Wykop X
 - [Wykop X Ads Blocker](https://github.com/wykopx/WykopX/wiki/X-AdBlock-Blokowanie-reklam) - blokowanie reklam na Wykopie   
    
 - [Twitter 𝕏 Ads Blocker](https://github.com/wykopx/WykopX/wiki/X-AdBlock-Blokowanie-reklam) - ukrywanie reklam na Twitterze/𝕏
 
-**Usługi internetowe Wykop X:**
+## Usługi Wykop X
 - [Archiwum X](https://github.com/wykopx/WykopX/wiki#archiwum-x) - archiwalne i usunięte wpisy
 - [Wykop GO](https://github.com/wykopx/WykopX/wiki/WykopGo) - skróty i wyszukiwanie na wykopie
 
 
-**Skrypty Wykop X:**
+## Skrypty Wykop XS:
 - [skrypt Wykop XS](https://github.com/wykopx/WykopX/wiki#wykop-xs)
 - [skrypt XHR Blocker](https://github.com/wykopx/WykopX/wiki#wykop-xhr-blocker)
 - skrypt Ban Info
+
+## Rozszerzenie 
+**Browser extension - rozszerzenie do przeglądarek Chrome i Edge**
+- [Awesome WykopX²](https://chromewebstore.google.com/detail/awesome-wykopx%C2%B2/beklflicdekggpdfmpcliimhekdhjpkb) - rozszerzenie do przeglądarek
+
+
 
 W fazie przygotowania:
 - [API.wykopx.pl](https://github.com/wykopx/WykopX/wiki#api)
 - [SELECT X FROM](https://github.com/wykopx/WykopX/wiki#select-x-from)
 - [Statystyki Wykopu](https://github.com/wykopx/WykopX/wiki#statystyki-wykopu--tagi)
-- [Wykop X](https://github.com/wykopx/WykopX/wiki#wykop-x) - rozszerzenie do przeglądarki WykopX
 
    
 ***
