@@ -8,13 +8,13 @@ Witaj na GitHubie projektu WykopX - zestawu skryptów, styli CSS, botów oraz ap
      
 ## Czym jest WykopX?
        
-**Wykop X** to zestaw kilku aplikacji zmieniających na różne sposoby stronę `www.wykop.pl` i dodającą do niej setki nowych udogodnień i funkcji.
- 
+**Wykop X** to zestaw kilku różnych narzędzi zmieniających na różne sposoby stronę `www.wykop.pl` i dodającą do niej setki nowych udogodnień i funkcji.   
+    
 Wszystko stworzone w wolnym czasie przeze mnie - czyli **przez jednego Mireczka z wykopu** 😀
-
    
-Strona internetowa [Wykop](https://wykopx.pl)[X](https://wykopx.pl):
-   
+      
+Strona internetowa [Wykop](https://wykopx.pl)[X](https://wykopx.pl):   
+      
 - Strona www: https://wykopx.pl    
 Na dowolnej stronie wykopu zamień w adresie URL 'wykop.pl' na 'wykopx.pl' czyli po prostu dodaj 'x'.    
 Otworzysz ten sam wpis, znalezisko czy profil użytkownika przez WykopX.
