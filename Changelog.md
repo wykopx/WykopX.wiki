@@ -1,5 +1,107 @@
 > Ta strona dostępna jest pod adresem `https://wykopx.pl/changelog`
 
+# [3.5.2]    
+> 2026-09-25       
+    
+Wykop XS   
+- usunięcie zbędnych funkcji, które są dostępne w Wykop X Style:   
+- - ukrywanie przycisku "Udostępnij"    
+- - sortowanie listy plusujących:  
+   
+```
+	settings.votersGenderF = false;			// pokazuje różową kropkę przed kobietami
+	settings.votersGenderM = false;			// pokazuje niebieską kropkę przed mężczyznami
+	settings.votersColorGreen = true;		// pokazuje zielonki w kolorze
+	settings.votersColorOrange = false;		// pokazuje pomarańczowych użytkowników w kolorze
+	settings.votersColorBurgundy = true;		// pokazuje użytkowników bordo w kolorze
+	settings.votersFollowFirst = true;		// pokazuje użytkowników, których obserwujesz pierwszych na liście
+	settings.votersBlackFirst = false;		// pokazuje plusy od moderacji pierwsze na liście (konta typu @wykop, @m__b, @a__s itd.)
+	settings.votersBurgundyFirst = false;		// pokazuje użytkowników bordo pierwszych na liście
+	settings.votersOrangeFirst = false;		// pokazuje zielonki pierwszych na liście
+	settings.votersGreenFirst = false;		// pokazuje pomarańczki pierwszych na liście
+	settings.votersBlacklistLast = false;		// pokazuje użytkowników, których zablokowałeś na końcu listy
+	settings.votersRemovedLast = false;		// pokazuje usunięte konta na końcu listy
+	settings.votersBannedLast = false;		// pokazuje zbanowanych na końcu listy
+	settings.votersSuspendedLast = false;		// pokazuje konta w trakcie usuwania na końcu listy
+```
+
+
+# [3.5.1] Wykop XS     
+> 2026-09-26   
+    
+**WYŁĄCZENIE DRZEWA KOMENTARZY I NOWEGO MIKROBLOGA**   
+    
+Aby przywrócić stary układ UI mikrobloga i wpisów wystarczy jedna linijka zmieniająca konfigurację VUE:  
+   
+```
+document.body.querySelector("section")?.__vue__?.$store?.commit("config/setCommentsTreeEnabled", false);
+```
+   
+   
+- przywrócenie starego układu (widok bez drzewa komentarzy)   
+- aktualizacja filtrów reklamowych - wykrywanie nowych natrętnych reklam na Wykopie  
+  
+
+# [3.5.0] Nowy Wykop - Drzewo komentarzy
+> 2026-09-25 Nowy Wykop 
+
+Wykop wprowadził nowy UX/UI na stronach:
+- mikrobloga
+- strony tagu
+- strony wpisy
+
+UX/UI nie został zmieniony na stronie profilu użytkownika, dzięki czemu wygląd wpisów na stronie profilu jest bez zmiany wyglądu.
+Przykładowo:
+<img width="621" height="657" alt="image" src="https://github.com/user-attachments/assets/199747bc-08df-4780-a32d-e00375cd1a30" />
+
+
+Nowy UX to wprowadzenie widoku komentarzy w drzewie:
+
+- odpowiadać można zagłębiając się w kolejne poziomy odpowiedzi
+
+- kolor liczby plusów nie jest już zielony, tylko szary:   
+<img src="https://github.com/user-attachments/assets/2aa5ff08-215d-438f-bdcf-34843e443bf4" /> 
+
+
+- przycisk "plusowania" został przeniesiony z prawego górnego rogu w dolny lewy róg, pod wpisem
+
+- próba zaplusowania często kończy się zwinięciem całego wpisu
+
+- problem: po kliknięciu "Odpowiedz" nie jest już wstawiany nick użytkownika, któremu odpowiadamy, przez co, jeśli nie wpiszemy ręcznie tego nicku, użytkownik nie dostanie powiadomienia
+
+
+Została dodana nowa strona "Widok komentarza" 
+- strona komentarza pod konkretnym wpisem
+- nowy link używany jest w powiadomieniach o nowych komentarzach pod wpisami
+
+Poprzednio URL linkował do "Widoku wpisu" z hashtagiem scrollującym do konkretnego wpisu:
+https://wykop.pl/wpis/80222871/mateusz-słobodzian/#279452427
+
+Nowy URL z "Widokiem komentarza":
+https://wykop.pl/wpis/80222871/komentarz/279452427
+
+Na tej stronie nie ma przycisku plusowania samego wpisu
+
+<img src="https://github.com/user-attachments/assets/ea7529b4-e1cc-4524-82cb-672346fc99b5" />
+
+
+**Wykop X Style 3.5.1**
+Dodaje funkcje:
+
+- Plusy w górnym prawym rogu (przywrócenie poprzedniej pozycji przycisku)
+
+- Ukryj przycisk po lewej stronie zwijający cały wpis 
+
+- Ukryj przycisk zwijający drzewo komentarzy
+
+
+<img   src="https://github.com/user-attachments/assets/f2bfde2f-b266-4f9f-83c7-3faa57588d3a" />
+
+ 
+
+---  
+
+
 
 # [3.4.5] 
 > 2026-07-13   
