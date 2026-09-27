@@ -3,6 +3,7 @@
 # [3.5.4]  Exploity 
 > 2026-09-27     
 
+Edit: Wykop naprawił bug z exploitami o godzinie 22:36, 27 września 2026
    
    
 **Wykop X Style - Blokowanie exploitów**
@@ -15,7 +16,6 @@ Wykop X Style od wersji 3.5.4 blokuje złożliwe exploity, skrypty i linki któr
       
 ### Spoilery i złośliwe linki     
    
-Edit: Wykop naprawił ten bug o godzinie 22:30
     
 W nocy z 26 na 27 września pojawiły się na mikroblogu exploity javascript ukryte w spoilerach.   
 Pozwalały one na wykonanie dowolnego kodu JavaScript.   
