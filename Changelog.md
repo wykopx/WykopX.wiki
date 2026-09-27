@@ -8,32 +8,34 @@
 **Wykop X Style - Blokowanie exploitów**
    
 Wykop X Style od wersji 3.5.4 blokuje złożliwe exploity, skrypty i linki które potencjalnie mogą wykraść Twoje dane.   
+
    
 <img  src="https://github.com/user-attachments/assets/195422fd-b04d-47d7-b3fa-0b1d1dd23c2b" />
    
-   
-### Spoilery i złośliwe linki   
-
-W nocy z 26 na 27 września pojawiły się na mikroblogu exploity javascript ukryte w spoilerach.
-Pozwalały one na wykonanie dowolnego kodu JavaScript. 
-
-Bardzo niebezpieczne, potencjalnie jest to zagrożenie umożliwiające uzyskanie dowolnej osobie na przejęcie konta i dostep do wszystkich prywatnych danych na koncie wykopowym dowolnego użytkownika.
-
-O godzinie 5 Wykop załatał tę lukę. 
-Użytkownicy odkryli jednak drugą, jeszcze powazniejszą lukę - tworzenia specjalnie spreparowanych linków, których nawet nie trzeba klikać, aby wykonać złośliwy kod - wystarczy najechać na nie kursorem myszy.
-
-Przykład: złośliwy link umieszczony we wpisie który plusuje ten wpis i dodaje na mikroblogu nowy wpis z konta użytkownika z treścią pasty o serwerowni:
-   
-   
-<img src="https://github.com/user-attachments/assets/7cc4d876-d320-491e-a34c-9877d47b6d57" />
-   
-   
       
-Przykład takiego wpisu ze złośliwym linkiem:    
-https://wykopx.pl/wpis/87757163/pod-zadnym-pozorem-nie-klikaj
+### Spoilery i złośliwe linki     
    
-<img src="https://github.com/user-attachments/assets/367f5c79-1da6-4ccb-af64-9e46d4a38cf9" />
-
+Edit: Wykop naprawił ten bug o godzinie 22:30
+    
+W nocy z 26 na 27 września pojawiły się na mikroblogu exploity javascript ukryte w spoilerach.   
+Pozwalały one na wykonanie dowolnego kodu JavaScript.   
+    
+Bardzo niebezpieczne, potencjalnie jest to zagrożenie umożliwiające uzyskanie dowolnej osobie na przejęcie konta i dostep do wszystkich prywatnych danych na koncie wykopowym dowolnego użytkownika.   
+   
+O godzinie 5 Wykop załatał tę lukę.     
+Użytkownicy odkryli jednak drugą, jeszcze powazniejszą lukę - tworzenia specjalnie spreparowanych linków, których nawet nie trzeba klikać, aby wykonać złośliwy kod - wystarczy najechać na nie kursorem myszy.   
+   
+Przykład: złośliwy link umieszczony we wpisie który plusuje ten wpis i dodaje na mikroblogu nowy wpis z konta użytkownika z treścią pasty o serwerowni:  
+       
+      
+<img src="https://github.com/user-attachments/assets/7cc4d876-d320-491e-a34c-9877d47b6d57" />
+      
+         
+Przykład takiego wpisu ze złośliwym linkiem:        
+https://wykopx.pl/wpis/87757163/pod-zadnym-pozorem-nie-klikaj  
+       
+<img src="https://github.com/user-attachments/assets/367f5c79-1da6-4ccb-af64-9e46d4a38cf9" />   
+   
 
 <img src="https://github.com/user-attachments/assets/aee16682-d246-4d40-840f-5c5c7b719de1" />
 
