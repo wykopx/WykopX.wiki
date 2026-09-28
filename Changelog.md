@@ -74,9 +74,10 @@ Edit: Wykop naprawił bug z exploitami o godzinie 22:36, 27 września 2026
 Wykop X Style od wersji 3.5.4 blokuje złożliwe exploity, skrypty i linki które potencjalnie mogą wykraść Twoje dane.     
    
       
-<img src="https://github.com/user-attachments/assets/195422fd-b04d-47d7-b3fa-0b1d1dd23c2b" />     
-Żródło: https://wykopx.pl/wpis/87753831/ale-fajny-link-a-https-a-link-onmouseover
-   
+<img src="https://github.com/user-attachments/assets/195422fd-b04d-47d7-b3fa-0b1d1dd23c2b" />      
+     
+Żródło: https://wykopx.pl/wpis/87753831/ale-fajny-link-a-https-a-link-onmouseover  
+     
 
 Po włączeniu Wykop X Style pojawia się komunikat ostrzegający przed zagrożeniem:  
       
