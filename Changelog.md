@@ -75,9 +75,14 @@ Wykop X Style od wersji 3.5.4 blokuje złożliwe exploity, skrypty i linki któr
    
       
 <img src="https://github.com/user-attachments/assets/195422fd-b04d-47d7-b3fa-0b1d1dd23c2b" />      
+   
+   
+   
+<img width="593" height="341" alt="image" src="https://github.com/user-attachments/assets/03df89b0-86c5-461b-a963-260d4465df56" />
      
 Żródło: https://wykopx.pl/wpis/87753831/ale-fajny-link-a-https-a-link-onmouseover  
      
+
 
 Po włączeniu Wykop X Style pojawia się komunikat ostrzegający przed zagrożeniem:  
       
@@ -96,7 +101,6 @@ Pozwalały one na wykonanie dowolnego kodu JavaScript.
 Bardzo niebezpieczne, potencjalnie jest to zagrożenie umożliwiające uzyskanie dowolnej osobie na przejęcie konta i dostep do wszystkich prywatnych danych na koncie wykopowym dowolnego użytkownika.  
 
 
-<img width="593" height="341" alt="image" src="https://github.com/user-attachments/assets/03df89b0-86c5-461b-a963-260d4465df56" />
    
 O godzinie 5 Wykop załatał tę lukę.     
 Użytkownicy odkryli jednak drugą, jeszcze powazniejszą lukę - tworzenia specjalnie spreparowanych linków, których nawet nie trzeba klikać, aby wykonać złośliwy kod - wystarczy najechać na nie kursorem myszy.   
