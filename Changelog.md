@@ -13,29 +13,55 @@ Użytkownicy Wykop X Style zobaczyli to okno pierwszy raz od 2023 roku:
 
 <img width="400" src="https://github.com/user-attachments/assets/a27b5cc5-13d3-49ee-a933-4ea86a92114f" />
    
-   
+    
 ```
 <div class="app_gdpr--SPx19r" style="display: block !important;">
    <div class="ulheJb0a" style="display: flex;">
 ```
-
+    
 ---
-
-- **naprawienie <select> na stronie tagu**   
-Wykop w nowym UI na mikroblogu zaczał używać natywnego <select> w HTML, ale zapomnieli dodać kolorystykę menu w Trybie nocnym:   
    
+- **naprawienie <select> na stronie tagu**     
+   
+Wykop w nowym UI na mikroblogu zaczał używać natywnego <select> w HTML, ale zapomnieli dodać kolorystykę menu w Trybie nocnym:   
+      
 <img width="432" height="215" alt="image" src="https://github.com/user-attachments/assets/c4e7205d-4507-4a2c-b269-84dd411e035f" />   
 <img width="394" height="215" alt="image" src="https://github.com/user-attachments/assets/3c914127-1d46-42c7-82ff-fe072cb7d804" />   
-  
-Wykop X Style naprawia i zmienia wygląd <select> w tym białe tło:   
+    
+   
+**Wykop X Style** naprawia i zmienia wygląd <select> w tym białe tło:   
     
 <img width="432" height="219" alt="image" src="https://github.com/user-attachments/assets/ee967c8b-2038-4a51-ac2f-ed3ca2287c01" />   
 <img width="432" height="214" alt="image" src="https://github.com/user-attachments/assets/5578d351-2ce1-435d-aa56-c4c3d0acb8b4" />  
+     
    
+---
    
-- UKRYCIE PRZYCISKÓW Google Accounts, Facebook Login, Apple login W LEWYM MENU
 - przesunięcie przycisku do plusowania spod wpisu w prawy górny róg
+   
+     
+<img src="https://github.com/user-attachments/assets/ef9c3a2b-b9ce-4fbd-ba5b-03a88f86afd0" />
+   
+   
+<img src="https://github.com/user-attachments/assets/1b8681c3-a0b8-440f-9911-710f6fcfbcb6" />  
 
+   
+
+---
+
+- UKRYCIE PRZYCISKÓW Google Accounts, Facebook Login, Apple login W LEWYM MENU
+   
+<img width="350" src="https://github.com/user-attachments/assets/f93c020d-22cb-4962-b1be-1889dc78978d" />
+<img width="350" src="https://github.com/user-attachments/assets/7d35fe7b-caa2-4e13-9970-da30ce3f92ba" />
+   
+      
+   
+<img src="https://github.com/user-attachments/assets/c60c02cd-ffce-47e4-ae3e-074adf88d633" />
+     
+    
+
+---
+   
 
 # [3.5.4]  Exploity 
 > 2026-09-27     
@@ -48,15 +74,17 @@ Edit: Wykop naprawił bug z exploitami o godzinie 22:36, 27 września 2026
 Wykop X Style od wersji 3.5.4 blokuje złożliwe exploity, skrypty i linki które potencjalnie mogą wykraść Twoje dane.     
    
       
-<img  src="https://github.com/user-attachments/assets/195422fd-b04d-47d7-b3fa-0b1d1dd23c2b" />     
+<img src="https://github.com/user-attachments/assets/195422fd-b04d-47d7-b3fa-0b1d1dd23c2b" />     
+Żródło: https://wykopx.pl/wpis/87753831/ale-fajny-link-a-https-a-link-onmouseover
    
-Po włączeniu Wykop X Style:   
+
+Po włączeniu Wykop X Style pojawia się komunikat ostrzegający przed zagrożeniem:  
       
    
-<img width="1202" height="529" alt="image" src="https://github.com/user-attachments/assets/029bab4b-b1d8-40dd-98d6-7d055f883d7c" />
+<img src="https://github.com/user-attachments/assets/029bab4b-b1d8-40dd-98d6-7d055f883d7c" />
 
      
-
+   
 
 ### Spoilery i złośliwe linki     
    
