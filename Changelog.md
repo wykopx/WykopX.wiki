@@ -2,7 +2,7 @@
 
 
 # [3.6.0] 
-> 2026-09-29
+> 2026-09-29 Wykop XS, Wykop X Style
 
 Skrypt Wykop XS v3.6.0 do ViolentMonkey/Tampermonkey 
 - pobierz na:  https://wykopx.pl/skrypt    
@@ -19,53 +19,66 @@ https://github.com/wykopx/WykopX/wiki/Wykop-XS#jak-zainstalowac-wykop-xs
 - liczba plusów **zielona** (kolor zielony z wykopu w 2022 roku)
 
 <img src="https://github.com/user-attachments/assets/b7b29648-65c5-4c65-8997-dd4c159c6f8e" />
-
+   
 - usuwa przycisk zwijania całego wpisu po lewej stronie   
-
+   
 <img width="394" height="294" alt="image" src="https://github.com/user-attachments/assets/0e1ff866-6e26-4a25-992c-a5cf670bbfd0" />
 <img width="397" height="288" alt="image" src="https://github.com/user-attachments/assets/cfb7287d-f4fa-43c8-bd1e-8b326007ad90" />
-   
+      
 - automatycznie rozwija długie wpisy zamiast wyświetlać "POKAĆ CAŁOŚĆ"  
-    
+       
 - automatycznie otwiera wszystkie spoilery  
-   
+      
 - naprawia odtwarzanie streamable.com:   
-   
+      
 <img width="660" height="447" alt="image" src="https://github.com/user-attachments/assets/4e26e560-900f-4471-b774-25ffcf7d197e" /> <img width="649" height="425" alt="image" src="https://github.com/user-attachments/assets/2a0b2c5f-fd1f-4e45-9273-026188cffe5d" />
 
-
-Aktualizacja wszystkich skryptów Wykop XS oraz Wykop X Style:
-
-Skrypty:
-Wykop XS 3 - główny skrypt z największą liczbą funkcji:
-https://greasyfork.org/pl/scripts/458860-wykop-xs-3
-
-Wykop XS Ban Info - informacje o powodach i dacie końca bana:
-https://greasyfork.org/pl/scripts/490495-informacje-o-banach
-
-Wykop XS - Lista plusujących + Animowane Avatary
-https://greasyfork.org/pl/scripts/489949-lista-plusujacych-animowane-awatary
-
-Wykop XHR Blocker - blokowanie śledzących skryptów, ciasteczek, trackerów i iframes
-https://greasyfork.org/pl/scripts/486722-xhr-blocker
-
-Wykop X Style - główny skrypt zawierający 900 różnych funkcji zmiany wyglądu Wykopu
-https://userstyles.world/style/8174/
-
-Wykop X Blank - to samo co X Style tylko z wyłączonymi domyślnie funkcjami 
-https://userstyles.world/style/8419/
-
-Wykop X Style - AdBlocker - wyłącznie funkcje do blokowania reklam
-https://userstyles.world/style/8220/
-
-Wykop X Style - zielonki - zaawansowane ukrywanie wpisów i znalezisk zielonek (wykrywanie spamu)
-https://userstyles.world/style/8177/
-
-Wykop X Style - powiadomienia
-https://userstyles.world/style/8178/
+   
+- usuwa przycisk dodawania nowego wpisu w dolnym prawym rogu:    
+   
+<img width="359" height="153" alt="image" src="https://github.com/user-attachments/assets/152b56e2-3854-4e9c-b9b1-5c4e0070f903" /> 
 
 
-**Każdy ze skryptów oraz styli ma wbudowane automatyczne blokowanie wszystkich reklam oraz kilka podstawowych funkcji naprawiających wykop:**
+   
+  
+---
+   
+   
+
+
+Aktualizacja wszystkich skryptów Wykop XS oraz Wykop X Style:   
+     
+Skrypty:   
+Wykop XS 3 - główny skrypt z największą liczbą funkcji:   
+https://greasyfork.org/pl/scripts/458860-wykop-xs-3  
+    
+Wykop XS Ban Info - informacje o powodach i dacie końca bana:   
+https://greasyfork.org/pl/scripts/490495-informacje-o-banach   
+   
+Wykop XS - Lista plusujących + Animowane Avatary   
+https://greasyfork.org/pl/scripts/489949-lista-plusujacych-animowane-awatary  
+   
+Wykop XHR Blocker - blokowanie śledzących skryptów, ciasteczek, trackerów i iframes   
+https://greasyfork.org/pl/scripts/486722-xhr-blocker    
+   
+Wykop X Style - główny skrypt zawierający 900 różnych funkcji zmiany wyglądu Wykopu   
+https://userstyles.world/style/8174/   
+   
+Wykop X Blank - to samo co X Style tylko z wyłączonymi domyślnie funkcjami     
+https://userstyles.world/style/8419/  
+
+Wykop X Style - AdBlocker - wyłącznie funkcje do blokowania reklam  
+https://userstyles.world/style/8220/      
+    
+Wykop X Style - zielonki - zaawansowane ukrywanie wpisów i znalezisk zielonek (wykrywanie spamu)   
+https://userstyles.world/style/8177/   
+   
+Wykop X Style - powiadomienia    
+https://userstyles.world/style/8178/    
+   
+   
+**Każdy ze skryptów oraz styli ma wbudowane automatyczne blokowanie wszystkich reklam oraz kilka podstawowych funkcji naprawiających wykop:**   
+
 - blokowanie reklam
 - ukrywanie spamu z wordziela i fralio
 - ukrywanie sekcji "Dla Ciebie" na głównej
@@ -75,7 +88,10 @@ https://userstyles.world/style/8178/
 - ukrycie przycisku do zwijania całego wpisu
 - ukrywanie przycisku nowego wpisu w prawym dolnym rogu
 
-
+  
+---
+   
+    
 # [3.5.5] 
 > 2026-09-28  
 **Wykop X Style + Wykop X Blank**  
