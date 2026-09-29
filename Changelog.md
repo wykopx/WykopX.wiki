@@ -4,14 +4,14 @@
 # [3.6.0] 
 > 2026-09-29
 
-Skrypt Wykop XS v3.6.0 do ViolentMonkey/Tampermonkey - pobierz na:
-https://wykopx.pl/skrypt 
+Skrypt Wykop XS v3.6.0 do ViolentMonkey/Tampermonkey 
+- pobierz na:  https://wykopx.pl/skrypt    
+   
+Poradnik: Jak zainstalować Wykop XS - krok po kroku   
+https://github.com/wykopx/WykopX/wiki/Wykop-XS#jak-zainstalowac-wykop-xs   
 
-Poradnik: Jak zainstalować Wykop XS - krok po kroku
-https://github.com/wykopx/WykopX/wiki/Wykop-XS#jak-zainstalowac-wykop-xs
 
-
-Co nowego w wersji 3.6.0:
+## Co nowego w wersji 3.6.0:
 
 - automatycznie wczytuje **wszystkie komentarze** zamiast pokazywać "Jeszcze 1 komentarz"
 
