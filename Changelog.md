@@ -15,7 +15,7 @@ https://github.com/wykopx/WykopX/wiki/Wykop-XS#jak-zainstalowac-wykop-xs
 
 - automatycznie wczytuje **wszystkie komentarze** zamiast pokazywać "Jeszcze 1 komentarz"
 
-- **PRZYCISK PLUSOWANIA **z powrotem w górnym prawym rogu wpisu/komentarza
+- **PRZYCISK PLUSOWANIA** z powrotem w górnym prawym rogu wpisu/komentarza
 - liczba plusów **zielona** (kolor zielony z wykopu w 2022 roku)
 
 <img src="https://github.com/user-attachments/assets/b7b29648-65c5-4c65-8997-dd4c159c6f8e" />
