@@ -1,8 +1,8 @@
 > Ta strona dostępna jest pod adresem `https://wykopx.pl/changelog`
 
 
-# [3.6.0] 
-> 2026-09-29 Wykop XS
+# [3.6.0] Wykop XS
+> 2026-09-29
 
 Skrypt Wykop XS v3.6.0 do ViolentMonkey/Tampermonkey 
 - pobierz na:  https://wykopx.pl/skrypt    
