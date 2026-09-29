@@ -54,34 +54,39 @@ https://github.com/wykopx/WykopX/wiki/Wykop-XS#jak-zainstalowac-wykop-xs
 
 Aktualizacja wszystkich skryptów Wykop XS oraz Wykop X Style:   
      
-Skrypty:   
-Wykop XS 3 - główny skrypt z największą liczbą funkcji:   
-https://greasyfork.org/pl/scripts/458860-wykop-xs-3  
+### Skrypty JavaScript:   
+⭐ Wykop XS 3 - główny skrypt z największą liczbą funkcji:   
+https://wykopx.pl/skrypt
     
-Wykop XS Ban Info - informacje o powodach i dacie końca bana:   
-https://greasyfork.org/pl/scripts/490495-informacje-o-banach   
+⭐ Wykop XS Ban Info - informacje o powodach i dacie końca bana:   
+https://wykopx.pl/baninfo
    
-Wykop XS - Lista plusujących + Animowane Avatary   
-https://greasyfork.org/pl/scripts/489949-lista-plusujacych-animowane-awatary  
+⭐ Wykop XS - Lista plusujących wpis/komentarz + Animowane Avatary   
+https://wykopx.pl/lista  
    
-Wykop XHR Blocker - blokowanie śledzących skryptów, ciasteczek, trackerów i iframes   
-https://greasyfork.org/pl/scripts/486722-xhr-blocker    
+⭐ Wykop XHR Blocker - blokowanie śledzących skryptów, ciasteczek, trackerów i iframes   
+https://wykopx.pl/xhr    
    
-Wykop X Style - główny skrypt zawierający 900 różnych funkcji zmiany wyglądu Wykopu   
-https://userstyles.world/style/8174/   
+### Style CSS:
+⭐ Wykop X Style - główny skrypt zawierający 900 różnych funkcji zmiany wyglądu Wykopu   
+https://wykopx.pl/styl    
    
-Wykop X Blank - to samo co X Style tylko z wyłączonymi domyślnie funkcjami     
-https://userstyles.world/style/8419/  
+⭐ Wykop X Blank - to samo co X Style tylko z wyłączonymi domyślnie funkcjami     
+https://wykopx.pl/blank     
 
-Wykop X Style - AdBlocker - wyłącznie funkcje do blokowania reklam  
+⭐ Wykop X Style - AdBlocker - wyłącznie funkcje do blokowania reklam  
 https://userstyles.world/style/8220/      
     
-Wykop X Style - zielonki - zaawansowane ukrywanie wpisów i znalezisk zielonek (wykrywanie spamu)   
+⭐ Wykop X Style - zielonki - zaawansowane ukrywanie wpisów i znalezisk zielonek (wykrywanie spamu)   
 https://userstyles.world/style/8177/   
    
-Wykop X Style - powiadomienia    
+⭐ Wykop X Style - powiadomienia    
 https://userstyles.world/style/8178/    
    
+
+
+     
+
    
 **Każdy ze skryptów oraz styli ma wbudowane automatyczne blokowanie wszystkich reklam oraz kilka podstawowych funkcji naprawiających wykop:**   
 
