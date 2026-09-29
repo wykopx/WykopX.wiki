@@ -2,7 +2,7 @@
 
 
 # [3.6.0] 
-> 2026-09-29 Wykop XS, Wykop X Style
+> 2026-09-29 Wykop XS
 
 Skrypt Wykop XS v3.6.0 do ViolentMonkey/Tampermonkey 
 - pobierz na:  https://wykopx.pl/skrypt    
