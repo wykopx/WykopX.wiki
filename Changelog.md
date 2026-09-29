@@ -18,31 +18,31 @@ https://github.com/wykopx/WykopX/wiki/Wykop-XS#jak-zainstalowac-wykop-xs
 - **PRZYCISK PLUSOWANIA** z powrotem w górnym prawym rogu wpisu/komentarza
 - liczba plusów **zielona** (kolor zielony z wykopu w 2022 roku)
 
-<img src="https://github.com/user-attachments/assets/b7b29648-65c5-4c65-8997-dd4c159c6f8e" />
+<img src="https://github.com/user-attachments/assets/b7b29648-65c5-4c65-8997-dd4c159c6f8e" />   
 -     
    
 - usuwa przycisk zwijania całego wpisu po lewej stronie   
    
 <img width="394" height="294" alt="image" src="https://github.com/user-attachments/assets/0e1ff866-6e26-4a25-992c-a5cf670bbfd0" />
-<img width="397" height="288" alt="image" src="https://github.com/user-attachments/assets/cfb7287d-f4fa-43c8-bd1e-8b326007ad90" />
+<img width="397" height="288" alt="image" src="https://github.com/user-attachments/assets/cfb7287d-f4fa-43c8-bd1e-8b326007ad90" />   
 -         
    
 - automatycznie rozwija długie wpisy zamiast wyświetlać "POKAŻ CAŁOŚĆ"  
           
-<img width="595" height="147" alt="image" src="https://github.com/user-attachments/assets/01854f29-aa4b-452d-82b9-fda083bb17c8" />
+<img width="595" height="147" alt="image" src="https://github.com/user-attachments/assets/01854f29-aa4b-452d-82b9-fda083bb17c8" />     
 -     
    
 - automatycznie otwiera wszystkie spoilery  
       
 - naprawia odtwarzanie streamable.com:   
       
-<img width="660" height="447" alt="image" src="https://github.com/user-attachments/assets/4e26e560-900f-4471-b774-25ffcf7d197e" /> <img width="649" height="425" alt="image" src="https://github.com/user-attachments/assets/2a0b2c5f-fd1f-4e45-9273-026188cffe5d" />
+<img width="340" src="https://github.com/user-attachments/assets/4e26e560-900f-4471-b774-25ffcf7d197e" /> <img width="340" src="https://github.com/user-attachments/assets/2a0b2c5f-fd1f-4e45-9273-026188cffe5d" />   
 -   
    
    
 - usuwa przycisk dodawania nowego wpisu w dolnym prawym rogu:    
    
-<img width="359" height="153" alt="image" src="https://github.com/user-attachments/assets/152b56e2-3854-4e9c-b9b1-5c4e0070f903" /> 
+<img width="359" height="153" alt="image" src="https://github.com/user-attachments/assets/152b56e2-3854-4e9c-b9b1-5c4e0070f903" />    
 -   
 
    
