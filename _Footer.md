@@ -1,19 +1,16 @@
 Skrypty:   
-⭐ **Wykop XS** https://greasyfork.org/en/scripts/458860-wykop-xs   
-⭐ **Wykop XS - lista plusujących** https://github.com/wykopx/WykopX/wiki/X-Lista-plusujacych   
-⭐ **Wykop XS - Ban-Info - informacje o banach** https://github.com/wykopx/WykopX/wiki/X-Informacje-o-banach   
-⭐ **Wykop XS - XHR Blocker** https://github.com/wykopx/WykopX/wiki/XHR-Blocker  
-⭐ **Wykop XS - OnePage - usuwa paginację** https://github.com/wykopx/WykopX/wiki/X-OnePage   
+⭐ **Wykop XS** https://wykopx.pl/skrypt
+⭐ **Wykop XS - lista plusujących** https://wykopx.pl/lista   
+⭐ **Wykop XS - Ban-Info - informacje o banach** https://wykopx.pl/baninfo
+⭐ **Wykop XS - XHR Blocker** https://wykopx.pl/xhr
    
-
-
 ---
 Style:   
-⭐ **Wykop X Blank** https://userstyles.world/style/8419/wykop-x-blank   
-⭐ **Wykop X Style**: https://userstyles.world/style/8174/wykop-x-style   
-⭐ **Wykop X Style - blokowanie zielonek** https://userstyles.world/style/8177/wykop-x-style-zielonki      
-   
-⭐ **Wykop X Style - Ads Blocker** https://userstyles.world/style/8220/wykop-x-style-ads-blocker    
+⭐ **Wykop X Style** https://wykopx.pl/styl    
+⭐ **Wykop X Blank** https://wykopx.pl/blank    
+⭐ **Wykop X Style - blokowanie zielonek** https://userstyles.world/style/8177/wykop-x-style-zielonki         
+⭐ **Wykop X Style - Ads Blocker** https://userstyles.world/style/8220/wykop-x-style-ads-blocker   
+ 
 ⭐ **Twitter/𝕏 - Ads Blocker** https://userstyles.world/style/17771/twitter-x-ads-blocker     
 
   
