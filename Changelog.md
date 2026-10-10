@@ -3,8 +3,9 @@
 # [3.6.1] "Odpowiedz"
 > 2026-10-10
    
-Po kliknięciu na przycisk "Odpowiedz" dodaje nazwę uzytkownika do pola wpisywania komentarza:   
-<img width="652" height="537" alt="odpowiedz" src="https://github.com/user-attachments/assets/89424061-80b2-477a-b04c-76f08441eb86" />
+Po kliknięciu na przycisk "Odpowiedz" dodaje nazwę uzytkownika do pola wpisywania komentarza:    
+     
+<img src="https://github.com/user-attachments/assets/89424061-80b2-477a-b04c-76f08441eb86" />
 
 Funkcja dodana w skryptach:   
 - Wykop XS 3 - https://wykopx.pl/skrypt   
