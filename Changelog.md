@@ -1,5 +1,12 @@
 > Ta strona dostępna jest pod adresem `https://wykopx.pl/changelog`
 
+# [3.6.3] #upadekwykopu
+> 2026-10-21
+
+<img width="830" height="1005" alt="image" src="https://github.com/user-attachments/assets/37123b73-e98f-4ddb-bbc7-52bbe516abeb" />
+
+
+
 # [3.6.1] "Odpowiedz"
 > 2026-10-10
    
