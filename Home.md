@@ -21,7 +21,7 @@ Otworzysz ten sam wpis, znalezisko czy profil użytkownika przez WykopX.
 
 - **aplikacja mobilna**   
 Dostępna jest zarówno na Androida jak i na iOS.   
-Wejdź na https://wykopx.pl 
+Wejdź na https://wykopx.pl/android    
 
 - **aplikacja na PC**   
 Możesz też zainstalować aplikację WykopX na swoim komputerze.   
